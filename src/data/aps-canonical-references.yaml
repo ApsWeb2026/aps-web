@@ -9798,3 +9798,14 @@ references:
     status: verified
     authority: Oxford University Press / Oxford Academic
     verifiedDate: '2026-11-29'
+- id: moreno-pereto-2026-evolutionary-story-agency
+  type: book
+  authors: Moreno, Á., & Peretó, J.
+  year: 2026
+  title: 'An Evolutionary Story of Agency: How Life Evolved to Act on Its Own'
+  publisher: Springer
+  doi: 10.1007/978-3-032-05644-3
+  verification:
+    status: verified
+    authority: Springer Nature
+    verifiedDate: '2026-11-29'
