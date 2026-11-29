@@ -9787,3 +9787,14 @@ references:
     status: verified
     authority: Philip Ball academic publications page and author-hosted preprint
     verifiedDate: '2026-11-27'
+- id: foot-2001-natural-goodness
+  type: book
+  authors: Foot, P.
+  year: 2001
+  title: Natural Goodness
+  publisher: Oxford University Press
+  doi: 10.1093/0198235089.001.0001
+  verification:
+    status: verified
+    authority: Oxford University Press / Oxford Academic
+    verifiedDate: '2026-11-29'
