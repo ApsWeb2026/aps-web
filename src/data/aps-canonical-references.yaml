@@ -9809,3 +9809,17 @@ references:
     status: verified
     authority: Springer Nature
     verifiedDate: '2026-11-29'
+- id: anderson-et-al-2027-leiden-declaration
+  type: journal-article
+  authors: Anderson, M., Beyköylü, H., Delafield-Butt, J., Denizhan, Y., van der Elst, J., Favareau, D., Froese, T., Fuentes, A., Gilbert, S. F., Guddemi, P., Hendlin, Y., Jablonka, E., Kull, K., Levin, M., Meling, D., Noble, D., Rosen, J., Sharov, A., Švorcová, J., Vergara-Silva, F., & Watson, R. A.
+  year: 2027
+  title: 'Meaning-Making is the Matter of Biology: The Leiden declaration'
+  journal: Acta Biotheoretica
+  volume: '75'
+  issue: '1'
+  article-number: '4'
+  doi: 10.1007/s10441-026-09548-1
+  verification:
+    status: verified
+    authority: Publisher PDF / PubMed / OIST
+    verifiedDate: '2026-12-01'
