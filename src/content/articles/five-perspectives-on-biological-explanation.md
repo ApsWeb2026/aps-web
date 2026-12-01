@@ -4,9 +4,9 @@ title: "Five Perspectives on Biological Explanation: Mechanisms, Evolution, Syst
 slug: five-perspectives-on-biological-explanation
 type: article
 status: canonical
-canonicalLockDate: 2025-11-23
+canonicalLockDate: 2026-11-12
 canonical: true
-revised: 2026-11-24
+revised: 2026-12-01
 cluster: methodology-and-explanation
 role: synthesis
 
@@ -56,6 +56,10 @@ relatedArticles:
   - biological-explanation-and-organised-persistence
   - organisational-realism-in-biology
   - biological-agency-as-the-activity-of-self-maintenance
+  - aps-and-autonomy-theory
+  - aps-and-biosemiotics
+  - semiosis-how-differences-come-to-matter-in-living-systems
+  - comparative-explanatory-methodology-theoretical-biology
 
 references:
   - barandiaran-di-paolo-rohde-2009-defining-agency
@@ -89,19 +93,18 @@ references:
   - odling-smee-laland-feldman-2003-niche-construction
   - sober-1984-nature-of-selection
   - spencer-2026-agency-defining-activity-life
+  - anderson-et-al-2027-leiden-declaration
 ---
 
 **Where This Article Fits**
 
-*This article belongs to the APS Methodology and Explanation corpus. It provides a comparative introduction to five perspectives through which biologists investigate living systems: mechanistic explanation, evolutionary explanation, systems biology, organisational approaches, and the Agency–Process–Scale (APS) framework.*
+*This Synthesis article belongs to the APS Methodology and Explanation cluster. It provides a comparative introduction to five perspectives through which biologists investigate living systems: mechanistic explanation, evolutionary explanation, systems biology, organisational approaches, and the Agency–Process–Scale (APS) framework.*
 
-*It applies the descriptive methodology established in [Comparative Explanatory Methodology in Theoretical Biology](/articles/comparative-explanatory-methodology-theoretical-biology/), which compares research programmes through their explanatory targets, organising principles, priorities, conceptual organisation, characteristic strengths, and scope. That methodology distinguishes understanding explanatory architectures from evaluating particular claims of explanatory advance.*
+*It applies the descriptive methodology established in [Comparative Explanatory Methodology in Theoretical Biology](/articles/comparative-explanatory-methodology-theoretical-biology/), extending that approach to scientific fields and explanatory strategies that are not themselves organisational research programmes.*
 
-*The present article extends this descriptive approach to a broader selection of biological perspectives, including established scientific fields and explanatory strategies that are not themselves organisational research programmes. It employs ten dimensions to make their commitments accessible across biological disciplines.*
+*Where [The Explanatory Geometry of Biology](/articles/explanatory-geometry-of-biology/) develops the internal explanatory architecture of APS, the present article situates that architecture within the wider landscape of biological explanation. More specialised comparisons with organisational and semiotic approaches are developed in [APS and Autonomy Theory](/articles/aps-and-autonomy-theory/) and [APS and Biosemiotics](/articles/aps-and-biosemiotics/).*
 
-*[The Explanatory Geometry of Biology](/articles/explanatory-geometry-of-biology/) provides the authoritative account of APS's own explanatory organisation. The present article does not redefine APS, establish its explanatory superiority, or demonstrate that it constitutes an independently established alternative to organisational biology. Rather, it locates APS within a plural landscape of biological explanation and identifies where its commitments overlap with, complement, or potentially differ from those of other approaches.*
-
-*The comparison clarifies what each perspective claims without assuming that biology requires any one of them.*
+*Its distinctive purpose is to clarify how different explanatory perspectives relate to one another and how biology might achieve greater conceptual unity while preserving explanatory diversity.*
 
 ## Introduction
 
@@ -121,7 +124,7 @@ The five were selected to illustrate different kinds of explanatory orientation 
 
 Their differences in scope and intellectual status are therefore part of the comparison rather than a difficulty concealed by it.
 
-The selection is deliberately limited. It does not exhaust biological explanation, and it does not imply that ecology, developmental biology, process philosophy, biosemiotics, enactivism, or other approaches are subordinate to those examined here. Other selections would illuminate different relationships.
+The selection is deliberately limited. It does not exhaust biological explanation, and it does not imply that ecology, developmental biology, process philosophy, biosemiotics, enactivism, or other approaches are subordinate to those examined here. The recent Leiden Declaration, for example, articulates a programme for theoretical biology centred on meaning-making (Anderson et al. 2027). Its contributions illustrate how semiotic, organisational, developmental, evolutionary, and process-relational concerns can intersect within a wider explanatory programme. Other selections of perspectives would therefore illuminate different intellectual relationships.
 
 The central claim is modest but important: biological perspectives can be compared systematically without being ranked, reduced to a common vocabulary, or treated as competing candidates for a single universal explanatory framework.
 
@@ -373,7 +376,11 @@ Maturana and Varela (1980) develop an influential account of living systems thro
 
 Process philosophy likewise emphasises temporally extended biological activity and the inadequacy of treating living systems as merely static collections of components (Nicholson and Dupré 2018).
 
-These approaches share important concerns without forming a single unified doctrine.
+These approaches share important concerns without forming a single unified doctrine. The relationship between organisational autonomy and biosemiotics provides a further illustration of this intellectual diversity. Within the Leiden Declaration, Meling and Beyköylü ground sense-making in the self-producing organisation of living systems (Anderson et al. 2027). Their contribution demonstrates how organisational commitments can provide foundations for a theoretical programme centred on meaning-making.
+
+Such convergence complicates any sharp separation between organisational and semiotic approaches. It also cautions against treating the organisational grounding of biological significance as distinctive to any one framework. The relevant differences concern the explanatory roles assigned to organisation, viability, significance, interpretation, and meaning.
+
+These relationships are examined in greater detail in [APS and Autonomy Theory](/articles/aps-and-autonomy-theory/) and [APS and Biosemiotics](/articles/aps-and-biosemiotics/).
 
 Organisational theories overlap extensively with mechanistic and systems explanations. Their claims concern materially implemented biological processes, and their empirical interpretation depends upon mechanisms, dynamics, and conditions through which organisation is maintained.
 
@@ -393,7 +400,7 @@ The Agency–Process–Scale framework proposes a conceptual organisation of bio
 
 APS defines life as **viability-oriented, constraint-closed organisation**. Biological agency is viability-oriented organisational activity, including internal maintenance and activity in relation to the surroundings where there is evidence of contribution to viability.
 
-Organised persistence refers to the continuity of living organisation through change.
+**Organised persistence is continuity through change.** In biological explanation, the relevant continuity is that of living organisation despite material turnover, disturbance, development, and other transformations.
 
 These definitions establish a particular conceptual orientation. They do not imply that living systems are intentional agents, that biological processes possess conscious purposes, or that all biological phenomena should be explained through cognition or information processing.
 
@@ -591,6 +598,12 @@ The difference may change which activities receive an agency attribution. Whethe
 
 Similar difficulties arise in debates about biological individuality, function, cognition, and normativity.
 
+The relationship between biological significance and meaning-making provides another contemporary example. The Leiden Declaration foregrounds meaning-making as a foundational concern of theoretical biology, although its contributors differ in their accounts of interpretation, agency, anticipation, and cognition (Anderson et al. 2027).
+
+APS distinguishes the viability-relative significance of conditions from the further question of whether those conditions function within semiotic relations. Organisational approaches to biosemiotics may share much of the underlying account of self-maintenance while assigning a different explanatory status to interpretation and meaning.
+
+Determining whether these differences concern terminology, constitutive commitments, or empirically distinguishable biological claims requires further analysis. The distinction between evidence for semiotic organisation and evidence for additional explanatory gain is developed in [Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/).
+
 ### Empirical Disagreements
 
 Empirical disagreements concern what biological processes occur, which dependencies are present, or what consequences follow under specified conditions.
@@ -613,7 +626,7 @@ This is one way to pursue unity within diversity. Biology could develop a shared
 
 ## Where APS Fits Within the Landscape
 
-APS has its closest intellectual affinities with organisational accounts of biological autonomy, constraint closure, self-maintenance, and function. These accounts provide substantial precedents for its treatment of living organisation and agency. APS also shares with process philosophy an interest in continuity through change, and with systems biology an interest in the dynamics of interacting processes. Its analyses draw on mechanistic, developmental, evolutionary, physiological, and ecological explanations as the biological question requires. Its relationship to organisational approaches is examined further in [Organisational Realism in Biology](/articles/organisational-realism-in-biology/).
+APS has its closest intellectual affinities with organisational accounts of biological autonomy, constraint closure, self-maintenance, and function. These accounts provide substantial precedents for its treatment of living organisation and agency. APS also shares with process philosophy an interest in continuity through change, and with systems biology an interest in the dynamics of interacting processes. Its analyses draw on mechanistic, developmental, evolutionary, physiological, and ecological explanations as the biological question requires. Its relationship to organisational approaches is examined further in [Organisational Realism in Biology](/articles/organisational-realism-in-biology/). Its affinities with contemporary organisational approaches to meaning-making also reveal substantial shared intellectual territory with biosemiotics. These relationships reinforce the importance of distinguishing a framework's characteristic explanatory organisation from claims of theoretical novelty or additional explanatory gain.
 
 The comparative matrix presents APS separately so that readers can examine its particular arrangement of concepts alongside those of the other perspectives. APS defines life and biological agency in relation to viability, takes organised persistence as a recurring explanatory concern, and uses Agency, Process, and Scale to examine how living systems operate, change, and persist. These commitments give APS a recognisable profile within a landscape in which it shares substantial ground with organisational biology.
 
@@ -643,28 +656,40 @@ It is to understand what each perspective asks, what it claims, how its claims a
 
 ### Central Question
 
-How can five important perspectives on biological explanation be compared so that their explanatory commitments, overlaps, and differences become intelligible without presupposing theoretical superiority?
+How can different perspectives on biological explanation be compared so that their explanatory commitments, overlaps, complementarities, and disagreements become intelligible without presupposing theoretical superiority?
 
 ### Architectural Role
 
-This article is a comparative synthesis within the APS Methodology and Explanation corpus. It applies established comparative methodology to a selection of broad biological explanatory perspectives and locates APS among them.
+This article is a comparative synthesis within the APS Methodology and Explanation cluster. It applies a common descriptive architecture to five representative biological perspectives while acknowledging their differences in intellectual scope, theoretical status, and explanatory purpose.
 
-### Preceding Dependencies
+### Preceding Explanatory Dependencies
 
 The article draws upon [Comparative Explanatory Methodology in Theoretical Biology](/articles/comparative-explanatory-methodology-theoretical-biology/) for its descriptive-comparative procedure and [The Explanatory Geometry of Biology](/articles/explanatory-geometry-of-biology/) for APS's own explanatory architecture. It also depends upon established philosophical discussions of explanatory pluralism, mechanisms, scientific integration, and biological organisation.
 
-### Related and Subsequent Developments
+### Subsequent and Related Explanatory Developments
 
-The comparison connects to research on mechanistic explanation, evolutionary causation, systems biology, biological autonomy, constraint closure, scientific pluralism, and interdisciplinary integration. Subsequent work may examine additional perspectives or investigate specific conceptual disagreements through focused comparative studies.
+The comparison provides a basis for more specialised investigations of explanatory relationships, including [APS and Autonomy Theory](/articles/aps-and-autonomy-theory/) and [APS and Biosemiotics](/articles/aps-and-biosemiotics/).
 
-### Related Questions
+The possibility of greater conceptual integration across biological disciplines is developed in [Explanatory Grammar](/articles/explanatory-grammar/). Subsequent research may investigate whether a shared explanatory grammar improves the identification, communication, or assessment of biological dependencies.
 
-What makes biological explanations complementary rather than competing? How should concepts be translated across research traditions? When does a difference in explanatory vocabulary represent a substantive theoretical difference? What evidence is needed to establish additional explanatory gain?
+### Related Explanatory Questions
+
+- What makes biological explanations complementary rather than competing?
+- How should concepts be translated across research traditions?
+- When does a difference in explanatory vocabulary represent a substantive theoretical difference?
+- How can biological explanation achieve greater conceptual unity without sacrificing explanatory diversity?
+- What evidence is needed to establish additional explanatory gain?
 
 ### Position Within APS
 
-The article presents APS as one explanatory perspective among others. It does not make organised persistence the universal target of biology, require all explanations to employ Agency, Process, and Scale, or claim that APS replaces established scientific approaches.
+The article situates APS within a plural landscape of biological explanation. It distinguishes the framework's characteristic conceptual organisation from claims of theoretical independence, communicative usefulness, and additional explanatory gain.
 
-### Architectural Placement
+It does not make organised persistence the universal target of biology, require all explanations to employ Agency, Process, and Scale, or claim that APS replaces established scientific approaches.
 
-This article provides an accessible comparative entry point between general APS orientation material and more specialised discussions of biological explanation, organisational theory, explanatory geometry, and strongest-comparator methodology. Its role is scholarly clarification and intellectual orientation rather than adjudication of theoretical superiority.
+### Integration Within the APS Corpus
+
+This article provides a comparative bridge between the foundational APS accounts of living organisation and the specialised examination of contemporary explanatory frameworks.
+
+Its distinctive contribution is to establish a common descriptive architecture through which different biological perspectives can be understood in relation to one another.
+
+It thereby connects the APS comparative programme with the wider scientific objective of achieving conceptual unity within explanatory diversity, while preserving the distinction between scholarly clarification, communicative usefulness, and demonstrated explanatory advance.

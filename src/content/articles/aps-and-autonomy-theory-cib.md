@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-04-27
-revised: 2026-11-29
+revised: 2026-12-01
 cluster: philosophy-of-biology
 role: clarification
 abstract: |
@@ -39,6 +39,10 @@ relatedArticles:
   - why-aps-is-not-holism
   - why-aps-is-not-organicism
   - multiple-realization-and-biological-organisation
+    - aps-and-biosemiotics
+  - semiosis-how-differences-come-to-matter-in-living-systems
+  - what-is-biological-significance
+  - comparative-explanatory-methodology-theoretical-biology
 references:
   - moreno-mossio-2015-biological-autonomy
   - mossio-saborido-moreno-2009-functions
@@ -47,15 +51,16 @@ references:
   - bich-mossio-soto-2020-glycemia-regulation
   - montevil-mossio-2020-identity-organisms
   - moreno-pereto-2026-evolutionary-story-agency
+  - anderson-et-al-2027-leiden-declaration
 ---
 
 **Where This Article Fits**
 
 Part of **[APS and Contemporary Explanatory Approaches](/articles/aps-and-contemporary-theories/)**
 
-*This article compares APS with organisational autonomy theory, taking Moreno and Mossio’s account as the principal comparator for shared questions about living organisation. It also draws on work on endogenous regulation, organism identity, and the evolution of agency to establish what organisational approaches already explain.*
+*This Clarification article examines organisational autonomy theory as a principal comparator for APS, taking Moreno and Mossio's account as its starting point and drawing upon subsequent work on constraint closure, endogenous regulation, organism identity, and the evolution of agency.*
 
-*[**APS and Contemporary Explanatory Approaches**](/articles/aps-and-contemporary-theories/) maps the wider comparative programme. The question here is whether differences in the treatment of constraint closure, regulation, agency, and continuity change what can be explained when APS and autonomy theory address the same biological phenomenon.*
+*Where [APS and Biosemiotics](/articles/aps-and-biosemiotics/) examines the relationship between organised persistence and meaning-making, the present article concentrates on the organisational foundations shared by APS and autonomy theory. Its distinctive question is whether differences in the treatment of constraint closure, regulation, agency, and continuity change what can be explained when the two approaches address the same biological phenomenon.*
 
 ## Introduction
 
@@ -159,23 +164,43 @@ Constraint closure identifies relations through which constraints are maintained
 
 The closest autonomy-theoretic comparators already explain functional contributions, endogenous regulation, and the conditions of self-maintenance. The comparative task is to determine whether making a viability relation explicit in APS changes an assessment of functioning, impairment, or recovery that those accounts can already support.
 
+## Autonomy, Significance, and Meaning-Making
+
+The organisational foundations of biological normativity also provide a point of convergence between autonomy theory and contemporary biosemiotics.
+
+The Leiden Declaration places meaning-making at the centre of a renewed programme for theoretical biology (Anderson et al. 2027). Within this collective contribution, Meling and Beyköylü explicitly ground sense-making in the self-producing organisation of living systems. Their account illustrates how organisational autonomy can provide the conditions through which aspects of the world acquire significance for living systems.
+
+This convergence is important for assessing the conceptual position of APS. Grounding biological significance in self-maintaining organisation is not distinctive to APS. Autonomy theory and organisational approaches to biosemiotics already provide substantial resources for explaining why conditions matter to living systems.
+
+APS distinguishes the viability-relative consequences of conditions, the evaluative activity through which living systems modulate their organisation, and the further possibility that significant differences function as signs. It does not treat semiotic interpretation, representation, or cognition as definitional requirements of biological agency.
+
+These distinctions identify explanatory questions rather than establish explanatory superiority. Whether they provide additional explanatory gain depends upon what they enable investigators to establish beyond the strongest relevant organisational or biosemiotic account.
+
+The comparative relationship with biosemiotics is developed in [APS and Biosemiotics: Meaning, Significance, and Biological Organisation](/articles/aps-and-biosemiotics/). The evidential considerations for attributing semiotic organisation are examined in [Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/).
+
 ## The APS Perspective
 
 APS defines life as viability-oriented, constraint-closed organisation and takes organised persistence, the continuity of living organisation through change, as an explanatory target. It distinguishes definition from diagnosis and uses Agency, Process, and Scale to organise questions about what systems do, how continuity is sustained, and where the relevant dependencies operate. It also asks how the organisation that sustains present functioning is transformed across generations.
 
 The significance of this architecture can be assessed in several ways. A shared formulation may make the relations among inquiries easier to see. A methodological contribution may sharpen a diagnosis or help distinguish explanatory targets. A biological explanatory contribution requires showing what can be explained or inferred in a matched comparison. The evidence required depends on which contribution is claimed.
 
-## Summary
+## Conclusion
 
-Autonomy theory and APS share substantive commitments to organisational explanation, self-maintenance, constraint closure, regulation, and endogenous normativity. Their differences are clearest when the explanandum is specified. A difference in the scope of agency attribution can be identified directly. A difference in explanatory performance requires a comparison of what the two accounts establish about the same target.
+Autonomy theory and APS share substantive commitments to organisational explanation, self-maintenance, constraint closure, regulation, and endogenous biological normativity. Contemporary organisational approaches to biosemiotics further demonstrate how these commitments can provide foundations for accounts of significance and meaning-making.
 
-The proposed glucose-recovery comparison shows how to set up that test. It starts with what organisational autonomy already explains and identifies a possible discriminating inference. A comparison may establish overlap, complementarity, or an explanatory advantage for either account. It can also show that an apparent difference in vocabulary leaves the explanation unchanged.
+APS defines life as **viability-oriented, constraint-closed organisation**, biological agency as **viability-oriented organisational activity**, and organised persistence as **continuity through change**.
+
+Its explanatory architecture distinguishes questions about activity, continuity, and the spatial and temporal extents of organisational dependencies. It also distinguishes definition, diagnosis, and explanation.
+
+These formulations provide an explicit way of organising biological inquiry. Their additional explanatory contribution cannot, however, be inferred from their conceptual coherence or breadth of application.
+
+The proposed glucose-recovery comparison illustrates how that contribution might be assessed. It begins with what organisational autonomy theory already explains and identifies a possible discriminating inference concerning the restoration of regulatory capacity.
+
+A comparative assessment may establish overlap, complementarity, or an explanatory advantage for either account. It may also establish that differences in terminology or architecture leave the biological explanation unchanged.
+
+Organisational autonomy theory therefore remains a principal comparator for APS. The scientific value of their comparison lies in establishing what each enables investigators to explain, distinguish, or infer about the same biological phenomenon.
 
 [[box:how-aps-relates-to-other-theoretical-frameworks]]
-
-## Key Point
-
-Organisational autonomy theory is a principal comparator for APS where both explain how living systems maintain or re-establish conditions of continued functioning. APS defines life as **viability-oriented, constraint-closed organisation** and organised persistence as **the continuity of living organisation through change**. Its comparative contribution depends on what its analysis enables us to explain, distinguish, or infer in a particular case.
 
 ## Explanatory Architecture
 
@@ -191,9 +216,11 @@ This clarification reconstructs the organisational comparator through its accoun
 
 [**Constraint Closure — What It Does and Does Not Do**](/articles/constraint-closure-what-it-does-and-does-not-do/) specifies what closure contributes to an organisational explanation. [**Biological Agency as the Activity of Self-Maintenance**](/articles/biological-agency-as-the-activity-of-self-maintenance/) gives the APS definition and grounds for attributing agency. [**Persistence — Organised Continuity Through Time**](/articles/persistence-organised-continuity-through-time/) develops the distinction between continuity and the activities and conditions that sustain it.
 
-### Subsequent Explanatory Developments
+### Subsequent and Related Explanatory Developments
 
 [**Agency and Organised Persistence**](/articles/agency-and-organised-persistence/) develops questions about maintenance, compensation, and recovery. [**Biological Agency, Evolution, and the Architecture of Biological Explanation**](/articles/biological-agency-evolution-and-the-architecture-of-biological-explanation/) examines how present activity can contribute to evolutionary outcomes. The [**three-case dependency audit**](/research/auditing-dependency-claims-biological-explanation/#7-comparative-result) shows how a comparison can yield a positive, transfer, or null result.
+
+[**APS and Biosemiotics**](/articles/aps-and-biosemiotics/) examines the convergence and divergence of organisational and semiotic approaches to biological explanation. [**Semiosis — How Differences Come to Matter in Living Systems**](/articles/semiosis-how-differences-come-to-matter-in-living-systems/) develops diagnostic considerations for distinguishing biological significance from semiotic organisation.
 
 ### Related Explanatory Questions
 
@@ -207,6 +234,12 @@ This clarification reconstructs the organisational comparator through its accoun
 
 This article belongs to the comparative work in the Philosophy of Biology cluster. [**Comparative Explanatory Methodology in Theoretical Biology**](/articles/comparative-explanatory-methodology-theoretical-biology/) sets out how research programmes can be compared. [**What Counts as Explanatory Gain?**](/articles/what-counts-as-explanatory-gain/) develops the further standard for assessing whether a proposed explanation adds anything for a shared target.
 
-### Corpus Significance
+#### Integration Within the APS Corpus
 
-This article sets out what APS must show when organisational autonomy theory already explains self-maintenance, regulation, and biological normativity. It identifies a genuine difference in the scope of agency attribution and makes its possible explanatory consequences testable. The comparison turns on what each account establishes about the biological case.
+This article establishes the comparative relationship between APS and organisational autonomy theory, a principal comparator for explanations of living organisation, self-maintenance, regulation, and endogenous biological normativity.
+
+It connects the foundational APS accounts of life, biological agency, constraint closure, viability, and organised persistence with the comparative assessment of contemporary explanatory frameworks.
+
+Its relationship with the companion articles on biosemiotics and semiosis also clarifies the shared organisational foundations of biological significance and meaning-making.
+
+Its central methodological commitment is that conceptual overlap, architectural difference, and comparative explanatory gain must be assessed separately. The scientific contribution of APS depends upon what its analysis enables investigators to establish in particular biological cases.
