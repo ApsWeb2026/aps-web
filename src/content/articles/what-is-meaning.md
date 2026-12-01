@@ -6,22 +6,48 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-08
-revised: 2026-07-08
+revised: 2026-12-01
 cluster: cognition-and-mind
 role: core
 
-abstract: Meaning is the interpretive organisation of significance within broader patterns of relation, consequence, value, purpose, identity, and understanding. Within APS, meaning emerges from the progressive organisation of significance through integration, cognition, mind, selfhood, and reflective agency. Meaning explains how what matters becomes understood, interpreted, and situated within larger frameworks of understanding. It therefore functions as the interpretive culmination of the Cognition–Mind pathway and the current endpoint of the Matter-to-Mind programme.
+abstract: >
+  Meaning is the interpretive organisation of significance.
+  Within the Agency–Process–Scale (APS) framework, meaning
+  is distinguished from the viability-relative significance
+  of conditions, the evaluative activity through which living
+  systems respond to those conditions, and the informational
+  relationships through which differences can be detected
+  and communicated. Drawing upon organisational autonomy
+  theory, enactivism, biosemiotics, and process philosophy,
+  this article examines the distinctive explanatory role of
+  meaning across biological and human contexts. It distinguishes
+  minimal forms of interpretation from more elaborate capacities
+  involving cognition, representation, language, selfhood,
+  reflective agency, and existential understanding. These
+  capacities introduce different organisational dependencies
+  rather than constituting a compulsory developmental or
+  evolutionary sequence. Meaning thereby identifies a distinct
+  explanatory question within APS without becoming a definitional
+  requirement of life, biological agency, or cognition.
 
 keyPoints:
   - Meaning is the interpretive organisation of significance.
-  - Significance explains what matters; meaning explains what what matters means.
-  - Meaning cannot be reduced to information, purpose, value, or reflective agency.
-  - Meaning emerges in progressively richer forms as biological organisation becomes more sophisticated.
-  - Meaning represents the interpretive culmination of the APS pathway.
+  - Something can matter to a living system without being meaningful to it.
+  - Biological significance alone does not establish interpretation or meaning.
+  - Meaning is distinguishable from information, purpose, function, value, and reflective agency.
+  - Different forms of meaning require different organisational capacities and evidential support.
+  - Meaning need not entail conscious understanding, linguistic representation, or reflective selfhood.
+  - Autonomy theory, enactivism, and biosemiotics provide substantial intellectual precedents for the biological investigation of meaning.
+  - Meaning identifies a distinct explanatory question rather than the compulsory culmination of a universal Matter-to-Mind pathway.
+  - Conceptual distinctness does not establish additional comparative explanatory gain.
 
 relatedGlossaryTerms:
   - biological-agency
+  - biological-evaluation
   - significance
+  - viability
+  - semiosis
+  - information
   - integration
   - cognition
   - mind
@@ -32,6 +58,7 @@ relatedGlossaryTerms:
 
 relatedArticles:
   - what-is-biological-significance
+  - what-is-biological-evaluation
   - what-is-integration
   - cognition-where-does-it-belong-in-biology
   - what-is-mind
@@ -39,424 +66,529 @@ relatedArticles:
   - what-is-reflective-agency
   - how-did-matter-become-aware-of-itself
   - meaning-in-biology-an-aps-clarification
+  - semiosis-how-differences-come-to-matter-in-living-systems
+  - information-in-biology-an-aps-clarification
+  - aps-and-autonomy-theory
+  - aps-and-biosemiotics
+  - agency-as-the-defining-activity-of-life
 
 references:
-  - id: dipaolo2005
-    authors: Di Paolo, E. A.
-    year: 2005
-    title: Autopoiesis, Adaptivity, Teleology, Agency
-    journal: Phenomenology and the Cognitive Sciences
-    volume: "4(4)"
-    pages: "429–452"
-    doi: 10.1007/s11097-005-9002-y
-
-  - id: barandiaran2009
-    authors: Barandiaran, X. E., Di Paolo, E. A., & Rohde, M.
-    year: 2009
-    title: "Defining Agency: Individuality, Normativity, Asymmetry, and Spatio-temporality in Action"
-    journal: Adaptive Behavior
-    volume: "17(5)"
-    pages: "367–386"
-    doi: 10.1177/1059712309343819
-
-  - id: varela1991
-    authors: Varela, F. J., Thompson, E., & Rosch, E.
-    year: 1991
-    title: The Embodied Mind
-    publisher: MIT Press
-
-  - id: thompson2007
-    authors: Thompson, E.
-    year: 2007
-    title: Mind in Life
-    publisher: Harvard University Press
-
-  - id: moreno2015
-    authors: Moreno, A., & Mossio, M.
-    year: 2015
-    title: Biological Autonomy
-    publisher: Springer
-
-  - id: dupre-nicholson2018
-    authors: Dupré, J., & Nicholson, D. J.
-    year: 2018
-    title: A Manifesto for a Processual Philosophy of Biology
-    bookTitle: Everything Flows
-    publisher: Oxford University Press
-    pages: "3–45"
-
-  - id: lyon2015
-    authors: Lyon, P.
-    year: 2015
-    title: The Cognitive Cell
-    journal: Frontiers in Microbiology
-    volume: "6"
-    doi: 10.3389/fmicb.2015.00264
-
-  - id: spencer2026
-    authors: Spencer, R. D.
-    year: 2026
-    title: "Agency as the Defining Activity of Life: A Viability-Oriented Framework Integrating Process and Scale"
-    journal: Biological Theory
-    doi: 10.1007/s13752-026-00547-6
+  - di-paolo-2005-autopoiesis-adaptivity
+  - barandiaran-di-paolo-rohde-2009-defining-agency
+  - varela-thompson-rosch-1991-embodied-mind
+  - thompson-2007-mind-in-life
+  - moreno-mossio-2015-biological-autonomy
+  - dupre-nicholson-2018-manifesto
+  - lyon-2015-cognitive-cell
+  - spencer-2026-agency-defining-activity-life
+  - hoffmeyer-2008-biosemiotics
+  - anderson-et-al-2027-leiden-declaration
 ---
 
->**Where this article fits:** This article develops the APS account of meaning as a core concept within the Cognition–Mind architecture. It explains how meaning emerges from significance, integration, cognition, mind, selfhood, and reflective agency, and why meaning functions as the interpretive culmination of the pathway. Readers interested in the biological origins of meaning, including its relationship to evaluation, semiosis, information, representation, and viability-oriented organisation, should also see Meaning in Biology — An APS Clarification. That companion article examines how meaning emerges within living systems and why biological meaning cannot be reduced to information processing, representation, or symbolic interpretation alone. The two articles are complementary. What Is Meaning? explains what meaning is and why it occupies a distinct position within APS. Meaning in Biology — An APS Clarification explores how meaning emerges from biological organisation and how it relates to broader debates in theoretical biology, biosemiotics, and cognitive science.
+**Where This Article Fits**
+
+*This Core article belongs to the APS Cognition and Mind cluster and establishes the principal conceptual account of meaning within the framework.*
+
+*Where [What Is Biological Significance?](/articles/what-is-biological-significance/) examines what matters to living systems and why, and [Biological Evaluation](/articles/what-is-biological-evaluation/) examines how living systems modulate activity relative to viability, the present article investigates what distinguishes the interpretive organisation of significance from significance alone.*
+
+*[Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/) examines when differences function as signs. [Meaning in Biology — An APS Clarification](/articles/meaning-in-biology-an-aps-clarification/) investigates the biological grounds and evidential requirements for attributing meaning. [APS and Biosemiotics](/articles/aps-and-biosemiotics/) examines the wider theoretical relationship between organisational and semiotic accounts of living systems.*
+
+*The distinctive responsibility of the present article is to clarify what meaning is, how it differs from neighbouring concepts, and how different forms of interpretation relate to biological organisation, cognition, human experience, and understanding.*
 
 ## Introduction
 
-Meaning is among the most familiar concepts in human life and one of the most difficult to define. People seek meaning in relationships, work, creativity, community, belief, achievement, and personal growth. Philosophers have asked whether life itself possesses meaning. Psychologists investigate the role of meaning in well-being and identity. Religious traditions often place meaning at the centre of human existence. Yet despite its importance, the concept remains remarkably elusive.
+Meaning is among the most familiar concepts in human life and one of the most difficult to define.
 
-Part of the difficulty arises because meaning appears in many different forms. We speak of the meaning of a word, the meaning of an event, the meaning of a relationship, the meaning of suffering, and the meaning of life itself. These uses are clearly related, but they do not refer to exactly the same phenomenon. Meaning therefore seems both familiar and conceptually unstable.
+People seek meaning in relationships, work, creativity, community, belief, achievement, and personal experience. Philosophers ask whether life itself possesses meaning. Psychologists investigate the relationship between meaning, identity, and well-being. Religious and cultural traditions provide frameworks through which individuals interpret their existence.
 
-Within many discussions, meaning is treated as a uniquely human concern associated with language, symbolism, culture, or abstract thought. Other approaches identify meaning with purpose, value, belief, narrative, or personal identity. Each of these perspectives captures an important aspect of meaning, yet none fully explains what meaning itself is.
+Yet meaning is not confined to a single domain of inquiry.
 
-APS approaches the question differently. Rather than beginning with language, symbols, or existential reflection, it begins with the organisation of living systems. Throughout the APS pathway, organisms progressively distinguish what matters, organise significance, use significance adaptively, maintain coherent relationships with themselves and their environments, sustain continuity through change, and direct aspects of their own future organisation. Meaning emerges from this broader developmental context.
+We speak of the meaning of a word, the meaning of a gesture, the meaning of an event, the meaning of a relationship, and the meaning of life itself. These uses are related, but they do not necessarily refer to identical phenomena.
 
-The central claim of this article is that meaning is neither an isolated human invention nor a mysterious property added to cognition. Meaning is the interpretive organisation of significance. It emerges when what matters becomes understood within broader patterns of relation, consequence, value, purpose, identity, and understanding.
+Contemporary theoretical biology extends the investigation further by asking whether interpretation and meaning-making are characteristic of living organisation itself.
 
-In this sense, meaning represents the interpretive culmination of the APS pathway.
+Within APS, this question begins with a distinction between biological significance and meaning.
 
-## Why Meaning Is Difficult To Define
+**Something can matter to a living system without being meaningful to it. Meaning concerns how what matters is interpreted.**
 
-One reason meaning has proven so difficult to define is that it sits at the intersection of many different domains. Discussions of meaning frequently involve information, communication, purpose, value, identity, belief, understanding, and narrative. As a result, the concept often becomes absorbed into neighbouring ideas and loses its own explanatory identity.
+A condition may affect the viability of an organism without being detected, evaluated, or interpreted by that organism. Establishing its biological significance therefore does not establish the existence of meaning.
 
-For example, meaning is often equated with information. A message is said to have meaning because it conveys information. Yet information alone does not explain meaning. Signals, patterns, and differences may exist without being meaningful to any particular agent. Information describes structure and difference. Meaning concerns interpretation.
+Understanding meaning requires investigating the additional organisational relationships through which significance becomes interpreted.
 
-Meaning is also commonly equated with purpose. A person's life may be described as meaningful because it serves a particular goal or direction. Purpose is undoubtedly important, but purpose and meaning are not identical. Purpose asks what something is for. Meaning asks what something means. A person may possess a clear purpose while still experiencing a lack of meaning, just as meaningful experiences may arise without any clearly defined long-term purpose.
+## What Is Meaning?
 
-Value presents a similar difficulty. People often regard meaningful things as valuable and valuable things as meaningful. Yet values concern what ought to matter, whereas meaning concerns how significance becomes interpreted. Values emerge within frameworks of meaning, but they do not exhaust meaning itself.
+Within APS:
 
-Identity, belief, and narrative create additional complications. Meaning frequently becomes woven into personal stories, systems of belief, and conceptions of self. Yet these are vehicles through which meaning is expressed rather than meaning itself. Meaning can shape identity without being identical to identity. It can influence beliefs without being reducible to belief. It can be communicated through narratives without being created by narrative alone.
+**Meaning is the interpretive organisation of significance.**
 
-These recurring confusions suggest that meaning occupies its own explanatory territory. It is related to many concepts but reducible to none of them. To understand meaning, APS therefore asks a different question: what organisational process allows significance to become interpreted?
+Significance concerns what matters. Meaning concerns how what matters is interpreted within a wider context of relationships and implications.
 
-## Meaning In APS
+This distinction identifies an explanatory question rather than a separate substance, faculty, or causal force.
 
-APS defines meaning as:
+A condition can be significant because of its consequences for the viability of a living system. Meaning concerns the organisation through which a difference, event, experience, or possibility acquires an interpretive role within the activity or understanding of a system.
 
-> **Meaning is the interpretive organisation of significance within broader patterns of relation, consequence, value, purpose, identity, and understanding.**
+The relevant interpretation need not be conscious, linguistic, or deliberately reflective.
 
-This definition builds upon a distinction developed throughout the Cognition–Mind programme.
+In biological contexts, it may concern the organisation through which a difference functions in relation to another condition or possibility.
 
-Significance explains what matters.
+In human contexts, it may involve language, memory, social relationships, cultural practices, personal identity, values, purposes, and expectations.
 
-Meaning explains what what matters means.
+These different forms of meaning should not be assumed to possess identical mechanisms or organisational requirements.
 
-This distinction is fundamental. Living systems continually encounter conditions that affect their continued existence, functioning, and future prospects. Through biological evaluation, some conditions become significant. They matter because they influence the viability, organisation, or adaptive success of the organism.
+The APS formulation provides a common conceptual question: how is significance interpreted within the organisation under investigation?
 
-Yet significance alone does not constitute meaning. A condition may matter without being interpreted. Nutrients matter. Threats matter. Opportunities matter. Significant conditions become meaningful when they are understood within a wider framework of relations and consequences.
-
-Meaning therefore involves more than relevance. It involves interpretation.
-
-Within APS, meaning is not identical with information, cognition, mind, selfhood, or reflective agency. Information concerns differences and patterns. Cognition concerns the adaptive use of significance. Mind concerns coherent self–world organisation. Selfhood concerns continuity through change. Reflective agency concerns self-directed organisation. Meaning concerns how significance becomes interpreted within larger frameworks that connect events, experiences, relationships, values, purposes, identities, and possibilities.
-
-This interpretive role gives meaning its distinctive explanatory importance. Through meaning, significance becomes situated within broader contexts of understanding. What matters becomes connected to what it implies.
-
-Meaning therefore occupies a unique position within APS. Rather than replacing earlier concepts, it depends upon them while performing explanatory work that none of them can perform alone.
+It does not establish in advance that every living system exhibits meaning or that every meaningful relationship is adequately explained through biological viability.
 
 [[box:significance-is-not-meaning]]
 
-## From Significance To Meaning
+## The Organisational Foundations of Meaning
 
-Meaning does not emerge in isolation. It depends upon a sequence of organisational achievements that progressively transform the relationship between living systems and their worlds.
+APS defines life as viability-oriented, constraint-closed organisation and biological agency as viability-oriented organisational activity (Spencer 2026).
 
-The pathway begins with agency. Living systems act in ways that contribute to their continued existence. Through biological evaluation, they distinguish conditions according to their consequences. Some conditions support persistence, while others threaten it. Through this process, significance emerges. Certain aspects of the world come to matter.
+Living systems depend upon conditions that their own activities help maintain. This organisation provides a basis for distinguishing conditions that support continued functioning from those that compromise it.
 
-Significance alone, however, remains insufficient. What matters must be organised. Integration brings significant conditions into coherent relationships. Cognition enables organisms to use these organised patterns adaptively across time. Mind establishes coherent self–world organisation, allowing significance to be related within an ongoing perspective. Selfhood sustains that organisation through change, providing continuity across experience and development. Reflective agency enables a persistent self to evaluate, direct, and transform aspects of its own organisation.
+Organisational autonomy theory provides substantial resources for understanding these relationships. Moreno and Mossio (2015) investigate the organisation through which living systems maintain themselves and establish endogenous biological norms.
 
-Each stage extends the possibilities established by the previous stage. Yet even reflective agency leaves an important question unanswered.
+Di Paolo (2005) examines how adaptivity extends the explanatory resources of autopoiesis by addressing the regulation of activity relative to conditions of continued existence.
 
-A reflective agent can ask:
+Barandiaran, Di Paolo, and Rohde (2009) likewise identify normativity as a central consideration in understanding agency.
 
-> What should I do?
+These accounts help explain why conditions encountered by living systems are not biologically equivalent.
 
-Meaning introduces a different question:
+However, the organisational grounding of significance does not by itself establish that significant conditions are interpreted.
 
-> What does this mean?
+APS therefore distinguishes the viability-relative relevance of conditions from the evaluative activities through which living systems respond to them and from the further organisational relationships that may warrant the attribution of meaning.
 
-This distinction marks a significant transition. Reflective agency concerns self-direction. Meaning concerns interpretation. Through meaning, significance becomes embedded within larger frameworks of relation, consequence, value, purpose, identity, and understanding. Events become connected to wider patterns. Experiences become situated within broader contexts. Possibilities become interpreted in relation to future directions and commitments.
+This distinction does not deny the close relationship between living organisation and meaning-making. It identifies the explanatory work required to establish that relationship.
 
- Meaning therefore represents the interpretive culmination of the APS pathway—the point at which significance becomes understanding.
+## Meaning, Enactivism, and Biosemiotics
 
-Agency acts.
+The biological investigation of meaning has important intellectual precedents.
 
-Significance distinguishes what matters.
+Enactive approaches examine how cognition and meaningful engagement arise through the embodied activity of living systems rather than through the passive reception of an independently specified world.
 
-Integration organises what matters.
+Varela, Thompson, and Rosch (1991) develop an account of embodied cognition in which organism and environment participate in the constitution of meaningful experience.
 
-Cognition uses what matters.
+Thompson (2007) extends this investigation through the relationships among biological autonomy, sense-making, embodiment, and consciousness.
 
-Mind coheres what matters.
+Biosemiotics approaches related questions through the investigation of signs, interpretation, and meaning within living organisation. Hoffmeyer (2008), for example, develops an account in which semiotic processes are integral to understanding biological activity.
 
-Selfhood persists what matters.
+The Leiden Declaration places meaning-making at the centre of a proposed programme for theoretical biology (Anderson et al. 2027).
 
-Reflective agency directs what matters.
+Its contributors examine diverse relationships among organisation, semiosis, agency, anticipation, development, evolution, and cognition.
 
-Meaning interprets what matters.
+Within the Declaration, Meling and Beyköylü ground sense-making in the self-producing organisation of living systems. Their contribution illustrates the substantial convergence between organisational autonomy theory and contemporary biosemiotics.
 
-Understanding this transition is essential because it reveals why meaning cannot be reduced to any of the concepts that precede it. Meaning emerges from their interaction while introducing a distinct form of organisation of its own. It is this interpretive organisation that allows living systems not merely to respond to significance, but to understand what significance implies for themselves, their worlds, and their futures.
+Other contributions explore how biological interpretation relates to developmental context, future possibilities, and the organisation of activity across scales.
 
-<div class="aps-diagram">
-  <a href="/assets/diagrams/cognition-meaning.png" target="_blank" rel="noopener">
-    <img
-      src="/assets/diagrams/cognition-meaning.png"
-      alt="The Meaning Pathway"
-      loading="lazy"
-    />
-  </a>
-  <p class="aps-diagram-caption">
-    <strong>The Meaning Pathway.</strong> Within APSI, meaning emerges from a sequence of organisational achievements through which living systems distinguish, organise, use, cohere, persist, and direct significance. Meaning represents the interpretive culmination of this pathway, explaining how what matters becomes understood within broader frameworks of relation, consequence, value, purpose, identity, and understanding.
-  </p>
-</div>
+The Declaration should not be treated as presenting a single uniform theory of meaning. Its significance lies partly in the diversity of approaches brought together around a shared concern with meaning-making.
 
+APS participates in this wider intellectual territory while distinguishing several explanatory questions:
+
+- What constitutes living organisation?
+- What conditions matter to its viability?
+- How does the system modulate activity relative to those conditions?
+- When does a difference function as a sign?
+- What organisation warrants the attribution of meaning?
+- What additional capacities warrant the attribution of representation, cognition, or conscious understanding?
+
+These distinctions are not intended to establish the superiority of APS over enactivism or biosemiotics.
+
+Their usefulness depends upon whether they clarify explanatory relationships, support warranted distinctions, or identify dependencies that would otherwise remain insufficiently explicit.
+
+The wider theoretical comparison is developed in [APS and Biosemiotics](/articles/aps-and-biosemiotics/).
+
+## Significance, Semiosis, and Meaning
+
+Biological significance, semiosis, and meaning are closely related but should not be treated as interchangeable.
+
+Significance concerns the relevance of conditions to viability.
+
+Semiosis concerns the organisation through which a difference functions as a sign in relation to another condition, object, or possibility.
+
+Meaning concerns the interpretive organisation of significance.
+
+Consider a chemical condition encountered by a bacterium.
+
+The condition may be biologically significant because it affects metabolism or continued functioning.
+
+The bacterium may alter its activity in response to that condition. This raises questions concerning biological evaluation and its material implementation.
+
+A chemical difference may also function in relation to another condition, raising the question of whether a semiotic relation is present.
+
+Whether that relationship warrants an attribution of meaning depends upon the account of interpretation being employed and the evidence concerning its organisation.
+
+The observation of differential responsiveness alone does not resolve all these questions.
+
+The same biological phenomenon may therefore support several distinct but complementary explanations.
+
+This distinction is particularly important in discussions of minimal cognition. Lyon (2015) examines the cognitive capacities that may be attributable to cells, illustrating how questions traditionally associated with cognition can be investigated beyond nervous systems.
+
+However, the attribution of biological significance, evaluation, semiosis, meaning, and cognition should remain responsive to the particular evidence and explanatory commitments involved.
+
+None should be established merely by substituting one term for another.
 
 ## Meaning Is Not Information
 
-Meaning is fequently treated as a form of information. In everyday language, messages are said to contain meaning because they convey information, and communication is frequently described as the transmission of meaningful content. This close association has encouraged the view that meaning can be explained entirely in informational terms.
+Meaning is frequently treated as a form of information.
 
-APS rejects this reduction.
+Messages are said to contain meaning because they convey information, while communication is often described as the transmission of meaningful content.
 
-Information and meaning are related, but they are not identical. Information concerns differences, patterns, signals, or relationships capable of influencing the state of a system. Meaning concerns the interpretation of those differences, patterns, signals, or relationships within a broader framework of significance.
+Yet informational relationships and meaning are not identical.
 
-A pattern may contain information without possessing meaning for a particular agent. A written text in an unknown language contains information, yet much of its meaning remains inaccessible to a reader unable to interpret it. Similarly, countless environmental differences exist around living systems without becoming meaningful. Meaning arises only when differences become connected to what matters.
+Information can concern statistical relationships, uncertainty reduction, patterns, correlations, or other formally specified relationships between states.
 
-This distinction becomes clearer when viewed through the APS pathway. Biological evaluation distinguishes significant conditions according to their consequences for an organism. Integration organises those significant conditions into coherent patterns. Cognition enables their adaptive use. Meaning emerges only when significance becomes interpreted within wider contexts of relation, consequence, purpose, value, identity, and understanding.
+Meaning concerns the interpretation of differences within a relevant organisational or experiential context.
 
-Information therefore contributes to meaning, but it does not create meaning. Information describes structure and difference. Meaning explains what those structures and differences imply within the world of an agent.
+A written text in an unfamiliar language provides a useful example. Its linguistic organisation may be intact, and its words may possess conventional meanings, while those meanings remain inaccessible to a reader who cannot interpret the language.
 
-This distinction is important because it prevents meaning from collapsing into abstract informational description. APS treats meaning as an organisational achievement rooted in significance and interpretation rather than as a property of information alone.
+The informational properties of the text do not alone explain the reader's understanding.
+
+Similar distinctions arise in biological investigation.
+
+A molecular state may carry information about another condition. Whether that relationship functions as a sign, and whether it warrants an attribution of meaning, requires further investigation.
+
+Information can participate in meaningful organisation without being identical to it.
+
+The distinction does not diminish the explanatory importance of information theory. It identifies a question that informational description alone need not resolve: how differences acquire an interpretive role.
 
 ## Meaning Is Not Purpose
 
-Meaning is also frequently equated with purpose. People often describe meaningful lives as purposeful lives, and purposeful activities commonly contribute to experiences of meaning. The two concepts are deeply connected, yet they perform different explanatory functions.
+Meaning is also frequently equated with purpose.
 
-Purpose concerns direction.
+Purpose concerns direction, function, or the organisation of activity relative to an outcome.
 
 Meaning concerns interpretation.
 
-Purpose addresses questions such as:
+These concepts often interact, but they address different explanatory questions.
 
-> What is this for?
+A person may possess a clearly defined goal while remaining uncertain about the meaning of pursuing it. Conversely, an experience may be deeply meaningful without having been deliberately sought or incorporated into a long-term plan.
 
-> What should be pursued?
+The distinction also matters in biology.
 
-> What goal is being served?
+An activity may be organised in ways that contribute to viability without the system representing its outcome as a goal or interpreting the activity as purposeful.
 
-Meaning addresses a different question:
+Biological agency does not require conscious intention or explicit understanding of the conditions towards which activity is organised.
 
-> What does this mean?
+Purpose and meaning may become closely integrated within particular forms of cognitive or reflective organisation. However, evidence of viability-oriented direction does not by itself establish meaning.
 
-A person may possess a clear purpose while still experiencing a lack of meaning. Individuals sometimes dedicate themselves to goals, careers, or projects that provide direction but fail to provide a sense of significance or fulfilment. Conversely, profoundly meaningful experiences may occur without being part of any long-term purpose or plan.
-
-Within APS, purpose becomes increasingly important as living systems develop greater capacities for agency, cognition, selfhood, and reflective organisation. Reflective agents can evaluate possibilities, select directions, and commit themselves to particular futures. These capacities help explain purpose.
-
-Meaning emerges when those directions become interpreted within broader frameworks of significance. Purpose may tell an organism or person where it is going. Meaning helps explain why that direction matters and how it should be understood.
-
-The distinction therefore mirrors the broader APS relationship between direction and interpretation. Reflective agency allows a persistent self to direct what matters. Meaning allows a persistent self to interpret what matters.
-
-Purpose and meaning often reinforce one another, but neither can be reduced to the other.
+The relevant organisational relationships must be investigated rather than assumed.
 
 ## Meaning Is Not Value
 
-The relationship between meaning and value is equally close. Meaningful experiences are often experienced as valuable, and values frequently shape what people find meaningful. Nevertheless, the two concepts remain distinct.
+Meaning and value are similarly interconnected.
 
-Values concern what ought to matter.
+Meaningful experiences may be valued, while values can shape how individuals and communities interpret their experiences.
 
-Meaning concerns how significance becomes interpreted.
+Nevertheless, value and meaning address distinguishable questions.
 
-Values express preferences, commitments, priorities, and orientations. They help determine what individuals, communities, and cultures regard as important, desirable, or worthy of protection. Values therefore influence how significance is evaluated and how decisions are made.
+Value concerns the importance, desirability, or normative standing attributed to conditions, activities, or possibilities.
 
-Yet values do not fully explain meaning.
+Meaning concerns how significance is interpreted.
 
-A person may value honesty, loyalty, creativity, or justice, but the significance of those values depends upon broader frameworks of interpretation. Why these values matter, how they relate to one another, and what role they play within a life all involve questions of meaning.
+Within biological investigation, viability-relative normativity concerns the different consequences that conditions and activities can have for living organisation.
 
-Meaning therefore provides an interpretive context within which values become intelligible. Values help determine what should matter. Meaning helps explain how what matters is understood.
+Human values introduce further considerations involving commitments, social practices, cultural traditions, ethical reasoning, and reflective judgement.
 
-This distinction becomes particularly important when considering the broader APS pathway. Significance identifies what matters. Reflective agency enables the evaluation and direction of what matters. Meaning interprets what matters within larger patterns of relation, consequence, identity, purpose, and understanding. Values emerge within those interpretive frameworks, but they do not exhaust them.
+These cannot be derived directly from biological viability.
 
-Meaning therefore cannot be reduced to value any more than it can be reduced to information or purpose. Values participate in meaning, yet meaning remains the broader process through which significance becomes understood.
+A person may value honesty, loyalty, creativity, or justice. Understanding the meaning of those commitments involves examining how they relate to experience, identity, relationships, institutions, and wider frameworks of understanding.
 
-These distinctions reveal why meaning occupies a unique position within APS. Information provides differences and patterns. Purpose provides direction. Values provide orientation. Meaning explains how significance becomes interpreted within the larger contexts that make those differences, directions, and orientations intelligible.
+Values can shape interpretation, and interpretation can reshape values.
 
-## Meaning Across The Living World
+Neither relationship requires treating one concept as the universal developmental prerequisite of the other.
 
-Meaning is often treated as a uniquely human phenomenon associated with language, culture, symbolism, and conscious reflection. Although these capacities undoubtedly contribute to some of the richest forms of meaning, APS argues that meaning itself cannot be restricted to human beings alone.
+## Meaning and Biological Function
 
-At the same time, APS rejects the opposite extreme. Meaning is not simply identical with life. Living systems exhibit significance from their earliest origins, but significance and meaning are not the same thing. Significance identifies what matters. Meaning concerns how what matters becomes interpreted.
+Biological function concerns the contributions or evolutionary histories associated with biological structures, processes, and activities.
 
-Meaning is therefore best understood as a graded phenomenon that develops alongside increasingly sophisticated forms of biological organisation. As organisation deepens, meaning deepens.
+Meaning concerns interpretive organisation.
 
-At the most basic level, meaning appears in biological form. Living systems continuously distinguish conditions according to their consequences for persistence. Nutrients, toxins, environmental signals, and physiological states acquire significance because they affect viability. Such conditions do not merely differ from one another; they participate in organised patterns of biological interpretation. A chemical cue may indicate food, a stress signal may indicate danger, and a developmental signal may indicate a change in growth conditions. Meaning here remains minimal, yet significance already points beyond itself toward implications for the organism.
+A structure can perform a biological function without the living system interpreting that function.
 
-As cognition emerges, meaning acquires greater temporal depth. Organisms can increasingly relate present conditions to past experience and future possibilities. Signals become interpreted not only in relation to immediate consequences but also in relation to expectations, memories, and anticipated outcomes. Meaning therefore becomes more flexible and context-sensitive.
+An activity can contribute to viability without its consequences being represented or understood.
 
-With the emergence of mind, meaning becomes integrated within coherent self–world organisation. Significant conditions are no longer interpreted in isolation but within an organised perspective linking the organism to its environment. Meaning now participates in a broader field of concern connecting perception, evaluation, memory, anticipation, and action.
+Conversely, the meaning attributed to an event or experience need not coincide with its biological function.
 
-Selfhood introduces another important development. Because selfhood maintains continuity through change, meaning can become organised around enduring patterns of experience. Events are no longer merely interpreted in the present moment. They become situated within an ongoing history. Meaning increasingly concerns what experiences imply for the continuing self.
+These distinctions prevent functional explanation from being treated as sufficient evidence for meaning-making.
 
-Reflective agency allows meaning to deepen further. A persistent self can now evaluate not only conditions but its own evaluations. Questions emerge concerning values, commitments, goals, and future possibilities. Meaning becomes increasingly interpretive, extending beyond immediate circumstances toward broader questions of direction and significance.
+They also prevent the attribution of meaning from replacing the investigation of the mechanisms, histories, and organisational dependencies through which biological functions are realised.
 
-At its most sophisticated expression, meaning becomes existential. Human beings can ask not merely what particular events mean, but what their lives mean. They can interpret experiences within comprehensive frameworks of value, purpose, identity, morality, and worldview. Meaning itself becomes an object of reflection.
+## Meaning Across Biological Organisation
 
-These forms should not be understood as rigid stages or sharply separated categories. They represent progressively richer expressions of a common interpretive process. Meaning develops as living systems become capable of increasingly sophisticated forms of organisation, continuity, evaluation, and reflection.
+Meaning should not be restricted in advance to human language or conscious reflection.
 
-APS therefore rejects both the claim that meaning exists fully formed throughout life and the claim that meaning appears suddenly in human beings alone. Meaning emerges gradually through the evolutionary and organisational development of living systems. It deepens as organisation deepens.
+Nor should meaning be attributed to all living systems merely because they exhibit viability-oriented activity.
 
-## Meaning And Reflective Agency
+The relevant question is what forms of interpretive organisation can be established in particular cases.
 
-The relationship between meaning and reflective agency is especially important because the two concepts occupy adjacent positions within the  architecture.
+Different biological systems possess different capacities for selective responsiveness, signalling, learning, memory, anticipation, and contextual integration.
 
-Reflective agency concerns self-direction.
+These capacities may participate in forms of interpretation, but their presence does not automatically establish a particular account of meaning.
+
+### Minimal Biological Interpretation
+
+Some accounts of biosemiotics and enactivism attribute elementary forms of meaning or sense-making to organisms without nervous systems.
+
+Such attributions raise questions about the organisation through which differences acquire significance and function in relation to conditions relevant to activity.
+
+A molecular signal, for example, may participate in a regulatory relationship whose operation depends upon physiological context.
+
+Whether this warrants an attribution of meaning depends upon what is meant by interpretation and what the evidence establishes about the relevant organisation.
+
+### Cognitively Organised Meaning
+
+Learning, memory, anticipation, and flexible behaviour may provide additional resources for interpretation.
+
+An organism may respond differently to a condition depending upon its previous experience, current physiological state, or anticipated consequences.
+
+Such organisation can extend the temporal and contextual relationships within which significant differences are interpreted.
+
+However, cognition and meaning remain distinguishable explanatory concepts.
+
+Evidence of learning does not necessarily establish every form of meaning, and evidence of minimal interpretation does not necessarily establish cognition under every account of that concept.
+
+### Linguistic and Symbolic Meaning
+
+Human language supports forms of interpretation involving conventional signs, reference, abstraction, communication, and shared understanding.
+
+These capacities depend upon biological organisation but also upon developmental, social, historical, and cultural relationships.
+
+Linguistic meaning cannot be adequately explained merely by identifying the viability-relative significance of words or communicative acts.
+
+Its investigation requires attention to the practices, conventions, and relationships through which linguistic expressions acquire and maintain their interpretive roles.
+
+### Reflective and Existential Meaning
+
+Human beings can interpret their experiences within broader frameworks of identity, value, purpose, responsibility, and understanding.
+
+They can ask what an event means for their future, how a relationship contributes to their identity, or how particular commitments relate to their understanding of a meaningful life.
+
+These forms of interpretation involve capacities and relationships that exceed minimal biological significance.
+
+They require additional psychological, social, cultural, historical, and philosophical explanation.
+
+These four domains illustrate different forms of interpretive organisation. They are not proposed as compulsory evolutionary stages or as a universal hierarchy of meaning.
+
+## Meaning and Reflective Agency
+
+The relationship between meaning and reflective agency is especially important in understanding human experience.
+
+Reflective agency concerns the capacity to evaluate and direct aspects of one's own activity and organisation.
 
 Meaning concerns interpretation.
 
-The distinction can be expressed simply.
-
-Reflective agency asks:
+The distinction can be expressed through two questions:
 
 > What should I do?
 
-Meaning asks:
+and
 
 > What does this mean?
 
-These questions are closely related but not identical.
+These questions frequently interact, but neither can be reduced to the other.
 
-Reflective agency emerges when a persistent self becomes capable of evaluating, directing, and transforming aspects of its own organisation. Through reflective agency, living systems become active participants in shaping their own futures. They can deliberate, choose among alternatives, revise commitments, and pursue particular directions.
+A person may exercise considerable control over their actions while remaining uncertain about their significance or meaning.
 
-Yet self-direction alone does not explain meaning.
+Conversely, an event may become deeply meaningful even when it occurs under circumstances beyond the person's control.
 
-A person may possess substantial control over their actions while remaining uncertain about the significance of those actions. Conversely, experiences may be deeply meaningful even when they occur under circumstances largely beyond an individual's control. Interpretation and direction therefore overlap without coinciding.
+Reflective agency can influence interpretation through the reconsideration of commitments, expectations, and future possibilities.
 
-Meaning depends upon reflective agency for its most sophisticated forms because interpretation increasingly involves evaluating possibilities, commitments, values, and futures. Questions concerning the meaning of work, relationships, suffering, achievement, morality, or existence presuppose capacities associated with reflective organisation. Without reflective agency, existential meaning would be impossible.
+Interpretation can influence reflective agency by altering how a person understands their circumstances and the possibilities available to them.
 
-At the same time, meaning cannot be reduced to reflective agency. Reflective agency explains how a self directs what matters. Meaning explains how a self interprets what matters. One concerns orientation toward action. The other concerns orientation toward understanding.
+The relationship is therefore potentially reciprocal rather than necessarily sequential.
 
-This distinction helps explain why meaning occupies a unique position within APS. Earlier concepts establish increasingly sophisticated forms of organisation. Selfhood provides continuity. Reflective agency provides self-direction. Meaning provides interpretation.
+Reflective agency may contribute to particular forms of meaning without being a prerequisite for meaning in general.
 
-The resulting sequence is therefore:
+## Investigating Meaning
 
-Selfhood
-↓
-Reflective Agency
-↓
-Meaning
+The attribution of meaning should be responsive to evidence and to the explanatory question under investigation.
 
-A persistent self becomes capable of directing itself, and through that self-direction becomes capable of interpreting itself and its world in increasingly sophisticated ways.
+An investigation of meaning should distinguish:
 
-Meaning and reflective agency are thus mutually reinforcing. Interpretation influences direction, and direction influences interpretation. The ways individuals understand their lives shape the choices they make, while the choices they make reshape the meanings through which they understand themselves.
+1. **The relevant system or context.** Identify the biological, cognitive, linguistic, or social organisation under consideration.
+2. **The significant condition or difference.** Establish what is relevant and to whom or to what it is relevant.
+3. **The proposed interpretive relationship.** Specify how the condition or difference is organised in relation to other conditions, objects, experiences, or possibilities.
+4. **The material and organisational dependencies.** Identify the mechanisms, activities, histories, and contextual relationships through which interpretation is realised.
+5. **The evidential requirements.** Establish what distinguishes the proposed interpretation from causal responsiveness, informational correlation, or another relevant alternative.
+6. **The explanatory consequences.** Determine whether attributing meaning supports additional distinctions, inferences, or explanations.
 
-Nevertheless, the distinction remains essential. Reflective agency explains how living systems become active participants in shaping their futures. Meaning explains how those futures, and the experiences that contribute to them, become intelligible within broader frameworks of relation, consequence, value, purpose, identity, and understanding.
+These considerations are not universal necessary and sufficient criteria for meaning.
 
-This interpretive role prepares the way for the final question addressed by APS: why meaning matters, and why it may represent the culmination of the Matter-to-Mind pathway itself.
+They provide a way of clarifying what is being claimed and what evidence would support that claim.
+
+A biological investigation may employ experimental manipulation of signals and regulatory conditions. A linguistic investigation may examine communicative practices and contextual interpretation. An investigation of human experience may require psychological, historical, or philosophical methods.
+
+The explanatory resources must be appropriate to the phenomenon.
+
+Evidence for interpretive organisation should also be distinguished from evidence that a particular theoretical account of meaning provides additional explanatory gain.
+
+A warranted attribution of meaning may be fully accommodated by an existing explanatory framework.
+
+## Meaning Within Agency, Process, and Scale
+
+Agency, Process, and Scale provide complementary analytic projections through which the biological foundations of meaning can be investigated.
+
+**Agency** directs attention to the viability-oriented activities through which living systems engage with conditions relevant to their organisation.
+
+**Process** directs attention to the temporal organisation through which interpretive relationships arise, persist, and change.
+
+**Scale** directs attention to the spatial and temporal extents across which relevant dependencies operate.
+
+Process philosophy provides important resources for understanding biological organisation as dynamically maintained rather than as a collection of static entities (Dupré & Nicholson 2018).
+
+Interpretive organisation can likewise depend upon ongoing activity, developmental history, changing circumstances, and relationships maintained across time.
+
+These considerations are particularly important where meaning depends upon memory, anticipation, learning, or contextual organisation.
+
+However, Agency, Process, and Scale do not independently establish that meaning is present.
+
+Nor do they exhaust the explanatory resources required for linguistic, cultural, social, or existential meaning.
+
+Their contribution depends upon the particular relationships they help investigators identify and explain.
+
+## Meaning and the Matter-to-Mind Programme
+
+The Matter-to-Mind programme investigates the organisational dependencies relevant to the emergence of awareness, cognition, mind, selfhood, and reflective agency.
+
+Meaning introduces an important additional explanatory question within that programme.
+
+How does significance become interpreted?
+
+The relationship between meaning and other capacities should not, however, be represented as a universal sequence extending from matter through life and cognition to reflective agency and finally to meaning.
+
+Such a sequence would risk conflating several different relationships:
+
+- Explanatory dependence.
+- Evolutionary history.
+- Developmental order.
+- Organisational integration.
+- Conceptual distinction.
+
+These relationships need not coincide.
+
+A capacity may depend upon another capacity without appearing at a fixed point in evolutionary history. Different capacities may develop together, interact reciprocally, or be realised through different forms of organisation.
+
+Some accounts of biological meaning place interpretation near the foundations of living activity. Other accounts reserve particular forms of meaning for systems exhibiting cognition, representation, language, or reflective understanding.
+
+The task is to establish which organisational dependencies are relevant to each claim.
+
+Within APS, the Matter-to-Mind programme therefore provides a structured investigation of explanatory relationships rather than an established universal pathway.
+
+Meaning participates in that investigation without constituting its necessary endpoint.
 
 ## Why Meaning Matters
 
-Meaning occupies a unique position within APS because it explains something that no preceding concept fully explains. Agency, significance, integration, cognition, mind, selfhood, and reflective agency each illuminate an important dimension of biological and cognitive organisation. Together, they explain how living systems act, evaluate, organise significance, learn, maintain coherent relationships with their environments, persist through change, and direct aspects of their own futures.
+The explanatory importance of meaning lies in the distinction between significance and interpretation.
 
-Yet an important question remains.
+A condition can matter biologically without being interpreted.
 
-What do these things mean?
+A difference can carry information without establishing meaning.
 
-A living system may distinguish what matters. It may organise significant information, use it adaptively, maintain coherent self–world relations, preserve continuity across time, and direct aspects of its own future organisation. None of these capacities, however, fully explain how significance becomes situated within broader frameworks of relation, consequence, value, purpose, identity, and understanding.
+An activity can contribute to viability without being understood by the system performing it.
 
-Meaning occupies this remaining explanatory territory.
+A person can pursue a goal without understanding its wider significance within their life.
 
-This becomes particularly evident in the context of human experience. Values, commitments, life projects, moral concerns, identity narratives, and existential questions all involve more than adaptive regulation or self-direction. They involve interpretation. They depend upon how significant events, experiences, relationships, and possibilities are understood within larger contexts.
+These distinctions reveal why questions concerning interpretation cannot always be resolved by explanations of information, function, purpose, regulation, or action alone.
 
-Consider the difference between merely enduring suffering and understanding suffering as worthwhile. Consider the difference between pursuing a goal and understanding why that goal matters. Consider the difference between possessing a history and interpreting that history as part of a meaningful life. In each case, meaning provides something that the preceding concepts alone cannot provide.
+They do not establish that meaning constitutes an independent causal force or that existing biological and psychological explanations are inadequate.
 
-Meaning therefore survives the strongest reduction test available within APS. If meaning is removed from the architecture, a substantial explanatory gap remains. The framework can still explain action, evaluation, cognition, coherence, persistence, and self-direction, but it struggles to explain how significance becomes interpreted within larger patterns of understanding.
+Rather, they identify a distinctive explanatory responsibility: investigating how significance acquires an interpretive role within particular forms of organisation.
 
-This is why meaning is not an optional addition to the Cognition–Mind pathway. It is a necessary concept. Meaning performs explanatory work that no neighbouring concept can absorb without losing an important distinction.
+In some cases, existing explanatory approaches may already account adequately for that relationship.
 
-Significance identifies what matters.
+In others, making the distinction between significance and interpretation explicit may help identify overlooked dependencies or clarify the evidence required for a particular attribution.
 
-Meaning explains what what matters means.
+Whether APS provides additional explanatory gain remains a question for comparative investigation.
 
-## Meaning As The Culmination Of The Matter-to-Mind Pathway
+## Conclusion — The Interpretation of What Matters
 
-The Meaning programme began with a question concerning interpretation, but its implications extend much further. The investigation ultimately returns to one of the deepest questions in APS.
+Meaning is the interpretive organisation of significance.
 
-How did matter become aware of itself?
+The relationship between biological significance, agency, and meaning can be expressed through three complementary statements:
 
-APS-SYNTHESIS-001 approached this question by replacing the traditional gap between matter and mind with a sequence of organisational transitions. Rather than treating awareness as a sudden emergence from otherwise inert matter, APS traced the gradual development of increasingly sophisticated forms of biological organisation.
+- **What matters to a living system is not necessarily what the system detects, evaluates, interprets, or experiences.**
+- **Living systems need not interpret the conditions of their existence in order to act in ways that help maintain them.**
+- **Something can matter to a living system without being meaningful to it. Meaning concerns how what matters is interpreted.**
 
-The pathway can be summarised as:
+Together, these statements distinguish three fundamental explanatory questions: what matters to living organisation, what living systems do in relation to what matters, and how what matters becomes interpreted.
 
-Matter  
-↓  
-Life  
-↓  
-Agency  
-↓  
-Significance  
-↓  
-Integration  
-↓  
-Cognition  
-↓  
-Mind  
-↓  
-Selfhood  
-↓  
-Reflective Agency
+The distinction has important theoretical consequences. Biological significance does not presuppose interpretation. Biological agency does not presuppose meaning-making. Meaning therefore introduces explanatory commitments beyond those required to establish life and biological agency.
 
-This sequence explains how organised matter becomes capable of acting, evaluating, learning, cohering, persisting, and directing itself. It reveals how increasingly sophisticated forms of organisation emerge through evolutionary and developmental processes without requiring a mysterious discontinuity between matter and mind.
+This locates APS more precisely within contemporary theoretical biology. APS shares with organisational autonomy theory, enactivism, and biosemiotics a concern with the relationships among living organisation, normativity, activity, and interpretation. However, it does not make meaning-making a constitutive requirement of life.
 
-Yet the Meaning investigation reveals that the pathway remains incomplete.
+This position does not diminish the biological importance of meaning. Rather, it makes the existence, organisation, and explanatory significance of meaning matters for investigation rather than definitional assumptions.
 
-Reflective agency explains how a persistent self becomes capable of directing itself. It does not fully explain how that self becomes capable of interpreting itself. Questions concerning significance, purpose, value, identity, understanding, and existence itself point toward an additional organisational achievement.
+Different forms of meaning may involve different organisational dependencies, from minimal biological interpretation to linguistic understanding, reflective experience, and existential inquiry. These forms need not constitute a universal developmental or evolutionary sequence.
 
-Meaning.
+The contribution of APS is to make these explanatory distinctions explicit without prejudging their empirical relationships or comparative explanatory value.
 
-Meaning extends the Matter-to-Mind pathway by explaining how significance becomes interpreted within broader frameworks of relation and consequence. Through meaning, living systems become capable not merely of responding to the world, but of understanding what aspects of the world imply for themselves and their futures.
+**Life establishes the organisational conditions under which things matter. Agency concerns what living systems do in relation to those conditions. Meaning concerns how what matters is interpreted.**
 
-The pathway therefore reaches its current culmination in the following form:
+## Explanatory Architecture
 
-Matter  
-↓  
-Life  
-↓  
-Agency  
-↓  
-Significance  
-↓  
-Integration  
-↓  
-Cognition  
-↓  
-Mind  
-↓  
-Selfhood  
-↓  
-Reflective Agency  
-↓  
-Meaning
+### Central Question
 
-Meaning does not stand outside the pathway. It emerges from the organisational achievements that precede it while introducing a new form of interpretive organisation. Through meaning, awareness becomes progressively connected to understanding, while significance becomes progressively connected to interpretation.
+What distinguishes meaning from significance, and what organisational relationships warrant the attribution of interpretation in biological, cognitive, and human contexts?
 
-In this sense, meaning represents the current interpretive culmination of the APS architecture.
+### Architectural Role
 
-## Conclusion — The Interpretation Of What Matters
+This Core article establishes the conceptual account of meaning within APS.
 
-Meaning is among the most familiar concepts in human life, yet it becomes far more intelligible when viewed within the broader context of biological organisation. APS approaches meaning not as a mysterious property, a purely linguistic phenomenon, or an exclusively human concern, but as an interpretive achievement that emerges from the progressive organisation of significance.
+It distinguishes the interpretive organisation of significance from biological evaluation, semiosis, information, function, purpose, value, cognition, and reflective agency.
 
-The distinction at the centre of the Meaning programme is simple but profound.
+Its role is to identify the distinctive explanatory responsibility of meaning without treating it as the compulsory culmination of a universal organisational pathway.
 
-Significance explains what matters.
+### Preceding Explanatory Dependencies
 
-Meaning explains what what matters means.
+[What Is Biological Significance?](/articles/what-is-biological-significance/) establishes the viability-relative foundations of biological significance.
 
-Throughout the APS pathway, living systems become capable of increasingly sophisticated forms of organisation. They distinguish significant conditions, organise significance into coherent patterns, use significance adaptively, maintain coherent self–world relations, preserve continuity through change, and direct aspects of their own future organisation. Meaning emerges when these organisational achievements allow significance to be interpreted within broader frameworks of relation, consequence, value, purpose, identity, and understanding.
+[Biological Evaluation](/articles/what-is-biological-evaluation/) examines the modulation of activity relative to viability.
 
-Meaning therefore occupies a unique position within APS. It is neither reducible to information, purpose, value, cognition, selfhood, nor reflective agency. Instead, it explains how significance becomes intelligible.
+[Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/) investigates the conditions under which differences function as signs.
 
-Through meaning, living systems become capable not only of responding to what matters, but of understanding what what matters implies.
+These accounts provide conceptual resources for distinguishing relevance, responsiveness, semiotic organisation, and interpretation.
 
-This interpretive capacity connects the Cognition–Mind programme to wider questions concerning values, morality, human nature, and existential understanding. Meaning therefore represents both the culmination of the current pathway and the beginning of new lines of inquiry.
+The article also draws upon organisational autonomy theory, enactivism, biosemiotics, and process philosophy.
 
-The Matter-to-Mind pathway explains how organised matter becomes capable of awareness, cognition, selfhood, and reflection. The Meaning programme extends that story by explaining how organised matter becomes capable of interpretation.
+### Subsequent and Related Explanatory Developments
 
-Through meaning, living systems become capable of understanding the significance of their own existence.
+[Meaning in Biology — An APS Clarification](/articles/meaning-in-biology-an-aps-clarification/) investigates the biological grounds and evidential requirements for attributing meaning.
+
+[APS and Biosemiotics](/articles/aps-and-biosemiotics/) develops the wider theoretical comparison between organisational and semiotic approaches.
+
+The articles on cognition, mind, selfhood, and reflective agency examine additional capacities that may participate in particular forms of interpretive organisation.
+
+[How Did Matter Become Aware of Itself?](/articles/how-did-matter-become-aware-of-itself/) situates these questions within the broader investigation of the organisational dependencies relevant to awareness and understanding.
+
+### Related Explanatory Questions
+
+- What distinguishes biological significance from interpretation?
+- When does a significant difference function as a sign?
+- What evidence warrants the attribution of meaning to a living system?
+- Can meaning occur without representation, cognition, or conscious understanding?
+- How do memory, learning, and anticipation contribute to interpretation?
+- How do language, culture, identity, and reflective agency transform meaning?
+- When does attributing meaning provide explanatory gain beyond an established alternative?
+
+### Position Within APS
+
+Meaning identifies an explanatory question concerning the interpretation of significance.
+
+Agency, Process, and Scale provide complementary analytic projections through which the biological dependencies of interpretive organisation can be investigated.
+
+Meaning is not a definitional requirement of life or biological agency, an independent causal force, or the necessary endpoint of biological organisation.
+
+Its relationship to other capacities depends upon the particular phenomenon and the evidence concerning its organisation.
+
+### Integration Within the APS Corpus
+
+This article connects the APS accounts of biological significance, evaluation, semiosis, and information with the investigation of cognition, mind, selfhood, reflective agency, and human understanding.
+
+Its distinctive contribution is to establish meaning as the interpretive organisation of significance while preserving the separate explanatory responsibilities of neighbouring concepts.
+
+It also connects the Cognition and Mind cluster with contemporary debates in organisational autonomy theory, enactivism, and biosemiotics.
+
+The article thereby contributes to the Matter-to-Mind programme without imposing a universal hierarchy or developmental sequence.
+
+Its central architectural commitment is to distinguish what matters from the different forms of organisation through which what matters may become interpreted.

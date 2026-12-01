@@ -3,36 +3,109 @@ date: 2026-07-04
 title: Biological Evaluation
 slug: biological-evaluation
 type: glossary
-
-definition: >
-  Biological evaluation is the process through which living systems distinguish
-  internal and external conditions according to their significance for
-  viability, functional integrity, and adaptive persistence.
-
-inBrief: >
-  Biological evaluation is the process through which living systems distinguish
-  what matters for continued functioning and adaptive persistence.
-
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-04
-revised: 2026-07-05
-
+revised: 2026-12-01
 cluster: cognition-and-mind
 
-relatedTerms:
+definition: >
+  Biological evaluation is the modulation of activity relative
+  to viability. It concerns the differential organisation of
+  biological activity in relation to conditions affecting
+  continued functioning, functional integrity, and organised
+  persistence. Biological evaluation does not necessarily require
+  semiosis, representation, cognition, or conscious judgement.
+
+inBrief: >
+  Biological evaluation is the modulation of activity relative
+  to viability.
+
+relatedGlossaryTerms:
   - biological-imperative
   - biological-agency
   - viability
+  - significance
+  - normativity
+  - regulation
+  - semiosis
   - meaning
   - cognition
   - mind
   - selfhood
   - reflective-agency
+
+relatedArticles:
+  - evaluation-how-living-systems-modulate-activity-relative-to-viability
+  - what-is-biological-significance
+  - agency-as-the-defining-activity-of-life
+  - semiosis-how-differences-come-to-matter-in-living-systems
+  - meaning
+  - aps-and-autonomy-theory
 ---
 
-Biological evaluation is the process through which living systems distinguish internal and external conditions according to their significance for viability, functional integrity, and adaptive persistence.
+## Conventional Framing
 
-In APS, biological evaluation is a fundamental consequence of biological agency. Living systems must continuously regulate themselves under changing conditions. To do so, they must distinguish among conditions that support persistence, conditions that threaten it, and conditions that are irrelevant. Biological evaluation provides this capacity.
+Evaluation is commonly associated with assessment, judgement,
+decision-making, or the attribution of value.
 
-Biological evaluation is not conscious judgement, moral reasoning, or reflective assessment. It occurs throughout the living world, from cellular regulation and bacterial chemotaxis to plant behaviour, animal cognition, and human deliberation. The mechanisms differ greatly across organisms, but the underlying process remains the same: conditions are distinguished according to what they mean for the continued functioning of the living system.
+In human contexts, evaluation may involve conscious deliberation,
+comparison, reasoning, and reflective assessment.
+
+Biological evaluation need not involve these capacities.
+
+## The APS Reframing
+
+Within APS, biological evaluation concerns the modulation of
+activity relative to viability.
+
+Living systems encounter changing internal and external conditions
+that differ in their consequences for continued functioning.
+
+Biological evaluation concerns the organisation through which
+activity is differentially modulated in relation to such conditions.
+
+Examples include metabolic regulation, bacterial chemotaxis,
+physiological responses to environmental stress, and adaptive
+behaviour.
+
+The mechanisms involved differ substantially across living systems.
+
+The attribution of biological evaluation does not, by itself,
+establish the presence of signs, meaning, representation, cognition,
+or conscious judgement.
+
+## Why Biological Evaluation Matters
+
+Biological evaluation connects the significance of conditions
+with the organisation of biological activity.
+
+Significance concerns what matters to a living system.
+
+Evaluation concerns how activity is modulated relative to
+what matters.
+
+A condition can be biologically significant without eliciting
+an evaluative response. Conversely, evaluative activity can alter
+the significance of conditions by changing the state or organisation
+of the living system.
+
+Evaluative responses can also be ineffective or inappropriate.
+Their existence should not be confused with their success.
+
+This distinction allows biological evaluation to be investigated
+through its material mechanisms, organisational dependencies,
+and consequences for viability.
+
+## Where This Concept Fits
+
+Biological evaluation identifies a dimension of biological agency
+concerned with differential modulation relative to viability.
+
+It provides conceptual resources for investigating regulation,
+adaptation, semiosis, meaning, and cognition without establishing
+that these phenomena are identical or necessarily form a
+developmental sequence.
+
+For the principal conceptual account, see
+[Evaluation — How Living Systems Modulate Activity Relative to Viability](/articles/evaluation-how-living-systems-modulate-activity-relative-to-viability/).

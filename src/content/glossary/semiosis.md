@@ -6,25 +6,29 @@ type: glossary
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-17
-revised: 2026-07-28
+revised: 2026-12-01
 cluster: cognition-and-mind
 
 definition: >
-  In APS, semiosis is the viability-relative structuring of activity through
-  which differences become biologically meaningful within organised
-  persistence. Semiosis emerges through evaluation and grounds meaning,
-  information, and cognition within viability-oriented systems.
+  Semiosis is the organisation through which differences function
+  as signs. In biological systems, semiosis concerns relationships
+  in which a difference functions in relation to another condition,
+  object, or possibility within the organisation of activity.
+  Biological significance and differential responsiveness alone
+  do not establish semiosis, which need not require symbolic
+  representation, language, or conscious cognition.
 
 inBrief: >
-  Semiosis is the viability-relative structuring of meaningful difference
-  within organised activity through which biological meaning emerges.
+  Semiosis is the organisation through which differences
+  function as signs.
 
 relatedGlossaryTerms:
   - viability
   - viability-orientation
-  - persistence
+  - organised-persistence
   - normativity
-  - evaluation
+  - significance
+  - biological-evaluation
   - meaning
   - information
   - representation
@@ -34,293 +38,133 @@ relatedGlossaryTerms:
   - function
 
 relatedArticles:
-  - aps-architecture-map
-  - what-is-aps
-  - understanding-aps-the-structure-of-the-framework
-  - the-core-structure-of-aps-how-the-framework-fits-together
-  - explanatory-geometry-of-biology
-  - aps-as-philosophy-biological-intelligibility
   - semiosis-how-differences-come-to-matter-in-living-systems
+  - what-is-biological-significance
+  - evaluation-how-living-systems-modulate-activity-relative-to-viability
+  - meaning
   - meaning-in-biology-an-aps-clarification
   - information-in-biology-an-aps-clarification
+  - representation-when-and-whether-it-arises-in-biological-systems
   - cognition-where-does-it-belong-in-biology
-  - evaluation-how-living-systems-modulate-activity-relative-to-viability
-  - why-life-is-not-intelligence-an-aps-clarification
+  - aps-and-biosemiotics
+  - aps-and-autonomy-theory
+  - agency-as-the-defining-activity-of-life
 
 references:
-  - id: peirce1931
-    authors: "Peirce, C. S."
-    year: 1931
-    title: "Collected Papers of Charles Sanders Peirce"
-    source: "Harvard University Press"
-
-  - id: uexkull2010
-    authors: "von Uexküll, J."
-    year: 2010
-    title: "A Foray into the Worlds of Animals and Humans"
-    source: "University of Minnesota Press"
-
-  - id: barbieri2008
-    authors: "Barbieri, M."
-    year: 2008
-    title: "Biosemiotics: A New Understanding of Life"
-    source: "Springer"
-
-  - id: deacon2011
-    authors: "Deacon, T. W."
-    year: 2011
-    title: "Incomplete Nature"
-    source: "W. W. Norton & Company"
-
-  - id: thompson2007
-    authors: "Thompson, E."
-    year: 2007
-    title: "Mind in Life: Biology, Phenomenology, and the Sciences of Mind"
-    source: "Harvard University Press"
-
-  - id: moreno2015
-    authors: "Moreno, A., & Mossio, M."
-    year: 2015
-    title: "Biological Autonomy: A Philosophical and Theoretical Enquiry"
-    source: "Springer"
+  - houser-kloesel-1992-essential-peirce-volume-1
+  - uexkull-2010-foray-worlds-animals-humans
+  - barbieri-2008-life-is-semiosis
+  - deacon-2011-incomplete-nature
+  - thompson-2007-mind-in-life
+  - moreno-mossio-2015-biological-autonomy
+  - hoffmeyer-2008-biosemiotics
+  - anderson-et-al-2027-leiden-declaration
 ---
 
 ## Conventional Framing
 
-Semiosis is commonly understood as the production, transmission, and interpretation of signs.
+Semiosis is commonly understood as the production, functioning,
+and interpretation of signs.
 
-In classical semiotics, especially in the work of Charles Sanders Peirce, semiosis involves a triadic relation between:
-- a sign;
-- its object;
-- and an interpretant.
+In classical semiotics, particularly the work of Charles Sanders
+Peirce, semiosis involves relationships among a sign, its object,
+and an interpretant (Houser & Kloesel 1992).
 
-In biology and cognitive science, semiosis is often extended to:
-- signalling;
-- communication;
-- coding;
-- information processing;
-- or representation.
+Biological investigations of sign relations have developed through
+the study of organism-specific environments, communication,
+signalling, and interpretation (von Uexküll 2010; Barbieri 2008;
+Hoffmeyer 2008).
 
-APS reframes semiosis organisationally rather than symbolically.
+Contemporary biosemiotics extends these investigations across
+diverse forms and scales of biological organisation
+(Anderson et al. 2027).
 
 ## The APS Reframing
 
-In APS, semiosis is the viability-relative structuring of activity through which differences become biologically meaningful within organised persistence.
+Within APS, semiosis concerns the organisation through which
+differences function as signs.
 
-Semiosis is therefore not primarily:
-- symbolic;
-- representational;
-- computational;
-- or linguistic.
+A difference may be biologically significant because it affects
+the viability of a living system.
 
-It is an organisational feature of living systems.
+A system may also modulate its activity in response to that
+difference.
 
-Living systems continuously differentiate conditions relative to viability constraints. Some differences contribute to persistence, while others undermine it.
+Neither relationship alone establishes semiosis.
 
-Semiosis refers to the structuring of activity through which such differences acquire biological significance.
+A semiotic explanation requires consideration of how a difference
+functions in relation to another condition, object, or possibility
+within the organisation of activity.
 
-Within APS, semiosis emerges from evaluation and forms the organisational bridge through which biologically meaningful differentiation becomes possible.
+The relevant relationship must be materially realised rather
+than merely attributed by an external observer.
 
-evaluation  
-↓  
-semiosis  
-↓  
-meaning
+Semiosis need not involve symbolic representation, language,
+or conscious interpretation.
 
-Evaluation modulates activity relative to viability conditions.
+However, it should not be inferred solely from the presence
+of regulation, adaptation, or viability-oriented activity.
 
-Semiosis structures meaningful differentiation within that modulation.
+## Why Semiosis Matters
 
-Meaning concerns the biological significance those differentiated conditions acquire within organised persistence.
+Semiosis identifies an explanatory question that is distinguishable
+from biological significance and evaluation.
 
-> **Where this concept fits:** Semiosis is one of the central organisational processes within APS. It explains how differences become biologically meaningful within viability-oriented persistence and thereby grounds meaning, information, adaptation, and cognition within a unified explanatory framework. For the broader structure of APS, see *APS Architecture Map — Navigating the Framework*.
+Significance concerns what matters to living organisation.
 
-APS consequently treats semiosis not as an abstract symbolic overlay upon biology, but as an intrinsic organisational feature of viability-oriented living systems. For the broader APS integration of semiosis, cognition, evolution, and organised persistence, see *[Why Cognition Cannot Be Separated from Organised Persistence](/articles/why-cognition-cannot-be-separated-from-organised-persistence/)*.
+Evaluation concerns how activity is modulated relative to viability.
 
-## Semiosis and Viability
+Semiosis concerns whether and how differences function as signs.
 
-Semiosis is grounded in viability-oriented organisation.
+These distinctions are compatible with investigating the close
+relationships among autonomy, normativity, sense-making, and
+interpretation (Thompson 2007; Moreno & Mossio 2015).
 
-Living systems persist only insofar as they regulate activity relative to conditions affecting viable persistence.
+They also help clarify the relationship between material organisation,
+constraints, and conditions that are not immediately present
+(Deacon 2011).
 
-Differences therefore matter biologically because they differentially affect the organisation of persistence itself.
+Semiotic organisation may contribute to regulation, biological
+function, adaptive behaviour, and cognition.
 
-Semiosis emerges wherever activity becomes organised relative to viability-relevant differentiation.
+Its contribution must nevertheless be established in particular
+cases rather than assumed to be a necessary condition of those
+phenomena.
 
-APS consequently distinguishes:
-- **viability**, which specifies the conditions under which organised persistence can succeed or fail;
-- from **semiosis**, which refers to the structuring of meaningful differentiation relative to those viability conditions.
-
-This distinction is foundational for the explanatory structure of APS.
-
-## Semiosis and Normativity
-
-Semiosis depends upon biological normativity.
-
-Normativity establishes the viability-relative asymmetry through which conditions become biologically significant.
-
-Semiosis expresses this asymmetry organisationally.
-
-Differences matter because living systems exist under conditions where persistence can succeed or fail.
-
-Semiosis therefore does not add meaning to otherwise neutral processes.
-
-It is the organisation of meaningful differentiation within viability-oriented activity itself.
-
-## Semiosis and Evaluation
-
-Semiosis emerges through evaluation.
-
-Living systems continuously modulate activity relative to viability-relevant conditions.
-
-Evaluation concerns the differential modulation of activity relative to those conditions.
-
-Semiosis concerns the structuring through which such differences become biologically meaningful within organised regulation.
-
-The two are therefore inseparable but analytically distinct.
-
-APS consequently treats semiosis as organisationally grounded in evaluative modulation rather than in detached symbolic interpretation.
-
-## Semiosis and Biological Agency
-
-Semiosis is inseparable from biological agency.
-
-Living systems actively regulate:
-- physiology;
-- behaviour;
-- development;
-- environmental interaction;
-- and adaptive organisation
-
-relative to viability constraints.
-
-Semiosis structures the meaningful differences through which such regulation occurs.
-
-Agency therefore expresses viability-oriented regulation, while semiosis structures how differences matter within that regulation.
-
-APS consequently treats semiosis as one of the organisational conditions making biological agency possible.
-
-## Semiosis and Function
-
-Semiosis also grounds biological function.
-
-Functional contributions matter because living systems differentiate:
-- beneficial from harmful transformations;
-- stabilising from destabilising activity;
-- viable from non-viable organisational states.
-
-Function therefore depends upon semiosis insofar as components acquire significance through their contribution to organised persistence.
-
-APS consequently approaches function as organisationally grounded within viability-relative semiosis itself.
-
-## Meaning Without Representation
-
-APS rejects the idea that biological meaning necessarily requires:
-- internal representation;
-- symbolic content;
-- explicit modelling;
-- or detached interpretation.
-
-Meaning is not assigned to signs from outside the system.
-
-Nor is it decoded from internally stored symbolic representations.
-
-Instead, meaning is enacted through the viability-relative organisation of activity itself.
-
-A condition becomes meaningful when it differentially modulates activity relative to organised persistence.
-
-Meaning is therefore organisational before it becomes representational, symbolic, or informationally formalised.
-
-APS consequently treats representation as a specialised development within semiosis rather than as its foundational basis.
+Evidence that a relationship is semiotic must also be distinguished
+from evidence that a semiotic explanation provides additional
+explanatory gain.
 
 ## Semiosis Across Scale
 
-Semiosis operates across interacting spatial and temporal scales.
+Semiotic relationships may occur across molecular, physiological,
+behavioural, ecological, and social contexts.
 
-Molecular signalling, physiological regulation, behavioural coordination, ecological interaction, and social communication all involve forms of viability-relative differentiation.
+Their existence and organisation must be investigated relative
+to the systems and relationships concerned.
 
-These are not separate levels of semiosis but scale-coupled forms of meaningful organisation distributed across biological activity.
+The presence of communication, signalling, or informational
+correlation does not automatically establish a particular
+semiotic interpretation.
 
-Semiosis therefore extends across continuously interacting organisational domains.
+Different forms of semiosis may involve different mechanisms,
+organisational dependencies, and evidential requirements.
 
-APS consequently treats semiosis as multiscale and distributed rather than confined to nervous systems, symbolic cognition, or language alone.
+## Where This Concept Fits
 
-## Semiosis and Adaptation
+Semiosis connects the APS accounts of biological significance
+and evaluation with the investigation of meaning, information,
+representation, and cognition.
 
-Semiosis contributes directly to adaptation.
+Its distinctive explanatory responsibility is to establish when
+and how differences function as signs.
 
-Living systems reorganise activity under changing conditions by differentiating:
-- stabilising from destabilising transformations;
-- viable from non-viable trajectories;
-- and persistence-supporting from persistence-undermining conditions.
+Semiosis is not a definitional requirement of life or biological
+agency, nor does it establish a compulsory pathway from regulation
+to cognition.
 
-Adaptive reorganisation therefore depends upon semiosis insofar as meaningful differentiation guides viability-oriented modulation of activity.
+For the principal conceptual and methodological account, see
+[Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/).
 
-Semiosis is thus one of the principal organisational pathways through which adaptive persistence becomes possible.
-
-## Semiosis and Cognition
-
-Cognition develops from increasingly integrated and temporally extended semiosis.
-
-In more elaborated systems, meaningful differentiation becomes:
-- more coordinated;
-- more flexible;
-- more temporally extended;
-- and more integrated across the organisation of activity as a whole.
-
-This enables present regulation to occur relative to:
-- anticipated conditions;
-- absent conditions;
-- remembered conditions;
-- and counterfactual possibilities.
-
-Cognition therefore represents a more integrated and temporally extended organisation of semiosis rather than a fundamentally separate category of process.
-
-[[box:what-aps-means-by-meaning]]
-
-APS consequently approaches cognition as a specialised development within semiosis rather than as an isolated representational faculty.
-
-## Summary
-
-In APS, semiosis is the viability-relative structuring of activity through which differences become biologically meaningful within organised persistence.
-
-Semiosis is:
-- organisational rather than symbolic;
-- viability-oriented rather than informational alone;
-- normative rather than value-neutral;
-- processual rather than representational;
-- and multiscale rather than confined to cognition or language.
-
-Semiosis therefore forms the organisational bridge linking:
-- evaluation;
-- meaning;
-- information;
-- adaptation;
-- and cognition
-
-within viability-oriented living systems.
-
-## Related APS Articles
-
-### Orientation
-
-- *What Is APS?*
-- *Understanding APS — The Structure of the Framework*
-- *APS Architecture Map — Navigating the Framework*
-
-### Core Framework
-
-- *The Core Structure of APS — How the Framework Fits Together*
-- *The Explanatory Geometry of Biology — How APS Organises Biological Explanation*
-- *APS as Philosophy — A Viability-Oriented Account of Biological Reality*
-
-### Meaning, Evaluation, and Cognition
-
-- *Evaluation — How Living Systems Modulate Activity Relative to Viability*
-- *Meaning in Biology — An APS Clarification*
-- *Information in Biology — An APS Clarification*
-- *Cognition — Where Does It Belong in Biology?*
-
-### Clarification Articles
-
-- *Why Life Is Not Intelligence*
+For the wider theoretical comparison, see
+[APS and Biosemiotics](/articles/aps-and-biosemiotics/).

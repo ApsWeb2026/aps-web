@@ -6,23 +6,44 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-04-08
-revised: 2026-11-24
+revised: 2026-12-01
 cluster: conceptual-foundations
 role: clarification
 
-abstract: |
-  The paper “Agency as the Defining Activity of Life: A Viability-Oriented Framework Integrating Process and Scale,” published in Biological Theory, proposed that biological agency is fundamental to understanding what distinguishes living systems. This article clarifies the continuing significance of that claim within the developed Agency–Process–Scale framework. APS now defines Life as viability-oriented, constraint-closed organisation and biological agency as viability-oriented organisational activity. Agency is therefore not the complete definition of Life, but it can still be described as its defining activity: living organisation is characteristically enacted through activity oriented towards maintaining and re-establishing conditions of viability, while its organised continuity may persist through reversible intervals in which such activity is suspended. This distinction preserves the central insight of the published thesis while separating what Life is from what living systems do and avoiding the treatment of Agency as an additional causal force, a synonym for cognition, or the sole explanation of organised persistence.
+abstract: >
+  The paper “Agency as the Defining Activity of Life: A
+  Viability-Oriented Framework Integrating Process and Scale,”
+  published in Biological Theory, proposed that biological agency
+  is fundamental to understanding what distinguishes living systems.
+  This article clarifies the continuing significance of that claim
+  within the developed Agency–Process–Scale framework. APS defines
+  life as viability-oriented, constraint-closed organisation and
+  biological agency as viability-oriented organisational activity.
+  Agency is therefore not the complete definition of life, but it
+  can still be described as its defining activity. Living organisation
+  is characteristically enacted through activity that maintains or
+  re-establishes conditions of viability, while its organised
+  continuity may persist through reversible intervals of inactivity.
+  Drawing upon contemporary accounts of organismic agency,
+  biological autonomy, and biosemiotics, the article distinguishes
+  viability-oriented activity from biological significance,
+  evaluation, semiotic interpretation, and cognition. It preserves
+  the central insight of the published thesis without treating
+  agency as an additional causal force, a necessary form of
+  meaning-making, or the sole explanation of organised persistence.
 
 keyPoints:
-  - "The Biological Theory paper proposed biological Agency as the defining activity of Life."
-  - "The published thesis should be interpreted on its own terms rather than retrospectively rewritten in the terminology of developed APS."
-  - "APS now defines Life as viability-oriented, constraint-closed organisation."
-  - "Biological agency is viability-oriented organisational activity."
-  - "Agency can therefore be the defining activity of Life without being the complete definition of Life."
-  - "Agency does not introduce an additional causal force behind biological mechanisms."
-  - "Organised persistence is a phenomenon requiring explanation rather than an outcome produced by Agency alone."
-  - "Agency, Process, and Scale are analytic projections of one living organisation rather than components, stages, or levels of biological reality."
-  - "The continuing value of the original thesis lies in identifying the distinctive activity through which living organisation is enacted and maintained."
+  - The Biological Theory paper proposed biological agency as the defining activity of life.
+  - The published thesis should be interpreted on its own terms rather than retrospectively rewritten in the terminology of developed APS.
+  - APS defines life as viability-oriented, constraint-closed organisation.
+  - Biological agency is viability-oriented organisational activity.
+  - Agency can be the defining activity of life without being the complete definition of life.
+  - Biological agency does not require semiotic interpretation, representation, intention, or cognition.
+  - The six biosignatures proposed in the published paper are candidate diagnostic indicators rather than independently validated criteria of living status.
+  - Agency does not introduce an additional causal force behind biological mechanisms.
+  - Organised persistence is a phenomenon requiring explanation rather than an outcome produced by agency alone.
+  - Agency, Process, and Scale are complementary analytic projections rather than components, stages, or levels of biological reality.
+  - A warranted attribution of biological agency and a demonstration of additional explanatory gain are distinct evidential achievements.
 
 relatedGlossaryTerms:
   - life
@@ -35,6 +56,11 @@ relatedGlossaryTerms:
   - normativity
   - constraint
   - constraint-closure
+  - significance
+  - biological-evaluation
+  - semiosis
+  - meaning
+  - cognition
 
 relatedArticles:
   - biological-agency-as-the-activity-of-self-maintenance
@@ -45,20 +71,28 @@ relatedArticles:
   - scale-how-life-is-coordinated-across-space-and-time
   - biological-explanation-what-needs-to-be-explained
   - agency-in-contemporary-biology-the-emerging-agency-tradition-and-the-aps-framework
+  - what-is-biological-significance
+  - what-is-biological-evaluation
+  - semiosis-how-differences-come-to-matter-in-living-systems
+  - aps-and-autonomy-theory
+  - aps-and-biosemiotics
 
 references:
   - spencer-2026-agency-defining-activity-life
   - rosslenbroich-kuemmell-bembe-2024-agency-inherent-property-living-organisms
   - moreno-mossio-2015-biological-autonomy
+  - anderson-et-al-2027-leiden-declaration
 ---
 
-**Where This Article Fits:**
+**Where This Article Fits**
 
-*[What Is Life? — A Biological Question Revisited](/articles/what-is-life-a-biological-question-revisited/) sets out the APS definition of Life as viability-oriented, constraint-closed organisation. [Biological Agency as the Activity of Self-Maintenance](/articles/biological-agency-as-the-activity-of-self-maintenance/) defines biological agency as viability-oriented organisational activity and establishes the grounds for attributing it. This Clarification article brings those accounts together to explain what it means to call agency the defining activity of Life.*
+*This Clarification article reconciles the defining-activity thesis originally published in* Biological Theory *with the developed Agency–Process–Scale framework. Its distinctive responsibility is to explain why biological agency remains the defining activity of life without providing the complete definition of life.*
 
-*The article interprets the thesis originally published in* *Biological Theory* *in light of the current APS framework. It distinguishes the organisation that constitutes living status, the activity through which that organisation maintains or restores viable conditions, and the continuity through change that requires explanation. [Agency and Organised Persistence](/articles/agency-and-organised-persistence/) develops the third question, including how present activity contributes to continuity. [Biological Agency Without Intentions](/articles/biological-agency-without-intentions/) explains how such activity can warrant an agency attribution independently of intention or cognition.*
+*[What Is Life? — A Biological Question Revisited](/articles/what-is-life-a-biological-question-revisited/) establishes the organisational definition of life. [Biological Agency as the Activity of Self-Maintenance](/articles/biological-agency-as-the-activity-of-self-maintenance/) establishes the definition of biological agency and the grounds for its attribution. [Agency and Organised Persistence](/articles/agency-and-organised-persistence/) investigates how viability-oriented activity contributes to continuity through change.*
 
-*Calling agency the defining activity of Life concerns how living organisation is enacted over time, including across reversible intervals of inactivity. Agency, Process, and Scale bring complementary questions to that organisation. Whether an agency analysis adds explanatory value depends on the question, the evidence, and the strongest relevant comparator.*
+*[Biological Agency Without Intentions](/articles/biological-agency-without-intentions/) distinguishes biological agency from intention, representation, and cognition. [What Is Biological Significance?](/articles/what-is-biological-significance/) and [Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/) distinguish the conditions that matter to living systems from the further question of whether those conditions are interpreted.*
+
+*The present article brings these distinctions together while preserving the historical integrity of the published thesis. Its wider theoretical context is developed in [APS and Autonomy Theory](/articles/aps-and-autonomy-theory/) and [APS and Biosemiotics](/articles/aps-and-biosemiotics/).*
 
 ## Introduction
 
@@ -95,6 +129,14 @@ The claim was deliberately stronger than the observation that organisms happen t
 The paper therefore shifted attention from a catalogue of what living systems possess to the organisation of what living systems do.
 
 It also sought to make this proposal empirically tractable. The paper proposed biosignatures including homeostasis, adaptive plasticity, selective boundary regulation, goal-directed behaviour, recursive self-repair, and cross-scale coordination as possible indicators of viability-oriented activity, while acknowledging unresolved questions about thresholds, borderline cases, and nonliving self-organisation (Spencer 2026).
+
+These six biosignatures should be understood as candidate diagnostic indicators of viability-oriented activity rather than as independently validated necessary or sufficient criteria of living status.
+
+Their evidential significance depends upon the organisational context in which they occur. Homeostasis, adaptive responsiveness, or self-repair cannot establish biological agency merely through their presence, because superficially similar activities can occur in nonliving systems.
+
+The relevant question is whether the activity contributes to identifiable conditions of viability within living organisation. Establishing operational criteria, thresholds, and discriminating tests for the proposed biosignatures remains a task for further investigation.
+
+The current APS framework therefore distinguishes the definition of life, the definition of biological agency, the empirical grounds for their attribution, and the assessment of additional explanatory gain.
 
 The published proposal should be understood in that context. It was not an attempt to introduce Agency as an additional causal force alongside metabolism, physiology, development, or molecular regulation. It sought to redescribe established biological activity in relation to the organisational conditions under which living systems continue to exist.
 
@@ -138,11 +180,50 @@ Agency can be **the defining activity of life** because viability-oriented organ
 
 Calling biological agency the *defining activity of Life* makes a claim about how living organisation is sustained over time. Living systems regulate internal conditions, repair damage, and modulate exchanges with their surroundings. These activities are viability-oriented insofar as their organisation contributes to maintaining or restoring conditions for continued functioning.
 
-Viability gives these activities their biological significance. A change can support, undermine, or help restore the conditions a particular system requires. Repair, for example, matters because it restores a structure or process on which the system’s functioning depends. That dependence grounds the significance of repair independently of any conscious evaluation by the organism.
+Viability grounds the biological significance of these activities. A change can support, undermine, or help restore the conditions a particular system requires. Repair, for example, matters because it restores a structure or process on which the system's functioning depends.
+
+Biological significance concerns the relevance of conditions and activities to viability. Biological evaluation concerns the modulation of activity relative to viability. Neither the significance of a condition nor the viability-oriented character of an activity requires that the condition be consciously evaluated, interpreted, or represented.
+
+A damaging condition may be biologically significant even when the living system fails to detect it. Conversely, a regulatory response may be viability-oriented in its organisation without successfully restoring viable conditions.
+
+These distinctions are developed in [What Is Biological Significance?](/articles/what-is-biological-significance/) and [Biological Evaluation](/articles/what-is-biological-evaluation/).
 
 Constraint closure specifies the reciprocal dependencies that make this activity part of a self-maintaining organisation. Constraints shape processes that help maintain or renew other constraints on which they themselves depend. The APS definition of Life identifies this organisation as viability-oriented and constraint-closed. Biological agency identifies the activity through which it helps sustain or restore viable conditions. Calling that activity defining concerns its role over time, allowing for reversible intervals in which particular activities are suspended.
 
 Rosslenbroich, Kümmell, and Bembé (2024) likewise treat agency as characteristic of living organisms. Their account of organismic agency includes intrinsic maintenance even in the absence of outwardly directed behaviour or intention. Moreno and Mossio (2015, ch. 4) distinguish constitutive self-maintenance from the interactive dimension of biological autonomy, which they call agency. An internal repair process illustrates the distinction. In Moreno and Mossio’s account, it belongs to constitutive self-maintenance. In the account of Rosslenbroich and colleagues, it falls within organismic agency. APS classifies internal repair as agential when there is evidence that it helps maintain or restore conditions for continued functioning. Whether this difference in attribution changes what the accounts can explain remains open.
+
+## Agency and Meaning-Making
+
+Contemporary theoretical biology increasingly examines the relationships among biological agency, autonomy, significance, interpretation, and meaning-making.
+
+The Leiden Declaration places meaning-making at the centre of a proposed programme for theoretical biology (Anderson et al. 2027). Its contributors approach this objective through diverse accounts of living organisation, semiosis, agency, anticipation, and cognition.
+
+Within the Declaration, Meling and Beyköylü ground sense-making in the self-producing organisation of living systems. Their contribution illustrates the substantial intellectual overlap between organisational autonomy theory and contemporary biosemiotics.
+
+APS shares the concern with the organisational foundations of biological significance but distinguishes the activity through which living systems maintain viable conditions from the further question of whether that activity involves semiotic interpretation.
+
+**Living systems need not interpret the conditions of their existence in order to act in ways that help maintain them.**
+
+This distinction is important because evidence of viability-oriented activity does not, by itself, establish that a condition functions as a sign, that the system represents a relevant state of affairs, or that its activity warrants an attribution of cognition.
+
+The converse distinction is equally important. A condition can be biologically significant without being detected or evaluated by the living system.
+
+APS therefore distinguishes several related explanatory questions:
+
+- What constitutes living organisation?
+- What activities contribute to maintaining or restoring viable conditions?
+- What conditions and activities are biologically significant?
+- How does the living system modulate activity relative to viability?
+- When does a difference function as a sign?
+- What further evidence warrants the attribution of meaning, representation, or cognition?
+
+These questions do not establish a compulsory hierarchy or evolutionary sequence. They identify different explanatory relationships that may be integrated within particular living systems.
+
+The defining-activity thesis concerns viability-oriented organisational activity. It does not require meaning-making to be absent from living organisation, but neither does it make meaning-making a definitional requirement of biological agency.
+
+Whether this distinction produces additional explanatory gain over an established organisational or biosemiotic account remains a matter for comparative assessment.
+
+The wider theoretical relationship is examined in [APS and Biosemiotics](/articles/aps-and-biosemiotics/), while the evidential requirements for attributing semiotic organisation are developed in [Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/).
 
 ## Agency and Organised Persistence
 
@@ -182,7 +263,7 @@ The first claim is that **living organisation is active**. Over time, living sys
 
 The second is that this activity is **viability-oriented**. Biological changes are not equivalent with respect to the continuation of the living organisation.
 
-The third is that this activity does not require **conscious intention, deliberation, intelligence, or cognition**. Those capacities may occur in some forms of life, but they are not constitutive of biological Agency.
+The third is that this activity does not require **semiotic interpretation, representation, conscious intention, deliberation, intelligence, or cognition**. These capacities may participate in the viability-oriented activity of particular living systems, but they are not definitional requirements of biological agency.
 
 The fourth is that Agency is **organisational rather than an additional causal force**. An agential analysis does not replace the molecular, physiological, developmental, ecological, or other mechanisms through which biological activity is materially realised.
 
@@ -210,7 +291,7 @@ Agency does not need to define the whole of Life in order to identify its defini
 
 Its role is both narrower and clearer:
 
-> **Biological agency is viability-oriented organisational activity. It is the defining activity of Life because living organisation is enacted over time  through activity that maintains and re-establishes conditions relevant to its own viability.**
+> **Biological agency is viability-oriented organisational activity. It is the defining activity of life because living organisation is enacted over time through activity that helps maintain and re-establish conditions relevant to its own viability.**
 
 That is the strongest continuing interpretation of the original Agency thesis.
 
@@ -232,7 +313,9 @@ Organised persistence, meanwhile, identifies a phenomenon requiring explanation:
 
 Agency, Process, and Scale likewise need not form an Agency-first sequence. They are analytic projections of one living organisation rather than components of biological reality.
 
-The title of the published paper captures this role. Biological agency is the defining activity of Life because, over time, living organisation is enacted through activity that helps maintain or restore the conditions for its continued functioning
+The title of the published paper captures this role. Biological agency is the defining activity of life because, over time, living organisation is enacted through activity that helps maintain or restore the conditions for its continued functioning.
+
+Living systems need not interpret the conditions of their existence in order to act in ways that help maintain them. The attribution of biological agency therefore remains distinct from the attribution of semiosis, meaning-making, representation, or cognition.
 
 The distinction preserves the central Agency thesis while making clear what Agency identifies, what it does not replace, and what further work is required whenever an Agency analysis claims explanatory gain.
 
@@ -240,28 +323,63 @@ The distinction preserves the central Agency thesis while making clear what Agen
 
 ### Central Question
 
-In what sense is biological agency the defining activity of Life if Life is defined as viability-oriented, constraint-closed organisation?
+In what sense is biological agency the defining activity of life if life is defined as viability-oriented, constraint-closed organisation?
 
 ### Architectural Role
 
-This Clarification article interprets the defining-activity thesis advanced in Spencer (2026) in light of the current APS framework. The definition of Life specifies the organisation at issue. The definition of biological agency identifies its viability-oriented activity. Calling that activity defining concerns its role in the enactment and continuity of living organisation over time.
+This Clarification article interprets the defining-activity thesis advanced in Spencer (2026) in light of the developed APS framework.
+
+It distinguishes the organisation that constitutes living status from the viability-oriented activity characteristic of that organisation. Calling agency defining concerns its role in the enactment and continuity of living organisation over time.
+
+The article also distinguishes biological agency from significance, evaluation, semiotic interpretation, representation, and cognition.
 
 ### Preceding Explanatory Dependencies
 
-[What Is Life? — A Biological Question Revisited](/articles/what-is-life-a-biological-question-revisited/) supplies the organisational definition of Life and distinguishes viability from the fact of persistence. [Biological Agency as the Activity of Self-Maintenance](/articles/biological-agency-as-the-activity-of-self-maintenance/) supplies the definition of biological agency, the grounds for attributing it, and the distinction between warranted attribution and demonstrated explanatory gain. The published *Biological Theory* paper supplies the thesis being clarified.
+[What Is Life? — A Biological Question Revisited](/articles/what-is-life-a-biological-question-revisited/) supplies the organisational definition of life and distinguishes viability from the fact of persistence.
 
-### Subsequent Explanatory Developments
+[Biological Agency as the Activity of Self-Maintenance](/articles/biological-agency-as-the-activity-of-self-maintenance/) supplies the definition of biological agency, the grounds for its attribution, and the distinction between warranted attribution and demonstrated explanatory gain.
 
-[Agency and Organised Persistence](/articles/agency-and-organised-persistence/) examines how viability-oriented activity can contribute to continuity through change, alongside the mechanisms, histories, and environmental conditions relevant to a case. [Biological Agency Without Intentions](/articles/biological-agency-without-intentions/) develops the distinction between biological agency and intention, cognition, and representation. [Agency in Contemporary Biology](/articles/agency-in-contemporary-biology-the-emerging-agency-tradition-and-the-aps-framework/) places APS in the wider comparative literature.
+The published *Biological Theory* paper supplies the historical thesis being clarified.
+
+### Subsequent and Related Explanatory Developments
+
+[Agency and Organised Persistence](/articles/agency-and-organised-persistence/) examines how viability-oriented activity contributes to continuity through change alongside the mechanisms, histories, and environmental conditions relevant to a particular biological phenomenon.
+
+[Biological Agency Without Intentions](/articles/biological-agency-without-intentions/) distinguishes biological agency from intention, representation, and cognition.
+
+[What Is Biological Significance?](/articles/what-is-biological-significance/) and [Biological Evaluation](/articles/what-is-biological-evaluation/) distinguish viability-relative relevance from the activity through which living systems respond to relevant conditions.
+
+[Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/) examines the additional evidential requirements for attributing semiotic organisation.
+
+[APS and Autonomy Theory](/articles/aps-and-autonomy-theory/) and [APS and Biosemiotics](/articles/aps-and-biosemiotics/) establish the wider comparative context.
 
 ### Related Explanatory Questions
 
-What evidence shows that an activity contributes to identifiable conditions of viability? How does living organisation persist through reversible intervals of inactivity? When would an agency attribution change a diagnosis or improve an explanation relative to the strongest account of the same phenomenon?
+- What distinguishes the definition of life from the identification of its defining activity?
+- What evidence establishes that an activity contributes to identifiable conditions of viability?
+- How does living organisation persist through reversible intervals of inactivity?
+- What operational criteria would establish the diagnostic significance of the proposed biosignatures?
+- When does viability-oriented activity warrant additional attributions of evaluation, semiosis, meaning, or cognition?
+- When does an agency attribution improve an explanation relative to the strongest relevant comparator?
 
 ### Position Within APS
 
-Agency, Process, and Scale are complementary analytic projections of one materially realised living organisation. Agency brings its viability-oriented activity into view, Process examines continuity through change, and Scale asks across which spatial and temporal extents that continuity is organised. The explanatory target determines which perspective is most informative in a given inquiry.
+Agency, Process, and Scale are complementary analytic projections of one materially realised living organisation.
 
-### Corpus Significance
+Agency brings viability-oriented organisational activity into explanatory focus. Process examines continuity through change. Scale investigates the spatial and temporal extents of the dependencies relevant to the explanandum.
 
-The article connects the published defining-activity thesis to the current APS definitions of Life and biological agency. It specifies the sense in which viability-oriented activity is characteristic of living organisation and makes the thesis available for comparison with accounts of organismic agency and biological autonomy.
+Calling agency the defining activity of life does not establish its explanatory priority over Process and Scale, introduce an additional causal force, or make agency the compulsory starting point of biological explanation.
+
+The explanatory target and available evidence determine which analytic projections are relevant.
+
+### Integration Within the APS Corpus
+
+This article connects the published defining-activity thesis with the developed APS definitions of life, biological agency, and organised persistence.
+
+Its distinctive responsibility is to preserve the central insight of the original thesis while clarifying its explanatory scope, empirical commitments, and relationship to contemporary biological theory.
+
+It connects the Conceptual Foundations cluster with the investigation of biological significance, evaluation, semiosis, meaning, and cognition, without making these further capacities definitional requirements of biological agency.
+
+It also establishes a basis for comparison with organisational autonomy theory, contemporary accounts of organismic agency, and biosemiotics.
+
+The article's central architectural commitment is to distinguish what living organisation is, what it does in relation to viability, and what further evidence is required to explain its organised persistence.

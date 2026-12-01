@@ -6,13 +6,17 @@ type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-04-28
-revised: 2026-04-28
+revised: 2026-12-01
 ---
 
-In APS, meaning is not a representation, symbol, or internal content. It is the organisation of differences that matter for a system’s viability.
+In APS, **meaning is the interpretive organisation of significance**.
 
-A condition has meaning for a system when it differentially modulates its activity in ways that support or undermine its persistence. Meaning is therefore not assigned, interpreted, or encoded, but enacted through the system’s organisation.
+Biological significance concerns what matters to a living system. Biological evaluation concerns how activity is modulated relative to viability. Semiosis concerns how differences function as signs. Meaning concerns how significance is interpreted.
 
-Meaning arises from evaluation: it is how viability-oriented asymmetries are expressed in activity. Semiosis describes how environmental differences enter into this process, while cognition extends it across time.
+A condition can affect the viability of a living system without being detected, evaluated, or interpreted. Even when a system responds to a significant condition, that response alone does not establish meaning.
 
-> **Meaning in APS is not something a system has, but something it does: the enactment of viability-relevant difference in organised activity.**
+Meaning need not involve symbolic representation, language, or conscious understanding. However, its attribution requires evidence of interpretive organisation beyond significance or differential responsiveness alone.
+
+Meaning-making may contribute to particular forms of living organisation without being a constitutive requirement of life or biological agency.
+
+> **Something can matter to a living system without being meaningful to it. Meaning concerns how what matters is interpreted.**
