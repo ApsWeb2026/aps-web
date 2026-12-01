@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-29
-revised: 2026-11-09
+revised: 2026-12-02
 cluster: philosophy-of-biology
 role: clarification
 abstract: >
@@ -197,19 +197,30 @@ On this account, information, semiosis, and meaning should not be collapsed into
 
 APS therefore resists an information-first progression in which signal structure alone is expected to generate biological meaning. The explanatory order is instead one of dependency: to explain why a difference counts as biologically informative, one may need to specify the living organisation for which it has consequences, the viability conditions relative to which those consequences matter, and the processes through which activity is modulated accordingly.
 
-<div class="aps-diagram">
-  <a href="/assets/diagrams/philosophy-semiosis.png" target="_blank" rel="noopener">
+
+<div class="aps-diagram aps-diagram-large">
+  <a href="/assets/diagrams/philosophy-semiosis.png"
+     target="_blank" rel="noopener">
     <img
       src="/assets/diagrams/philosophy-semiosis.png"
-      alt="Semiosis and evaluative meaning in APS"
+      alt="Significance, evaluation, semiosis, and meaning as distinct but potentially interrelated explanatory responsibilities within living organisation"
       loading="lazy"
     />
   </a>
   <p class="aps-diagram-caption">
-    <strong>Semiosis and informational meaning.</strong>
-    Biological informational significance depends on how differences participate in viability-oriented activity, rather than on signal structure considered independently of living organisation.
+    <strong>Significance, Evaluation, Semiosis, and Meaning in APS.</strong>
+    Significance concerns what matters relative to viability;
+    evaluation concerns the modulation of activity relative to
+    viability; semiosis concerns the organisation through which
+    differences function as signs; and meaning concerns the
+    interpretive organisation of significance. These concepts
+    address distinct but potentially interrelated explanatory
+    questions. Their relationships require appropriate evidence
+    and do not constitute a universal causal, developmental,
+    or evolutionary sequence.
   </p>
 </div>
+
 
 ## Information Is Organisationally Derivative
 

@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-29
-revised: 2026-10-17
+revised: 2026-12-02
 cluster: philosophy-of-biology
 role: clarification
 abstract: >
@@ -205,22 +205,30 @@ This distinction also prevents the language of biological meaning from doing pre
 
 The symbols mark distinctions, not claims of complete independence. The concepts may become related within particular forms of organisation, but those relations require explanation.
 
-<div class="aps-diagram">
 
-  <a href="/assets/diagrams/philosophy-semiosis.png" target="_blank" rel="noopener">
+<div class="aps-diagram aps-diagram-large">
+  <a href="/assets/diagrams/philosophy-semiosis.png"
+     target="_blank" rel="noopener">
     <img
       src="/assets/diagrams/philosophy-semiosis.png"
-      alt="Semiosis, significance, and representation in APS"
+      alt="Significance, evaluation, semiosis, and meaning as distinct but potentially interrelated explanatory responsibilities within living organisation"
       loading="lazy"
     />
   </a>
-
   <p class="aps-diagram-caption">
-    <strong>Semiosis Without Automatic Representation.</strong>
-    Semiotic relations can organise biologically significant differences without every such relation constituting representation. Representational status requires additional evidence concerning what the relevant state or organisation does within the system.
+    <strong>Significance, Evaluation, Semiosis, and Meaning in APS.</strong>
+    Significance concerns what matters relative to viability;
+    evaluation concerns the modulation of activity relative to
+    viability; semiosis concerns the organisation through which
+    differences function as signs; and meaning concerns the
+    interpretive organisation of significance. These concepts
+    address distinct but potentially interrelated explanatory
+    questions. Their relationships require appropriate evidence
+    and do not constitute a universal causal, developmental,
+    or evolutionary sequence.
   </p>
-
 </div>
+
 
 ## Information Does Not Establish Representation
 

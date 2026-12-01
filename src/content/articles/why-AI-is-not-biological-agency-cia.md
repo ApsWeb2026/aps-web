@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-29
-revised: 2026-10-28
+revised: 2026-12-02
 cluster: artificial-systems-and-boundaries
 role: extension
 
@@ -561,20 +561,30 @@ Predictive architectures already presuppose:
 
 APS therefore situates predictive processing within a broader continuity-oriented explanatory architecture rather than treating optimisation or inference as the universal explanatory basis of agency.
 
-<div class="aps-diagram">
-  <a href="/assets/diagrams/philosophy-semiosis.png" target="_blank" rel="noopener">
+
+<div class="aps-diagram aps-diagram-large">
+  <a href="/assets/diagrams/philosophy-semiosis.png"
+     target="_blank" rel="noopener">
     <img
       src="/assets/diagrams/philosophy-semiosis.png"
-      alt="Semiosis and biological agency"
+      alt="Significance, evaluation, semiosis, and meaning as distinct but potentially interrelated explanatory responsibilities within living organisation"
       loading="lazy"
     />
   </a>
-
   <p class="aps-diagram-caption">
-    <strong>Semiosis and Biological Agency.</strong>
-    Biological semiosis emerges through viability-oriented evaluation and continuity-preserving organisation rather than through optimisation or symbolic processing alone.
+    <strong>Significance, Evaluation, Semiosis, and Meaning in APS.</strong>
+    Significance concerns what matters relative to viability;
+    evaluation concerns the modulation of activity relative to
+    viability; semiosis concerns the organisation through which
+    differences function as signs; and meaning concerns the
+    interpretive organisation of significance. These concepts
+    address distinct but potentially interrelated explanatory
+    questions. Their relationships require appropriate evidence
+    and do not constitute a universal causal, developmental,
+    or evolutionary sequence.
   </p>
 </div>
+
 
 # Future Synthetic Systems
 

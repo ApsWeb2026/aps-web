@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-29
-revised: 2026-12-01
+revised: 2026-12-02
 cluster: philosophy-of-biology
 role: core
 abstract: >
@@ -337,22 +337,30 @@ The relational character of biological significance and semiosis should not obsc
 
 Biological significance concerns what matters relative to viability. Semiosis concerns whether and how a difference functions as a sign within that organisation.
 
-<div class="aps-diagram">
 
-  <a href="/assets/diagrams/philosophy-semiosis.png" target="_blank" rel="noopener">
+<div class="aps-diagram aps-diagram-large">
+  <a href="/assets/diagrams/philosophy-semiosis.png"
+     target="_blank" rel="noopener">
     <img
       src="/assets/diagrams/philosophy-semiosis.png"
-      alt="Semiosis and biological significance in APS"
+      alt="Significance, evaluation, semiosis, and meaning as distinct but potentially interrelated explanatory responsibilities within living organisation"
       loading="lazy"
     />
   </a>
-
   <p class="aps-diagram-caption">
-    <strong>Biological Significance and Semiosis.</strong>
-    Biological significance concerns the consequences of conditions relative to viability. Semiosis concerns the further possibility that a significant difference functions as a sign in relation to another condition, object, possibility, or state of affairs within living organisation.
+    <strong>Significance, Evaluation, Semiosis, and Meaning in APS.</strong>
+    Significance concerns what matters relative to viability;
+    evaluation concerns the modulation of activity relative to
+    viability; semiosis concerns the organisation through which
+    differences function as signs; and meaning concerns the
+    interpretive organisation of significance. These concepts
+    address distinct but potentially interrelated explanatory
+    questions. Their relationships require appropriate evidence
+    and do not constitute a universal causal, developmental,
+    or evolutionary sequence.
   </p>
-
 </div>
+
 
 ## Semiosis, Meaning, and Information
 

@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-24
-revised: 2026-11-14
+revised: 2026-12-02
 cluster: philosophy-of-biology
 role: core
 abstract: >
@@ -246,12 +246,30 @@ APS thus situates semiosis among the possible forms of viability-relevant organi
 
 [[box:aps-box-meaning-develops-from-evaluative-significance]]
 
-<div class="aps-diagram"> <a href="/assets/diagrams/philosophy-semiosis.png" target="_blank" rel="noopener"> <img src="/assets/diagrams/philosophy-semiosis.png" alt="Semiosis and evaluative meaning in APS" loading="lazy" /> </a> 
-<p class="aps-diagram-caption">
-  <strong>Semiosis and Evaluative Meaning.</strong>
-  Biological significance concerns differences relevant to viability, while semiosis requires an identifiable sign-related or interpretative relationship. Viability-relative evaluation does not by itself establish semiosis or meaning.
-</p>
-   </div>
+
+<div class="aps-diagram aps-diagram-large">
+  <a href="/assets/diagrams/philosophy-semiosis.png"
+     target="_blank" rel="noopener">
+    <img
+      src="/assets/diagrams/philosophy-semiosis.png"
+      alt="Significance, evaluation, semiosis, and meaning as distinct but potentially interrelated explanatory responsibilities within living organisation"
+      loading="lazy"
+    />
+  </a>
+  <p class="aps-diagram-caption">
+    <strong>Significance, Evaluation, Semiosis, and Meaning in APS.</strong>
+    Significance concerns what matters relative to viability;
+    evaluation concerns the modulation of activity relative to
+    viability; semiosis concerns the organisation through which
+    differences function as signs; and meaning concerns the
+    interpretive organisation of significance. These concepts
+    address distinct but potentially interrelated explanatory
+    questions. Their relationships require appropriate evidence
+    and do not constitute a universal causal, developmental,
+    or evolutionary sequence.
+  </p>
+</div>
+
 
 ## Function, Malfunction, and Breakdown
 

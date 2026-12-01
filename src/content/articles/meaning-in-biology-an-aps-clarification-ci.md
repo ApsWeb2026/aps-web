@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-29
-revised: 2026-09-14
+revised: 2026-12-02
 cluster: philosophy-of-biology
 role: clarification
 
@@ -192,20 +192,30 @@ Semiosis should therefore not be treated as an automatic intermediate stage thro
 
 Where semiosis is present, it may provide an important organisational resource through which significance is coordinated, stabilised, transmitted, or integrated. Whether that organisation warrants the attribution of meaning depends upon what additional interpretive capacities are involved.
 
-<div class="aps-diagram">
-  <a href="/assets/diagrams/philosophy-semiosis.png" target="_blank" rel="noopener">
+
+<div class="aps-diagram aps-diagram-large">
+  <a href="/assets/diagrams/philosophy-semiosis.png"
+     target="_blank" rel="noopener">
     <img
       src="/assets/diagrams/philosophy-semiosis.png"
-      alt="Semiosis and biological significance in APS"
+      alt="Significance, evaluation, semiosis, and meaning as distinct but potentially interrelated explanatory responsibilities within living organisation"
       loading="lazy"
     />
   </a>
-
   <p class="aps-diagram-caption">
-    <strong>Semiosis and Biological Significance.</strong>
-    Semiotic relations can organise biologically significant differences within living activity. APS treats such relations as potentially important to the development of meaning without assuming that semiosis, significance, and meaning are interchangeable.
+    <strong>Significance, Evaluation, Semiosis, and Meaning in APS.</strong>
+    Significance concerns what matters relative to viability;
+    evaluation concerns the modulation of activity relative to
+    viability; semiosis concerns the organisation through which
+    differences function as signs; and meaning concerns the
+    interpretive organisation of significance. These concepts
+    address distinct but potentially interrelated explanatory
+    questions. Their relationships require appropriate evidence
+    and do not constitute a universal causal, developmental,
+    or evolutionary sequence.
   </p>
 </div>
+
 
 ## Meaning and Information
 
