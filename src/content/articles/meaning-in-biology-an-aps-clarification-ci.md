@@ -151,22 +151,29 @@ APS therefore resists that collapse. Biological evaluation can generate signific
 
 This distinction allows APS to naturalise biological significance without prematurely attributing interpretive capacities to all living systems.
 
-<div class="aps-diagram">
 
-  <a href="/assets/diagrams/philosophy-endogenous-normativity.png" target="_blank" rel="noopener">
+<div class="aps-diagram aps-diagram-large">
+  <a href="/assets/diagrams/philosophy-endogenous-normativity.png"
+     target="_blank" rel="noopener">
     <img
       src="/assets/diagrams/philosophy-endogenous-normativity.png"
-      alt="APS endogenous normativity architecture"
+      alt="Endogenous normativity as an organisationally grounded distinction between conditions and activities that support or undermine biological viability"
       loading="lazy"
     />
   </a>
-
   <p class="aps-diagram-caption">
-    <strong>Biological Significance Within Evaluative Organisation.</strong>
-    Viability-oriented organisation establishes real asymmetries among conditions affecting living systems. Biological evaluation generates significance from these viability-relative differences. This provides a biological foundation from which meaning may develop, but significance should not itself be identified with meaning.
+    <strong>Endogenous Normativity in Biological Organisation.</strong>
+    Living organisation establishes real differences between
+    conditions and activities that support or undermine viability.
+    Biological significance concerns the relevance of such
+    conditions, while evaluation concerns the modulation of
+    activity relative to viability. The relationships illustrated
+    are conceptual rather than a universal causal or temporal
+    sequence. Biological normativity does not presuppose conscious
+    assessment, intention, or moral judgement.
   </p>
-
 </div>
+
 
 ## Meaning Without Language?
 

@@ -163,7 +163,29 @@ Functions can be investigated as contributions to this organised continuity, but
 
 The connection between function and persistence is thus useful when it makes the organisation of a particular biological case more intelligible. Its explanatory merit must be tested against the strongest available mechanistic or organisational account, including the possibility that APS provides an equivalent redescription. Within that constraint, viability-relative differences between sustaining and undermining conditions provide a basis for investigating biological normativity.
 
-<div class="aps-diagram"> <a href="/assets/diagrams/philosophy-endogenous-normativity.png" target="_blank" rel="noopener"> <img src="/assets/diagrams/philosophy-endogenous-normativity.png" alt="APS endogenous normativity architecture" loading="lazy" /> </a> <p class="aps-diagram-caption"> <strong>Endogenous Normativity in APS.</strong> Normativity emerges because organised persistence establishes real asymmetries between continuity-supporting and continuity-undermining organisational conditions. </p> </div>
+
+<div class="aps-diagram aps-diagram-large">
+  <a href="/assets/diagrams/philosophy-endogenous-normativity.png"
+     target="_blank" rel="noopener">
+    <img
+      src="/assets/diagrams/philosophy-endogenous-normativity.png"
+      alt="Endogenous normativity as an organisationally grounded distinction between conditions and activities that support or undermine biological viability"
+      loading="lazy"
+    />
+  </a>
+  <p class="aps-diagram-caption">
+    <strong>Endogenous Normativity in Biological Organisation.</strong>
+    Living organisation establishes real differences between
+    conditions and activities that support or undermine viability.
+    Biological significance concerns the relevance of such
+    conditions, while evaluation concerns the modulation of
+    activity relative to viability. The relationships illustrated
+    are conceptual rather than a universal causal or temporal
+    sequence. Biological normativity does not presuppose conscious
+    assessment, intention, or moral judgement.
+  </p>
+</div>
+
 
 ## Function and Mechanism
 

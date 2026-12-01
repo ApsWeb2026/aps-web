@@ -386,20 +386,29 @@ By contrast, most contemporary AI systems possess no comparable endogenous relat
 
 [[box:aps-box-meaning-develops-from-evaluative-significance]]
 
-<div class="aps-diagram">
-  <a href="/assets/diagrams/philosophy-endogenous-normativity.png" target="_blank" rel="noopener">
+
+<div class="aps-diagram aps-diagram-large">
+  <a href="/assets/diagrams/philosophy-endogenous-normativity.png"
+     target="_blank" rel="noopener">
     <img
       src="/assets/diagrams/philosophy-endogenous-normativity.png"
-      alt="APS endogenous normativity architecture"
+      alt="Endogenous normativity as an organisationally grounded distinction between conditions and activities that support or undermine biological viability"
       loading="lazy"
     />
   </a>
-
   <p class="aps-diagram-caption">
-    <strong>Endogenous Normativity and Biological Agency.</strong>
-    Biological agency emerges through viability-oriented self-maintaining organisation whose activity contributes directly to sustaining its own continued persistence.
+    <strong>Endogenous Normativity in Biological Organisation.</strong>
+    Living organisation establishes real differences between
+    conditions and activities that support or undermine viability.
+    Biological significance concerns the relevance of such
+    conditions, while evaluation concerns the modulation of
+    activity relative to viability. The relationships illustrated
+    are conceptual rather than a universal causal or temporal
+    sequence. Biological normativity does not presuppose conscious
+    assessment, intention, or moral judgement.
   </p>
 </div>
+
 
 # Why Behavioural Similarity Is Not Organisational Equivalence
 
