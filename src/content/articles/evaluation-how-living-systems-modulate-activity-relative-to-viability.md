@@ -286,6 +286,27 @@ The relevant temporal dependencies must be identified empirically.
 
 Evaluation contributes to organised persistence through the modulation of activity relative to changing conditions of viability. Organised persistence, however, is not reducible to evaluation alone.
 
+
+<div class="aps-diagram aps-diagram-large">
+  <a href="/assets/diagrams/temporal-organisation-visual.png"
+     target="_blank" rel="noopener">
+    <img
+      src="/assets/diagrams/temporal-organisation-visual.png"
+      alt="Temporal organisation and organised persistence through perturbation, regulation, and reorganisation"
+      loading="lazy"
+    />
+  </a>
+  <p class="aps-diagram-caption">
+    <strong>Temporal Organisation and Organised Persistence.</strong>
+    Evaluation may contribute to organised persistence through the
+    modulation of activity relative to changing conditions of viability.
+    The diagram illustrates a successful trajectory of organisational
+    adjustment and recovery; evaluative activity may also be inadequate
+    or maladaptive.
+  </p>
+</div>
+
+
 ## Evaluation Without Representation
 
 Biological evaluation does not require a living system to represent its circumstances, formulate goals, or compare consciously understood alternatives.

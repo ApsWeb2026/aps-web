@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-05
-revised: 2026-12-01
+revised: 2026-12-02
 cluster: cognition-and-mind
 role: core
 
@@ -186,6 +186,27 @@ Significance and evaluation are therefore dynamically related without being iden
 The distinction does not impose a universal temporal sequence. It identifies different explanatory relationships within living organisation.
 
 [[box:significance-and-related-concepts]]
+
+
+<div class="aps-diagram aps-diagram-large">
+  <a href="/assets/diagrams/cognition-significance.png"
+     target="_blank" rel="noopener">
+    <img
+      src="/assets/diagrams/cognition-significance.png"
+      alt="Biological significance and evaluation as distinct but potentially reciprocal organisational relationships"
+      loading="lazy"
+    />
+  </a>
+  <p class="aps-diagram-caption">
+    <strong>Biological Significance and Evaluation.</strong>
+    Significance concerns what matters relative to viability;
+    evaluation concerns how activity is modulated relative to
+    viability. Significant conditions need not be detected or
+    acted upon, while evaluative activity may alter the
+    significance of subsequent conditions.
+  </p>
+</div>
+
 
 ## Significance and Information
 
