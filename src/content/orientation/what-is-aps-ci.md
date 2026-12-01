@@ -6,7 +6,7 @@ type: orientation
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-26
-revised: 2026-11-27
+revised: 2026-12-02
 cluster: conceptual-foundations
 abstract: >
   APS is an integrative analytic framework and research programme in
@@ -76,6 +76,8 @@ The distinction is important. **Life identifies the kind of organisation under i
 These definitions have a conceptual economy. Both use viability to connect a form of organisation with the activity that sustains it. This shared vocabulary makes it easier to state how life and biological agency are related and to compare that relationship with other accounts. Whether this way of framing the relationship improves a biological explanation requires a further comparative test.
 
 APS investigates this organisation through the complementary analytic projections of **Agency, Process, and Scale**. These are not components of life, stages in a sequence, or hierarchical levels. They distinguish questions about what living systems do, how continuity is maintained despite change, and across what spatial and temporal extents and relations persistence is organised.
+
+**APS proposes an explanatory grammar for biology that makes biological questions, explanatory dependencies, organisational commitments, and evidential responsibilities explicit.** Its purpose is not simply to provide a vocabulary for describing living organisation, but to clarify what needs to be explained, how biological phenomena are related, and what evidence their explanation requires. Its usefulness and comparative explanatory contribution remain open to investigation.
 
 This provides the starting point for the wider APS research programme. It does not require development, ecology, evolution, cognition, repair, resilience, or other biological domains to be redescribed as forms of organised persistence. Instead, APS asks how their findings bear upon living organisation where that relationship is explanatorily relevant, and whether doing so provides explanatory gain beyond the strongest relevant alternatives.
 
@@ -281,7 +283,7 @@ Together these articles locate APS more precisely within the wider landscape of 
 
 ## Conclusion
 
-APS is an integrative analytic framework for theoretical biology. It investigates living organisation and assesses what an organisational perspective contributes to biological explanation.
+APS is an integrative analytic framework and proposed explanatory grammar for theoretical biology. It investigates living organisation while making explicit the biological questions, explanatory dependencies, organisational commitments, and evidential responsibilities involved in its explanation.
 
 Its central proposal is:
 

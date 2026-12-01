@@ -6,18 +6,18 @@ type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-29
-revised: 2026-08-21
+revised: 2026-12-02
 cluster: philosophy-of-biology
 ---
 
-In APS, semiosis is not primarily abstract symbol manipulation or detached representation.
+**Semiosis is the organisation through which differences function as signs.**
 
-Semiosis is the operational process through which signs acquire biological significance by modulating activity relative to viability.
+Within APS, semiosis is investigated through the material and organisational relationships in which signs participate, rather than being restricted to abstract symbol manipulation or detached representation.
 
-A sign becomes biologically meaningful when it influences evaluation, regulation, or activity within living organisation.
+A biologically significant difference may influence activity without necessarily functioning as a sign. Establishing semiosis requires evidence of the relational organisation through which a difference functions as a sign within the activity of a system.
 
-Semiosis is therefore grounded in the practical organisation of life rather than in representation alone.
+Sign relations may participate in biological evaluation, regulation, and meaning-making. However, differential responsiveness or viability-oriented modulation alone does not establish semiosis.
 
-Signs matter biologically because living systems differentiate and respond to conditions that bear upon their continued functioning. Meaning emerges through this evaluative and regulatory organisation.
+APS therefore investigates semiosis within the organisation and activity of living systems without treating all biological agency as semiotic or requiring explicit representation.
 
-APS thus interprets semiosis as operationally embedded within **viability-oriented, constraint-closed organisation** and the activities through which organised persistence is maintained.
+**The operational significance of a sign and the evidence that a difference functions as a sign are distinguishable explanatory concerns.**

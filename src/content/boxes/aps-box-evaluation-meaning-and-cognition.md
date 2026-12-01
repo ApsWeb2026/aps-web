@@ -6,22 +6,24 @@ type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-04
-revised: 2026-07-04
+revised: 2026-12-02
 cluster: cognition-and-mind
 ---
 
-Evaluation, meaning, and cognition are closely related but distinct concepts.
+Evaluation, significance, semiosis, meaning, and cognition address distinct but potentially related explanatory questions.
 
-**Biological evaluation** is the process through which living systems distinguish conditions according to their significance for viability and adaptive persistence.
+| Concept | Explanatory responsibility |
+|---|---|
+| Significance | What matters relative to viability? |
+| Biological evaluation | How is activity modulated relative to viability? |
+| Semiosis | When and how does a difference function as a sign? |
+| Meaning | How is what matters interpreted? |
+| Cognition | What additional capacities support flexible and integrated activity? |
 
-**Meaning** arises when conditions become significant for an agent. Something is meaningful because it matters to a living system.
+Evaluative activity may participate in sign relations, meaning-making, and cognition. Cognitive and interpretive capacities may, in turn, modify evaluative activity.
 
-**Cognition** refers to the processes through which organisms detect, integrate, remember, anticipate, and act upon biologically significant information.
+Establishing any of these relationships requires evidence appropriate to the biological system and explanatory question concerned.
 
-The relationship among these concepts can be summarized as:
+The presence of evaluative organisation does not by itself establish semiosis, meaning, or cognition. Nor does biological continuity establish that one phenomenon necessarily produces the next.
 
-Evaluation → Significance → Meaning → Cognition
-
-Evaluation establishes significance. Meaning is significance relative to an agent. Cognition organizes significance through memory, learning, anticipation, and adaptive regulation.
-
-Understanding these distinctions helps explain how living systems move from simple forms of biological significance to increasingly sophisticated forms of cognition and understanding.
+**Complementary explanatory responsibilities do not constitute a universal developmental pathway, evolutionary sequence, or causal hierarchy.**

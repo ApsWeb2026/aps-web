@@ -6,16 +6,20 @@ type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-29
-revised: 2026-08-21
+revised: 2026-12-02
 cluster: philosophy-of-biology
 ---
 
-Living systems encounter differences in internal and external conditions that bear differently upon their viability. Within APS, this viability-relative asymmetry provides the organisational context for biological evaluation.
+Living systems encounter conditions that differ in their consequences for continued functioning and persistence. These viability-relative differences provide the organisational context for biological significance and evaluation.
 
-Biological Evaluation is the process through which agency generates significance. Through evaluation, differences in internal states, environmental conditions, and possible activities can acquire significance relative to viability and modulate regulation, adaptation, learning, behaviour, and other forms of biological activity.
+**Biological evaluation is the modulation of activity relative to viability.**
 
-Evaluation should not be treated as a universally prior stage from which normativity, semiosis, information, cognition, or meaning necessarily follow. APS distinguishes these concepts and may propose dependencies among them, but such relations require appropriate biological and comparative assessment rather than being established by their position within APS architecture.
+Biological significance concerns the relevance of conditions to viability. Evaluation concerns how living activity is modulated relative to those conditions.
 
-Nor is biological significance identical with meaning. Significance concerns viability-relative differences generated through biological evaluation; richer forms of meaning require further organisation of significance.
+A condition may be significant without being detected or acted upon. Evaluative activity may also modify the significance of subsequent conditions by altering the organisation or circumstances of the system.
 
-APS therefore situates biological evaluation within viability-oriented organisational activity while distinguishing this conceptual relation from claims of universal causal, temporal, or explanatory priority.
+Evaluation does not require consciousness, deliberation, or representation. Nor does it require that every regulatory response successfully maintain viability.
+
+Evaluation may participate in semiosis, meaning-making, cognition, and other forms of biological activity. Establishing these relationships requires appropriate evidence rather than assuming them from their position within an explanatory architecture.
+
+**Significance concerns what matters to a living system; evaluation concerns how its activity is modulated relative to what matters.**
