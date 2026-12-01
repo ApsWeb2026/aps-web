@@ -6,39 +6,41 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-08-17
-revised: 2026-11-24
+revised: 2026-12-01
 cluster: methodology-and-explanation
 role: synthesis
 
 abstract: >
-  Theoretical biology has not possessed a single continuous disciplinary,
-  institutional, or methodological identity. Since the early twentieth
-  century, however, identifiable programmes have repeatedly reorganised
-  biological explanation around partially overlapping problems including
-  form, organisation, heredity, development, regulation, population change,
-  information, computation, and autonomy. This article reconstructs that
-  history across organismal, formal, mathematical, evolutionary, molecular,
+  What is theoretical biology, and what does it contribute to biological
+  explanation? This article reconstructs the development of theoretical
+  biology across organismic, formal, mathematical, evolutionary, molecular,
   informational, computational, systems, and organisational traditions.
-  It argues that theoretical biology is best understood historically as a
-  transformation-based family resemblance constituted by typed local
-  continuities, selective transfers, recurrent problems, institutional
-  mobilisations, and retrospective regroupings rather than by an invariant
-  disciplinary essence or a single theoretical method. This history
-  clarifies why contemporary theoretical biology remains methodologically
-  plural and raises the further question of how the explanatory contribution
-  of theoretical representations, models, syntheses, and frameworks should
-  be assessed.
+  It argues that theoretical biology has not possessed a single continuous
+  disciplinary, institutional, or methodological identity. Its historical
+  coherence lies instead in a transformation-based family resemblance
+  constituted by demonstrable local continuities, selective transfers,
+  recurrent problems, institutional mobilisations, and retrospective
+  regroupings. Contemporary developments in organisational biology and
+  biosemiotics illustrate the continuing reorganisation of theoretical
+  questions around life, agency, organisation, and meaning. This history
+  clarifies why theoretical biology remains methodologically plural and
+  why its contributions must be assessed relative to their particular
+  explanatory responsibilities, evidential commitments, and alternatives.
+  APS is situated within this wider enterprise as a proposed explanatory
+  grammar whose conceptual and comparative contributions remain open
+  to assessment.
 
 keyPoints:
-  - Theoretical biology has never possessed one continuous disciplinary, institutional, or methodological identity.
-  - Historically identifiable programmes nevertheless exhibit recurrent problems, local continuities, selective transfers, and repeated theoretical mobilisation.
-  - Organismic, formal, mathematical, evolutionary, molecular, informational, computational, systems, and organisational approaches reorganised biological explanation in different ways.
-  - Mathematics and modelling form major traditions within theoretical biology but do not exhaust its historical identity.
-  - Molecular biology and information discourse reorganised theoretical practice rather than simply replacing theory with experiment.
-  - Institutions such as the Journal of Theoretical Biology and Waddington's symposia sustained theoretical mobilisation without fixing a single definition of theoretical biology.
-  - Computational and systems approaches transformed earlier theoretical practices without establishing an uninterrupted historical lineage.
-  - Theoretical biology is best reconstructed as a transformation-based family resemblance rather than an invariant essence or arbitrary retrospective category.
-  - Its historical plurality generates a contemporary methodological question about how theoretical explanatory contributions should be assessed.
+  - Theoretical biology has not possessed a single continuous disciplinary, institutional, or methodological identity.
+  - Historically identifiable programmes exhibit recurrent problems, local continuities, selective transfers, and repeated theoretical mobilisation.
+  - Mathematics and modelling are major traditions within theoretical biology but do not exhaust its intellectual responsibilities.
+  - Molecular biology transformed the relationships among theory, experiment, mechanism, and representation rather than replacing theory with experiment.
+  - Institutions sustained theoretical mobilisation without establishing a single theoretical identity.
+  - Contemporary computational, systems, organisational, and biosemiotic approaches continue to reorganise biological explanatory questions.
+  - Theoretical biology is best reconstructed historically as a transformation-based family resemblance rather than an invariant disciplinary essence.
+  - Different theoretical contributions address different explanatory questions and may require different forms of evidence.
+  - Conceptual clarification, explanatory integration, empirical adequacy, and additional explanatory gain are distinguishable theoretical achievements.
+  - APS participates in theoretical biology as a proposed explanatory grammar whose usefulness must be assessed rather than assumed.
 
 relatedGlossaryTerms:
   - biological-organisation
@@ -48,6 +50,12 @@ relatedGlossaryTerms:
   - evolution
   - process
   - scale
+  - biological-agency
+  - viability
+  - organised-persistence
+  - significance
+  - semiosis
+  - meaning
 
 relatedArticles:
   - why-aps-reframes-biology
@@ -59,6 +67,14 @@ relatedArticles:
   - why-philosophy-of-biology-matters
   - biological-explanation-and-organised-persistence
   - biological-explanation-what-needs-to-be-explained
+  - five-perspectives-on-biological-explanation
+  - explanatory-geometry-of-biology
+  - comparative-explanatory-methodology-theoretical-biology
+  - aps-and-biosemiotics
+  - agency-as-the-defining-activity-of-life
+  - what-is-biological-significance
+  - semiosis-how-differences-come-to-matter-in-living-systems
+  - meaning
 
 references:
   - peterson-2016-life-organic
@@ -84,7 +100,39 @@ references:
   - moreno-mossio-2015-biological-autonomy
   - mossio-montevil-longo-2016-theoretical-principles-organization
   - baedke-bohm-reiners-selbach-2025-kant-to-holism
+  - anderson-et-al-2027-leiden-declaration
+  - spencer-2026-agency-defining-activity-life
 ---
+
+**Where This Article Fits**
+
+*This article examines the historical identity and contemporary responsibilities of theoretical biology. Its distinctive concern is not the history of any single biological theory, but the changing relationships among theoretical problems, explanatory practices, methods, institutions, and evidence.*
+
+*Within the History of Ideas programme, it provides a synthesis of transformations that have repeatedly reorganised biological explanation. It connects histories of organismic biology, mathematical biology, evolutionary theory, development, molecular biology, cybernetics, computation, systems biology, and organisational approaches without assuming that they constitute a single uninterrupted intellectual lineage.*
+
+*Within the contemporary APS corpus, it provides historical context for [Five Perspectives on Biological Explanation](/articles/five-perspectives-on-biological-explanation/), which compares different modes of biological explanation, and for [The Explanatory Geometry of Biology](/articles/explanatory-geometry-of-biology/), which examines the internal explanatory architecture of APS.*
+
+*It also establishes the historical background to [Comparative Explanatory Methodology in Theoretical Biology](/articles/comparative-explanatory-methodology-theoretical-biology/), where the explanatory contributions of contemporary theoretical proposals are subjected to comparative assessment.*
+
+*The article therefore connects three questions: how theoretical biology acquired its historical identity, why it remains methodologically plural, and how its contemporary contributions should be understood and assessed.*
+
+## Introduction — What Makes Biology Theoretical?
+
+Biology is often characterised as an empirical science concerned with observing, describing, experimentally investigating, and explaining living systems.
+
+Yet biological investigation depends upon more than the accumulation of observations. It also requires concepts, models, classifications, mathematical relationships, explanatory principles, and theoretical frameworks through which observations become intelligible.
+
+What constitutes an organism? How is biological form produced? What explains the maintenance of living organisation? How do heredity, development, regulation, and evolution interact? What relationships distinguish biological agency, significance, meaning, and cognition?
+
+These questions cannot be answered through observation alone. They require theoretical resources that identify relevant phenomena, organise evidence, distinguish explanatory alternatives, and establish relationships among biological processes.
+
+Theoretical biology has consequently developed through many different intellectual practices. Some are mathematical or computational. Others are mechanistic, evolutionary, conceptual, organisational, or integrative. Many combine several of these approaches with experimental investigation.
+
+**Theoretical biology is not defined by a single method of explanation, but by the work of constructing, clarifying, integrating, and testing the theoretical resources through which biological phenomena become intelligible.**
+
+This characterisation does not imply that theoretical biology has always possessed a unified identity. Its history reveals something more complicated: recurrent attempts to reorganise biological explanation around changing problems, methods, representations, and evidential possibilities.
+
+Understanding that history helps explain both the diversity of contemporary theoretical biology and the standards by which its contributions should be assessed.
 
 ## 1. The Identity Problem
 
@@ -104,7 +152,7 @@ The fourth possibility is a transformation-based family resemblance. This does n
 
 This approach also prevents conceptual analysis, mathematics, modelling and experiment from becoming rival definitions of the field. Historical programmes repeatedly reorganised the relations among them. Population mathematics remained answerable to biological problems; molecular biology intensified experimental and mechanistic investigation without eliminating theoretical representation; cybernetic and informational concepts were selectively transformed; computational methods became instruments, representations and means of theoretical exploration. The relevant history concerns changing explanatory configurations rather than a progression from conceptual to mathematical, theoretical to experimental, or one definitive method to another.
 
-The chapters that follow test the four interpretations across a deliberately uneven history. The early programmes reveal interaction without a common origin; population genetics and evolutionary synthesis demonstrate disciplinary embedding; molecular and informational biology transform the evidential setting of theory; journals and symposia provide different kinds of institutional persistence; and computational, systems and organisational approaches generate further transformations. Only after these histories have been compared can the central question be answered: what, if anything, persisted?
+The sections that follow test the four interpretations across a deliberately uneven history. The early programmes reveal interaction without a common origin; population genetics and evolutionary synthesis demonstrate disciplinary embedding; molecular and informational biology transform the evidential setting of theory; journals and symposia provide different kinds of institutional persistence; and computational, systems and organisational approaches generate further transformations. Only after these histories have been compared can the central question be answered: what, if anything, persisted?
 
 ## 2. Uneven Beginnings
 
@@ -118,7 +166,7 @@ His formalism also shows why methodological resemblance must be handled carefull
 
 Bertalanffy's programme overlapped with this organismic environment while retaining its own identity. His Theoretische Biologie volumes of 1932 and 1942 document an identifiable attempt to develop theoretical biology around the organism and biological organisation. The present argument does not depend upon reconstructing an exact definition from inaccessible passages. What can be established is that Bertalanffy developed an organismic theoretical programme and that this work participated in the subsequent development of his broader systemological thinking (Pouvreau and Drack 2007). The continuity is therefore personal and conceptual but transformative, not doctrinally invariant.
 
-Baedke, Böhm, and Reiners-Selbach (2024) trace one such transformation within interwar German-speaking theoretical biology. They show how Emil Ungerer and Bertalanffy reworked Neo-Kantian debates about purposiveness by asking how organisms maintain and re-establish their organisation. This shift preserved a question about the purposive character of living activity while changing what biologists could investigate to answer it.
+Baedke, Böhm, and Reiners-Selbach (2025) trace one such transformation within interwar German-speaking theoretical biology. They show how Emil Ungerer and Bertalanffy reworked Neo-Kantian debates about purposiveness by asking how organisms maintain and re-establish their organisation. This shift preserved a question about the purposive character of living activity while changing what biologists could investigate to answer it.
 
 The case also illustrates the weakness of recurring vocabulary as evidence. Terms such as organisation, whole and system appear across later biology, but recurrence does not itself demonstrate inheritance of a common theory. Bertalanffy's own intellectual trajectory supports a specific continuity claim; the appearance of similar language in unrelated later programmes does not.
 
@@ -256,9 +304,29 @@ Contemporary organisational approaches create a related but different problem. B
 
 Resemblance, however, is not descent. Organisation and autonomy have been reformulated under changing biological, mathematical and philosophical conditions. Contemporary organisational biology therefore has plural antecedents. The historical evidence does not establish a simple sequence from cybernetic regulation through autopoiesis to present organisational approaches, nor an uninterrupted lineage from Bertalanffy or Rashevsky.
 
+### Biosemiotics and Meaning-Making
+
+Contemporary biosemiotics provides another example of theoretical mobilisation around recurrent biological problems.
+
+The Leiden Declaration, developed through an interdisciplinary workshop and published by Anderson et al. (2027), brings together researchers concerned with meaning-making, interpretation, agency, purpose, and biological organisation.
+
+Its contributors approach these questions through diverse intellectual resources, including semiotics, developmental biology, evolutionary theory, physiology, organisational autonomy, and cognitive science.
+
+The Declaration illustrates how theoretical biology continues to generate programmes that cross established disciplinary boundaries without requiring methodological uniformity.
+
+Its central emphasis on meaning-making also renews questions concerning the relationships among biological organisation, purposiveness, normativity, and activity. These questions have antecedents in organismic biology, cybernetics, autonomy theory, and philosophical investigations of life, but their recurrence does not establish a single continuous intellectual lineage.
+
+Nor does agreement that meaning-making warrants biological investigation establish agreement about its definition, organisational requirements, or relationship to life itself.
+
+The Declaration is therefore historically significant as a contemporary instance of theoretical mobilisation. It identifies a shared field of investigation while accommodating different explanatory commitments.
+
+It also illustrates a continuing feature of theoretical biology: researchers may agree about the importance of a biological problem while disagreeing about the concepts, mechanisms, and evidential requirements through which it should be explained.
+
+For a comparative examination of these questions, see [APS and Biosemiotics](/articles/aps-and-biosemiotics/).
+
 This restriction also prevents contemporary organisational work from becoming the destination of the history. Earlier programmes should not be reconstructed as incomplete anticipations of present theories. Retrospective ancestry is useful when later communities recognise earlier work as relevant; it becomes misleading when contemporary categories are projected backwards as the hidden meaning of earlier programmes.
 
-The later history therefore adds several distinct relations. Bioinformatics demonstrates terminological descent with semantic transformation. Computational biology exhibits methodological transformation of mathematical and modelling practice. Systems biology shows selective inheritance and convergence. Organisational approaches display recurrence of explanatory problems, selective conceptual relations and retrospective ancestry without an established unified institutional lineage.
+The later history therefore adds several distinct relations. Bioinformatics demonstrates terminological descent with semantic transformation. Computational biology exhibits methodological transformation of mathematical and modelling practice. Systems biology shows selective inheritance and convergence. Organisational approaches display recurrence of explanatory problems, selective conceptual relations, and retrospective ancestry without an established unified institutional lineage. Contemporary biosemiotics illustrates renewed interdisciplinary mobilisation around questions of meaning, agency, interpretation, and organisation.
 
 These are real historical connections, but none licenses uninterrupted disciplinary descent. Computational, systems and organisational approaches renewed longstanding questions while changing the methods, objects, evidential environments and institutional settings through which those questions were pursued. The historical problem can therefore now be adjudicated: which continuities are strong enough to sustain a coherent history of theoretical biology, and what kinds of resemblance remain only retrospective?
 
@@ -268,7 +336,7 @@ The preceding history does not yield one undifferentiated continuity. Different 
 
 The four interpretations introduced in Section 1 can therefore be adjudicated only by distinguishing those relations. Strong continuous identity proposes an enduring disciplinary, methodological or intellectual core. Programme succession emphasises major discontinuities among theoretical formations. Retrospective classification questions whether grouping them as theoretical biology identifies a historical object or imposes a later category. Transformation-based family resemblance asks whether overlapping but typed historical relations provide sufficient coherence without an invariant essence.
 
-Different continuities, different claims
+### Different Continuities, Different Claims
 
 The evidence accumulated in Sections 2–6 can be summarised as follows.
 
@@ -283,7 +351,7 @@ The table shows why “continuity” cannot function as one historical category.
 
 These continuity types are therefore historical relation types, not stages or components of theoretical biology. Their role is discriminative. A missing institutional lineage cannot be repaired by noting that two programmes discuss organisation. Shared mathematics does not demonstrate common disciplinary identity. Conversely, absence of institutional succession does not erase demonstrated conceptual transfer or recurrence of biological problems.
 
-Adjudicating the alternatives
+### Adjudicating the Alternatives
 
 On this evidence, continuous identity must be rejected as a comprehensive historical architecture. No institution, membership, method, doctrine, explanatory object or evidential regime spans the history. Mathematics recurs prominently but does not define all theoretical biology. Organisation recurs while its conceptual meaning changes. Institutions persist, but with different remits and successions. Theoretical practice also flourishes in disciplines that do not carry the theoretical-biology label.
 
@@ -303,7 +371,7 @@ The notion of family resemblance must remain constrained. It cannot mean that ev
 
 Negative findings are therefore constitutive of the conclusion. The absence of an uninterrupted Waddington–evo-devo lineage matters. So does the failure of systems vocabulary to establish direct descent, the rejection of a simple cybernetics-to-organisational-biology genealogy, and the distinction between JTB venue continuity and the mathematical-biology lineage. Without these negative controls, family resemblance would become too elastic to discriminate historical continuity from superficial similarity.
 
-Recurrence without essence
+### Recurrence Without Essence
 
 What nevertheless recurs across the history? Theoretical programmes repeatedly move beyond individual observations by constructing more general representations; they formalise or model relations mathematically, logically, computationally or conceptually; they integrate findings across separated domains; and they reorganise explanation around problems of form, organisation, heredity, development, regulation, population change, information, computation and autonomy. They also repeatedly renegotiate the relation between abstraction and biological evidence.
 
@@ -317,28 +385,243 @@ That conclusion changes the contemporary question. If no single method, institut
 
 If theoretical biology is historically transformed and methodologically plural rather than unified by one technique, how should the explanatory contribution of a theoretical representation, synthesis, model or framework be assessed?
 
-The historical adjudication establishes why that question arises. It does not answer it.
+The historical adjudication establishes why that question arises. It also provides a methodological starting point: just as different kinds of historical relationship support different historical inferences, different kinds of theoretical contribution must be assessed according to the explanatory responsibilities they undertake.
 
-## 8. Conclusion — A History of Recurrent Theoretical Reorganisation
+The contemporary problem is therefore not how to impose a single explanatory method upon theoretical biology, but how to maintain explanatory accountability within its methodological plurality.
 
-What identifies theoretical biology across its organismal, formal, mathematical, evolutionary, molecular, developmental, systems, computational and organisational forms? The history does not support an answer in terms of a single discipline, institution, method or doctrine. Theoretical biology has not possessed a single continuous disciplinary, institutional or methodological identity. Its historical coherence lies instead in a transformation-based family resemblance constituted by typed local continuities, selective transfers, recurrent problems, institutional mobilisations and retrospective regroupings.
+## 8. Contemporary Explanatory Practice
 
-This conclusion preserves both continuity and discontinuity. Theoretical biology is historically real: researchers organised explicit theoretical programmes, mathematical-biology lineages developed institutional continuity, journals and symposia sustained the category, theoretical practices became embedded in established biological disciplines, and concepts and problems travelled between programmes. But these relations cannot be assembled into an uninterrupted genealogy. Different continuities occurred in different places and support different historical claims.
+### Theoretical Biology as a Plural Explanatory Enterprise
 
-The negative findings matter equally. There was no unified founding field or invariant mathematical, conceptual or organisational method. The Modern Synthesis achieved substantial but regional integration. Waddington is a genuine antecedent of later developmental work without founding an uninterrupted evo-devo lineage. Molecular information was not simply Shannon theory transferred into biology. Systems biology is not restored general systemology, and contemporary organisational approaches do not complete a continuous cybernetic or organismic tradition.
+The historical reconstruction developed here suggests that theoretical biology is best understood as a plural explanatory enterprise rather than a discipline defined by a single technique.
 
-What persists instead is recurrent theoretical reorganisation. Problems of form, organisation, heredity, development, regulation, population change, information, computation and autonomy repeatedly invite abstraction, modelling, conceptual reconstruction and integration. Mathematics and modelling remain major practices but do not exhaust theoretical biology; conceptual analysis, experimentation, computation and synthesis repeatedly enter in different combinations.
+Its intellectual responsibilities include identifying biological phenomena, clarifying concepts, constructing models, establishing causal relationships, investigating organisational dependencies, reconstructing evolutionary histories, and integrating findings across explanatory domains.
 
-Historical continuity must therefore remain typed and evidentially bounded. Direct interaction differs from resemblance, institutional inheritance from persistence of terminology, disciplinary embedding from theoretical mobilisation, and retrospective ancestry from demonstrated descent. Transformation-based family resemblance names the comparative result of those distinctions rather than an underlying essence.
+These responsibilities frequently overlap, but they are not interchangeable.
 
-The scope of the claim is limited. This article has not provided a comprehensive history of all biological theory, classified every theoretical activity as theoretical biology, erased local discontinuities or recovered a suppressed unified tradition. It does not rank the historical programmes by explanatory superiority, and its contribution does not depend upon claiming novelty for the specialist histories on which the comparison rests.
+A mathematical model may establish the consequences of specified assumptions. A mechanistic account may identify the entities and activities responsible for a phenomenon. An evolutionary explanation may reconstruct the historical conditions under which a trait arose or persisted. An organisational account may investigate dependencies among processes contributing to the maintenance of living systems.
 
-Its contribution is instead comparative historical reconstruction: bringing those histories into a common analysis, distinguishing the continuity relations they actually support, and adjudicating rival interpretations of theoretical biology's identity. The result is neither a continuously organised discipline nor a collection of arbitrarily associated episodes, but a history in which biological problems, methods, representations, institutions and evidential relations were repeatedly assembled and transformed.
+Conceptual analysis may clarify what phenomenon is being investigated, distinguish competing explanatory targets, or expose assumptions that otherwise remain implicit.
 
-Historical reconstruction can establish that theoretical biology cannot be identified solely with mathematics, modelling, conceptual analysis, computation, institutional affiliation or any other single practice. It cannot by itself determine the explanatory value of a present theoretical proposal.
+Integrative frameworks may establish relationships among these different forms of explanation.
 
-The history therefore ends with the question it generates:
+None of these contributions is automatically superior to the others. Their adequacy depends upon the questions being addressed, the evidence available, and the explanatory commitments undertaken.
 
-If theoretical biology is historically transformed and methodologically plural rather than unified by one technique, how should the explanatory contribution of a theoretical representation, synthesis, model or framework be assessed?
+The historical plurality of theoretical biology is therefore not necessarily a weakness. It reflects, in part, the diversity of phenomena and relationships that biological explanation must accommodate.
 
-That question follows from the history. Its answer lies beyond it.
+For a systematic comparison of contemporary explanatory approaches, see [Five Perspectives on Biological Explanation](/articles/five-perspectives-on-biological-explanation/).
+
+### Concepts and Their Explanatory Responsibilities
+
+One responsibility of theoretical biology is to distinguish concepts that address different explanatory questions.
+
+This is especially important where related biological phenomena are described through overlapping vocabularies.
+
+For example, biological agency, significance, evaluation, semiosis, meaning, and cognition are frequently investigated in relation to living organisation. Yet the attribution of one does not automatically establish the presence of the others.
+
+The following table illustrates how APS distinguishes several such explanatory responsibilities.
+
+| Concept | Explanatory question |
+|---|---|
+| Life | What constitutes living organisation? |
+| Biological Agency | What do living systems do? |
+| Organised Persistence | How is continuity maintained through change? |
+| Affordance | What possibilities for action or interaction exist? |
+| Significance | What matters and why? |
+| Biological Evaluation | How is activity modulated relative to what matters? |
+| Semiosis | When and how does a difference function as a sign? |
+| Meaning | How is what matters interpreted? |
+| Cognition | What additional capacities support flexible, integrated activity? |
+| Value | What is important, desirable, or normatively warranted? |
+
+*These questions identify complementary explanatory responsibilities. Their ordering does not imply a universal developmental, evolutionary, or organisational sequence.*
+
+The distinction is consequential.
+
+A condition may matter to a living system without being detected, evaluated, or interpreted. A system may modulate its activity relative to viability without that response necessarily establishing a sign relation. Evidence for semiosis does not, by itself, establish representation or cognition.
+
+These distinctions do not deny that the phenomena are closely related. They identify relationships that require further explanation.
+
+The theoretical responsibility is to establish which relationships exist, how they are materially realised, and what evidence warrants their attribution.
+
+**Related biological concepts should not be treated as interchangeable when they address different explanatory questions, require different evidence, or introduce different organisational commitments.**
+
+### Explanatory Dependencies Are Not Historical Sequences
+
+The historical argument developed in this article provides a useful parallel.
+
+The recurrence of a biological problem does not establish historical descent. Shared terminology does not establish conceptual identity. Institutional continuity does not establish methodological invariance.
+
+Similar distinctions apply to contemporary explanatory architecture.
+
+A conceptual dependency is not necessarily a causal dependency. An organisational dependency is not necessarily a developmental sequence. An evolutionary antecedent is not necessarily a constitutive requirement.
+
+An account of biological agency may provide resources for investigating meaning without establishing that all biological agency involves meaning-making.
+
+An account of significance may provide a foundation for investigating cognition without establishing that cognition necessarily develops wherever significance exists.
+
+Theoretical frameworks must therefore distinguish the kinds of relationship they propose and the evidence appropriate to establishing those relationships.
+
+**An explanatory architecture is not necessarily an evolutionary history, a developmental pathway, or a causal hierarchy.**
+
+This distinction allows theoretical biology to investigate relationships among biological phenomena without prematurely converting those relationships into universal explanatory sequences.
+
+### Theoretical Contributions and Their Assessment
+
+The diversity of theoretical practice also requires distinctions among theoretical achievements.
+
+Conceptual clarification can establish that apparently similar claims address different phenomena.
+
+Formal representation can establish relationships among variables, assumptions, or possible system states.
+
+Empirical investigation can establish the existence, organisation, or causal consequences of particular processes.
+
+Explanatory integration can establish relationships among findings previously investigated within separate domains.
+
+Comparative investigation can determine whether a theoretical proposal contributes an additional explanatory distinction, dependency, or consequence relative to an established alternative.
+
+These are legitimate but distinguishable achievements.
+
+A conceptual clarification need not constitute a new empirical discovery. A successful model need not establish a comprehensive theoretical framework. An integrative account need not provide additional explanatory power over every contributing explanation.
+
+Likewise, establishing the existence of a biological phenomenon does not establish that a particular theoretical vocabulary provides the strongest explanation of it.
+
+The assessment of theoretical contributions must therefore begin by identifying what the proposal is intended to accomplish.
+
+Where additional explanatory gain is claimed, comparison should engage the strongest relevant alternative rather than a simplified or historically superseded account.
+
+Theoretical contributions may prove complementary, equivalent, differently targeted, or comparatively advantageous in particular cases. A failure to establish additional gain does not necessarily establish theoretical inferiority.
+
+For the methodological development of these distinctions, see [Comparative Explanatory Methodology in Theoretical Biology](/articles/comparative-explanatory-methodology-theoretical-biology/).
+
+### Where APS Fits
+
+APS participates in this wider theoretical enterprise as a proposed explanatory grammar organised around viability-oriented biological activity and organised persistence.
+
+Its foundational account characterises biological agency as viability-oriented organisational activity (Spencer 2026). Agency, Process, and Scale provide complementary analytic projections through which the organisation, transformation, and cross-scale dependencies of living systems can be investigated.
+
+APS does not propose that these projections replace mechanistic, evolutionary, mathematical, experimental, or organisational explanation.
+
+Its proposed contribution is to make explanatory questions, organisational commitments, and relationships among biological phenomena explicit.
+
+The recent emergence of interdisciplinary programmes concerned with meaning-making illustrates the relevance of this responsibility (Anderson et al. 2027).
+
+APS shares with organisational autonomy theory and biosemiotics a concern with living organisation, normativity, activity, and interpretation. However, it distinguishes biological significance from interpretation and does not make meaning-making a definitional requirement of life or biological agency.
+
+This distinction identifies a difference in theoretical commitments. It does not, by itself, demonstrate additional explanatory gain.
+
+The value of APS as an explanatory grammar must therefore be assessed through the clarity of its distinctions, the adequacy of its organisational accounts, the usefulness of its integration, and, where claimed, its comparative explanatory contribution.
+
+APS is consequently one participant in the continuing historical reorganisation of biological explanation, not the culmination of that history.
+
+## 9. Conclusion — A History of Recurrent Theoretical Reorganisation
+
+What identifies theoretical biology across its organismic, formal, mathematical, evolutionary, molecular, developmental, computational, systems, organisational, and biosemiotic forms?
+
+The history does not support an answer in terms of a single discipline, institution, method, or doctrine.
+
+Theoretical biology has not possessed a single continuous disciplinary, institutional, or methodological identity. Its historical coherence lies instead in a transformation-based family resemblance constituted by demonstrable local continuities, selective transfers, recurrent problems, institutional mobilisations, and retrospective regroupings.
+
+This conclusion preserves both continuity and discontinuity.
+
+Researchers organised explicit theoretical programmes. Mathematical-biology lineages developed institutional continuity. Journals and symposia sustained theoretical mobilisation. Theoretical practices became embedded in established biological disciplines. Concepts and problems travelled between programmes.
+
+Yet these relationships cannot be assembled into an uninterrupted genealogy.
+
+The Modern Synthesis achieved substantial but bounded explanatory integration. Waddington is a genuine antecedent of later developmental work without founding an uninterrupted evo-devo lineage. Molecular information was not simply Shannon information theory transferred into biology. Systems biology is not restored general systemology. Contemporary organisational and biosemiotic approaches renew longstanding questions without completing a single continuous intellectual tradition.
+
+What persists instead is recurrent theoretical reorganisation.
+
+Problems of form, organisation, heredity, development, regulation, population change, information, computation, autonomy, agency, and meaning repeatedly invite abstraction, modelling, conceptual reconstruction, and integration.
+
+Mathematics and modelling remain major theoretical practices, but they do not exhaust theoretical biology. Conceptual analysis, experimentation, computation, historical reconstruction, and synthesis repeatedly enter in different combinations.
+
+Historical continuity must therefore remain typed and evidentially bounded. Direct interaction differs from resemblance, institutional inheritance from persistence of terminology, disciplinary embedding from theoretical mobilisation, and retrospective ancestry from demonstrated descent.
+
+Transformation-based family resemblance names the comparative result of those distinctions rather than an underlying disciplinary essence.
+
+The contemporary consequences are equally important.
+
+Theoretical biology need not achieve methodological uniformity in order to constitute a coherent intellectual enterprise. It must, however, distinguish the explanatory questions being addressed, the theoretical commitments undertaken, and the evidence required to establish particular claims.
+
+Conceptual clarification, empirical adequacy, explanatory integration, and comparative explanatory gain are distinguishable achievements.
+
+An explanatory framework should therefore be assessed according to what it proposes to explain, how its concepts and relationships are established, and what contribution it makes relative to relevant alternatives.
+
+APS participates in this enterprise by proposing an explanatory grammar that makes biological questions, organisational commitments, and explanatory dependencies explicit. Its usefulness and comparative contribution remain matters for assessment rather than consequences of its historical or theoretical identity.
+
+The history reconstructed here does not establish the superiority of any contemporary framework. It establishes why theoretical plurality persists and why explanatory accountability matters within that plurality.
+
+**Theoretical biology is not unified by a single explanatory method. Its coherence lies in recurrent attempts to make biological phenomena intelligible through theoretical resources that remain answerable to evidence.**
+
+## Explanatory Architecture
+
+### Central Question
+
+What identifies theoretical biology across its historically diverse programmes, and what does that diversity imply for the assessment of contemporary theoretical contributions?
+
+The article distinguishes historical identity from explanatory adequacy and investigates how theoretical biology has repeatedly reorganised biological problems, methods, representations, institutions, and evidential practices.
+
+### Architectural Role
+
+This article provides a historical and methodological synthesis within the APS corpus.
+
+It establishes the intellectual setting in which contemporary theoretical frameworks operate and explains why theoretical biology cannot be identified exclusively with mathematics, modelling, conceptual analysis, computation, mechanistic investigation, or any single institutional tradition.
+
+Its distinctive responsibility is to connect the historical plurality of theoretical biology with the contemporary requirement for explanatory accountability.
+
+### Preceding Explanatory Dependencies
+
+The article draws upon historical investigations of organismic biology, mathematical biology, evolutionary theory, developmental biology, molecular biology, cybernetics, computation, systems biology, and organisational approaches.
+
+It depends upon distinctions among historical descent, conceptual transfer, institutional inheritance, disciplinary embedding, methodological transformation, problem recurrence, and retrospective ancestry.
+
+These distinctions establish the evidential basis for the historical reconstruction.
+
+### Subsequent and Related Explanatory Developments
+
+The historical synthesis provides a foundation for investigating the relationships among contemporary forms of biological explanation.
+
+These developments include:
+
+- [Five Perspectives on Biological Explanation](/articles/five-perspectives-on-biological-explanation/)
+- [The Explanatory Geometry of Biology](/articles/explanatory-geometry-of-biology/)
+- [Comparative Explanatory Methodology in Theoretical Biology](/articles/comparative-explanatory-methodology-theoretical-biology/)
+- [APS and Autonomy Theory](/articles/aps-and-autonomy-theory/)
+- [APS and Biosemiotics](/articles/aps-and-biosemiotics/)
+
+These articles examine different explanatory responsibilities, organisational commitments, theoretical relationships, and standards of comparative assessment.
+
+### Related Explanatory Questions
+
+- What distinguishes a theoretical contribution from a particular empirical finding?
+- How do concepts, models, mechanisms, historical explanations, and organisational accounts contribute to biological intelligibility?
+- When does theoretical integration establish a relationship not adequately expressed by its contributing explanations?
+- How should conceptual, causal, organisational, developmental, evolutionary, and explanatory dependencies be distinguished?
+- What evidence establishes the attribution of a biological phenomenon?
+- What additional evidence establishes comparative explanatory gain?
+- How can theoretical plurality be maintained without abandoning explanatory accountability?
+
+### Position Within APS
+
+The article situates APS within the historically plural enterprise of theoretical biology.
+
+APS proposes an explanatory grammar organised around viability-oriented biological activity, organised persistence, and the complementary analytic projections of Agency, Process, and Scale.
+
+Its contribution is not established by historical ancestry, disciplinary affiliation, conceptual coherence, or theoretical ambition alone.
+
+The clarity, adequacy, integrative usefulness, and comparative explanatory contribution of APS remain distinguishable matters for investigation.
+
+The article therefore provides historical justification for theoretical plurality without making that plurality a substitute for comparative assessment.
+
+### Integration Within the APS Corpus
+
+This article connects the History of Ideas programme with the conceptual, comparative, and methodological architecture of APS.
+
+It establishes why contemporary theoretical biology contains multiple explanatory approaches and why their contributions cannot be assessed through a single undifferentiated standard.
+
+Its historical distinction among different forms of continuity complements the APS distinction among different explanatory responsibilities and dependencies.
+
+Together, these distinctions support a conception of theoretical biology in which conceptual precision, empirical accountability, explanatory integration, and comparative assessment remain mutually relevant without becoming interchangeable.
+
+The article thereby provides a historical foundation for understanding APS as one proposed explanatory grammar within a wider and continually developing theoretical enterprise.
