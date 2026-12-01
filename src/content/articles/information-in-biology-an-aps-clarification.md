@@ -9,22 +9,27 @@ canonicalLockDate: 2026-05-29
 revised: 2026-12-02
 cluster: philosophy-of-biology
 role: clarification
+
 abstract: >
-  Information is one of the most widely used and ambiguously defined concepts
-  in biology. Genes are described as informational, nervous systems as
-  information-processing systems, and organisms as informationally coupled to
-  their environments. APS argues that biological information should not be
-  treated as the foundational explanatory basis of life. Informational
-  significance arises within viability-oriented living organisation in which
-  differences can affect regulation, evaluation, coordination, and continued
-  functioning. Biological information is therefore interpreted relationally
-  and organisationally: what counts as information depends on how differences
-  participate in the organised persistence of living systems. This article
-  clarifies that claim while distinguishing biological significance from
-  statistical information and locating information in relation to semiosis,
-  meaning, representation, cognition, and biological agency.
+  Information is one of the most widely used and variably defined
+  concepts in biology. Informational descriptions can identify
+  statistical relationships, coding relations, signalling processes,
+  causal dependencies, and semantic content. These explanatory
+  responsibilities should not be conflated. APS distinguishes
+  informational relationships from biological significance, which
+  concerns relevance relative to viability, and from evaluation,
+  which concerns the modulation of activity relative to viability.
+  The biological significance and functional roles of informational
+  relationships depend upon the organisation and circumstances of
+  the living systems concerned. This article clarifies the place of
+  information in biological explanation, distinguishes information
+  from semiosis, meaning, representation, and cognition, and examines
+  the conditions under which organisational explanation may
+  complement existing informational accounts.
+
 relatedGlossaryTerms:
   - information
+  - significance
   - semiosis
   - evaluation
   - meaning
@@ -39,7 +44,10 @@ relatedGlossaryTerms:
   - scale
   - continuity
   - biological-organisation
+
 relatedArticles:
+  - what-is-biological-significance
+  - meaning
   - meaning-in-biology-an-aps-clarification
   - semiosis-how-differences-come-to-matter-in-living-systems
   - evaluation-how-living-systems-modulate-activity-relative-to-viability
@@ -54,123 +62,177 @@ relatedArticles:
   - explanatory-geometry-of-biology
   - aps-and-contemporary-theories
   - aps-and-the-free-energy-principle
+
 references:
-  - id: shannon1948
-    authors: "Shannon, C. E."
-    year: 1948
-    title: "A Mathematical Theory of Communication"
-    journal: "Bell System Technical Journal"
-    volume: "27"
-    pages: "379–423, 623–656"
-    doi: "10.1002/j.1538-7305.1948.tb01338.x"
-  - id: maynard-smith2000
-    authors: "Maynard Smith, J."
-    year: 2000
-    title: "The Concept of Information in Biology"
-    journal: "Philosophy of Science"
-    volume: "67"
-    pages: "177–194"
-    doi: "10.1086/392768"
-  - id: oyama2000
-    authors: "Oyama, S."
-    year: 2000
-    title: "The Ontogeny of Information"
-    publisher: "Duke University Press"
-  - id: deacon2011
-    authors: "Deacon, T. W."
-    year: 2011
-    title: "Incomplete Nature"
-    publisher: "W. W. Norton & Company"
-  - id: noble2016
-    authors: "Noble, D."
-    year: 2016
-    title: "Dance to the Tune of Life: Biological Relativity"
-    publisher: "Cambridge University Press"
-  - id: moreno2015
-    authors: "Moreno, A., & Mossio, M."
-    year: 2015
-    title: "Biological Autonomy: A Philosophical and Theoretical Enquiry"
-    publisher: "Springer"
-  - id: thompson2007
-    authors: "Thompson, E."
-    year: 2007
-    title: "Mind in Life"
-    publisher: "Harvard University Press"
-  - id: spencer2026
-    authors: "Spencer, R. D."
-    year: 2026
-    title: "Agency as the Defining Activity of Life"
-    journal: "Biological Theory"
-    doi: "10.1007/s13752-026-00547-6"
-  - id: okasha-otsuka2020
-    authors: "Okasha, S., & Otsuka, J."
-    year: 2020
-    title: "The Price equation and the causal analysis of evolutionary change"
-    journal: "Philosophical Transactions of the Royal Society B: Biological Sciences"
-    volume: "375"
-    issue: "1797"
-    pages: "20190365"
-    doi: "10.1098/rstb.2019.0365"
+  - id: shannon-1948-mathematical-theory-communication
+  - id: maynard-smith-2000-concept-information-biology
+  - id: oyama-2000-ontogeny-information
+  - id: deacon-2011-incomplete-nature
+  - id: moreno-mossio-2015-biological-autonomy
+  - id: thompson-2007-mind-in-life
+  - id: spencer-2026-agency-defining-activity-life
+  - id: okasha-otsuka-2020-price-equation-causal-analysis
+  - id: anderson-et-al-2027-leiden-declaration
 ---
 
-**Where this article fits:** 
+## Where This Article Fits
 
-*This article clarifies the place of information within APS. It does not argue that informational descriptions are scientifically unimportant, nor does it attempt to replace information-theoretic explanations with a single alternative vocabulary. Its narrower claim is that biological information becomes explanatorily significant within already organised living systems whose activities are oriented toward viability and continued functioning. Information is therefore treated as relationally and organisationally situated rather than as the foundational property from which life, meaning, agency, or cognition can simply be derived.*
+This article clarifies the explanatory responsibilities of information within biology and its relationship to the APS account of living organisation.
+
+Its principal concern is the distinction between identifying an informational relationship and explaining its biological significance or functional contribution.
+
+The companion articles [What Is Biological Significance?](/articles/what-is-biological-significance/), [Meaning in Biology — An APS Clarification](/articles/meaning-in-biology-an-aps-clarification/), and [Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/) examine related but distinguishable explanatory questions.
+
+The present article does not attempt to replace information-theoretic explanations with organisational terminology. It asks what informational accounts explain, which additional biological dependencies may be relevant, and what evidence would establish the explanatory contribution of an organisational account.
+
+Its distinctive responsibility within the APS explanatory grammar is to clarify the relationship between informational structure, biological significance, and biological function.
 
 ## Introduction
 
-Information has become one of the most pervasive explanatory concepts in modern biology. Genes are routinely described as carrying information, signalling pathways as transmitting it, nervous systems as processing it, and organisms as acquiring information about their environments. Similar language extends into developmental biology, systems biology, neuroscience, artificial intelligence, and cognitive science. The success of these usages reflects genuine biological phenomena: living systems are sensitive to differences, coordinate activity through signalling, preserve and transform molecular patterns, and alter their behaviour in response to changing conditions.
+Information has become one of the most pervasive explanatory concepts in modern biology. Genes are routinely described as carrying information, signalling pathways as transmitting it, nervous systems as processing it, and organisms as acquiring information about their environments.
 
-The difficulty is that the word *information* does not have a single biological meaning. It may refer to statistical structure, transmitted signal, causal specificity, encoded sequence, functional dependence, semantic content, or a difference that matters to an organism. These uses can overlap, but they are not interchangeable. Confusion arises when the explanatory achievements of one informational concept are transferred without argument to another, or when the existence of informational relations is taken to show that information itself provides the foundational explanation of living organisation.
+Similar language extends into developmental biology, systems biology, neuroscience, artificial intelligence, and cognitive science.
 
-APS approaches this issue from the organisation of life rather than from an information-first starting point. Life is defined as viability-oriented, constraint-closed organisation. Within such organisation, differences can acquire biological significance because they alter conditions relevant to continued functioning, regulation, development, behaviour, or persistence. Information, on this account, is not dismissed or reduced to something unreal. It is situated within the organisation that makes biological differences consequential.
+The success of these usages reflects genuine phenomena. Living systems are sensitive to differences, coordinate activity through signalling, preserve and transform molecular patterns, and alter their behaviour in response to changing conditions.
 
-This distinction matters because the question is not simply whether living systems use, transmit, or process information. They plainly do. The explanatory question is what makes some differences biologically significant, how that significance is organised, and what role informational description contributes to a specified biological explanandum. APS therefore treats information as an important but non-foundational concept whose biological significance must be understood in relation to agency, evaluation, semiosis, temporality, and organised persistence.
+The difficulty is that the word *information* does not identify a single explanatory phenomenon.
 
-[[box:aps-box-meaning-develops-from-evaluative-significance]]
+It may refer to statistical structure, transmitted signals, causal specificity, encoded sequences, functional dependencies, semantic content, or differences that matter to an organism. These uses can overlap, but they are not interchangeable.
 
-[[box:aps-box-semiosis-is-operational]]
+Confusion arises when the explanatory achievements of one informational concept are transferred without justification to another, or when the existence of informational relationships is taken to establish that information itself provides a sufficient explanation of living organisation.
+
+APS approaches this issue through its account of life as viability-oriented, constraint-closed organisation. Biological agency is viability-oriented organisational activity (Spencer 2026).
+
+Conditions, events, activities, and possibilities can be biologically significant because of their relevance to the viability of such organisation.
+
+Informational relationships may participate in living activity, but their presence does not independently establish their biological significance, functional contribution, or interpretive organisation.
+
+**Information can characterise a difference; biological organisation determines whether and why that difference matters to a living system.**
+
+The explanatory question is therefore not simply whether living systems transmit, preserve, or process information. It is what kind of informational relationship is present, how it is materially realised, why it matters biologically, and what explanatory work its identification performs.
+
+APS treats information as scientifically important without assuming that informational description alone constitutes a sufficient explanation of living organisation.
+
+[[box:why-information-alone-is-not-enough]]
 
 ## Why Information Became Central
 
-The prominence of information in biology has strong historical and scientific justification. Twentieth-century developments in communication theory, cybernetics, molecular genetics, computation, and neuroscience provided powerful formal tools for analysing signalling, coding, transmission, uncertainty, regulation, and coordination. Shannon's mathematical theory of communication gave information a precise statistical meaning, while the growth of molecular biology encouraged informational descriptions of genetic sequence and gene expression. Cybernetic and computational approaches further reinforced the idea that biological systems could be understood in terms of signals, feedback, coding, and control.
+The prominence of information in biology has strong historical and scientific justification.
 
-These developments transformed biological inquiry. Informational concepts helped researchers describe the transmission of molecular patterns, the coordination of gene expression, sensory processing, neural signalling, developmental regulation, and communication among cells and organisms. Nothing in APS requires these explanatory achievements to be denied. An account of biological organisation that could not accommodate signalling, coding, communication, or information processing would be seriously incomplete.
+Twentieth-century developments in communication theory, cybernetics, molecular genetics, computation, and neuroscience provided powerful resources for analysing signalling, coding, transmission, uncertainty, regulation, and coordination.
 
-The conceptual problem begins only when informational description is asked to do more than the relevant evidence establishes. Describing a signal as informative does not by itself explain why that signal matters to a living system. Identifying a genetic sequence does not by itself specify how its effects depend on cellular organisation, developmental context, or organism–environment relations. Quantifying uncertainty reduction does not by itself establish biological meaning. Nor does demonstrating information processing show that information processing constitutes the organisation of life.
+Shannon's mathematical theory of communication gave information a precise statistical formulation (Shannon 1948). The growth of molecular biology encouraged informational descriptions of genetic sequences, inheritance, and gene expression. Cybernetic and computational approaches further developed accounts of biological regulation in terms of signals, feedback, and control.
 
-APS therefore distinguishes the scientific usefulness of informational approaches from claims about their explanatory scope. Its comparative methodology asks what an informational account explains for a specified target, what other organisational dependencies are required for that explanation, and whether an alternative account adds anything beyond redescription or conceptual reframing. The relevant comparison must be made against a matched explanandum rather than inferred from vocabulary alone.
+These developments transformed biological inquiry.
 
-The distinction also applies to mathematical explanations in evolutionary biology. Formal approaches can identify relationships among inheritance, selection, population change, and evolutionary outcomes without themselves specifying every organisational mechanism involved. Their explanatory achievements should be assessed against the questions they are designed to answer. An APS analysis may ask further questions about the material organisation, viability conditions, or biological activities underlying particular evolutionary processes, but the relevance of those questions does not establish that the formal account is deficient. Formal adequacy, biological interpretation, and comparative explanatory gain are distinct matters. Okasha and Otsuka (2020), for example, show that causal interpretation of the Price equation requires substantive assumptions about causal structure that are not supplied by the mathematical identity alone. A claim that APS improves an existing explanation requires identifying a specific explanatory limitation and demonstrating how the additional organisational account addresses it.
+Informational concepts have helped researchers investigate the transmission of molecular patterns, the regulation of gene expression, sensory processing, neural signalling, developmental coordination, and communication among cells and organisms.
 
-This is also why APS does not treat information theory, cybernetics, computation, autonomy theory, or the Free Energy Principle as interchangeable competitors. They may address different questions, operate with different formal resources, and illuminate different aspects of biological organisation. Comparison becomes meaningful only when their explanatory targets overlap sufficiently for the contrast to be assessed.
+Nothing in APS requires these explanatory achievements to be denied.
 
-## Shannon Information and Biological Meaning
+The conceptual problem begins when informational description is asked to establish more than the relevant evidence supports.
 
-A central distinction concerns Shannon information. In mathematical communication theory, information concerns statistical relations among possible signals and, in particular, the reduction of uncertainty associated with message transmission. This framework is exceptionally powerful because it permits communication to be analysed without requiring an account of what a message means to a sender or receiver.
+Identifying a signal does not independently establish why that signal matters to a living system. Identifying a genetic sequence does not independently specify how its effects depend upon cellular organisation and developmental conditions. Quantifying uncertainty reduction does not independently establish interpretation.
 
-That very strength also marks an important boundary. Shannon information does not, by itself, explain biological significance. A signal may be statistically informative while making no difference to the viability, regulation, or activity of a particular living system. Conversely, a difference of modest statistical complexity may have profound biological consequences if it alters a process upon which continued functioning depends.
+Nor does demonstrating information processing show that information processing constitutes a sufficient account of life.
 
-The distinction is therefore not between "real" information and some merely metaphorical biological substitute. It is between different explanatory questions. Shannon theory characterises statistical structure and transmission. Biological explanation may additionally require an account of why a difference is consequential for a particular organised system.
+The philosophical literature has long recognised difficulties in transferring informational concepts between scientific contexts.
 
-Consider a chemical gradient encountered by a bacterium. The gradient can be described quantitatively in information-theoretic terms, but its biological significance depends on how sensitivity to that gradient participates in the bacterium's metabolism, regulation, movement, and prospects for continued functioning. The relevant biological relation is therefore not exhausted by the statistical properties of the signal. What matters is how the difference enters the organisation of activity.
+Maynard Smith (2000), for example, investigates the evolutionary grounds for informational and symbolic descriptions in biology. His account connects the biological roles of signals and genetic sequences with their evolutionary histories.
 
-APS uses the term **biological significance** for this viability-relative consequentiality. Biological significance does not require conscious interpretation, reflective judgement, or symbolic representation. It arises wherever differences alter conditions relevant to the organised persistence of a living system. In this sense, APS separates the statistical character of information from the biological question of what makes a difference matter.
+Oyama (2000) examines the developmental relationships through which genetic and non-genetic resources contribute to organised development.
 
-[[box:aps-box-viability-grounds-evaluation]]
+These approaches identify explanatory questions that cannot be settled merely by establishing the presence of informational structure.
+
+APS therefore enters an established discussion rather than introducing an entirely new problem.
+
+Its contribution is to distinguish the relevant explanatory responsibilities and make their relationships explicit within its account of living organisation.
+
+Whether that contribution provides additional explanatory gain requires further assessment.
+
+## Different Concepts of Information
+
+Informational concepts perform different kinds of explanatory work.
+
+The following distinctions are illustrative rather than an exhaustive taxonomy.
+
+| Informational concept | Principal explanatory responsibility |
+|---|---|
+| Statistical information | Characterising uncertainty and statistical dependencies |
+| Communication | Characterising the transmission and reception of signals |
+| Coding | Identifying systematic mappings between different sets of physical or symbolic states |
+| Causal specificity | Investigating how differences in one variable contribute to differences in another |
+| Functional information | Investigating informational relationships in relation to specified functions |
+| Semantic information | Investigating content, reference, or meaning under an appropriate theoretical account |
+
+These concepts may overlap in particular biological systems.
+
+A molecular sequence can instantiate statistical structure, participate in coding relations, exhibit causal specificity, and contribute to biological function.
+
+Nevertheless, identifying one such relationship does not independently establish every other relationship.
+
+The use of informational language is therefore most informative when the particular concept being employed and its explanatory target are made explicit.
+
+APS does not require all these usages to be replaced by a single definition of information.
+
+Its concern is to distinguish their explanatory responsibilities and investigate their relationships with biological organisation.
+
+## Shannon Information and Biological Significance
+
+A central distinction concerns Shannon information.
+
+Shannon's mathematical theory characterises the uncertainty associated with possible messages and the statistical relationships involved in communication (Shannon 1948).
+
+Its explanatory power derives partly from its independence from questions concerning the semantic content or biological significance of the messages involved.
+
+This is a methodological strength, not a deficiency.
+
+A statistical relationship can be investigated without first establishing whether it matters to a living system. Conversely, the biological significance of a condition need not depend upon its participation in an identified communication channel.
+
+Consider a chemical gradient encountered by a bacterium.
+
+Statistical relationships among environmental concentrations, receptor states, and subsequent activity can be investigated using information-theoretic resources.
+
+The gradient's biological significance, however, depends upon its relevance to the bacterium's viability.
+
+A nutrient or toxic substance can matter biologically even when the bacterium fails to detect it or respond appropriately.
+
+**Biological significance is the relevance of conditions, events, activities, or possibilities relative to the viability of a living system.**
+
+The statistical properties of a difference, its biological significance, and the organisation of activity in relation to it are therefore distinguishable explanatory targets.
+
+Their relationships can be investigated without assuming that any one of them automatically establishes the others.
+
+The distinction is not between scientifically legitimate information and an inferior biological substitute. It concerns different explanatory questions, each of which may require appropriate evidence and theoretical resources.
+
+[[box:significance-and-related-concepts]]
 
 ## Evaluation and Biological Information
 
-APS connects biological significance with evaluation. Biological evaluation is the process through which agency generates significance. This does not imply deliberation, cognition, or conscious assessment. It refers to the organisation of activity in relation to differences that affect viability.
+Biological significance and evaluation address distinct but potentially interrelated explanatory questions.
 
-Living systems continuously encounter conditions that differ in their consequences. Some support continued functioning; others impair it. Some permit existing organisation to be maintained; others require regulatory adjustment, behavioural change, repair, or developmental reorganisation. These asymmetries are not imposed by an external observer. They arise because a living system must maintain and re-establish conditions required for its own persistence.
+Significance concerns relevance relative to viability.
 
-A nutrient gradient, for example, becomes biologically significant when sensitivity to it alters activity relevant to metabolic viability. A stress signal matters when it participates in regulatory changes affecting continued functioning. A developmental cue matters because its effects are organised within processes through which the developing system maintains continuity while changing its form. In each case, informational description can be useful, but the biological significance of the difference depends on the organisation within which it operates.
+**Biological evaluation is the modulation of activity relative to viability.**
 
-For this reason, APS does not say that evaluation chronologically occurs before all information, nor does it require the claim that information is causally inert until an evaluative mechanism acts upon it. The point is explanatory. Where *biological information* means information that matters to a living system, the account of that significance depends on the viability-relative organisation of the system concerned.
+Living systems encounter conditions that differ in their consequences. Some support continued functioning, others impair it, and still others alter the possibilities for subsequent activity.
 
-Information is therefore organisationally dependent in a specific sense: its biological significance is intelligible only in relation to the activities, constraints, and conditions through which living organisation persists. That claim should not be confused with a general assertion that informational explanations are explanatorily inferior. Whether an organisational account provides additional explanatory gain must be determined for a specified target and comparator.
+These asymmetries are grounded in the organisation and circumstances of the living system rather than being merely imposed by an external observer.
 
+Autonomy theory provides important resources for investigating the organisational grounding of such biological normativity (Moreno & Mossio 2015).
+
+A nutrient gradient can be biologically significant because of its relevance to metabolism. Modulation of movement relative to nutritional conditions may constitute evaluation. Informational analysis may characterise relationships among environmental concentrations, receptor activity, and movement.
+
+These descriptions identify different explanatory responsibilities.
+
+Evaluation can alter the significance of subsequent conditions by changing the organisation, activity, or surroundings of a living system. It is not, however, a universal prerequisite for significance.
+
+Nor does APS claim that evaluation must precede informational relationships. Statistical, causal, coding, and signalling relationships may exist independently of whether biological evaluation occurs.
+
+Where informational relationships have biological significance or contribute to living organisation, their relevance and functional roles require appropriate specification.
+
+Whether an organisational account adds explanatory value beyond an existing informational explanation remains a target-relative comparative question.
+
+[[box:aps-box-viability-grounds-evaluation]]
 
 <div class="aps-diagram aps-diagram-large">
   <a href="/assets/diagrams/philosophy-endogenous-normativity.png"
@@ -194,19 +256,35 @@ Information is therefore organisationally dependent in a specific sense: its bio
   </p>
 </div>
 
+## Semiosis, Information, and Meaning
 
-## Semiosis and Informational Meaning
+APS distinguishes information from semiosis.
 
-APS also distinguishes information from semiosis. Semiosis concerns the organisation through which differences function as signs within biological activity. It therefore directs attention not simply to the presence or transmission of a difference, but to the relation between that difference and the activity it modulates.
+**Semiosis is the organisation through which differences function as signs.**
 
-This distinction helps clarify why biological meaning need not begin with symbols or internal representations. A living system can be sensitive to a difference, respond selectively to it, and reorganise activity because of its viability-relevant consequences without representing that difference propositionally or consciously. The relevant meaning lies in the organised relation between difference, response, and continued functioning.
+Identifying a statistical relationship, transmitted signal, or causal dependency does not independently establish that a difference functions as a sign.
 
-Semiosis therefore provides one route through which biological significance can be analysed without treating organisms as miniature human interpreters. A molecular concentration, environmental cue, or signalling event can function meaningfully because of the way it participates in the system's organisation. Its significance is relational: it depends on what the difference does within the ongoing activity of the living system.
+A semiotic account must specify the relevant sign relation, its material implementation, and its role within biological organisation.
 
-On this account, information, semiosis, and meaning should not be collapsed into one another. Statistical information can exist without biological meaning. Biological significance can arise without symbolic representation. Semiosis concerns the organised use of differences within biological activity, while representation, where it occurs, introduces additional capacities that require separate explanation.
+Meaning introduces a distinguishable explanatory question.
 
-APS therefore resists an information-first progression in which signal structure alone is expected to generate biological meaning. The explanatory order is instead one of dependency: to explain why a difference counts as biologically informative, one may need to specify the living organisation for which it has consequences, the viability conditions relative to which those consequences matter, and the processes through which activity is modulated accordingly.
+**Meaning is the interpretive organisation of significance.**
 
+A living system can respond selectively to a biologically significant condition without that responsiveness alone establishing interpretation.
+
+Evidence that a difference functions as a sign may also support an attribution of meaning where the relevant interpretive organisation is established. The relationship between semiosis and meaning should not be decided solely through terminology.
+
+The distinction is particularly important when informational processes are described as possessing semantic content.
+
+Deacon (2011) examines the theoretical difficulties involved in explaining meaningful organisation through physical processes, constraints, and relations involving absent conditions.
+
+The Leiden Declaration further illustrates the diversity of contemporary approaches to biological meaning-making, including questions concerning semiosis, interpretation, anticipation, and agency (Anderson et al. 2027).
+
+APS engages with these approaches by distinguishing informational relationships, biological significance, evaluation, semiosis, and meaning according to their explanatory responsibilities.
+
+Their relationships may be substantial, but they do not constitute a universal causal, developmental, or evolutionary sequence.
+
+[[box:aps-box-semiosis-is-operational]]
 
 <div class="aps-diagram aps-diagram-large">
   <a href="/assets/diagrams/philosophy-semiosis.png"
@@ -231,184 +309,488 @@ APS therefore resists an information-first progression in which signal structure
   </p>
 </div>
 
+## The Organisational Context of Biological Information
 
-## Information Is Organisationally Derivative
+Informational relationships need not depend upon living organisation for their existence.
 
-To describe information as **organisationally derivative** is not to deny that informational relations are physically real or biologically important. The claim concerns explanatory dependence. Information becomes biological information because differences participate in an organised system for which alternative conditions have different consequences.
+Statistical correlations, communication channels, coding relations, and computational processes can also be investigated in non-living systems.
 
-A nucleotide sequence, chemical signal, sensory event, or environmental cue does not acquire the same biological significance in every context. Its consequences depend on the organisation in which it occurs. Cellular machinery, metabolic state, developmental history, regulatory architecture, environmental conditions, and temporal context can all alter what a given difference does. The informational role of a sequence or signal is therefore relational rather than self-sufficient.
+The APS claim concerns the biological significance and functional roles of informational relationships.
 
-This is especially important when informational language is used foundationally. To say that an organism persists because information flows through it risks leaving unexplained the organisation that gives those informational relations their biological role. Living systems maintain boundaries, regulate internal conditions, repair damage, coordinate activity, and respond selectively to changing circumstances. Informational relations participate in these activities, but the activities cannot simply be read off from the abstract existence of information.
+A nucleotide sequence, chemical signal, sensory event, or environmental cue need not have the same biological significance in every context.
 
-APS consequently places biological information within viability-oriented organisation rather than treating information as the substance from which such organisation is constructed. This is a claim about conceptual and explanatory placement, not a universal verdict on competing explanatory frameworks. An information-theoretic model may provide powerful causal or predictive understanding of a particular biological process. The APS question is whether that account also explains the viability-relative organisation relevant to the explanandum, and whether such an explanation is required in that case.
+Cellular machinery, metabolic state, developmental history, regulatory architecture, environmental conditions, and prior activity can alter its biological consequences.
 
-The distinction matters because biological explanation should not move automatically from the statement that information is present to the stronger claim that information explains the organisation within which it is biologically effective.
+The informational relationship and its biological role must therefore be distinguished.
 
-## Persistence, Evaluation, Semiosis, and Information
+This distinction becomes especially important when informational language is used foundationally.
 
-The relation among viability, evaluation, semiosis, meaning, information, and representation is better understood in APS as a set of explanatory dependencies than as a temporal ladder or hierarchy.
+Describing an organism as an information-processing system does not independently establish how its boundaries, metabolic organisation, regulatory capacities, or conditions of persistence are maintained.
 
-Viability provides the asymmetry through which some conditions support continued functioning while others threaten or disrupt it. Biological agency is the viability-oriented organisational activity through which those conditions are actively negotiated. Biological evaluation is the process through which such agency generates significance. Semiosis concerns the organisation of differences within that activity, allowing particular differences to function in ways that modulate the system's behaviour or regulation. Informational description becomes biologically significant when those meaningful differences participate in organised coordination.
+An informational account may nevertheless explain a particular biological target adequately. Whether further organisational explanation is required depends upon the question being investigated.
 
-Representation requires a further distinction. Not every biologically meaningful difference is represented. Representational capacities become relevant only where there is reason to attribute forms of organisation capable of standing in for conditions that are absent, future, hypothetical, or counterfactual. APS therefore does not define information by representation, nor representation by information alone.
+APS consequently treats informational relationships as potentially important constituents of biological explanation while resisting the assumption that their presence establishes a sufficient account of life.
 
-These relations should not be interpreted as claims that every biological system instantiates a single fixed sequence or that each term names a separate ontological level. They identify different explanatory questions. Viability concerns the conditions of continued functioning; evaluation concerns viability-relative modulation; semiosis concerns how differences function within organised activity; information concerns structured differences and their roles in coordination; and representation concerns a more demanding form of mediated organisation.
+This is a theoretical and methodological commitment, not a demonstrated universal verdict on informational approaches.
 
-This architecture helps explain why APS resists treating information as the single foundation from which the remaining biological phenomena are derived. The terms identify related but non-identical aspects of living organisation, and their explanatory relations must be established in relation to the biological target at issue.
+## Information and Related Explanatory Responsibilities
+
+The relationships among information, significance, evaluation, semiosis, meaning, and other biological concepts become clearer when their explanatory questions are distinguished.
+
+| Concept | Principal explanatory question |
+|---|---|
+| Information | What statistical, coding, signalling, or other informational relationship is present? |
+| Biological significance | What matters relative to viability, and why? |
+| Evaluation | How is activity modulated relative to viability? |
+| Function | What contribution does a process or structure make to the relevant biological organisation? |
+| Semiosis | When and how does a difference function as a sign? |
+| Meaning | How is significance interpretively organised? |
+| Cognition | What additional capacities support flexible and integrated activity? |
+| Representation | What organisation warrants the attribution of representational relations? |
+| Organised persistence | How is continuity maintained through change? |
+
+These questions are complementary but not interchangeable.
+
+A particular biological process may participate in several of these relationships simultaneously.
+
+For example, a molecular signalling process may exhibit statistical dependencies, contribute to physiological regulation, function as part of a semiotic relation, and participate in organised persistence.
+
+Establishing one relationship does not automatically establish the others.
+
+Nor does the distinction among these questions establish a universal explanatory sequence.
+
+Their conceptual, constitutive, causal, organisational, developmental, and evolutionary relationships require specification for the biological target under investigation.
 
 ## Genetic Information
 
-Genetic information provides the most familiar biological example. Genes are often described as blueprints, programs, instructions, or repositories of biological information. Such language can be useful when it identifies sequence-dependent regularities or the transmission of heritable molecular patterns, but it can become misleading when it implies that genes operate independently of the living organisation in which they function.
+Genetic information provides one of the most familiar biological examples.
 
-Genetic sequences participate in development, cellular regulation, physiology, and evolutionary continuity. Their effects, however, depend on transcriptional and translational machinery, cellular conditions, regulatory networks, developmental context, metabolic activity, and interactions between organism and environment. A DNA sequence does not determine its biological consequences in isolation from these conditions.
+Genes are frequently described as blueprints, programs, instructions, or repositories of information. Such language can be useful when it identifies sequence-dependent regularities, coding relations, or the transmission of heritable molecular patterns.
 
-This does not require replacing genetic explanation with a vague appeal to the "whole organism." It requires specifying the dependencies through which genetic differences become biologically effective. Genes may be causally indispensable in a particular explanation while still functioning within wider organised processes that determine when, where, and how their effects are realised.
+It can become misleading when it implies that genetic sequences operate independently of the living organisation in which their effects are realised.
 
-APS therefore treats genetic information relationally. The informational role of a sequence depends on its participation in living organisation rather than on the sequence possessing a complete biological instruction independently of that organisation. This is compatible with recognising the enormous explanatory power of molecular genetics while resisting the stronger claim that genetic information alone supplies a sufficient account of development, agency, or life.
+Maynard Smith (2000) provides an important evolutionary account of biological information. His analysis examines how selection histories can help explain the informational and symbolic roles attributed to genes and other biological signals.
 
-The point parallels broader critiques of information metaphors in biology: the usefulness of the metaphor depends on what explanatory work it is being asked to perform. Where sequence structure, transmission, or coding is the relevant target, informational language may be exact and productive. Where the explanandum concerns the organised persistence of a living system, further biological dependencies may need to be specified.
+This perspective identifies a significant explanatory responsibility: why particular biological structures and signal–response relationships have acquired the roles they possess.
+
+The present organisation through which genetic sequences exert their effects raises related but distinguishable questions.
+
+Genetic sequences participate in development, cellular regulation, physiology, and evolutionary continuity. Their effects depend upon transcriptional and translational machinery, cellular conditions, regulatory networks, developmental context, metabolic activity, and interactions between organisms and their environments.
+
+A DNA sequence does not determine its biological consequences independently of these conditions.
+
+Developmental systems approaches have emphasised the dependence of developmental outcomes upon interacting genetic and non-genetic resources (Oyama 2000).
+
+This provides an important precedent for distinguishing the informational properties of genetic sequences from the wider organisation through which their biological effects are realised.
+
+APS does not claim that recognising these dependencies constitutes a novel explanatory achievement.
+
+Nor does this account require replacing genetic explanation with an unspecified appeal to the whole organism.
+
+It requires identifying the material dependencies through which genetic differences become biologically effective.
+
+Genes may be causally indispensable in a particular explanation while functioning within wider organised processes that determine when, where, and how their effects are realised.
+
+APS therefore distinguishes the informational relationships associated with genetic sequences, the evolutionary histories relevant to their functions, and the organisational conditions through which their biological effects occur.
+
+The relevance of these different explanatory responsibilities depends upon the target being investigated.
+
+Where sequence transmission, coding, or genetic variation is the target, informational and genetic explanations may be entirely appropriate.
+
+Where the target concerns development, viability, or organised persistence, further biological dependencies may need to be specified.
+
+## A Worked Illustration: Bacterial Chemotaxis
+
+Bacterial chemotaxis illustrates why informational structure, biological significance, and functional organisation should be distinguished.
+
+Consider a bacterium encountering a chemical gradient.
+
+An information-theoretic investigation might examine statistical relationships among environmental concentrations, receptor activity, intracellular signalling, and patterns of movement.
+
+A mechanistic investigation might identify the molecular interactions through which changes in receptor activity contribute to altered movement.
+
+An organisational investigation might examine how these processes contribute to nutrient acquisition, avoidance of harmful conditions, metabolic functioning, and the maintenance of viability.
+
+These investigations need not compete. They may address complementary questions about the same biological phenomenon.
+
+The gradient's biological significance depends upon its relevance to the bacterium's viability. That significance does not depend upon successful detection.
+
+The modulation of movement relative to viability constitutes the relevant evaluative activity where that relationship is established.
+
+A claim that particular chemical or intracellular differences function as signs would introduce a semiotic explanatory responsibility.
+
+An attribution of meaning would introduce a distinguishable question concerning interpretive organisation.
+
+The presence of statistical dependencies or effective chemotaxis does not independently settle these further questions.
+
+A useful investigation might therefore distinguish the following possibilities:
+
+- Environmental conditions change while the bacterium's detection mechanisms remain ineffective.
+- Detection occurs but does not produce an appropriate change in movement.
+- Movement changes but fails to support viability under the prevailing conditions.
+- Informational relationships remain similar while their biological consequences change with metabolic or environmental context.
+
+These possibilities help distinguish statistical structure, causal organisation, evaluation, biological significance, and functional contribution.
+
+They do not establish that existing mechanistic, evolutionary, or information-theoretic approaches overlook these distinctions.
+
+To demonstrate additional APS explanatory gain, an investigation would need to identify a material dependency or consequential distinction not adequately addressed by the strongest relevant comparator.
+
+This example is an illustration of explanatory responsibilities, not a completed comparative test.
 
 ## Cognition and Information
 
-Information processing also plays a central role in cognitive science. Many cognitive systems detect signals, integrate inputs, transform information, preserve state across time, and use previous conditions to modulate subsequent activity. APS has no reason to deny these phenomena. The question is whether cognition can therefore be identified with information processing as such.
+Information processing plays an important role in cognitive science.
 
-APS treats cognition as the organisation of biological significance across time. On this account, cognition arises from living organisation but is not coextensive with life. Biological agency becomes cognitive when integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation.
+Cognitive systems may detect signals, integrate inputs, preserve states across time, and use prior conditions to modulate subsequent activity.
 
-Information processing can participate in such organisation, but information processing alone does not establish cognition. Artificial systems can transform inputs, reduce uncertainty, classify patterns, optimise outputs, and manipulate representations without thereby satisfying the biological conditions APS associates with living agency or cognition. Conversely, some relatively simple living systems can exhibit context-sensitive, temporally integrated activity without requiring the assumption that they implement rich symbolic computation.
+The presence of information processing does not, however, independently establish cognition.
 
-The important explanatory task is therefore not to oppose cognition and information processing. It is to determine what kind of organisation makes a particular informational process cognitive. APS directs attention to the integration of significance across time, the modulation of activity relative to viable possibilities, and the degree to which behaviour depends on more than immediate or fixed regulation.
+APS distinguishes biological agency from cognitive organisation.
 
-This also prevents the language of information from doing hidden explanatory work. Saying that an organism "processes information" may accurately describe part of what occurs, but it does not by itself explain why particular inputs matter, how their significance is integrated with prior conditions, or how present activity is organised relative to possible future outcomes.
+Viability-oriented activity need not be cognitive merely because it involves sensitivity to environmental differences or informational coordination.
+
+Temporal integration, memory, learning, anticipation, and flexible modulation are among the characteristics relevant to investigating cognition.
+
+Their evidential significance depends upon the capacities being examined and the adequacy of alternative explanations.
+
+Embodied and enactive approaches provide important resources for investigating cognition in relation to living activity rather than treating it solely as abstract information processing (Thompson 2007).
+
+Informational processes may participate in cognitive organisation without supplying a sufficient definition of cognition.
+
+Conversely, describing cognitive activity in organisational terms does not establish that an informational explanation is inadequate.
+
+The explanatory task is to identify the relevant capacities, their material implementation, and the relationships through which informational processes contribute to them.
+
+Whether an organisational account provides additional explanatory gain must be established through comparison rather than inferred from terminology.
 
 ## Information and Representation
 
-A similar distinction applies to representation. APS does not deny that representational capacities exist. It rejects only the assumption that biological meaning must begin with representation or that every informative biological relation therefore involves an internal representation.
+Representation introduces explanatory commitments that should not be inferred merely from informational relationships.
 
-Representation is a stronger explanatory commitment than sensitivity to or modulation by a difference. Some systems may respond directly to present conditions through organised regulatory dynamics. Others may preserve information across time, integrate prior states, model absent conditions, anticipate future possibilities, or organise activity around counterfactual alternatives. The latter cases provide stronger grounds for representational analysis.
+A biological system may respond to signals, preserve information across time, or coordinate activity through coding relations without those observations independently establishing representation.
 
-The distinction is important because the terms *information*, *meaning*, and *representation* are often used as though they were interchangeable. APS separates them. A difference can have biological significance without being represented. Informational relations can contribute to regulation without constituting a model of the world. Representation becomes relevant when the organisation of activity involves a sufficiently rich relation to conditions that are not simply present in the immediate stimulus situation.
+Evidence concerning absent conditions, flexible substitution, counterfactual discrimination, or context-sensitive use of internal states may support investigation of representational organisation.
 
-Information therefore does not need representation in order to matter biologically, while representation presupposes a prior organisation in which differences can already acquire significance. This is not a claim that representational systems appear at a sharply defined biological boundary. It is a methodological requirement to avoid inferring representation merely from the existence of signal processing or adaptive response.
+Such evidence must be assessed against the particular representational criterion and the strongest relevant alternative explanations.
 
-## Information Across Biological Scales
+Biological significance does not require representation.
 
-Information is also encountered across very different spatial and temporal extents. At molecular scales, researchers analyse signalling pathways, gene regulation, metabolic coordination, and sequence relations. At organismal scales, informational language is used for perception, memory, learning, behavioural regulation, and anticipation. Across ecological contexts, organisms respond to environmental cues, communicate with other organisms, modify niches, and participate in distributed networks of biological interaction.
+Nor does the presence of informational relationships establish semantic content or interpretive organisation.
 
-APS does not treat these as separate hierarchical levels governed by different kinds of causation. Scale identifies where persistence and explanatory dependencies are organised across spatial and temporal extents. Informational relations at one scale are materially implemented through processes occurring within and across others, and their explanatory relevance depends on the target being investigated.
+Some forms of representation may participate in biological meaning, while others may address different explanatory targets.
 
-A molecular signal, for example, may be locally characterised through receptor dynamics while also participating in organism-wide physiological regulation. A sensory cue may be processed through neural activity but acquire its biological significance from the behaviour and viability of the organism. An ecological signal may alter the activity of multiple organisms through materially specific interactions without requiring the ecosystem itself to be treated as an agent.
+Two questions must remain distinct: whether evidence supports a representational attribution, and whether representational explanation adds something to the strongest relevant alternative account.
 
-The general point is that biological information is context-sensitive. There is no single entity called *information* that performs the same explanatory role everywhere in biology. Informational concepts are most useful when the relevant relation, material implementation, biological target, and scale of organisation are made explicit.
+The absence of demonstrated comparative gain does not independently establish the absence of representation.
+
+APS does not establish a universal sequence connecting information, significance, meaning, cognition, and representation.
+
+The task is to identify which relationships are present and what evidence supports their attribution.
+
+These questions are examined further in [Representation — When and Whether It Arises in Biological Systems](/articles/representation-when-and-whether-it-arises-in-biological-systems/).
+
+## Information Across Spatial and Temporal Extents
+
+Information is investigated across substantially different spatial and temporal extents.
+
+At molecular and cellular extents, researchers analyse signalling pathways, gene regulation, metabolic coordination, and sequence relationships.
+
+At organismal extents, informational language is employed in investigations of perception, memory, learning, behavioural regulation, and anticipation.
+
+Across ecological contexts, organisms respond to environmental cues, communicate, modify their surroundings, and participate in distributed networks of biological interaction.
+
+APS uses Scale to investigate where persistence and explanatory dependencies are organised across spatial and temporal extents.
+
+Informational relationships characterised at one extent may be materially implemented through processes occurring within and across others. Their explanatory relevance depends upon the target being investigated.
+
+A molecular signal, for example, may be characterised through local receptor dynamics while participating in organism-wide physiological regulation.
+
+A sensory cue may be processed through neural activity while its biological significance depends upon its relevance to the viability of the organism.
+
+An ecological signal may alter the activities of multiple organisms through materially specific interactions without requiring the ecosystem itself to be treated as a biological agent.
+
+Process is equally important because informational relationships may be maintained, transformed, or re-established through temporally extended activity.
+
+The relevant informational properties and their biological roles may depend upon developmental history, previous activity, or subsequent organisational changes.
+
+There is no single entity called information that necessarily performs the same explanatory role everywhere in biology.
+
+Informational concepts are most useful when the relevant relationship, material implementation, biological target, and spatial and temporal extents are made explicit.
 
 ## Information Without Life
 
-The distinction between information and life becomes especially clear in artificial systems. Computers and communication networks process signals, encode and transform data, reduce uncertainty, classify patterns, optimise outputs, and generate complex responses. Contemporary artificial systems can display informational organisation of extraordinary sophistication.
+The distinction between information and life becomes especially evident in artificial systems.
 
-These capacities demonstrate why information processing cannot by itself define life. A system may process information without being a viability-oriented, constraint-closed organisation that actively maintains and re-establishes the conditions of its own persistence. Many artificial systems depend on externally supplied energy, maintenance, goals, infrastructure, repair, and operating conditions. Their informational complexity therefore does not by itself establish biological agency.
+Computers and communication networks encode and transform data, reduce uncertainty, classify patterns, optimise outputs, and generate complex responses.
 
-The same caution applies to cognition. Sophisticated inference, prediction, optimisation, or representation should not automatically be equated with biological cognition simply because both can be described informationally. APS distinguishes the formal capacities of a system from the organisation through which those capacities are generated and sustained.
+Such capacities demonstrate that sophisticated informational organisation can occur without independently establishing living organisation.
 
-This distinction is not intended to prejudge every possible artificial system. It identifies the explanatory criteria that would have to be examined. The question is not whether a system manipulates information, but what kind of organisation supports that manipulation, how the conditions of its persistence are maintained, and whether its activity is organised relative to viability in the relevant biological sense.
+A system may process information without satisfying the APS account of life as viability-oriented, constraint-closed organisation.
 
-Information is therefore compatible with life but not sufficient for it. The existence of information processing establishes neither biological agency nor cognition without further organisational evidence.
+Many existing artificial systems depend extensively upon externally supplied maintenance, infrastructure, repair, and operating conditions.
+
+Their informational complexity does not establish that their activity constitutes biological agency.
+
+The same caution applies to cognition.
+
+Sophisticated inference, prediction, optimisation, or representation should not automatically be equated with biological cognition simply because both can be described informationally.
+
+APS distinguishes the formal and functional capacities of a system from the organisation through which those capacities are materially realised and sustained.
+
+This distinction is not intended to prejudge every possible artificial system.
+
+It identifies organisational questions that would have to be examined before particular biological attributions were warranted.
+
+Information processing is compatible with living organisation, but its presence alone is insufficient to establish life, biological agency, or biological cognition.
+
+## Mathematical Explanation and Biological Organisation
+
+The distinction between informational description and biological organisation also has wider methodological significance.
+
+Mathematical explanations can identify formal relationships among inheritance, selection, population change, and evolutionary outcomes without necessarily specifying every material process involved.
+
+Their explanatory achievements should be assessed against the questions they are designed to answer.
+
+Okasha and Otsuka (2020), for example, examine the conditions under which the Price equation supports causal interpretations of evolutionary change. Their analysis illustrates why formal relationships and causal interpretation must be distinguished.
+
+The mathematical identity does not independently establish every causal assumption required for its biological interpretation.
+
+This does not diminish the explanatory value of the formal account.
+
+It identifies additional questions that arise when a particular causal interpretation is proposed.
+
+An APS analysis may similarly investigate material organisation, viability conditions, or biological activities relevant to specified evolutionary processes.
+
+The relevance of those questions does not establish that an existing mathematical account is deficient.
+
+Formal adequacy, biological interpretation, and comparative explanatory gain are distinct matters.
+
+A claim that APS improves an existing explanation requires identification of a specific explanatory limitation and demonstration of how the proposed additional account addresses it.
 
 ## Information Within APS Explanatory Architecture
 
-Within APS, information occupies an important but bounded explanatory role. APS begins from living organisation: life is viability-oriented, constraint-closed organisation, and biological agency is viability-oriented organisational activity. Process concerns how continuity is maintained despite change, while Scale concerns where persistence is organised across spatial and temporal extents. Agency, Process, and Scale are analytic projections of the same living organisation rather than separable components or hierarchical levels.
+APS distinguishes living organisation from the explanatory resources used to investigate it.
 
-Information enters this architecture wherever differences participate in organised activity. Some differences alter viability conditions. Biological evaluation generates significance through the modulation of activity relative to those conditions. Semiosis concerns how differences function within this evaluative organisation. Informational relations can then describe the structured coordination, transmission, or transformation of differences that have become biologically consequential.
+Life is viability-oriented, constraint-closed organisation. Biological agency is viability-oriented organisational activity. Organised persistence concerns continuity through change.
 
-Cognition introduces further organisation across time. Where integrated biological significance modulates activity across a temporal field of viable possibilities, informational processes can become part of cognitive organisation. Representation may arise in still more specific circumstances, particularly where activity depends on absent, future, hypothetical, or counterfactual conditions.
+Agency, Process, and Scale are complementary explanatory projections through which the activity, temporal organisation, and spatial and temporal extents of living systems can be investigated.
 
-This architecture does not imply that informational explanation should always be replaced by APS terminology. The appropriate explanatory vocabulary depends on the explanandum. If the question concerns channel capacity, sequence transmission, coding efficiency, or statistical uncertainty, information-theoretic analysis may be precisely what is required. If the question concerns why a difference matters to a living system, how significance arises, or how informational relations participate in organised persistence, an organisational account may also be necessary.
+Informational relationships may participate in the organisation of living activity.
 
-The APS contribution is therefore methodological as well as conceptual. It asks investigators to distinguish the explanatory target, identify the dependencies relevant to that target, specify their material implementation, and compare alternative accounts only where they genuinely address the same explanandum. Information is not excluded from biological explanation; it is placed within an architecture that makes its explanatory role explicit.
+Their biological significance, functional contribution, and material implementation require specification.
 
-<div class="aps-diagram">
-  <a href="/assets/diagrams/philosophy-clarification-map.png" target="_blank" rel="noopener">
-    <img
-      src="/assets/diagrams/philosophy-clarification-map.png"
-      alt="APS clarification map"
-      loading="lazy"
-    />
-  </a>
-  <p class="aps-diagram-caption">
-    <strong>APS clarification map.</strong>
-    Information is interpreted within viability-oriented living organisation rather than assumed to provide the foundational explanatory basis of life itself.
-  </p>
-</div>
+Evaluation concerns the modulation of activity relative to viability. Semiosis concerns the organisation through which differences function as signs. Meaning concerns the interpretive organisation of significance.
+
+Informational processes may contribute to any of these relationships without establishing them merely by being informational.
+
+The appropriate explanatory vocabulary depends upon the target.
+
+Questions concerning channel capacity, sequence transmission, coding efficiency, or statistical uncertainty may be addressed adequately through information-theoretic analysis.
+
+Questions concerning biological significance, function, or organised persistence may require specification of additional organisational dependencies.
+
+The APS explanatory grammar makes these responsibilities explicit and provides a framework within which their relationships can be investigated.
+
+Whether this contributes additional explanatory gain remains a question for target-matched comparison.
+
+## Investigating the Biological Role of Information
+
+An assessment of informational explanation can be organised around a provisional set of questions.
+
+These questions are methodological considerations rather than a validated APS-specific diagnostic procedure.
+
+### 1. Specify the informational relationship
+
+Identify which concept of information is being employed.
+
+Is the investigation concerned with statistical dependence, transmission, coding, causal specificity, functional relationships, or semantic content?
+
+### 2. Specify the biological target
+
+Identify the phenomenon requiring explanation.
+
+The target might concern signal transmission, physiological regulation, genetic expression, development, behaviour, interpretation, or organised persistence.
+
+### 3. Identify the material implementation
+
+Determine which processes, structures, constraints, or interactions realise the informational relationship.
+
+A formal description may be appropriate without independently identifying every material dependency.
+
+Whether additional specification is required depends upon the target.
+
+### 4. Establish biological significance
+
+Determine whether and why the relevant differences matter relative to the viability of the living system.
+
+Distinguish their relevance from whether they are detected, transmitted, or acted upon.
+
+### 5. Establish the functional relationship
+
+Where a functional attribution is proposed, investigate how the informational relationship contributes to the relevant biological organisation.
+
+Do not infer a functional contribution merely from statistical correlation or the presence of a signal.
+
+### 6. Assess additional explanatory commitments
+
+Determine whether claims concerning evaluation, semiosis, meaning, cognition, or representation are being made.
+
+Identify what additional evidence those claims require.
+
+### 7. Compare the strongest relevant explanations
+
+Where comparative explanatory gain is claimed, identify the strongest account of the same biological target.
+
+Determine whether the proposed organisational explanation identifies an additional material dependency, supplies a consequential distinction, or merely redescribes what is already established.
+
+The appropriate conclusion may be additional explanatory gain, complementarity, no demonstrated gain, target difference, or an unresolved comparison.
+
+These considerations help make informational explanations and claims about their limitations more assessable.
+
+Their scientific usefulness must itself be evaluated through application.
+
+## Relation to Comparative Explanatory Approaches
+
+APS does not treat information theory, cybernetics, computation, biosemiotics, autonomy theory, or the Free Energy Principle as interchangeable competitors.
+
+These approaches may address different explanatory questions, employ different theoretical resources, and illuminate different aspects of biological organisation.
+
+Comparison becomes meaningful only when their explanatory targets overlap sufficiently for the contrast to be assessed.
+
+An informational account may provide a powerful explanation of a biological phenomenon without adopting the APS vocabulary of agency, significance, or organised persistence.
+
+An APS account may identify organisational relationships not explicitly discussed in an informational description.
+
+The existence of such differences does not independently establish competition or additional explanatory gain.
+
+The same requirement applies to comparisons with the Free Energy Principle.
+
+Its formal resources for modelling self-organisation, inference, and organism–environment relations should not be dismissed as merely informational descriptions awaiting an organisational account.
+
+The appropriate comparative procedure specifies the biological target, identifies the strongest comparator, translates their claims without distortion, and assesses whether any relevant material dependency or discriminating consequence remains unaccounted for.
+
+An organisational explanation may complement, extend, or reproduce an existing informational account.
+
+Alternatively, the approaches may address sufficiently different questions that a direct comparison is inappropriate.
+
+The absence of demonstrated APS gain does not establish its inferiority. The availability of APS terminology does not establish its superiority.
+
+The present article contributes to comparative inquiry by distinguishing the explanatory responsibilities that such assessments must examine.
 
 ## Why Information Matters
 
-Clarifying the place of information matters because informational vocabulary can obscure as much as it illuminates when several explanatory questions are compressed into one term. Distinguishing statistical information from biological significance helps prevent uncertainty reduction from being mistaken for meaning. Distinguishing information from semiosis clarifies how differences can function within living activity. Distinguishing information from representation prevents every biological response from being described as the manipulation of an internal model. Distinguishing information processing from cognition prevents a formal computational description from automatically settling a biological question.
+Informational concepts are indispensable to many areas of contemporary biology.
 
-These distinctions also help preserve the achievements of informational biology. There is no need to deny molecular coding, neural signalling, communication, or information processing in order to reject the stronger claim that information is the foundation of life. The more productive question is what explanatory role informational concepts perform in each context.
+Their explanatory usefulness is strengthened when the type of informational relationship, its material implementation, and its biological role are distinguished.
 
-APS therefore naturalises biological information by locating it within materially implemented living organisation. Information becomes biologically significant because differences participate in processes that affect viable functioning, regulation, coordination, development, and behaviour. Its meaning is neither supplied by an external observer nor contained abstractly in the signal alone; it emerges from the relation between difference and organised biological activity.
+Statistical information should not automatically be identified with biological significance.
 
-This formulation also keeps the claim empirically assessable. If APS is to provide explanatory gain in a particular case, it must show what relevant dependency an informational account leaves unspecified, how that dependency is materially realised, and why including it improves explanation of the specified target. Conceptual preference for organisational language is not enough.
+Signalling should not automatically be identified with semiosis.
+
+Neither informational coordination nor differential responsiveness independently establishes meaning, cognition, or representation.
+
+These distinctions preserve rather than diminish the explanatory achievements of informational biology.
+
+They also make the APS position assessable.
+
+If an organisational account is claimed to improve an existing informational explanation, it must identify a relevant dependency that the comparator leaves unspecified, establish how that dependency is materially realised, and demonstrate its explanatory consequences.
+
+Conceptual preference for organisational language is not sufficient.
+
+The potential contribution of APS lies in clarifying explanatory responsibilities and their relationships.
+
+Its scientific usefulness and comparative explanatory gain remain open to investigation.
 
 ## Conclusion
 
-Information is indispensable to contemporary biology, but its ubiquity should not be confused with explanatory priority. Living systems transmit signals, preserve molecular patterns, coordinate activity, respond selectively to environmental differences, and, in some cases, organise information across extended temporal horizons. Informational concepts are therefore legitimate and often powerful tools of biological explanation.
+Information is indispensable to contemporary biology, but its ubiquity does not establish its universal explanatory priority.
 
-What APS rejects is the stronger inference that the existence of such relations makes information the foundational organisation of life. Biological information is always information *for or within an organised system*: a difference has biological significance because of how it participates in activities relevant to continued functioning. The explanatory task is consequently to understand the relation between informational structure and the viability-oriented organisation in which that structure becomes consequential.
+Living systems preserve molecular patterns, transmit signals, coordinate activity, and respond selectively to changing conditions.
 
-Biological evaluation provides one part of this account by explaining how agency generates significance. Semiosis concerns the organisation of differences within activity. Cognition concerns the organisation of biological significance across time. Representation, where it occurs, adds further capacities for organising activity relative to absent or counterfactual conditions. These concepts are related, but none should be collapsed into information alone.
+Informational concepts provide powerful resources for investigating these phenomena.
 
-APS therefore treats information as real, scientifically important, and explanatorily useful while denying that it is sufficient by itself to define or explain life. Information is one of the ways organised living systems coordinate and sustain activity through time. Understanding its role requires attention not only to signals and statistical structure, but also to the living organisation within which differences come to matter.
+APS distinguishes the informational relationships involved from their biological significance, functional contributions, and possible interpretive roles.
 
-## Key Point
+Significance concerns relevance relative to viability. Evaluation concerns the modulation of activity relative to viability. Semiosis concerns the organisation through which differences function as signs. Meaning concerns the interpretive organisation of significance.
 
-Biological information is not rejected by APS and is not treated as merely metaphorical. Its biological significance depends on the organisation within which differences affect viability, regulation, coordination, and continued functioning. Information is therefore explanatorily important but organisationally situated rather than foundational.
+These relationships may involve informational processes, but none is established solely by identifying information.
+
+**Information can characterise a difference; biological organisation determines whether and why that difference matters to a living system.**
+
+The purpose of the APS account is not to replace informational biology.
+
+It is to clarify what informational explanations establish, what additional biological questions may arise, and what evidence their investigation requires.
 
 ## Explanatory Architecture
 
 ### Central Question
 
-What explanatory role does information play in biology, and how should biological information be understood in relation to living organisation?
+What explanatory responsibilities does information discharge in biology, and how should informational relationships be distinguished from their biological significance, functional contributions, and interpretive roles?
 
 ### Architectural Role
 
-This Clarification article examines the explanatory status of information within APS. It distinguishes statistical information from biological significance and explains why informational relations become biologically consequential within viability-oriented living organisation. Its principal function is to clarify the relationships among information, evaluation, semiosis, meaning, representation, cognition, and organised persistence without reducing these concepts to one another. It does not establish information as an independent foundational component of APS or claim that organisational explanations universally supersede informational accounts.
+This clarification article distinguishes informational relationships from neighbouring biological concepts.
+
+It examines the explanatory scope of information-theoretic approaches without assuming either their universal sufficiency or their universal inferiority to organisational accounts.
 
 ### Preceding Explanatory Dependencies
 
-The following concepts establish explanatory dependencies presupposed by this article. These are dependencies within the APS architecture rather than chronological stages, hierarchical levels, or independent components of living systems.
+The article draws upon the following conceptual resources:
 
-- Biological Agency
-- Biological Evaluation
-- Biological Significance
-- Semiosis
+- Living organisation
 - Viability
-- Biological Organisation
-- Organised Persistence
-- Temporality
+- Biological agency
+- Organised persistence
+- Biological function
+- Biological significance
+- Biological evaluation
+- Endogenous normativity
 
-### Subsequent Explanatory Developments
+These resources support the article's argument without establishing a universal temporal or causal sequence among biological phenomena.
 
-The distinctions established here are developed or applied in discussions of:
+### Subsequent and Related Explanatory Developments
 
-- Meaning
-- Representation
-- Cognition
-- Mind
+The distinctions examined here are developed or investigated further in:
+
+- What Is Biological Significance?
+- Evaluation: How Living Systems Modulate Activity Relative to Viability
+- Semiosis — How Differences Come to Matter in Living Systems
+- What Is Meaning?
+- Meaning in Biology — An APS Clarification
+- Representation — When and Whether It Arises in Biological Systems
+- Cognition — Where Does It Belong in Biology?
 - Why Life Is Not Information Processing
 - Why Life Is Not Computation
 - Why Life Is Not Active Inference
 - APS and Contemporary Explanatory Approaches
 - APS and the Free Energy Principle
 
+These relationships identify complementary explanatory responsibilities rather than successive stages of biological organisation.
+
 ### Related Explanatory Questions
 
-- How does biological information differ from Shannon information?
+- What kind of informational relationship is present?
 - What makes a difference biologically significant?
-- What is the relationship among information, evaluation, semiosis, and meaning?
-- Why does information processing not by itself establish cognition?
-- Under what conditions is representational language warranted?
-- When does an organisational account provide explanatory gain beyond an informational description?
-- How should APS be compared with information-theoretic approaches for a specified biological explanandum?
+- How does information participate in biological evaluation?
+- What establishes the functional role of an informational relationship?
+- When does an informational relationship also constitute a sign relation?
+- What evidence warrants the attribution of meaning?
+- What organisation supports cognitive or representational activity?
+- When does an organisational account add explanatory value beyond an informational explanation?
 
 ### Position Within APS
 
-This article establishes the APS clarification of biological information. It treats information as an indispensable but non-foundational biological concept whose significance depends on its role within viability-oriented living organisation. In doing so, it connects the APS accounts of agency, evaluation, semiosis, meaning, cognition, and representation while providing a controlled basis for comparison with informational approaches in theoretical biology.
+This article contributes to the APS explanatory grammar by distinguishing informational description, biological organisation, and comparative explanatory assessment.
+
+It treats information as scientifically important without assuming that informational relationships alone constitute a sufficient explanation of living organisation.
+
+The biological significance and functional roles of informational relationships are investigated through the organisation and circumstances of the systems concerned.
+
+### Integration Within the APS Corpus
+
+The article complements the APS treatments of significance, evaluation, semiosis, meaning, cognition, and representation.
+
+Its distinctive responsibility is to clarify what informational concepts explain and what additional organisational or evidential commitments may be required.
+
+Together, these articles support a coordinated explanatory architecture without imposing a universal sequence upon the biological phenomena they investigate.
