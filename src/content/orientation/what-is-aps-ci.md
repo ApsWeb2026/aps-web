@@ -53,6 +53,36 @@ references:
   - spencer-2026-agency-defining-activity-life
 ---
 
+## APS at a Glance
+
+APS (Agency–Process–Scale) is a framework for understanding how living systems work, maintain themselves, and change.
+
+### What is its central idea?
+
+Living things are distinctive because their organisation enables them to maintain and re-establish the conditions necessary for their continued existence.
+
+### What do Agency, Process, and Scale mean?
+
+- **Agency** — what living systems do.
+- **Process** — how they maintain continuity despite change.
+- **Scale** — across what spatial and temporal extents their organisation operates.
+
+These are three complementary ways of investigating the same living organisation.
+
+### What does APS offer biology?
+
+APS provides a common explanatory language that helps connect different areas of biology, clarify biological questions, and identify relationships that might otherwise be overlooked.
+
+### Does APS replace existing biological explanations?
+
+No. APS builds upon established biological knowledge. Whether it provides additional explanatory insight is a question to be investigated, not assumed.
+
+**In one sentence:** APS helps us understand how living organisation works and investigate what explaining that organisation adds to biology.
+
+The article below develops these ideas in greater scientific and philosophical detail.
+
+---
+
 **Where This Article Fits:** 
 
 *This article introduces Agency–Process–Scale (APS) as an integrative analytic framework and research programme in theoretical biology. It explains the central concepts APS proposes, how they relate to one another, and the biological questions they are intended to address. Readers new to APS should begin here before exploring the more detailed conceptual, scientific, and philosophical articles that develop the framework. **Why APS?** then identifies the unresolved explanatory problems that motivate APS, examines whether existing approaches leave unresolved questions concerning the organising activity characteristic of living systems, and explains how APS proposes to investigate that possibility.*
