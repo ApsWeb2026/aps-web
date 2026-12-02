@@ -117,13 +117,47 @@ references:
   - bich-mossio-soto-2020-glycemia-regulation
 ---
 
+## Core Structure at a Glance
+
+APS brings together four complementary commitments:
+
+- **Biological foundations:** what living organisation is and how its continuity is maintained through change.
+- **Analytic perspectives:** how Agency, Process, and Scale provide complementary ways of investigating living organisation.
+- **Explanatory grammar:** how biological concepts identify distinct questions and explanatory responsibilities.
+- **Dependency architecture:** how relationships among biological phenomena can be formulated, investigated, and assessed.
+
+These commitments provide a common framework for biological inquiry without imposing a universal causal hierarchy, developmental sequence, or evolutionary pathway.
+
+**The explanatory grammar identifies questions. The dependency architecture investigates relationships. Neither determines the answers in advance.**
+
+Whether this architecture improves biological understanding beyond existing approaches remains a matter for scientific investigation.
+
+The article below develops these four commitments and explains how they fit together.
+
+---
+
 ## Where This Article Fits
 
-*[**What Is APS?**](/orientation/what-is-aps/) introduces the framework, its biological foundations, and its scientific purpose. [**How APS Explains Life**](/orientation/how-aps-explains-life/) introduces organised persistence as a principal explanatory target.*
+*This article is the companion to [**What Is APS?**](/orientation/what-is-aps/), which introduces the framework, its biological foundations, explanatory purpose, and scientific ambitions. Readers new to APS may wish to begin there.*
 
-*The present article explains how the framework fits together. It distinguishes the biological organisation under investigation, the analytic perspectives through which it is approached, the explanatory questions identified by its concepts, and the relationships requiring independent justification.*
+*The present article develops the framework's core architecture. It explains how its biological foundations, complementary analytic projections, explanatory concepts, and investigable dependencies fit together without imposing a predetermined sequence upon biological phenomena.*
 
-*[**The Explanatory Geometry of Biology**](/articles/explanatory-geometry-of-biology/) develops the application of this architecture to particular problems of biological explanation.*
+*[**How APS Explains Life**](/orientation/how-aps-explains-life/) develops organised persistence as an explanatory target, while [**The Explanatory Geometry of Biology**](/articles/explanatory-geometry-of-biology/) examines the application of the APS architecture to particular problems of biological explanation.*
+
+## Contents
+
+- [Introduction](#introduction)
+- [Biological Foundations](#biological-foundations)
+- [Three Complementary Analytic Projections](#three-complementary-analytic-projections)
+- [The APS Explanatory Grammar](#the-aps-explanatory-grammar)
+- [Explanatory Dependencies](#explanatory-dependencies)
+- [From Biological Organisation to Cognitive Capacities](#from-biological-organisation-to-cognitive-capacities)
+- [Significance, Meaning, and Value](#significance-meaning-and-value)
+- [Extending the Explanatory Architecture](#extending-the-explanatory-architecture)
+- [Scientific Accountability](#scientific-accountability)
+- [Conclusion](#conclusion)
+- [Where to Go Next](#where-to-go-next)
+- [Explanatory Architecture](#explanatory-architecture)
 
 ## Introduction
 

@@ -25,8 +25,8 @@
     "lockedSince": "2026-05-16"
   },
   "orientation/what-is-aps": {
-    "hash": "c8d648c02f91137e",
-    "revised": "2026-12-02",
+    "hash": "85e8933340ac110e",
+    "revised": "2026-12-03",
     "lockedSince": "2026-05-26"
   },
   "glossary/constraint-closure": {
@@ -1370,7 +1370,7 @@
     "lockedSince": "2026-05-17"
   },
   "orientation/the-core-structure-of-aps-how-the-framework-fits-together": {
-    "hash": "b1ec7ac45f797704",
+    "hash": "4c370a56abf05e80",
     "revised": "2026-12-03",
     "lockedSince": "2026-07-10"
   },

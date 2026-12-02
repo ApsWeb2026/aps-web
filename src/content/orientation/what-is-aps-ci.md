@@ -6,7 +6,7 @@ type: orientation
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-26
-revised: 2026-12-02
+revised: 2026-12-03
 cluster: conceptual-foundations
 abstract: >
   APS is an integrative analytic framework and research programme in
@@ -85,7 +85,25 @@ The article below develops these ideas in greater scientific and philosophical d
 
 **Where This Article Fits:** 
 
-*This article introduces Agency–Process–Scale (APS) as an integrative analytic framework and research programme in theoretical biology. It explains the central concepts APS proposes, how they relate to one another, and the biological questions they are intended to address. Readers new to APS should begin here before exploring the more detailed conceptual, scientific, and philosophical articles that develop the framework. **Why APS?** then identifies the unresolved explanatory problems that motivate APS, examines whether existing approaches leave unresolved questions concerning the organising activity characteristic of living systems, and explains how APS proposes to investigate that possibility.*
+*This article is the principal introduction to Agency–Process–Scale (APS), its biological foundations, explanatory purpose, and scientific ambitions. It is intended for readers encountering the framework for the first time.*
+
+*Its companion article, [**The Core Structure of APS — How the Framework Fits Together**](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/), develops the framework's architecture in greater detail. It explains how its biological foundations, complementary analytic projections, explanatory concepts, and investigable dependencies fit together.*
+
+*[**Why APS?**](/articles/why-aps/) examines the explanatory problems that motivate the framework and the conditions under which its proposed contribution can be scientifically assessed.*
+
+## Contents
+
+- [Introduction](#introduction)
+- [Why APS Exists](#why-aps-exists)
+- [The Central Idea of APS](#the-central-idea-of-aps)
+- [Agency, Process, and Scale](#agency-process-and-scale)
+- [Continuity Across Biology](#continuity-across-biology)
+- [Cognition in APS](#cognition-in-aps)
+- [What APS Proposes to Add](#what-aps-proposes-to-add)
+- [What APS Is Not](#what-aps-is-not)
+- [Conclusion](#conclusion)
+- [Continuing Through APS](#continuing-through-aps)
+- [Explanatory Architecture](#explanatory-architecture)
 
 ## Introduction
 
@@ -201,7 +219,7 @@ APS stands for **Agency–Process–Scale**. The name therefore identifies three
 
 These projections do not determine in advance what an adequate biological explanation must contain. They help formulate questions about living organisation and identify relationships that may require investigation. Whether an APS analysis contributes explanatory value must then be established relative to the particular explanandum and the strongest relevant alternatives.
 
-Readers seeking a more detailed account of how these analytic projections relate to the wider framework should continue to **The Core Structure of APS**, which develops the architecture of the framework in greater detail.
+Readers seeking a more detailed account of how these analytic projections relate to the wider framework should consult [**The Core Structure of APS**](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/), which develops the architecture of the framework in greater detail.
 
 ### Agency
 
@@ -343,7 +361,7 @@ The same approach informs APS work on function, normativity, purpose, individual
 
 APS therefore does not seek to reduce biology to a single mechanism, component, theory, or explanatory vocabulary. It proposes an organisational account of Life and asks what explanatory work that account can do.
 
-IThe contribution of APS must be assessed at several distinct levels. Its conceptual precision, empirical assessability, explanatory coherence, integrative capacity, and communicative usefulness can each be investigated without presupposing additional comparative explanatory gain.
+The contribution of APS must be assessed at several distinct levels. Its conceptual precision, empirical assessability, explanatory coherence, integrative capacity, and communicative usefulness can each be investigated without presupposing additional comparative explanatory gain.
 
 Where APS claims an explanatory advance, however, the decisive question remains whether it enables us to explain, distinguish, or infer something beyond the strongest relevant established account of the same biological phenomenon.
 
@@ -360,7 +378,7 @@ APS investigates how living organisation works—and what explaining that organi
 
 For a comparison with other approaches in contemporary biology, see [**Five Perspectives on Biological Explanation**](/articles/five-perspectives-on-biological-explanation/).
 
-### Explanatory Architecture
+## Explanatory Architecture
 
 ### Central Question
 
