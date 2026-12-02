@@ -9851,3 +9851,54 @@ references:
     status: verified
     authority: Cambridge University Press
     verifiedDate: '2026-12-02'
+- id: gadamer-2013-truth-and-method
+  type: book
+  authors: Gadamer, H.-G.
+  year: 2013
+  title: Truth and Method
+  publisher: Bloomsbury Academic
+  url: https://www.bloomsbury.com/us/truth-and-method-9781780936000/
+  verification:
+    status: verified
+    authority: Bloomsbury Academic
+    verifiedDate: '2026-12-02'
+- id: wolf-2012-meaning-in-life
+  type: book
+  authors: Wolf, S.
+  year: 2012
+  title: Meaning in Life and Why It Matters
+  publisher: Princeton University Press
+  url: https://press.princeton.edu/books/paperback/9780691154503/meaning-in-life-and-why-it-matters
+  note: Paperback edition. Originally published in 2010.
+  verification:
+    status: verified
+    authority: Princeton University Press
+    verifiedDate: '2026-12-02'
+- id: chittka-1998-sensorimotor-learning-bumblebees
+  type: journal-article
+  authors: Chittka, L.
+  year: 1998
+  title: 'Sensorimotor Learning in Bumblebees: Long-Term Retention and Reversal Training'
+  journal: Journal of Experimental Biology
+  volume: '201'
+  issue: '4'
+  pages: '515–524'
+  doi: 10.1242/jeb.201.4.515
+  verification:
+    status: verified
+    authority: Published article and Queen Mary University of London
+    verifiedDate: '2026-12-02'
+- id: hill-wells-wells-1997-flower-constancy
+  type: journal-article
+  authors: Hill, P. S. M., Wells, P. H., & Wells, H.
+  year: 1997
+  title: Spontaneous Flower Constancy and Learning in Honey Bees as a Function of Colour
+  journal: Animal Behaviour
+  volume: '54'
+  issue: '3'
+  pages: '615–627'
+  doi: 10.1006/anbe.1996.0467
+  verification:
+    status: verified
+    authority: Elsevier / ScienceDirect
+    verifiedDate: '2026-12-02'

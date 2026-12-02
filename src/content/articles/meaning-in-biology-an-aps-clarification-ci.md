@@ -11,21 +11,28 @@ cluster: philosophy-of-biology
 role: clarification
 
 abstract: >
-  Meaning is frequently invoked in biology when living systems respond
-  to signals, discriminate environmental differences, communicate,
-  regulate activity, or exhibit context-sensitive behaviour. APS
-  distinguishes the biological significance of conditions from the
-  interpretive organisation of that significance. Significance concerns
-  relevance relative to viability; evaluation concerns the modulation
-  of activity relative to viability; and meaning concerns the
-  interpretive organisation of significance. These distinctions do
-  not establish a universal sequence from regulation through semiosis
-  and cognition to meaning. This article examines the evidential
-  responsibilities associated with attributing meaning to biological
-  systems, distinguishes interpretive explanations from alternative
-  accounts, and identifies provisional considerations for investigating
-  meaning without presupposing language, representation, or reflective
-  consciousness.
+  The attribution of meaning to biological systems raises a
+  fundamental explanatory question concerning the relationship
+  between viability-relative significance and interpretation.
+  Organisational autonomy theory, enactivism, and biosemiotics
+  provide substantial intellectual resources for investigating
+  this relationship, although their accounts do not necessarily
+  assign identical explanatory responsibilities to biological
+  normativity, sense-making, semiosis, and meaning. Within the
+  Agency–Process–Scale (APS) framework, meaning is characterised
+  as the interpretive organisation of significance. This article
+  examines the evidential consequences of distinguishing
+  interpretation from significance, regulatory activity,
+  informational relationships, cognition, and representation.
+  Experimental studies of bee learning and flower constancy
+  illustrate the difficulties involved in moving from observations
+  of context-sensitive behaviour to warranted interpretive
+  attributions. A provisional investigative framework identifies
+  the organisational and evidential responsibilities associated
+  with such attributions without establishing a universal
+  diagnostic test. Evidence supporting the presence of meaning
+  is distinguished from evidence that an interpretive explanation
+  provides additional comparative explanatory gain.
 
 relatedGlossaryTerms:
   - meaning
@@ -66,91 +73,87 @@ relatedArticles:
   - aps-and-the-free-energy-principle
 
 references:
-  - id: houser-kloesel-1992-essential-peirce-volume-1
-  - id: uexkull-2010-foray-worlds-animals-humans
-  - id: deacon-2011-incomplete-nature
-  - id: varela-thompson-rosch-1991-embodied-mind
-  - id: thompson-2007-mind-in-life
-  - id: barbieri-2008-biosemiotics-new-understanding-life
-  - id: hoffmeyer-2008-biosemiotics
-  - id: moreno-mossio-2015-biological-autonomy
-  - id: spencer-2026-agency-defining-activity-life
-  - id: anderson-et-al-2027-leiden-declaration
+  - houser-kloesel-1992-essential-peirce-volume-1
+  - uexkull-2010-foray-worlds-animals-humans
+  - deacon-2011-incomplete-nature
+  - varela-thompson-rosch-1991-embodied-mind
+  - thompson-2007-mind-in-life
+  - barbieri-2008-biosemiotics-new-understanding-life
+  - hoffmeyer-2008-biosemiotics
+  - moreno-mossio-2015-biological-autonomy
+  - spencer-2026-agency-defining-activity-life
+  - anderson-et-al-2027-leiden-declaration
+  - chittka-1998-sensorimotor-learning-bumblebees
+  - hill-wells-wells-1997-flower-constancy
 ---
 
-## Where This Article Fits
+**Where This Article Fits**
 
-This article examines the conceptual and evidential boundaries governing the attribution of meaning to biological systems.
+*This Clarification article belongs to the APS Philosophy of Biology cluster and investigates the conceptual and evidential grounds for attributing meaning to biological systems.*
 
-Its companion article, [What Is Meaning?](/articles/meaning/), develops the positive APS account of meaning as the interpretive organisation of significance. The present article addresses a complementary question: what evidence warrants describing biological organisation as interpretive rather than merely significant, regulatory, informational, or semiotic?
+*Its companion, [What Is Meaning?](/articles/meaning/), develops the positive APS account of meaning as the interpretive organisation of significance, situating that account within biological, philosophical, linguistic, and human contexts. The present article examines the corresponding scientific responsibility: determining what warrants an interpretive attribution, what organisation supports it, and how it relates to alternative biological explanations.*
 
-The distinction is important because the concepts employed in biological explanation are not interchangeable. Establishing that a condition matters to a living system, that activity is modulated relative to viability, or that a difference functions as a sign does not automatically settle whether meaning is present.
-
-The article therefore contributes to the APS explanatory grammar by identifying the additional evidential responsibilities associated with interpretive explanation.
+*The discussion draws upon [What Is Biological Significance?](/articles/what-is-biological-significance/), [Evaluation: How Living Systems Modulate Activity Relative to Viability](/articles/evaluation-how-living-systems-modulate-activity-relative-to-viability/), and [Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/). Its distinctive contribution is to make the evidential responsibilities associated with biological meaning explicit without prejudging their empirical resolution.*
 
 ## Introduction
 
-Meaning presents a difficult problem for biology because the word is used across substantially different explanatory contexts. It can refer to linguistic semantics, symbolic reference, intentional content, interpretation, environmental significance, signalling, representation, or the importance that something has for a living system.
+The attribution of meaning to living systems has become an increasingly important feature of theoretical biology. Organisms are described as interpreting environmental signals, assigning significance to differences, responding to meaningful circumstances, and inhabiting worlds constituted through their own activities. Such descriptions challenge the assumption that meaning belongs exclusively to linguistic or reflectively conscious beings. They also raise a difficult scientific question: what distinguishes an established instance of biological interpretation from an activity that can be adequately characterised through causal, regulatory, informational, or functional relationships?
 
-Treating all these uses as instances of a single phenomenon risks obscuring distinctions that biological explanation requires.
+The difficulty is not simply that meaning is a word with several uses. Biological explanations routinely draw upon concepts whose intellectual histories extend beyond the phenomena to which they are now applied. The more consequential problem is that different uses of meaning can carry different explanatory commitments. To describe a molecular signal as meaningful may be to identify its biological relevance, its participation in a coding relationship, its role in regulating activity, or its involvement in an interpretive process. These descriptions may converge upon the same phenomenon without establishing precisely the same relationship.
 
-The problem has a substantial intellectual history. Peircean semiotics investigates the relational organisation of signs and interpretation (Houser & Kloesel 1992). Uexküll's account of organism-relative worlds examines how environmental features acquire relevance within the organisation of animal life (Uexküll 2010). Biosemiotics investigates the role of signs, codes, and interpretation throughout biological organisation (Barbieri 2008; Hoffmeyer 2008). Enactive and autonomy-based approaches investigate the organisation through which living systems establish and maintain relations of relevance to their own continued existence (Varela et al. 1991; Thompson 2007; Moreno & Mossio 2015).
+The intellectual foundations of this problem extend across several traditions. Peircean semiotics investigates the organisation of sign relations and the role of interpretation within them (Houser & Kloesel 1992). Uexküll's investigation of organism-relative worlds challenges accounts of biological activity that characterise environments independently of the organisation of the organisms inhabiting them (Uexküll 2010). Contemporary biosemiotics develops these concerns through investigations of signs, codes, and interpretive relationships throughout living organisation, while enactive and autonomy-based approaches examine the organisational foundations of meaningful organism–environment engagement.
 
-These traditions overlap substantially, but they do not necessarily assign identical explanatory responsibilities to significance, semiosis, cognition, and meaning.
+The Leiden Declaration on biological meaning-making brings the contemporary importance of these questions into particularly sharp focus (Anderson et al. 2027). Its contributors share a concern with the explanatory importance of meaning-making but approach that concern through different accounts of agency, semiosis, anticipation, cognition, development, and biological organisation. The resulting diversity is intellectually productive, although it also makes clear that an attribution of meaning cannot be evaluated without specifying what is meant by interpretation and what explanatory work the attribution is intended to perform.
 
-The contemporary importance of these questions is particularly evident in the Leiden Declaration on biological meaning-making (Anderson et al. 2027), which brings together diverse perspectives on semiosis, interpretation, anticipation, and the organisation of living activity.
-
-APS approaches these questions by distinguishing biological phenomena according to what needs to be explained and what evidence their explanation requires.
+APS approaches this problem by distinguishing the organisational grounding of biological significance from the relationships through which significance may become interpreted. Its central evidential commitment can be expressed directly:
 
 **Evidence that something matters to a living system is not, by itself, evidence that the system interprets what matters.**
 
-This distinction neither denies the presence of meaning in non-human life nor assumes that meaning accompanies every instance of biological agency. It establishes an evidential responsibility.
+This distinction does not establish that meaning is absent from simple living systems, nor does it require that interpretation be understood through the capacities characteristic of human cognition. Rather, it identifies a scientific responsibility that cannot be discharged through the attribution of significance alone.
 
-## Biological Significance Is Not Meaning
+## Biological Significance and the Problem of Interpretation
 
-Living systems encounter conditions that differ in how they bear upon their viability.
-
-A nutrient may support metabolism, a toxic substance may disrupt physiological functioning, tissue damage may threaten organisational integrity, and environmental change may alter the possibilities for continued activity.
-
-These differences are biologically consequential because of the organisation of the living system and its relations with surrounding conditions.
+The relationship between living organisation and its conditions of existence provides a biological foundation for understanding why environmental differences matter. A nutrient may contribute to metabolic activity, a toxic substance may compromise physiological functioning, and a change in temperature may alter the conditions under which an organism can maintain its organisation. These differences are biologically consequential because of the organisation of the living system and its relationships with surrounding conditions.
 
 APS defines biological significance as:
 
 **The relevance of conditions, events, activities, or possibilities relative to the viability of a living system.**
 
-Significance does not require detection, evaluation, interpretation, representation, or conscious awareness. An undetected toxic substance can be biologically significant because it threatens viability, even if the organism does not respond to it.
+This characterisation locates significance within a real organisational relationship. An undetected toxin may be biologically significant because it compromises viability, irrespective of whether the organism possesses a mechanism capable of detecting it. The distinction between significance and detection is therefore not simply terminological. It permits the investigation of conditions that matter biologically even when those conditions do not enter into the regulatory or interpretive activity of the system.
 
-Biological evaluation addresses a different question.
+Biological evaluation concerns a related but different explanatory relationship: the modulation of activity relative to viability. Regulatory responses can change the organisation of a living system, alter its surroundings, or modify the consequences of subsequent conditions. Evaluation can therefore transform significance without being a universal prerequisite for it. A condition may matter before any compensatory activity occurs, and the failure of regulation may be biologically significant precisely because the condition to which regulation should be responsive remains consequential.
 
-**Biological evaluation is the modulation of activity relative to viability.**
-
-Evaluation may alter the significance of subsequent conditions by changing the organisation, activity, or surroundings of a living system. It is not, however, a universal prerequisite for significance.
-
-Meaning introduces a further distinction.
+Meaning introduces a different question concerning these relationships. The canonical APS formulation is:
 
 **Meaning is the interpretive organisation of significance.**
 
-Establishing that a condition is biologically significant does not establish that its significance is interpretively organised. Conversely, distinguishing significance from meaning does not imply that the two are empirically unrelated or that meaning must appear at some later evolutionary or developmental stage.
+The distinction between significance and meaning makes it necessary to investigate how a significant difference enters into an interpretive relationship rather than assuming that its relevance to living organisation establishes interpretation. This does not imply that significance must first arise independently and subsequently be transformed into meaning. In particular systems, significance, evaluation, and interpretation may be realised through closely integrated activities. Their analytical distinction does not establish their causal independence or temporal succession.
 
-The question is what organisation is present in the particular system being investigated.
+The fundamental problem for biological inquiry is therefore to determine what organisation constitutes interpretation in the case under consideration. A definition identifies the phenomenon to be investigated, but cannot substitute for an account of its material realisation or for evidence that the relevant relationships are present.
 
 [[box:significance-and-related-concepts]]
 
 [[box:significance-is-not-meaning]]
 
-## Endogenous Normativity and Interpretive Organisation
+## Endogenous Normativity and Sense-Making
 
-The biological grounding of significance is closely related to endogenous normativity.
+Organisational autonomy theory provides one of the strongest intellectual resources for understanding the biological foundations of meaning. Its account of living organisation explains how biological norms can arise from the relationships through which a system maintains the conditions of its own existence. Moreno and Mossio (2015) develop this perspective through the mutual dependence of organisational constraints, locating biological function and normativity within the organisation of autonomous systems rather than in purposes externally assigned to them.
 
-Living organisation establishes real differences between conditions and activities that support or undermine viability. These differences are not merely classifications imposed by an external observer.
+The APS account of biological agency as viability-oriented organisational activity occupies substantially overlapping intellectual territory (Spencer 2026). Both approaches recognise that the activities of living systems cannot be fully characterised by identifying their physical effects without attending to the organisation relative to which those effects become biologically consequential. The maintenance, disruption, or transformation of living organisation provides a basis for distinguishing activities according to their relationships with viability.
 
-Autonomy theory provides an important account of the organisational grounding of biological normativity and function (Moreno & Mossio 2015). APS similarly locates biological agency within viability-oriented organisation (Spencer 2026).
+The relevance of this organisational account to meaning becomes especially apparent through enactivism. The investigation of embodied cognition developed by Varela, Thompson, and Rosch (1991) challenges the idea that meaningful engagement can be adequately explained as the passive reception and internal reconstruction of an independently specified world. Thompson (2007) develops the relationship between autonomy, sense-making, embodiment, and experience, providing resources for investigating how living activity participates in the constitution of an organism's meaningful world.
 
-Neither organisational normativity nor viability-oriented activity automatically establishes interpretation.
+The relationship between autonomy and sense-making should not be reduced to the claim that biological systems possess internal descriptions of the circumstances in which they act. Enactive approaches are particularly important because they make meaningful engagement investigable through the organisation of activity itself. The relevance of the world to a living system arises through its mode of organisation and engagement, rather than requiring an independently established domain of meanings that the system subsequently represents.
 
-A regulatory process can be effective or inadequate relative to viability without the system representing, understanding, or interpreting the conditions involved.
+These approaches raise an important question for APS. If autonomous organisation establishes endogenous norms, and activity is organised relative to those norms, does this already constitute sense-making or meaning? Or does an attribution of meaning require the identification of a more particular interpretive relationship?
 
-Endogenous normativity therefore helps explain why conditions and activities can matter biologically. Whether those relations are interpretively organised remains a distinct question.
+The answer cannot be established simply by contrasting the terminology of autonomy theory or enactivism with that of APS. An account of sense-making may already specify organisational relationships that APS would investigate under significance, evaluation, semiosis, or meaning. Alternatively, a theory may employ sense-making broadly enough to encompass forms of viability-relative responsiveness that APS would not regard as sufficient evidence for interpretation. The substantive question is what relationships the respective explanations identify and whether their evidential commitments differ.
+
+The Leiden Declaration illustrates the continuing importance of this issue. In their contribution to the Declaration, Meling and Beyköylü ground sense-making in the self-producing organisation of living systems (Anderson et al. 2027). Their treatment exemplifies the convergence between organisational and semiotic approaches to biology. It also provides a particularly relevant comparator for the APS distinction between endogenous normativity and interpretive organisation.
+
+APS does not deny that normativity and interpretation may be closely integrated within living activity. Its more limited commitment is that evidence for the organisational grounding of biological relevance should not automatically be treated as evidence for every stronger attribution associated with meaning-making. Whether an adequate account of biological autonomy also provides an adequate account of interpretation must be decided through examination of the particular theoretical claims and biological organisation involved.
+
+Endogenous normativity thus establishes an important explanatory foundation, but the relationship between that foundation and meaning remains a subject for inquiry rather than an inference secured by terminology.
 
 <div class="aps-diagram aps-diagram-large">
   <a href="/assets/diagrams/philosophy-endogenous-normativity.png"
@@ -174,46 +177,27 @@ Endogenous normativity therefore helps explain why conditions and activities can
   </p>
 </div>
 
-## Meaning Without Language?
+## Semiosis and Biological Interpretation
 
-Rejecting the identification of significance with meaning does not require restricting meaning to language.
+The relationship between semiosis and meaning presents a particularly important theoretical challenge because interpretation is already central to influential traditions of semiotic explanation. APS characterises semiosis as the organisation through which differences function as signs. However, identifying semiosis and meaning as distinguishable explanatory responsibilities does not establish that the phenomena themselves can always be separated.
 
-Human linguistic meaning represents one form of interpretive organisation, involving capacities that may include symbolic reference, communication, conceptual understanding, and socially established conventions.
+Peircean semiotics provides a powerful illustration of this difficulty. Within Peirce's account, a sign is understood through a relational organisation involving the sign, its object, and an interpretant (Houser & Kloesel 1992). The interpretant cannot generally be reduced to a simple physical correlation between two events, nor should it be understood exclusively as a conscious subject's explicit interpretation. The semiotic relationship is constituted through the organisation of the relation itself.
 
-Non-linguistic biological systems may exhibit other forms of organisation relevant to interpretation.
+Consequently, a biological application of Peircean semiotics may already incorporate explanatory commitments that APS associates with meaning. It would be misleading to assume that biosemiotic explanation first establishes a sign relation and must then introduce interpretation as an independent additional process. Whether a distinction between semiosis and meaning identifies a further organisational dependency depends upon the account of semiosis being examined.
 
-Context-sensitive discrimination, learning, memory, anticipation, and flexible coordination can provide reasons to investigate whether significance is interpretively organised. None of these characteristics, considered in isolation, supplies a universal criterion for meaning.
+Uexküll's investigation of organism-relative worlds supplies a complementary perspective. His treatment of the relationships between sensory capacities, environmental features, and activity directs attention towards the selective organisation of organism–environment interaction (Uexküll 2010). Environmental differences acquire their biological roles within these relationships rather than through their physical characteristics considered in isolation.
 
-Uexküll's investigation of organism-relative worlds and subsequent work in embodied and enactive cognition provide important resources for understanding interpretation beyond linguistic representation (Uexküll 2010; Varela et al. 1991; Thompson 2007).
+This insight is particularly relevant to biological meaning because the same physical difference may participate in different activities for different organisms or for the same organism under changing circumstances. The interpretive role attributed to that difference must therefore be investigated in relation to the organism's organisation and the wider context of its activity.
 
-The evidential question is not simply whether an organism possesses language or a nervous system. It is whether the organisation relevant to the proposed form of meaning has been established.
+Contemporary biosemiotics extends these concerns into investigations of biological codes, communication, signs, and interpretation. Barbieri (2008) develops the biological importance of coding relationships, while Hoffmeyer (2008) investigates the wider significance of semiotic organisation throughout living systems. These approaches provide substantial resources for understanding how material differences can function within relationships that cannot be adequately characterised merely by identifying their immediate physical occurrence.
 
-APS therefore avoids two opposite assumptions:
+However, biological coding, signalling, and interpretation should not be assumed to receive identical treatments across biosemiotic theories. The organisational requirements attributed to a molecular code may differ from those attributed to an organism's use of an environmental cue. Likewise, a theory that regards all living activity as semiotically organised may employ criteria different from those of a theory concerned with more restricted forms of interpretation.
 
-- Meaning is necessarily restricted to linguistic or reflectively conscious systems.
-- Meaning is necessarily present wherever living systems encounter or respond to biologically significant conditions.
+The APS distinction is useful insofar as it makes these explanatory commitments explicit. The question of whether a difference functions as a sign concerns its relational role within an organisation. The question of meaning concerns how significance is interpretively organised. A particular investigation may establish both relationships together, and a well-developed semiotic explanation may already discharge the explanatory responsibilities APS assigns to meaning.
 
-Neither assumption should substitute for investigation.
+This possibility is theoretically important. APS would gain nothing merely by redescribing an established semiotic relationship as the interpretive organisation of significance. A further contribution would require clarification of an unresolved distinction, identification of an additional organisational dependency, improvement in evidential assessment, or some other demonstrable explanatory benefit.
 
-## Meaning and Semiosis
-
-Semiosis concerns the organisation through which differences function as signs.
-
-Biosemiotic approaches investigate how biological organisation can support relations in which differences function beyond their immediate physical occurrence, participating in sign-mediated activity, coordination, communication, or interpretation (Barbieri 2008; Hoffmeyer 2008).
-
-Peircean semiotics makes interpretation central to the analysis of sign relations, while different biological applications of semiotics vary in their accounts of what interpretation requires (Houser & Kloesel 1992).
-
-APS distinguishes the explanatory responsibility of identifying a sign relation from that of establishing the interpretive organisation of significance.
-
-This distinction does not require denying that semiosis and meaning may overlap substantially. Nor does it imply that all theories of semiosis must employ the APS distinction.
-
-Rather, it asks what has been established in a particular investigation.
-
-Evidence that a difference functions as a sign may also support an attribution of meaning if the relevant interpretive organisation is demonstrated. In other cases, identifying a sign relation may leave further questions concerning interpretation unresolved.
-
-The Leiden Declaration illustrates the diversity of contemporary approaches to biological meaning-making, including differences in how researchers understand interpretation, anticipation, agency, and the extent of semiosis (Anderson et al. 2027).
-
-APS engages with these approaches without assuming either that all life is meaningful in the same sense or that meaningful organisation requires a predetermined sequence of biological capacities.
+The relationship between semiosis and meaning should therefore be treated as an investigative question whose resolution depends upon the theoretical account and biological phenomenon under consideration. Conceptual differentiation does not independently establish organisational differentiation.
 
 [[box:aps-box-semiosis-is-operational]]
 
@@ -240,90 +224,63 @@ APS engages with these approaches without assuming either that all life is meani
   </p>
 </div>
 
-## Meaning and Information
+## Interpretation Beyond Language
 
-Information is another concept that requires careful differentiation from meaning.
+A scientifically useful account of biological meaning must avoid two opposing errors. The first is to restrict interpretation to systems possessing language, explicit concepts, or reflective consciousness. The second is to regard every instance of biologically significant responsiveness as sufficient evidence of meaning. Both positions risk resolving the question of interpretation before the organisation of the relevant system has been adequately investigated.
 
-Statistical information, informational correlation, biological signalling, genetic information, semantic information, and representational content do not all identify the same phenomenon.
+The intellectual traditions considered above provide compelling reasons for taking non-linguistic interpretation seriously. Uexküll's organism-relative worlds, Peircean sign relations, and enactive accounts of embodied engagement each identify relationships through which meaningful organisation may be investigated without presupposing linguistic understanding. Their importance lies in opening interpretation to biological investigation rather than establishing a single criterion applicable to every living system.
 
-A biological system can exhibit reliable correlations, transmit signals, or instantiate coding relations without these observations alone establishing interpretive organisation.
+An organism's activity may depend upon relationships extending beyond the immediate properties of a stimulus. Previous experience, physiological condition, developmental history, environmental circumstances, and the availability of alternatives can influence how differences participate in present activity. These relationships provide grounds for examining how significance might be organised interpretively, especially where the role of a difference cannot be understood independently of its context.
 
-A difference can carry statistical information without being biologically significant. A biologically significant condition can affect viability without participating in an identified informational or semiotic relation.
+Nevertheless, context sensitivity is not unique to interpretive organisation. A physiological regulatory network may exhibit different responses to the same molecular signal depending upon its current state. A developmental process may respond differently to an environmental condition because earlier activity has altered the organisation of the system. Such relationships can be biologically important without their existence alone settling whether meaning is present.
 
-Where informational relations participate in biological activity, their significance and interpretive roles require specification.
+The relevant scientific problem is therefore not to discover a single capacity that separates meaningful from non-meaningful life. It is to determine what form of interpretation is being proposed and what organisation would constitute it. Learning, memory, anticipation, flexible discrimination, and contextual coordination may be relevant to particular attributions, but their evidential significance depends upon the interpretive account being investigated.
 
-Deacon's investigation of the relationship between physical processes, constraints, absence, and meaningful organisation illustrates the broader theoretical difficulty of explaining semantic phenomena without simply identifying them with physical or informational relations (Deacon 2011).
+Human linguistic, symbolic, and reflective meaning makes this requirement particularly clear. Such forms of interpretation may depend upon conventions, conceptual capacities, shared practices, historically situated understanding, and relations of selfhood that are not required by every account of biological meaning. Their explanatory dependencies cannot be projected onto all living systems, but neither can their organisation be adequately derived from biological significance alone.
 
-APS does not propose that information must precede meaning or that meaning must precede information. Their relationship depends upon the type of information, the biological organisation involved, and the explanatory target.
-
-The detailed distinctions are developed in [Information in Biology — An APS Clarification](/articles/information-in-biology-an-aps-clarification/).
-
-## Meaning and Representation
-
-Representation introduces additional explanatory commitments.
-
-Some accounts of cognition explain meaning through internal or distributed structures that stand for features of organisms, environments, possible actions, or future conditions.
-
-Such accounts may be appropriate where there is evidence for the relevant representational organisation.
-
-APS does not deny representation, but neither does it infer representation merely because biologically significant differences guide activity.
-
-Differential responsiveness, regulation, signalling, and adaptive coordination can occur without evidence that a system represents the conditions involved.
-
-Counterfactual discrimination, flexible substitution, activity concerning absent conditions, and context-sensitive use of internal states may provide reasons to investigate representational organisation. Their evidential force depends upon the representational criterion being examined and the adequacy of alternative explanations.
-
-Two questions must therefore remain distinct:
-
-- Does the biological system exhibit the organisation required for a particular representational attribution?
-- Does representational explanation provide an explanatory advantage over the strongest relevant alternative?
-
-Evidence supporting representation does not automatically establish comparative explanatory gain. Equally, the absence of demonstrated gain does not establish the absence of representation.
-
-Some forms of meaning may involve representation, while other forms of interpretive organisation may not require representation in the same sense.
-
-The relationship should be established through investigation rather than stipulated through explanatory architecture.
-
-These questions are examined further in [Representation — When and Whether It Arises in Biological Systems](/articles/representation-when-and-whether-it-arises-in-biological-systems/).
-
-## Meaning and Cognition
-
-Cognition and meaning address related but distinguishable explanatory questions.
-
-Biological agency does not presuppose cognition. Living systems can maintain boundaries, regulate activity, repair damage, and respond selectively to changing conditions without those activities alone establishing cognitive organisation.
-
-Temporal integration, memory, learning, anticipation, flexible coordination, and sensitivity to alternative possibilities are among the capacities relevant to investigating cognition.
-
-These capacities may also contribute to interpretive organisation. Their presence does not, however, establish that meaning necessarily follows cognition, that cognition necessarily requires meaning, or that temporal integration alone is sufficient for either attribution.
-
-Different forms of cognition and meaning may involve different organisational relationships.
-
-Enactive approaches provide important resources for investigating the relationship between embodied activity, sense-making, and cognition (Varela et al. 1991; Thompson 2007). Their accounts also demonstrate why the boundaries between living organisation, cognition, and meaning remain matters of theoretical and empirical investigation.
-
-APS distinguishes these questions without presuming that the distinctions correspond to a universal developmental or evolutionary order.
-
-The relevant issue is which capacities are present, how they are organised, and what explanatory responsibilities they discharge.
-
-## Meaning, Mind, and Reflective Activity
-
-The concept of meaning extends across a wide range of biological and human phenomena.
-
-Interpretive organisation may be investigated in relation to non-linguistic activity, cognitive coordination, communication, symbolic practices, personal understanding, and reflective engagement with purposes and values.
-
-Mind, selfhood, and reflective agency introduce further explanatory questions concerning integrated activity, continuity of self–world relations, and explicit engagement with possibilities, reasons, and interpretations.
-
-These forms of organisation may support distinctive forms of meaning. They should not be treated as universal prerequisites for meaning as such.
-
-Nor should the organisation of reflective human meaning be projected retrospectively onto all biological significance.
-
-The relationship between biological meaning and linguistic, social, cultural, or existential meaning requires additional theoretical resources. Biological continuity does not by itself establish explanatory sufficiency across these domains.
-
-The purpose of the APS distinctions is to make these additional responsibilities visible rather than to derive every form of meaning from a single biological principle.
+The wider philosophical consequences of these differences are explored in [What Is Meaning?](/articles/meaning/). The responsibility of the present article is more restricted: to establish why the absence of language does not settle the question of biological interpretation and why the presence of adaptive activity does not settle it either.
 
 [[box:aps-box-meaning-develops-from-evaluative-significance]]
 
-## Distinguishing Explanatory Responsibilities
+## Interpretation and Alternative Explanatory Accounts
 
-The relationship between meaning and neighbouring concepts becomes clearer when their principal explanatory questions are distinguished.
+The scientific assessment of biological meaning requires attention to the explanations already available for the phenomena being described. An attribution of interpretation may supplement, reorganise, or overlap with established accounts of regulation, information, learning, cognition, and representation. Whether it contributes something further cannot be determined without examining the relationships identified by those accounts.
+
+### Information and regulatory organisation
+
+Informational descriptions can establish reliable relationships between biological states, characterise differences in uncertainty, identify coding relations, and explain aspects of signal transmission. Such descriptions may be indispensable to understanding the organisation of a biological system. However, the presence of an informational relationship does not, considered alone, establish how that relationship participates in interpretive activity.
+
+The distinction becomes particularly important when information is identified with semantic content. A molecular state may reliably covary with another condition, and its occurrence may participate in a regulatory mechanism. Establishing these relationships can explain how a system detects disturbances or modulates activity. Whether the informational relationship is also meaningful requires specification of the interpretive organisation attributed to it.
+
+Deacon's (2011) investigation of the relationships among physical processes, constraints, and significance associated with absent or unrealised conditions illustrates the broader theoretical difficulty of explaining semantic phenomena without simply identifying them with physical or informational relations. His work is relevant because it directs attention towards the organisation through which material processes can acquire roles that are not exhausted by describing their immediate physical occurrence.
+
+Such approaches must not be treated as establishing that informational and interpretive explanations are necessarily opposed. Different accounts of information make different commitments, and semantic or functional accounts may already incorporate relationships that a narrower statistical characterisation does not address. The appropriate question is whether the particular informational explanation establishes the organisation relevant to the proposed attribution of meaning.
+
+The distinctions among these uses of information are developed in [Information in Biology — An APS Clarification](/articles/information-in-biology-an-aps-clarification/).
+
+### Learning and cognition
+
+Learning introduces a particularly important dimension into the investigation of interpretation because previous activity can alter the relationships through which environmental differences influence subsequent behaviour. A sensory difference that initially has little behavioural consequence may acquire a role through experience, while previously established associations may be modified as the conditions of activity change.
+
+Such phenomena can provide evidence of temporally extended organisation, memory, and context-sensitive activity. They may also support particular accounts of biological interpretation. However, their presence does not establish that meaning constitutes an explanatory relationship beyond those already identified by learning theory or cognitive explanation.
+
+Associative learning, sensory discrimination, changes in motivational state, and the organisation of memory can each explain aspects of flexible behaviour. An interpretive account must establish how it relates to these mechanisms. It may identify a relationship materially realised through the mechanisms already described, in which case the two accounts need not compete. Alternatively, it may propose an additional organisational relationship whose presence requires independent evidence.
+
+The distinction between cognition and meaning should therefore not be expressed as a universal developmental sequence. Some accounts of cognition incorporate interpretive or sense-making organisation, while other investigations address capacities that need not settle the question of meaning. Temporal integration and behavioural flexibility are relevant to many cognitive and interpretive phenomena, but neither supplies an unqualified criterion for both.
+
+### Representation
+
+Representation introduces further explanatory commitments because a representational attribution concerns an organisation through which states, processes, or relations function as standing in for, modelling, or carrying content concerning something else. Some accounts of biological meaning rely upon such organisation, while others investigate interpretation through embodied activity, relational organisation, or semiotic processes without requiring representation in the same sense.
+
+A representational interpretation of biological behaviour cannot be established merely by observing that a difference guides activity. Differential responsiveness, flexible coordination, and sensitivity to previous circumstances can occur through diverse mechanisms. Evidence concerning the use of absent conditions, flexible substitution, counterfactual discrimination, or context-sensitive deployment of internal states may strengthen particular representational hypotheses, but its relevance depends upon the representational criterion and the adequacy of competing explanations.
+
+Two evidential questions must consequently remain distinct. The first concerns whether the organisation required for a particular representational attribution is present. The second concerns whether representational explanation provides an additional explanatory advantage over the strongest relevant alternative. Evidence addressing the first question does not automatically resolve the second, and a failure to establish comparative gain does not establish the absence of representation.
+
+The same distinction applies to meaning. Interpretive organisation may be present even where an interpretive explanation introduces no explanatory relationship beyond those already identified by a well-developed semiotic, cognitive, or mechanistic account. Conversely, the conceptual distinctness of an interpretive vocabulary cannot establish that the corresponding organisation exists.
+
+These issues are developed further in [Representation — When and Whether It Arises in Biological Systems](/articles/representation-when-and-whether-it-arises-in-biological-systems/).
+
+The following table summarises the explanatory responsibilities relevant to this comparison.
 
 | Concept | Principal explanatory question |
 |---|---|
@@ -338,242 +295,205 @@ The relationship between meaning and neighbouring concepts becomes clearer when 
 | Cognition | What additional capacities support flexible and integrated activity? |
 | Representation | What organisation warrants the attribution of representational relations? |
 
-These questions are complementary but not interchangeable.
-
-Some investigations may address several simultaneously. A particular biological process may participate in regulation, signalling, interpretation, and cognition without these explanatory descriptions becoming synonymous.
-
-The table identifies explanatory responsibilities rather than a hierarchy of biological phenomena.
-
-It does not establish which relationships are necessary, which are causal, which are constitutive, or which arise through development or evolution. Those dependencies require further specification.
+These questions distinguish explanatory responsibilities rather than establishing a hierarchy of biological phenomena. A single biological process may participate in several of the relationships identified here, and different theoretical approaches may explain those relationships through overlapping resources.
 
 ## Investigating Biological Meaning
 
-If meaning is to function as a scientifically useful concept, its attribution must be open to evidential assessment.
+If meaning is to function as a scientifically useful biological concept, its attribution must be open to evidential assessment. This requirement is more demanding than the establishment of a definition, because the organisational relationships constituting interpretation must be specified in relation to particular phenomena. A general invocation of meaning-making, however theoretically attractive, cannot replace the investigation of how that organisation is materially realised.
 
-The following considerations provide a provisional investigative framework. They are not validated necessary and sufficient conditions, universal thresholds, or an APS-specific diagnostic test.
+The difficulty is compounded by the diversity of phenomena to which biological meaning is attributed. The interpretation of a chemical difference by a microorganism, the context-sensitive use of sensory information by an animal, and the symbolic communication of human beings may involve substantially different organisational relationships. An investigative procedure must therefore remain sufficiently explicit to support evidential assessment without imposing a single mechanism or universal threshold upon these diverse phenomena.
 
-### 1. Specify the biological system
+The following considerations provide a provisional framework for organising such investigations.
 
-Identify the living system, its relevant organisation, and the spatial and temporal extent of the phenomenon being investigated.
+| Investigative responsibility | Question and evidential requirement |
+|---|---|
+| 1. Specify the biological system | Identify the system whose interpretive organisation is being investigated, together with the relevant spatial and temporal extent of the phenomenon. |
+| 2. Establish biological significance | Identify the conditions, events, activities, or possibilities relevant to viability, distinguishing their biological relevance from their detection, evaluation, or interpretation. |
+| 3. Specify the proposed interpretive relation | Identify what is being interpreted and what organisation is proposed to constitute interpretation in this particular case. |
+| 4. Investigate organisational dependence | Establish the material processes, relationships, constraints, and histories supporting the proposed interpretation, including the consequences of perturbing relevant dependencies where feasible. |
+| 5. Examine context and history | Determine how the role of a difference changes with physiological condition, previous experience, environmental circumstances, or other organisational relationships. |
+| 6. Assess alternative explanations | Identify the strongest relevant accounts of the phenomenon and determine which observations discriminate among them and which remain compatible with several. |
+| 7. State the evidential verdict | Distinguish support for interpretive attribution from support for additional explanatory gain, identifying unresolved questions and limitations explicitly. |
 
-An attribution of meaning must be clear about whose or what interpretive organisation is at issue.
+These considerations are not presented as validated necessary and sufficient conditions for meaning. They do not establish universal operational thresholds, and they are not an APS-specific diagnostic test. Their purpose is to clarify the relationship between the attribution being proposed, the organisation required by that attribution, and the evidence available to support it.
 
-### 2. Establish biological significance
+A central responsibility concerns the treatment of alternatives. Evidence of behavioural flexibility, for example, may be compatible with several accounts of the same phenomenon. An investigation must determine whether the proposed interpretation identifies a relationship beyond those already established through associative learning, regulatory organisation, or another relevant explanation. Where the accounts address different explanatory targets, the appropriate relationship may be complementary rather than competitive.
 
-Identify the conditions, activities, or possibilities that matter relative to the system's viability.
+Experimental intervention can strengthen such investigations by revealing the dependencies upon which a behaviour or sign relation relies. Altering the relationship between a sensory cue and a reward, modifying physiological circumstances, or changing the context of an activity may reveal how a difference participates in the wider organisation of behaviour. Nevertheless, an intervention that establishes contextual dependence does not independently establish interpretation. Its evidential significance depends upon the theoretical claim for which the intervention is relevant.
 
-Distinguish their biological relevance from the system's detection, response, or interpretation of them.
+The scientific usefulness of the proposed framework must ultimately be assessed through its application. It may help investigators distinguish claims that would otherwise remain conflated, but that potential should not be confused with a demonstrated improvement in experimental design, theoretical understanding, or comparative explanatory power.
 
-### 3. Identify the proposed interpretive relation
+## Floral Signals, Learning, and Interpretation
 
-Specify what is being interpreted and what organisation is proposed to constitute interpretation.
+The behaviour of bees provides an instructive biological context within which to examine these evidential problems. Floral colour can participate in the organisation of foraging activity, and its behavioural role may depend upon sensory capacities, reward associations, previous experience, and the organisation of learning. These relationships make pollinator behaviour relevant to the investigation of biological meaning without establishing in advance that an interpretive explanation is required.
 
-A general appeal to responsiveness, complexity, information processing, or adaptive behaviour is insufficient unless its relevance to the proposed interpretive relation is established.
+The experimental literature also provides an opportunity to examine why context-sensitive behaviour should not be equated automatically with either successful evaluation or meaning-making.
 
-### 4. Investigate organisational dependence
+### Learning and the organisation of sensory differences
 
-Determine which material processes, constraints, interactions, or histories support the proposed interpretation.
+Chittka (1998) investigated learned relationships between colour cues and motor activity in bumblebees using small experimental mazes. Different entrance colours indicated different locations of a sucrose reward, allowing the investigation of how sensory differences became associated with particular directional responses.
 
-Where possible, investigate how changes to those dependencies alter the relevant activity.
+The experiments examined the retention of these associations and the bees' ability to modify them when the reward relationships were reversed. Bumblebees retained aspects of their previous learning over periods of several weeks and could acquire reversed colour–direction associations. Further reversals produced evidence of interference between previously acquired associations, suggesting that earlier learning had not simply been erased.
 
-### 5. Examine context and history
+The theoretical importance of these findings lies in the organisation of activity across time. The behavioural role of a colour difference depended upon the relationship between its current occurrence, previous training, and the organisation of memory. The physical properties of the colour cue alone could not explain the direction of the response.
 
-Investigate whether the significance or use of a difference varies with physiological state, developmental history, environmental context, learning, or other organisational conditions.
+From an APS perspective, the reward participates in a relationship whose biological significance is grounded in the nutritional requirements of the living system. The organisation of the bee's activity involves sensory discrimination, learning, and the use of acquired associations. The colour difference may also be investigated as a sign because its role in behaviour depends upon a relationship with another condition, namely the location of a reward.
 
-Such variation may support an interpretive account, but it can also arise through non-interpretive mechanisms.
+The further question is whether these relationships warrant a particular account of interpretive organisation. Chittka's experiments provide evidence relevant to that question, but their principal explanatory target concerns sensorimotor learning and the organisation of memory. An attribution of meaning must therefore engage with that established account rather than merely replace its terminology.
 
-### 6. Consider alternatives
+### Flower constancy and the limits of beneficial responsiveness
 
-Identify the strongest relevant mechanistic, regulatory, informational, semiotic, cognitive, or other explanations of the same phenomenon.
+A complementary problem is illustrated by Hill, Wells, and Wells (1997), who investigated flower constancy in honeybees presented with differently coloured artificial flowers. Individual bees developed persistent preferences for one colour, and in some experimental conditions this constancy continued despite previous exposure to an alternative offering a greater reward.
 
-Ask whether the evidence discriminates among the proposed accounts or remains compatible with several.
+These observations caution against characterising the behavioural significance of colour simply through the immediate nutritional advantage of the available alternatives. The organisation of behaviour can sustain a preference that does not maximise the reward obtainable under the experimental conditions.
 
-### 7. State the evidential verdict
+This does not establish that flower constancy is generally maladaptive. Its ecological consequences may depend upon circumstances not reproduced in the experiment, including the costs of switching between flower types, the reliability of resources, and the organisation of foraging in natural environments. Nor do the results show that the bees lacked meaningful or interpretive organisation.
 
-Distinguish evidence supporting an interpretive attribution from evidence establishing that interpretive explanation adds something to an existing account.
+Rather, the findings demonstrate the importance of distinguishing the organisation of activity from the consequences of that activity. A condition can offer a greater potential nutritional benefit without the organism selecting it, just as a persistent behavioural preference can be established without resolving the question of interpretation.
 
-Where the available evidence is insufficient, the appropriate conclusion may be that the attribution remains unresolved.
+### What the studies establish
 
-These considerations are intended to make the investigation of meaning more explicit and assessable. Their scientific usefulness must itself be evaluated through application.
+Although these experiments concern different bee species and experimental arrangements, they provide complementary illustrations of the difficulties involved in attributing meaning. Chittka's work investigates the acquisition, retention, and modification of sensorimotor associations. Hill and colleagues examine the persistence of colour-based foraging preferences under particular experimental conditions.
 
-## A Worked Illustration: Floral Signals and Pollinator Activity
+Their results should not be combined as though they constituted a single controlled comparison of interpretive organisation. They are relevant because they reveal different ways in which the behavioural role of a sensory difference depends upon more than its immediate physical properties or the current availability of reward.
 
-Consider a pollinator responding to floral colour.
+| Explanatory question | Evidential position |
+|---|---|
+| Can colour differences influence foraging-related activity? | Established within the respective experimental arrangements. |
+| Can previous experience alter or sustain the behavioural role of a colour? | Supported by the learning and retention experiments. |
+| Can behavioural preferences persist despite a more rewarding alternative? | Supported under the flower-constancy conditions investigated. |
+| Does sensitivity to reward establish effective evaluation in every circumstance? | No. Behaviour and its consequences require separate assessment. |
+| Do the observed relationships warrant investigation as sign-mediated organisation? | Yes, subject to specification of the relevant sign relation. |
+| Do the studies independently establish the APS attribution of meaning? | Not resolved by the reported findings alone. |
+| Does APS explain an additional material dependency beyond the established accounts? | Not tested. |
 
-The flower's resources may be biologically significant because they contribute to the pollinator's nutrition and continued functioning.
+The distinction between the last two questions is fundamental. It is possible that the organisation revealed by these experiments satisfies a defensible account of biological interpretation. It is also possible that the relevant relationships are already adequately explained through established theories of learning, memory, sensory organisation, and semiotic activity.
 
-Changes in foraging activity relative to nutritional conditions may constitute biological evaluation.
+In either case, the presence of interpretation and the comparative advantage of an interpretive explanation remain distinguishable evidential achievements.
 
-A floral colour difference may function as a sign where its role within the organisation of foraging activity is established.
+A further investigation might examine whether an account of meaning identifies organisational dependencies not captured by a sufficiently developed learning-based explanation. It would first need to specify the relevant interpretive criterion and the strongest alternative account. Experimental results would then have to discriminate between their explanatory commitments, rather than simply establish that the bees behave flexibly or respond to significant differences.
 
-These descriptions do not automatically establish that the pollinator interpretively organises the significance of the floral difference.
+For example, an investigation could ask whether the role of a learned difference is transferable across changed circumstances in a way predicted by a specified interpretive account. Such transfer would be informative only if the competing explanation made a genuinely different prediction. Generalisation, contextual learning, and other established mechanisms could already account for the observed behaviour.
 
-An investigation of meaning might examine whether the use of that difference changes with experience, reward availability, physiological condition, or the relationships among alternative foraging opportunities.
+The two cited studies therefore provide a literature-grounded illustration of the evidential responsibilities involved in biological meaning. They are not presented as a completed APS comparative study, as a systematic review of pollinator cognition, or as evidence of additional APS explanatory gain.
 
-For example, a change in floral reward could alter the pollinator's subsequent use of colour differences. Such an observation would be relevant to the investigation of interpretation, but could also be explained through associative learning, sensory discrimination, motivational changes, or other established mechanisms.
+## Interpretation, Organisation, and Persistence
 
-The scientific task would be to determine what the available evidence establishes about the proposed interpretive organisation and whether alternative explanations adequately account for the same phenomenon.
+The APS investigation of biological meaning is situated within a wider account of organised persistence: continuity through change. Living systems maintain their organisation through activities that depend upon, and can transform, the conditions under which that organisation is enacted. Interpretive relationships, where present, participate within this wider organisation rather than constituting an independent domain detached from biological activity.
 
-An interpretive account need not compete with a mechanistic explanation merely because it employs different terminology. It may identify an organisational relationship realised through the mechanisms already described.
+The bee studies illustrate why such relationships may require attention to temporal organisation. A sensory difference can acquire a behavioural role through previous experience, and that role can persist or change as the circumstances of activity are modified. The relevant organisation is consequently not exhausted by identifying the immediate physical occurrence of the difference. It may include the history through which the relationship was established and the processes through which it is maintained or transformed.
 
-Conversely, describing the same mechanism as meaning-making does not establish additional explanatory gain.
+Agency, Process, and Scale provide complementary analytic projections for investigating these dependencies. Agency directs attention towards the relationship between proposed interpretive organisation and viability-oriented activity. Process directs attention towards the enactment, maintenance, and transformation of interpretive relationships through time. Scale directs attention towards the spatial and temporal extents across which those relationships are materially realised.
 
-This illustration identifies questions for investigation. It is not a completed comparative study or evidence that APS provides a superior explanation of pollinator behaviour.
+These projections need not identify separate mechanisms. A single activity may depend simultaneously upon cellular organisation, sensory processes, memory, organism–environment interaction, and a history of previous activity. The explanatory task is to establish how these dependencies participate in the organisation of the phenomenon under investigation.
 
-## Meaning Across Spatial and Temporal Extents
+Wider spatial or temporal extent does not automatically imply richer meaning. An organisational relationship involving several interacting systems may be adequately explained without an interpretive attribution, while a more restricted biological process may satisfy a defensible account of interpretation. The relevant extents must be determined from the organisation of the phenomenon rather than from a predetermined hierarchy of meaning.
 
-Meaning should not be represented as a substance or property distributed through a hierarchy of biological scales.
+The relationship between meaning and organised persistence requires similar care. Interpretive organisation may contribute to the maintenance or transformation of living activity by coordinating responses relative to significant conditions and possibilities. Its contribution, however, is not guaranteed. Interpretations may be inadequate, mistaken, or maladaptive, and the successful persistence of a living system does not independently establish that its activities are interpretively organised.
 
-The relevant question is where the organisation supporting the proposed interpretive relation is materially realised.
+This distinction prevents meaning from being defined retrospectively through beneficial outcomes. The organisational basis of significance makes biological consequences investigable, while the attribution of interpretation requires evidence concerning how significance enters into activity. Understanding the relationship between the two is an explanatory responsibility, not a consequence secured by the fact that a system persists.
 
-A candidate instance of meaning may involve molecular, cellular, physiological, behavioural, environmental, or social processes. These descriptions identify potentially relevant spatial and temporal extents rather than predetermined levels of meaning.
+## Comparative Explanatory Responsibilities
 
-A context-sensitive discrimination may depend upon physiological organisation and prior activity. A communicative practice may depend upon interactions among organisms. Reflective meaning may involve temporally extended memory, symbolic resources, and cultural practices.
+The investigation of biological meaning exposes a more general problem in theoretical biology: the difference between introducing a concept, establishing the presence of the phenomenon that concept identifies, and demonstrating that the resulting explanation advances beyond an existing account.
 
-Wider spatial or temporal extent does not automatically imply richer meaning.
+These achievements are related but not interchangeable. A useful conceptual distinction can clarify what needs to be investigated without establishing that the corresponding organisation exists in a particular system. Evidence may establish that organisation without demonstrating that the theoretical framework identifying it offers an additional explanatory advantage.
 
-The APS projection of Scale directs attention to the extents across which relevant dependencies are organised. Process directs attention to their enactment, maintenance, and transformation through time. Agency directs attention to the viability-oriented activity of living systems.
+Biosemiotics, autonomy theory, enactivism, mechanistic biology, cognitive science, and formal approaches to self-organisation provide substantial and sometimes overlapping resources for understanding biological phenomena. Their relationships cannot be assessed adequately by comparing the vocabulary with which they begin. An established theory that employs information, prediction, autonomy, or semiosis may already account for the organisational relationships that APS characterises through significance and meaning.
 
-These projections help organise inquiry. They do not independently establish that meaning is present.
+For example, an enactive explanation may investigate how a sensory difference acquires its role through embodied activity, while a mechanistic account identifies the learning processes and organisational dependencies through which that role is realised. These explanations need not address identical targets, and their relationship may be complementary. The interpretive characterisation becomes an additional explanatory contribution only where it performs identifiable work not already discharged by the relevant accounts.
 
-## Meaning and Organised Persistence
+The same discipline applies to comparison with the Free Energy Principle and related formal approaches. Their resources for modelling adaptive activity and organism–environment relationships should not be dismissed merely because their explanatory vocabulary differs from that of APS. The question is whether the strongest relevant account establishes the relationships required by the particular explanatory target, and whether APS identifies an additional dependency or consequential distinction.
 
-Organised persistence concerns continuity through change.
+A defensible comparison therefore requires the specification of a biological target, identification of the strongest relevant comparator, neutral translation of the competing claims, and assessment of whether an additional material dependency or discriminating consequence has been established. The appropriate outcome may be complementarity, explanatory equivalence, target difference, unresolved comparison, or additional explanatory gain.
 
-Living organisation establishes conditions under which differences can matter relative to viability. Activity may maintain, restore, transform, or undermine that organisation.
+The absence of demonstrated gain does not establish the inferiority of APS. Equally, the recognition of a distinctive conceptual formulation does not establish its superiority.
 
-Interpretive organisation, where present, may contribute to organised persistence by coordinating activity relative to significant conditions or possibilities.
-
-Its contribution is not guaranteed. Interpretive activity can be inadequate, mistaken, or maladaptive.
-
-Meaning should therefore neither be identified with successful persistence nor defined solely through beneficial outcomes.
-
-The relationship between meaning and organised persistence is a subject for explanation.
-
-Biological significance provides a grounding for the APS account of meaning, but the presence of significance does not settle whether interpretive organisation occurs.
-
-## Relation to Comparative Explanatory Approaches
-
-The distinctions developed here have consequences for comparison among theoretical approaches.
-
-APS should not conclude that another framework is inadequate merely because it begins with information, prediction, representation, semiosis, autonomy, or formal dynamics rather than APS terminology.
-
-Different frameworks may address different explanatory targets. Similar terms may also perform different explanatory roles.
-
-Biosemiotics may identify sign relations and interpretive dependencies. Autonomy theory may investigate the organisational grounding of normativity and biological function. Enactive approaches may investigate embodied sense-making and organism–environment relations. Mechanistic accounts may identify the material organisation through which these phenomena are realised.
-
-Their relationships cannot be settled by terminology alone.
-
-The appropriate comparison specifies a biological target, identifies the strongest relevant alternative, translates competing claims without distortion, and determines whether any additional material dependency or discriminating consequence has been established.
-
-The same requirement applies to comparisons with the Free Energy Principle. Its formal resources for modelling adaptive self-organisation and organism–environment relations should not be dismissed as merely informational descriptions awaiting an APS account of significance or meaning.
-
-The appropriate verdict may be complementarity, explanatory equivalence, target difference, unresolved comparison, or additional explanatory gain.
-
-The absence of demonstrated APS gain does not establish the inferiority of APS. Nor does conceptual distinctiveness establish its superiority.
-
-The contribution of the present article is to clarify the questions and evidential responsibilities that such comparisons must address.
-
-## Why the Distinction Matters
-
-Distinguishing biological significance from meaning serves several purposes.
-
-First, it preserves the biological reality of viability-relative conditions without requiring that living systems detect or interpret everything that matters to them.
-
-Second, it distinguishes the investigation of regulation and evaluation from the investigation of interpretation.
-
-Third, it prevents informational, semiotic, cognitive, and representational descriptions from being treated as interchangeable.
-
-Fourth, it permits the investigation of non-linguistic meaning without presupposing either its universal presence or its absence.
-
-Finally, it makes interpretive attributions more accountable to evidence.
-
-These are potential advantages of conceptual clarification. Whether they improve scientific investigation, communication, or comparative explanation remains open to assessment.
+The contribution of the present article is more limited and more directly assessable. By distinguishing biological relevance, regulatory activity, sign-mediated organisation, interpretation, and the evidence associated with their attribution, it proposes a way of making the responsibilities of biological explanation explicit. Whether that clarification produces measurable scientific or communicative benefits remains a question for investigation.
 
 ## Conclusion
 
-Biological meaning should neither be restricted automatically to language nor attributed wherever living systems respond to conditions that matter to them.
+The biological investigation of meaning requires an account of the organisational relationships through which significant differences become interpreted. Neither the physical occurrence of a difference, its relevance to viability, nor the modulation of activity in response to it independently establishes the presence of interpretive organisation. Conversely, the absence of language, reflective consciousness, or explicit representation does not establish that interpretation is absent.
 
-APS distinguishes biological significance, evaluation, semiosis, and meaning according to their explanatory responsibilities.
+Organisational autonomy theory provides substantial resources for explaining the endogenous grounding of biological normativity. Enactivism investigates the constitution of meaningful engagement through embodied activity, while biosemiotics examines the sign relations, codes, and interpretive relationships realised within living organisation. APS draws upon these intellectual traditions while distinguishing the explanatory responsibilities associated with significance, evaluation, semiosis, and meaning.
 
-Significance concerns what matters relative to viability. Evaluation concerns the modulation of activity relative to viability. Semiosis concerns the organisation through which differences function as signs. Meaning concerns the interpretive organisation of significance.
+The distinction is particularly important because these responsibilities may overlap within both biological phenomena and their theoretical explanations. An established semiotic or enactive account may already explain the organisation that APS investigates as meaning. A mechanistic account may establish the material dependencies through which that organisation is realised. The introduction of an interpretive vocabulary does not independently demonstrate explanatory advance.
 
-These distinctions do not establish a universal causal, developmental, or evolutionary sequence.
+The experimental studies of bee learning and flower constancy considered here illustrate the corresponding evidential problem. Previous experience can transform the behavioural role of sensory differences, learned relationships can persist across changing circumstances, and established preferences can continue despite the availability of greater immediate rewards. These observations provide valuable resources for investigating biological interpretation, but they do not settle the theoretical question of what constitutes meaning or demonstrate that APS provides an additional explanation of the phenomena.
 
-The presence of meaning must be investigated through the organisation of particular biological systems and the evidence supporting particular interpretive attributions.
+The scientific responsibility is therefore to specify the proposed interpretive relationship, establish its organisational dependencies, and assess the evidence in relation to the strongest available alternatives. This responsibility cannot be discharged through the identification of significance alone, nor through the assumption that interpretive organisation constitutes a necessary stage in a universal pathway from regulation to cognition.
 
-The principal conclusion is therefore evidential:
+The positive conceptual account developed in [What Is Meaning?](/articles/meaning/) identifies meaning as the interpretive organisation of significance. The present article develops the corresponding evidential commitment:
 
 **Evidence that something matters to a living system is not, by itself, evidence that the system interprets what matters.**
 
-The companion article, [What Is Meaning?](/articles/meaning/), develops the positive conceptual account of interpretive organisation.
-
-The present article establishes the corresponding responsibility of biological inquiry: to determine when that account is warranted, what organisation supports it, and how it relates to alternative explanations.
+The relationship between these two achievements — biological significance and interpretive organisation — is a subject for investigation. Clarifying that relationship, and determining when its explanation contributes something beyond established accounts, is the distinctive responsibility of the APS investigation of biological meaning.
 
 ## Explanatory Architecture
 
 ### Central Question
 
-What evidence warrants the attribution of meaning to biological systems, and how should interpretive organisation be distinguished from significance, evaluation, semiosis, information, cognition, and representation?
+What evidence warrants the attribution of meaning to biological systems, and what distinguishes established interpretive organisation from biological significance, regulatory activity, informational relationships, semiosis, cognition, and representation?
 
 ### Architectural Role
 
-This clarification article establishes the evidential responsibilities associated with the attribution of biological meaning. It complements the positive conceptual account developed in *What Is Meaning?* by examining the boundaries between interpretive organisation and neighbouring explanatory concepts.
+This Clarification article establishes the conceptual and evidential responsibilities associated with attributing meaning to biological systems.
+
+It complements the positive conceptual and philosophical account developed in *What Is Meaning?* by investigating the organisational relationships and evidence required to support particular interpretive attributions.
+
+Its principal concern is the distinction between an intelligible conceptual attribution, an empirically warranted attribution, and a demonstrated comparative explanatory contribution.
 
 ### Preceding Explanatory Dependencies
 
-The article draws upon the following conceptual resources:
+The article draws upon the APS accounts of living organisation, viability, biological agency, organised persistence, and endogenous normativity.
 
-- Living organisation
-- Viability
-- Biological agency
-- Organised persistence
-- Endogenous normativity
-- Biological significance
-- Biological evaluation
+[What Is Biological Significance?](/articles/what-is-biological-significance/) develops the organisational grounding of biological relevance.
 
-These are resources presupposed by the article's argument. Their inclusion does not establish a universal temporal or causal sequence among biological phenomena.
+[Evaluation: How Living Systems Modulate Activity Relative to Viability](/articles/evaluation-how-living-systems-modulate-activity-relative-to-viability/) distinguishes biological evaluation from the conditions relative to which activity is modulated.
+
+[Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/) investigates the organisation through which differences function as signs.
+
+These conceptual resources identify explanatory dependencies of the present investigation. They do not establish a universal causal, evolutionary, or developmental sequence.
 
 ### Subsequent and Related Explanatory Developments
 
-The distinctions examined here are developed or investigated further in:
+[What Is Meaning?](/articles/meaning/) develops the wider conceptual account of meaning across biological, cognitive, linguistic, reflective, and existential contexts.
 
-- What Is Meaning?
-- Semiosis — How Differences Come to Matter in Living Systems
-- Information in Biology — An APS Clarification
-- Representation — When and Whether It Arises in Biological Systems
-- Cognition — Where Does It Belong in Biology?
-- APS and Biosemiotics
-- Mind
-- Selfhood
-- Reflective Agency
-- APS and Contemporary Explanatory Approaches
+[Information in Biology — An APS Clarification](/articles/information-in-biology-an-aps-clarification/) examines the explanatory responsibilities of informational descriptions.
 
-These relationships identify complementary explanatory responsibilities rather than successive stages of biological organisation.
+[Representation — When and Whether It Arises in Biological Systems](/articles/representation-when-and-whether-it-arises-in-biological-systems/) develops the distinction between warranted representational attribution and comparative explanatory gain.
+
+[APS and Biosemiotics](/articles/aps-and-biosemiotics/) and [APS and Autonomy Theory](/articles/aps-and-autonomy-theory/) examine the wider theoretical relationships among interpretation, autonomy, normativity, and sign-mediated organisation.
+
+The articles on cognition, mind, selfhood, and reflective agency investigate additional capacities and organisational relationships that may participate in particular forms of meaning.
 
 ### Related Explanatory Questions
 
-- What establishes biological significance?
-- How does evaluation differ from significance?
-- What evidence establishes that a difference functions as a sign?
-- When does sign-mediated organisation support an attribution of meaning?
-- What distinguishes interpretation from regulatory responsiveness?
-- How do cognition and representation relate to particular forms of meaning?
-- What evidence could discriminate among competing interpretive explanations?
-- How should biological meaning be related to linguistic, symbolic, social, and reflective meaning?
+- What establishes that a condition is significant to a living system?
+- Does an account of endogenous normativity also establish interpretation?
+- When does the identification of a sign relation warrant an attribution of meaning?
+- What distinguishes interpretive organisation from regulatory responsiveness?
+- How do learning, memory, and contextual dependence contribute to biological interpretation?
+- Under what conditions does meaning involve representation?
+- What evidence could discriminate between competing accounts of the same interpretive phenomenon?
+- When does an attribution of meaning provide an additional explanatory contribution?
 
 ### Position Within APS
 
-This article contributes to the APS explanatory grammar by distinguishing conceptual attribution, empirical assessment, and comparative explanatory gain.
+Meaning is investigated as the interpretive organisation of significance, with the relevant organisational relationships and evidential requirements specified in relation to particular explanatory targets.
 
-Its central commitment is that biological phenomena should not be identified merely because they are related, nor separated into universal stages merely because they address distinguishable explanatory questions.
+Agency, Process, and Scale provide complementary analytic projections for investigating the activity, temporal organisation, and spatial and temporal dependencies through which interpretation may be realised.
 
-Meaning is investigated as the interpretive organisation of significance, with the relevant organisational relationships and evidential requirements specified for each explanatory target.
+The article distinguishes conceptual differentiation from empirically established organisational differentiation. It also distinguishes evidence supporting interpretive attribution from evidence demonstrating comparative explanatory gain.
+
+APS does not make meaning-making a definitional prerequisite of life or biological agency, nor does it exclude interpretation from systems lacking language or reflective cognition.
 
 ### Integration Within the APS Corpus
 
-Together with the articles on biological significance, evaluation, semiosis, information, representation, and cognition, this article establishes a coordinated set of explanatory distinctions.
+This article connects the APS accounts of biological significance, evaluation, endogenous normativity, semiosis, information, representation, and cognition through their relevance to the scientific investigation of meaning.
 
-Its distinctive contribution is the assessment of when interpretive attribution is warranted. The positive account of meaning remains the principal responsibility of *What Is Meaning?*
+Its distinctive contribution is the assessment of the evidential responsibilities associated with interpretive attribution. The positive conceptual account of meaning remains the principal responsibility of *What Is Meaning?*
 
-This division of explanatory responsibilities supports conceptual consistency across the APS corpus while leaving the empirical relationships among biological phenomena open to investigation.
+Together, the two articles distinguish the phenomenon to be explained from the evidence required to establish its presence and the further evidence required to demonstrate comparative explanatory advantage.
+
+This division of explanatory responsibilities supports the coherence of the APS explanatory grammar without imposing a universal hierarchy or sequence upon biological organisation.

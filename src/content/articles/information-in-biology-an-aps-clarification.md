@@ -64,15 +64,15 @@ relatedArticles:
   - aps-and-the-free-energy-principle
 
 references:
-  - id: shannon-1948-mathematical-theory-communication
-  - id: maynard-smith-2000-concept-information-biology
-  - id: oyama-2000-ontogeny-information
-  - id: deacon-2011-incomplete-nature
-  - id: moreno-mossio-2015-biological-autonomy
-  - id: thompson-2007-mind-in-life
-  - id: spencer-2026-agency-defining-activity-life
-  - id: okasha-otsuka-2020-price-equation-causal-analysis
-  - id: anderson-et-al-2027-leiden-declaration
+  - shannon-1948-mathematical-theory-communication
+  - maynard-smith-2000-concept-information-biology
+  - oyama-2000-ontogeny-information
+  - deacon-2011-incomplete-nature
+  - moreno-mossio-2015-biological-autonomy
+  - thompson-2007-mind-in-life
+  - spencer-2026-agency-defining-activity-life
+  - okasha-otsuka-2020-price-equation-causal-analysis
+  - anderson-et-al-2027-leiden-declaration
 ---
 
 ## Where This Article Fits

@@ -9,22 +9,27 @@ canonicalLockDate: 2026-05-29
 revised: 2026-12-02
 cluster: philosophy-of-biology
 role: clarification
+
 abstract: >
-  Representation is often invoked to explain cognition, prediction, memory,
-  planning, and intelligent behaviour. APS does not treat representation as a
-  prerequisite of life, biological agency, biological evaluation, biological
-  significance, or cognition. Biological Evaluation generates significance,
-  while cognition organises biological significance across time and across
-  viability-relevant possibilities. Representation becomes a further
-  explanatory hypothesis when some materially implemented organisation appears
-  to stand in for, model, or otherwise organise activity relative to absent,
-  possible, or counterfactual conditions. Such an attribution requires evidence
-  beyond differential responsiveness, information processing, biological
-  significance, memory, anticipation, or cognition alone. APS therefore asks
-  when representational description identifies an additional dependency and
-  improves explanation of a specified biological explanandum.
+  Representation occupies a central but contested place in biological
+  and cognitive explanation. Although representational accounts can
+  illuminate perception, memory, anticipation, and flexible behaviour,
+  their applicability cannot be inferred from the presence of biological
+  significance, informational relationships, or cognitive organisation
+  alone. APS treats representation as a substantive theoretical and
+  empirical possibility rather than a prerequisite of living organisation.
+  This article examines the organisational commitments involved in
+  representational attribution, distinguishing them from neighbouring
+  concepts and from claims of comparative explanatory gain. Drawing
+  upon biological, embodied, and non-representational approaches to
+  cognition, it develops provisional investigative considerations for
+  assessing representational hypotheses while leaving their relationships
+  with semiosis, meaning, cognition, and organised persistence open
+  to empirical investigation.
+
 relatedGlossaryTerms:
   - representation
+  - significance
   - evaluation
   - semiosis
   - cognition
@@ -39,7 +44,10 @@ relatedGlossaryTerms:
   - counterfactual-depth
   - process
   - scale
+
 relatedArticles:
+  - what-is-biological-significance
+  - meaning
   - meaning-in-biology-an-aps-clarification
   - information-in-biology-an-aps-clarification
   - semiosis-how-differences-come-to-matter-in-living-systems
@@ -55,121 +63,81 @@ relatedArticles:
   - temporal-organisation-and-organised-persistence
   - aps-and-contemporary-theories
   - aps-and-the-free-energy-principle
+
 references:
-  - id: millikan1984
-    authors: "Millikan, R. G."
-    year: 1984
-    title: "Language, Thought, and Other Biological Categories"
-    publisher: "MIT Press"
-  - id: dennett1991
-    authors: "Dennett, D. C."
-    year: 1991
-    title: "Consciousness Explained"
-    publisher: "Little, Brown and Company"
-  - id: clark1997
-    authors: "Clark, A."
-    year: 1997
-    title: "Being There"
-    publisher: "MIT Press"
-  - id: varela1991
-    authors: "Varela, F. J., Thompson, E., & Rosch, E."
-    year: 1991
-    title: "The Embodied Mind"
-    publisher: "MIT Press"
-  - id: thompson2007
-    authors: "Thompson, E."
-    year: 2007
-    title: "Mind in Life"
-    publisher: "Harvard University Press"
-  - id: deacon2011
-    authors: "Deacon, T. W."
-    year: 2011
-    title: "Incomplete Nature"
-    publisher: "W. W. Norton & Company"
-  - id: hohwy2013
-    authors: "Hohwy, J."
-    year: 2013
-    title: "The Predictive Mind"
-    publisher: "Oxford University Press"
-  - id: clark2016
-    authors: "Clark, A."
-    year: 2016
-    title: "Surfing Uncertainty"
-    publisher: "Oxford University Press"
-  - id: spencer2026
-    authors: "Spencer, R. D."
-    year: 2026
-    title: "Agency as the Defining Activity of Life"
-    journal: "Biological Theory"
-    doi: "10.1007/s13752-026-00547-6"
+  - millikan-1984-language-thought
+  - clark-toribio-1994-doing-without-representing
+  - varela-thompson-rosch-1991-embodied-mind
+  - thompson-2007-mind-in-life
+  - deacon-2011-incomplete-nature
+  - moreno-mossio-2015-biological-autonomy
+  - artiga-2025-deception-plant-cognition
+  - schulte-2025-plants-representational-systems
+  - spencer-2026-agency-defining-activity-life
+  - anderson-et-al-2027-leiden-declaration
 ---
-
-# Representation — When and Whether It Arises in Biological Systems
-
-## Introduction
-
-Representation occupies a prominent place in cognitive science, neuroscience, artificial intelligence, and philosophy of mind. Organisms are frequently described as constructing internal models, encoding information about their environments, predicting future states, storing content, or representing conditions that are not immediately present. In some explanatory contexts, these descriptions may identify important features of biological organisation. Their usefulness, however, does not establish that representation is required wherever living systems regulate activity, process information, anticipate change, or behave cognitively.
-
-APS therefore treats representation as a question rather than a starting assumption.
-
-Living systems can respond differentially to conditions that bear upon their viability without thereby representing those conditions. Biological Evaluation is the process through which agency generates significance: differences become relationally real for living systems because they bear differently upon continued functioning. Such significance does not by itself establish meaning, cognition, or representation.
-
-Cognition introduces a further organisational development. In compact form, APS treats cognition as **the organisation of biological significance across time**. More diagnostically, biological agency becomes cognitive when integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation.
-
-Even this does not establish representation automatically. A cognitive system may integrate memory, context, anticipation, and possible future conditions without the explanatory description of its organisation necessarily requiring states that stand in for or represent something else.
-
-The central question of this article is therefore not whether representation exists, nor whether APS should accept or reject representational theories in general. It is **when, and on what evidence, representational explanation becomes warranted in a biological system**.
-
-APS proposes that representation should be attributed where it identifies an additional materially implemented dependency and improves explanation of the specified explanandum beyond what can already be explained through biological significance, information, regulation, memory, anticipation, associative history, or cognition alone.
 
 ## Where This Article Fits
 
-This article clarifies the place of representation within the APS cognition–mind architecture without making representation either foundational or universally derivative.
+The concept of representation connects several major areas of biological explanation, including information, semiosis, meaning, cognition, and the organisation of activity across time. Its proximity to these concepts, however, can obscure the distinctive theoretical commitments introduced when a biological state or process is described as representing something.
 
-Several preceding distinctions are essential. *Information in Biology — An APS Clarification* distinguishes statistical and other informational relations from biological significance. *Meaning in Biology — An APS Clarification* establishes the crucial boundary **Biological Significance ≠ Meaning**. Biological Evaluation generates significance; it does not thereby generate meaning. *Cognition — Where Does It Belong in Biology?* establishes the further boundary between biological agency and cognition by asking when integrated significance begins to modulate activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation.
+The companion articles [What Is Biological Significance?](/articles/what-is-biological-significance/), [Information in Biology: An APS Clarification](/articles/information-in-biology-an-aps-clarification/), [Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/), and [Meaning in Biology — An APS Clarification](/articles/meaning-in-biology-an-aps-clarification/) examine related explanatory questions. The present article investigates what further commitments arise when representational organisation is attributed to a biological system.
 
-The present article asks a different question. Once cognitive organisation is established, **what additional evidence warrants describing some of that organisation as representational?**
+Its distinctive responsibility within the APS explanatory grammar is to distinguish the evidence required to establish representational organisation from the evidence required to demonstrate the comparative explanatory contribution of a representational account. In doing so, it connects the conceptual architecture of APS with its broader methodology for evaluating claims of explanatory advance.
 
-Representation is therefore not inserted into a compulsory sequence between information, cognition, and meaning. Nor does APS assume that all cognition is representational, that all meaning requires representation, or that every representation constitutes meaning. These relations must be investigated rather than derived from APS architecture.
+## Introduction
 
-The broader positive APS account of meaning belongs to *What Is Meaning?*, where meaning is considered within the later development of cognition, mind, selfhood, and reflective agency. The present article has the narrower task of establishing when representational description earns explanatory work of its own.
+Few concepts have exercised as much influence over contemporary accounts of cognition as representation. Perception is frequently understood as the construction of representations of the environment, memory as the retention of representations of past events, and anticipation as the generation of representations of possible futures. Representational language also permeates molecular biology, physiology, and behavioural science, where biological systems are described as encoding information, interpreting signals, constructing models, and responding to conditions that are not immediately present.
 
-[[box:aps-box-meaning-develops-from-evaluative-significance]]
+Yet the widespread use of representational vocabulary conceals considerable disagreement about what representation involves and where its explanatory importance lies. Does a biological state represent an environmental condition simply because it reliably covaries with that condition? Must it possess content that can be correct or incorrect? Does representation require an internal model, or can it be realised through distributed relationships involving the organism and its surroundings? These questions become especially consequential when representational concepts are extended beyond familiar cases of animal perception and cognition to plants, microorganisms, and other forms of biological organisation.
 
-[[box:aps-box-semiosis-is-operational]]
+APS approaches this problem from a conception of life as viability-oriented, constraint-closed organisation and of biological agency as viability-oriented organisational activity (Spencer 2026). Neither conception makes representation a definitional requirement. Living systems can maintain their organisation, regulate activity, and respond selectively to changing conditions without their description as living agents requiring the attribution of representational content.
 
-## Why Representation Became Explanatorily Important
+This starting point does not establish that representation is biologically unimportant, nor does it favour non-representational explanations in advance. Rather, it allows the representational question to be formulated independently of the more general question of what constitutes living organisation.
 
-Representation became influential because many organisms behave in ways that cannot be characterised adequately as immediate responses to present stimulation. They navigate through environments, remember absent conditions, alter behaviour in light of previous experience, anticipate consequences, pursue temporally extended activities, and sometimes act in relation to conditions that are merely possible.
+A further distinction is necessary. Establishing that a biological system possesses representational organisation is not the same achievement as demonstrating that a representational explanation improves upon an existing account of its behaviour. The first concerns the organisation attributed to the system; the second concerns the comparative adequacy of explanations.
 
-Representational explanation offers one way of understanding such capacities. An internal state may be treated as standing in for an environmental condition, remembered event, goal, possible outcome, or relation that need not be immediately present. On this account, the system can use the state to organise activity beyond its current sensory circumstances.
+**Evidence that a biological system possesses representational organisation and evidence that representational explanation provides additional explanatory gain are distinct evidential achievements.**
 
-Such explanations have played major roles in cognitive science and computational approaches to mind. They have also been challenged by embodied, enactive, dynamical, ecological, and other approaches that question whether apparently representational behaviour always requires internal content-bearing states.
+This distinction provides the methodological foundation of the article.
 
-APS does not settle this dispute by declaring representation either universal or illusory. Both positions would decide the explanatory issue too early.
+## Representation in Biological and Cognitive Explanation
 
-Instead, APS asks what representational description contributes in a particular case. If behaviour can be explained adequately through ongoing sensorimotor organisation, regulation, learned dispositions, biological significance, or other materially identified dependencies, adding representation may provide only redescription. If, by contrast, the system depends upon states or organised relations that function in relation to absent, possible, or counterfactual conditions in ways not captured by those alternatives, representational explanation may add something important.
+The appeal of representational explanation arises partly from the difficulty of accounting for complex biological activity solely in terms of immediately prevailing conditions. An animal navigating towards a distant resource, remembering the location of a previously encountered object, or adjusting its behaviour in anticipation of a possible event appears to act in relation to circumstances that extend beyond its current sensory situation. Representation offers one way of understanding how such circumstances can become relevant to present activity.
 
-The problem is therefore diagnostic: **what makes a representation a representation rather than merely another causally effective biological state?**
+The challenge is to explain what makes a materially realised state a representation rather than simply another causally effective component of the system. A neural state may covary with an environmental feature and influence behaviour, but these relationships do not necessarily settle what the state represents, whether it possesses representational content, or how that content contributes to its biological role.
 
-## Biological Evaluation Does Not Require Representation
+Millikan's (1984) biological account of representation addresses this problem by connecting representational content with the functions and histories of the systems involved. On such an approach, the significance of a representational state cannot be exhausted by its immediate causal relationships. The organisation through which it acquires and performs its function also becomes explanatorily relevant. This provides a basis for distinguishing the conditions under which a representation operates appropriately from those under which it misrepresents.
 
-APS begins from living organisation rather than representational content.
+Embodied and enactive approaches challenge the assumption that successful cognitive activity must generally be mediated by internal representations. Varela, Thompson, and Rosch (1991) and Thompson (2007) emphasise the constitutive importance of embodied activity and organism–environment relationships, directing attention towards the organisation of cognition rather than treating cognition primarily as the manipulation of internal content.
 
-Biological agency is viability-oriented organisational activity. Because conditions differ in how they bear upon viability, living systems can modulate activity differently in relation to them. Biological Evaluation is the process through which agency generates significance.
+The resulting contrast is not adequately characterised as a choice between representation and biological organisation. Representational capacities, where present, must themselves be materially organised. Conversely, recognising the importance of embodied organisation does not establish that representation is absent from it. Clark and Toribio (1994) help sharpen this issue by examining the kinds of explanatory demand that may confront non-representational approaches. Their discussion directs attention towards the characteristics of particular cognitive tasks rather than towards a universal verdict concerning representation.
 
-This relation does not require a system to represent the conditions affecting it.
+For APS, the productive question is therefore not whether biological explanation should be representational or non-representational in general. It is what particular representational hypotheses commit us to, what evidence supports those commitments, and which explanatory problems they help resolve.
 
-A bacterium can alter movement in relation to a nutrient gradient without the behavioural explanation necessarily requiring an internal representation of nutrients. A plant can reorganise growth under changing environmental conditions without that response alone establishing an internal model of its environment. Immune activity can discriminate among biologically consequential conditions without every such discrimination thereby constituting symbolic or representational content.
+## What Is Being Attributed?
 
-These examples do not establish that bacteria, plants, or immune systems can never possess representational organisation. They establish only the more limited point required here: **differential viability-sensitive regulation is insufficient evidence for representation**.
+Representation is not a theoretically neutral category. Different accounts emphasise informational correspondence, biological function, structural similarity, inferential roles, or the organisation of activity. Their criteria need not identify precisely the same class of phenomena.
 
-The distinction matters because otherwise representation becomes almost automatic. Whenever an internal state covaries with an external condition and influences activity, the state could be described as representing that condition. Such usage risks making representation indistinguishable from causal sensitivity or information-bearing correlation.
+For the purposes of the present discussion, a candidate representational relation involves materially implemented organisation that functions as standing in for, modelling, or carrying content concerning something else. This working characterisation identifies the problem to be investigated without attempting to resolve the competing theories through a single definition.
 
-APS therefore requires additional explanatory work before moving from biological significance to representation.
+A representational attribution ordinarily introduces questions concerning the vehicle or organisation that realises the representation, the object or condition represented, the basis upon which content is attributed, and the role of the representational relationship within the system. The represented condition may be currently present, spatially distant, temporally absent, or merely possible.
+
+The distinction between causation and representation is especially important here. A representation need not be something additional to the material organisation of a biological system in the sense of being non-physical or causally independent. Its representational character concerns a relationship realised through that organisation. The explanatory challenge is to identify the nature of the relationship rather than simply to establish that the proposed representational vehicle exists and influences activity.
+
+This also distinguishes representations attributed to biological systems from representations employed by investigators. A mathematical model, diagram, or computational description may represent a biological process with considerable accuracy without establishing that the process itself possesses a corresponding representation.
+
+## Living Organisation, Significance, and Evaluation
+
+The representational question becomes clearer when considered against the more general organisation of biological activity. Living systems encounter conditions that differ in their relevance to viability, and their activity may be modulated in ways that reflect these differences. Autonomy theory provides substantial theoretical resources for investigating the organisational grounding of such regulation and normativity (Moreno & Mossio 2015).
+
+APS distinguishes biological significance from evaluation within this broader account. **Biological significance is the relevance of conditions, events, activities, or possibilities relative to the viability of a living system.** Evaluation concerns the modulation of activity relative to viability. A condition may therefore be significant even when the organism fails to detect it, while evaluative activity may alter the significance of subsequent conditions.
+
+Neither relationship presupposes representation. A bacterium may alter movement in relation to a nutrient gradient, a plant may reorganise growth under changing environmental conditions, and immune activity may discriminate among biologically consequential conditions. These descriptions identify important aspects of biological organisation, but the fact that activity is sensitive to viability-relevant differences does not determine whether the underlying organisation is representational.
+
+The distinction is not intended to exclude bacteria, plants, or immune systems from representational investigation. It establishes the more limited point that differential responsiveness is insufficient evidence for representational attribution. Without this qualification, representation risks becoming indistinguishable from the general capacity of biological systems to respond selectively to their circumstances.
 
 [[box:aps-box-viability-grounds-evaluation]]
-
 
 <div class="aps-diagram aps-diagram-large">
   <a href="/assets/diagrams/philosophy-endogenous-normativity.png"
@@ -193,25 +161,27 @@ APS therefore requires additional explanatory work before moving from biological
   </p>
 </div>
 
+## Information, Semiosis, Meaning, and Representation
 
-## Significance, Semiosis, and Representation
+Representation is particularly difficult to distinguish from neighbouring concepts because the same biological process may legitimately be described in several different ways. A signalling relationship may exhibit informational dependence, contribute to biological regulation, possess significance for the organism, and participate in semiotic or representational organisation. These descriptions need not compete, but neither should their applicability be assumed to coincide.
 
-Biological significance must also be distinguished from semiosis and representation.
+An informational account may establish that two states exhibit systematic statistical or causal relationships. Such an account can be scientifically informative without specifying whether either state functions as a representation of the other. The language of encoding, decoding, messages, and signals can similarly identify important biological relationships without resolving their representational status.
 
-Significance concerns the relational reality generated through Biological Evaluation: some differences matter to a living system because they bear differently upon its viability. Semiosis concerns sign relations within biological organisation. Representation concerns the stronger possibility that some materially realised state or organisation functions as standing in for, modelling, or otherwise carrying content concerning something beyond its immediate causal occurrence.
+This is one reason why the biological significance of information requires separate consideration. A reliable correlation may have little relevance to a particular organism, whereas an infrequent or poorly detected environmental condition may be highly significant. Representation introduces a different question concerning the organisation through which something functions as standing in for, modelling, or carrying content concerning something else.
 
-These concepts can be related without being identified.
+[[box:why-information-alone-is-not-enough]]
 
-A biological sign may participate in regulation because one condition reliably indicates another. Such a relation may be important to the organism and therefore biologically significant. Whether it is also representational depends upon what explanatory work is performed by treating the sign-bearing state as standing in for something rather than simply participating in an organised causal relation.
+Semiotic and interpretive approaches bring further dimensions of this problem into view. Deacon (2011), for example, investigates how constraints and relationships involving absent conditions can become relevant to the physical organisation of meaningful processes. The Leiden Declaration (Anderson et al. 2027) illustrates the breadth of contemporary biological approaches to semiosis, interpretation, anticipation, and meaning-making, while also revealing the diversity of theoretical commitments associated with these concepts.
 
-Semiosis therefore does not automatically establish representation. Conversely, APS need not require every possible representation to be semiotic in exactly the same sense. The relevant dependencies must be specified for the system being investigated.
+APS engages with these discussions by distinguishing semiosis as the organisation through which differences function as signs and meaning as the interpretive organisation of significance. A sign relation may participate in representation, and representational organisation may contribute to meaningful interpretation. The nature of these relationships, however, depends upon the organisation involved and the theoretical criteria employed.
 
-This distinction also prevents the language of biological meaning from doing premature work. A difference can be significant without thereby being meaningful in the richer interpretive sense, and a semiotic relation can be biologically consequential without the representational status of its components having already been established.
+The distinction can be expressed compactly:
 
 **Significance ≠ Meaning ≠ Representation.**
 
-The symbols mark distinctions, not claims of complete independence. The concepts may become related within particular forms of organisation, but those relations require explanation.
+The symbols indicate conceptual non-equivalence rather than mutual exclusion. A single biological process may participate in all three relationships, but evidence concerning one does not automatically establish the others. The purpose of the distinction is to clarify what requires explanation, not to divide living organisation into independent domains.
 
+[[box:aps-box-semiosis-is-operational]]
 
 <div class="aps-diagram aps-diagram-large">
   <a href="/assets/diagrams/philosophy-semiosis.png"
@@ -236,362 +206,235 @@ The symbols mark distinctions, not claims of complete independence. The concepts
   </p>
 </div>
 
+The relationship between meaning and representation deserves particular care. Symbolic language provides familiar examples in which meaningful interpretation and representational content are closely integrated. Biological cases need not exhibit this relationship in the same form. Evidence supporting representation does not necessarily establish the particular interpretive capacities attributed by an account of meaning, just as evidence of meaningful organisation does not settle every representational commitment that might be proposed.
 
-## Information Does Not Establish Representation
+APS therefore leaves open the possibility that meaning and representation are intimately related in particular forms of organisation without assigning either concept a predetermined position before or after the other.
 
-Information presents a similar problem.
+[[box:significance-is-not-meaning]]
 
-A state can carry information about another state because the two covary statistically or causally. Biological signalling systems can therefore contain highly reliable information without the informational relation itself establishing representation.
+## Cognition and the Representational Question
 
-The distinction becomes especially important where representational language is introduced through terms such as *encoding*, *decoding*, *signal*, *message*, or *internal model*. These terms can be useful scientific shorthand, but their presence does not settle whether the system itself contains representational organisation.
+The relationship between cognition and representation has become one of the central controversies of contemporary cognitive science. Classical computational approaches frequently place representational processing at the centre of cognitive explanation, while embodied, enactive, and dynamical approaches investigate the extent to which cognitive activity can be understood through the organisation of embodied action and environmental interaction.
 
-An internal state may correlate with an environmental condition because that condition causes it. The state may then alter downstream activity. This establishes a causal and potentially informational relation. To describe the state as representing the environmental condition requires a further reason for treating its role as content-bearing or stand-in rather than merely causally mediating.
+APS does not make representation a definitional requirement of cognition. This methodological decision preserves the possibility of investigating cognitive organisation without resolving the representational controversy in advance. It does not establish that cognition can always be explained without representation, nor does it require cognition to be established before representational organisation can arise.
 
-APS therefore separates three questions. Does a relation carry information? Does that information have biological significance for the living system? Does some state or organisation function representationally?
+Memory and anticipation occupy a particularly important place in this debate because they extend the organisation of biological activity beyond immediately prevailing conditions. Yet temporal extension alone cannot resolve the representational question. A persisting internal state may influence present activity simply because previous events have altered the organisation of the system, without that state functioning as a representation of those events. The theoretical challenge is therefore to distinguish the retention of causal history from the retention of content about that history — a distinction that becomes especially consequential when organisms modify their behaviour flexibly in response to circumstances that are no longer present.
 
-The answers need not coincide.
+Anticipatory activity presents a related problem. Organisms may alter their activity before recurrent environmental changes through evolved regulatory mechanisms, entrainment, learned temporal relationships, or other forms of organisation. The fact that a response precedes an event does not establish that the organism predicts or represents that event. A representational interpretation becomes more substantive when identifiable organisation can be shown to function in relation to possible future conditions in ways that satisfy an appropriate criterion of representation.
 
-This is why representation should not be placed automatically after information in an APS sequence. Some information-bearing relations may participate in representation; many need not. The detailed distinctions among forms of biological information are developed in *Information in Biology — An APS Clarification*.
+Counterfactual depth is relevant for similar reasons. Behaviour organised across alternatives that are not presently realised may expose limitations in accounts based solely upon immediate stimulation or fixed regulatory relationships. Nevertheless, neither counterfactual discrimination nor behavioural flexibility constitutes a universal criterion of representation. Some representations may concern presently available conditions, while some forms of flexible activity may be explicable without representational commitment.
 
-## Cognition Does Not Automatically Require Representation
+The contribution of Clark and Toribio (1994) is particularly relevant here because the explanatory demands of different tasks may determine how consequential the representational question becomes. A non-representational account adequate for one kind of activity may encounter difficulties when applied to another. Equally, the successful application of a representational account to one task does not justify its unrestricted extension to other biological phenomena.
 
-The relation between cognition and representation is especially important because many theories identify cognition with representational processing.
+The relationship between cognition and representation must consequently be investigated at the level of the particular capacities and organisational dependencies concerned. Neither concept should be inferred solely from the presence of the other.
 
-APS does not build representation into its definition of cognition.
+## Misrepresentation and Biological Error
 
-Cognition is **the organisation of biological significance across time**. More diagnostically:
+One of the most influential considerations in theories of representation is the possibility of error. A map can misrepresent terrain, a belief can be false, and a perceptual state can concern something that is not present. Such cases suggest that representational content cannot always be identified with the immediate causal circumstances through which a state arises.
 
-> Biological agency becomes cognitive when integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation.
+Biological regulation also fails, but the distinction between regulatory failure and misrepresentation is theoretically important. A physiological response may be ineffective because a mechanism is damaged, a signal is too weak, or environmental conditions exceed the organism's regulatory capacity. These failures need not involve the system representing anything incorrectly.
 
-This criterion requires more than immediate viability-sensitive regulation. A cognitive system must organise significance across temporal and possible relations with sufficient flexibility that its activity cannot be exhausted by fixed or immediately triggered responses.
+Misrepresentation raises a more specific question: whether a state can continue to perform a representational role while its attributed content fails to correspond appropriately to what it represents. Millikan's (1984) account illustrates how the functions and histories of biological systems can provide resources for understanding this distinction. If representational correctness depends partly upon the organisation through which a state acquires its function, the state may retain that function even when the conditions relevant to its successful performance are absent.
 
-Memory, learning, anticipation, context sensitivity, flexible behavioural modulation, and counterfactual depth can all become relevant to this distinction. Yet none individually establishes representation.
+This possibility gives misrepresentation considerable diagnostic importance. It can help distinguish content attribution from a description in which every causal consequence is treated as equally correct. Its evidential force nevertheless depends upon the theory of representation being investigated. APS therefore treats misrepresentation as a potentially informative consideration rather than imposing it as an absolute criterion.
 
-A system might use past experience to alter present behaviour through modified dispositions without representing the remembered event. It might anticipate recurring conditions through temporally organised regulation without constructing a model of the future. It might respond flexibly to alternatives through dynamically organised sensorimotor relations without requiring internal content-bearing states.
+## Investigating Representational Attribution
 
-Representation may nevertheless become explanatory in some cognitive systems. The important point is that cognition establishes a field within which the representation question becomes increasingly substantive; it does not answer that question automatically.
+The preceding discussion suggests that the attribution of representation requires more than identifying a complex behaviour or an information-bearing state. It requires a theoretically specified relationship whose material implementation and organisational role can be investigated.
 
-This gives APS a controlled progression of explanatory questions:
+APS does not presently offer a validated universal diagnostic test for representation. The diversity of representational theories makes such a claim premature. It can, however, identify a series of investigative questions that expose the commitments of particular representational hypotheses.
 
-**Is biological significance present?**
+| Investigative consideration | Explanatory responsibility |
+|---|---|
+| Representational criterion | Specify what counts as representation under the proposed account. |
+| Material implementation | Identify the state, process, structure, or distributed organisation that realises the proposed representation. |
+| Content attribution | Specify what is represented and why that particular content is attributed. |
+| Organisational role | Establish how the proposed representational relationship contributes to the activity of the system. |
+| Context and temporal dependence | Investigate whether the relationship is maintained, transformed, or used across changing circumstances and, where relevant, absent or possible conditions. |
+| Mismatch and error | Determine whether representational error can be distinguished from ordinary causal malfunction or ineffective regulation. |
+| Alternative interpretations | Identify observations or interventions that could discriminate the representational hypothesis from relevant alternatives. |
 
-**Is that significance cognitively organised across time and viability-relevant possibilities?**
+These considerations should not be treated as a mechanical checklist or a set of individually necessary and jointly sufficient conditions. Their purpose is to make representational hypotheses sufficiently explicit that their theoretical commitments and empirical consequences can be examined.
 
-**Does explaining that cognitive organisation additionally require representational states or relations?**
+The importance of the final consideration is methodological. An observation may be compatible with a representational interpretation while also being compatible with an account based upon associative history, regulatory organisation, or sensorimotor dynamics. In such circumstances, the observation alone cannot discriminate between the interpretations. Further investigation must establish whether the alternatives differ in their organisational commitments or empirical consequences.
 
-Each question requires its own evidence.
+This does not mean that a representational hypothesis must demonstrate additional explanatory gain before it can be accepted as an account of biological organisation. It means that the evidence offered in support of the attribution must be appropriate to the claim being made.
 
-<div class="aps-diagram">
+## A Biological Illustration: Deception and Plant Cognition
 
-  <a href="/assets/diagrams/cognition-visual.png" target="_blank" rel="noopener">
-    <img
-      src="/assets/diagrams/cognition-visual.png"
-      alt="Cognition and the representation question within APS"
-      loading="lazy"
-    />
-  </a>
+Contemporary debates about plant cognition bring many of these issues into particularly sharp focus. Artiga (2025) investigates the implications of deception for plant cognition, including the possible relevance of misrepresentation, while Schulte (2025) examines whether plants warrant treatment as representational systems. Their contributions illustrate how apparently similar biological observations can acquire different theoretical significance depending upon the criteria of representation employed.
 
-  <p class="aps-diagram-caption">
-    <strong>Cognition Before Representational Commitment.</strong>
-    Cognition organises biological significance across time and across viability-relevant possibilities. Representation becomes an additional explanatory hypothesis where some of that organisation appears to stand in for, model, or carry content concerning conditions beyond the immediately present situation.
-  </p>
+Consider, as a hypothetical illustration, a plant-associated signalling relationship in which a signal normally covaries with a biologically consequential condition. A receiving organism responds to the signal, but on some occasions the condition with which it usually covaries is absent. Such a relationship may invite description in terms of deception or misrepresentation, particularly where the resulting activity is inappropriate to the circumstances.
 
-</div>
+Several explanatory questions immediately arise. An informational account may characterise the usual relationship between the signal and the condition, while a mechanistic account identifies the processes through which the signal alters activity. An evolutionary explanation may investigate the histories through which the signalling and response relationships developed, and an organisational account may examine their consequences for the viability of the organisms involved.
 
-## When Representation Becomes Plausible
+A representational interpretation introduces a further commitment. It proposes that the receiving system possesses organisation through which the signal, or some state associated with it, functions as carrying content concerning the relevant condition. The absence of that condition might then be interpreted as a case of mismatch or misrepresentation.
 
-Representational explanation becomes increasingly plausible when the activity of a cognitive system depends upon organised states or relations that concern more than their immediate causal circumstances.
+The occurrence of an inappropriate response does not, by itself, establish this interpretation. The response might instead reflect a regulatory mechanism operating under circumstances in which the usual relationship between the signal and its consequences has broken down. Discriminating between these possibilities requires specification of the proposed representational criterion and investigation of the organisation supporting the response.
 
-Counterfactual depth is particularly important. A system capable of modulating activity across alternatives that are not presently realised raises a stronger representation question than a system responding only to current conditions. Temporal projection can likewise matter where activity is organised in relation to future possibilities rather than simply adjusted through fixed anticipatory regulation.
+Relevant evidence might concern whether the system distinguishes the signal from the condition it ordinarily indicates, whether its response varies systematically with context, or whether the proposed representational organisation supports discriminations that competing accounts do not capture. The significance of such evidence would depend upon the particular biological system and the strongest available alternative explanations.
 
-Memory provides another possible case. A persisting internal state may influence present activity because of previous experience. Yet memory alone does not establish representation. The relevant question is whether treating the state as carrying content about the previous event, condition, or relation explains something beyond its causal history and present regulatory effect.
+It is also important to identify whose representational capacities are being investigated. A signalling interaction involving a plant does not establish that the plant itself possesses representational organisation merely because a receiving animal might possess it. Representational attribution must be directed towards the organisation of the particular system concerned.
 
-Similar considerations apply to internal modelling, behavioural simulation, navigation, planning, symbolic manipulation, and hypothetical reasoning. These capacities can provide strong candidates for representational explanation, but the terminology should not decide the issue. Calling a process a *model* or a *simulation* is not evidence that the biological system itself represents what the scientific model attributes to it.
+The illustration therefore does not establish that plants possess or lack representation, nor does it constitute a completed comparative assessment of the arguments advanced by Artiga and Schulte. Its purpose is to demonstrate why biological significance, causal explanation, deception, and representational attribution should not be treated as interchangeable descriptions of the same observation.
 
-Representation should therefore be treated as an explanatory hypothesis whose plausibility increases when the organisation of activity cannot be accounted for adequately without reference to content concerning absent, possible, counterfactual, or otherwise non-immediate conditions.
+## Representation, Predictive Processing, and Formal Models
 
-The question then becomes how that hypothesis should be assessed.
+Predictive-processing and Active-Inference approaches bring the distinction between scientific representation and biological representation into particularly sharp relief. Their formal descriptions frequently employ concepts such as predictions, expectations, hidden states, inference, and generative models. These concepts may provide powerful theoretical resources for investigating biological organisation, but their use raises questions about the relationship between mathematical description and material implementation.
 
-## A Diagnostic Test for Representational Explanation
+A formal model may accurately represent the dynamics of a biological system without establishing that the system itself constructs or consults a corresponding representation. Conversely, a particular predictive-processing account may make substantive commitments concerning materially realised representational organisation. The fact that both accounts employ similar mathematical vocabulary does not make their biological commitments identical.
 
-APS does not presently propose a universal set of necessary and sufficient conditions for biological representation. The diversity of representational theories and biological cases makes such a claim premature.
+The issue is therefore not whether a formalism can be expressed in representational terms, but what interpretation of that formalism is being proposed and what evidence supports it. Where the interpretation attributes representational content to the system, the organisational basis of that attribution requires investigation. Where the claim concerns the predictive or explanatory performance of the formal model, the relevant assessment concerns the model's adequacy for its specified target.
 
-It can, however, identify **diagnostic considerations** that strengthen or weaken a representational interpretation.
+This distinction also prevents APS from treating predictive-processing or Active-Inference approaches as explanatorily subordinate merely because they employ a different theoretical vocabulary. A meaningful comparison must establish whether the approaches address the same question, what dependencies they identify, and what explanatory consequences follow from their respective commitments.
 
-A representational explanation becomes more strongly warranted where:
+## The Spatial and Temporal Organisation of Representation
 
-1. **A materially realised state or organisation can be identified.**  
-   The proposed representation must have some implementation within the biological system rather than existing only in the vocabulary of the observer or scientific model.
+Where representational organisation is established, a further question concerns its material realisation. Representation is often discussed as though its implementation could be identified with a discrete internal state, particularly a neural state. Yet the role of such a state may depend upon relationships involving sensory organisation, bodily activity, environmental structures, developmental history, and learned dispositions.
 
-2. **The state functions in relation to something beyond its immediate causal occurrence.**  
-   Its explanatory role concerns an object, condition, relation, possibility, or state of affairs that need not be currently present.
+The embodied approaches developed by Varela, Thompson, and Rosch (1991) and Thompson (2007) provide important resources for investigating these broader dependencies. Their emphasis upon organism–environment relationships challenges the assumption that the explanatory significance of a cognitive process can always be determined by examining its internal components in isolation.
 
-3. **The state contributes to activity concerning absent, possible, or counterfactual conditions.**  
-   Behaviour or regulation depends upon more than direct response to the immediate environment or a fixed regulatory relation.
+APS approaches this problem through the complementary projections of Agency, Process, and Scale. Agency directs attention towards the viability-oriented activity in which the proposed representation participates. Process concerns the temporal organisation through which representational capacities may be acquired, maintained, or transformed. Scale concerns the spatial and temporal extents across which the relevant dependencies are materially realised.
 
-4. **A sufficiently determinate stand-in or content-bearing relation can be specified.**  
-   It should be possible to say what the proposed state represents and why that content attribution matters to the explanation.
+These projections do not establish that representation is distributed simply because cognitive activity involves distributed processes. A locally measurable state may possess a representational role that depends upon wider relationships, while a widely distributed cognitive process need not be representational throughout its organisation. The explanatory task is to determine which dependencies are relevant to the particular representational capacity under investigation.
 
-5. **Appropriate and inappropriate use can be distinguished.**  
-   The organisation should permit some principled distinction between successful use and mismatch, error, or misrepresentation rather than every causal consequence counting equally as correct.
-
-6. **The representational description adds explanatory work.**  
-   The explanandum should not already be adequately explained by biological significance, causal correlation, information transmission, associative history, regulatory organisation, memory, anticipation, or cognition without representational commitment.
-
-These considerations are diagnostic rather than individually decisive. A candidate representation need not exhibit every feature in the same form, and their presence should not be converted mechanically into a score.
-
-Their purpose is methodological. They require a representational claim to specify what is represented, what materially implements the relation, what difference that relation makes, and why representation explains more than a weaker non-representational description.
-
-A failure to satisfy these questions does not prove that representation is absent. It indicates that the representational attribution has not yet earned explanatory priority.
-
-## Representation and Misrepresentation
-
-The possibility of error provides one particularly useful diagnostic consideration.
-
-If a state genuinely represents something, it should ordinarily be possible for the representational relation to fail in some relevant sense. A map can misrepresent terrain. A belief can be false. A perceptual state can concern something that is not present. A predictive representation can mismatch the condition toward which activity is organised.
-
-Biological regulation also fails, but regulatory failure alone is not necessarily misrepresentation. A physiological response can be ineffective because a mechanism is damaged, a signal is too weak, or environmental conditions exceed the system's regulatory capacity. Nothing in those cases requires the system to have represented the relevant condition incorrectly.
-
-Misrepresentation therefore asks a stronger question: can the proposed content-bearing state continue to function as representing something while failing to correspond appropriately to what it represents?
-
-Where such a distinction can be materially and functionally specified, the representational interpretation becomes stronger. Where every failure can be described fully as causal malfunction or ineffective regulation, representational terminology may add little.
-
-This does not make misrepresentation an absolute criterion. It provides a powerful way of testing whether content attribution is doing explanatory work rather than redescribing causal sensitivity.
-
-## Representation, Memory, and Anticipation
-
-Memory and anticipation are especially important because both concern activity extending beyond the immediately present condition.
-
-A memory trace can modify current behaviour because previous activity changed the system. This temporal dependency does not automatically make the trace a representation. The relevant question is whether the system merely carries the causal consequences of its history or whether some persisting organisation functions in relation to the absent event or condition in a way for which content attribution adds explanation.
-
-Anticipation requires similar discrimination. Many biological systems change activity before a recurrent condition occurs. Such anticipatory organisation may result from evolved regulation, entrainment, learned temporal relations, or cognitive processing. Prediction should not be inferred merely because behaviour occurs in advance of an event.
-
-Representational anticipation becomes more plausible where the system organises activity flexibly across alternative possible futures and where identifiable internal states function differently according to what those futures are taken to involve.
-
-The distinction is therefore not between present and future behaviour as such. It concerns the organisation through which absent or possible conditions make a difference to present activity.
-
-This is where counterfactual depth becomes particularly informative. The richer the system's capacity to organise significance across alternatives that are not currently realised, the more substantive the question becomes whether representational explanation identifies a dependency that simpler regulatory accounts omit.
-
-## Representation and Predictive Processing
-
-Predictive-processing, generative-model, and Active-Inference approaches make the representation question especially visible because their formal descriptions frequently involve models, predictions, hidden states, expectations, and inference.
-
-These terms do not by themselves establish biological representation.
-
-A scientific model may represent a biological system without the biological system possessing a representation corresponding to the variables in the scientific model. Likewise, a formal generative model can provide an effective mathematical description of system dynamics without automatically establishing that the system literally constructs, stores, or consults an internal model in the representational sense.
-
-The appropriate question is therefore not whether the mathematics can be expressed representationally. It is whether a representational interpretation identifies materially implemented organisation that contributes to the explanandum.
-
-In some cognitive systems, internal states may plausibly satisfy strong representational diagnostics. In others, predictive or inferential terminology may function primarily at the level of formal description. These possibilities should not be settled merely by choosing either representational or anti-representational vocabulary.
-
-APS's comparative methodology therefore requires target matching. If APS and a predictive-processing account address the same explanandum, the comparison should identify the dependencies each proposes, determine their material implementation and evidential support, and ask whether representational interpretation contributes explanatory gain. Conceptual difference alone does not establish competition, complementarity, redundancy, or priority.
-
-This comparison is developed more fully in *APS and Contemporary Explanatory Approaches* and *APS and the Free Energy Principle: Organisation, Formalism, and Explanatory Comparison*.
-
-## Representation Is Not Meaning
-
-Representation and meaning should also remain distinct.
-
-The APS account of biological significance begins before either concept. Biological Evaluation generates significance because conditions differ in how they bear upon viability. Significance therefore identifies what matters biologically without requiring the richer claim that the system interprets what matters.
-
-Meaning concerns the interpretive organisation of significance. Representation concerns whether some state or organisation stands in for, models, or carries content concerning something else. These explanatory questions can intersect without becoming identical.
-
-A representation may participate in meaningful interpretation. Symbolic language provides obvious cases in which representational and meaningful relations are closely integrated. Yet the existence of a representation does not by itself establish the full interpretive organisation associated with meaning, and meaning should not be made a prerequisite that every biological representation must already possess.
-
-APS therefore rejects both simple equations:
-
-**Significance = Meaning**
-
-and
-
-**Meaning = Representation**
-
-It also rejects the reverse inference that representation necessarily generates meaning.
-
-The relation among significance, meaning, and representation must instead be established in the organisation being investigated. This preserves the boundary established in *Meaning in Biology — An APS Clarification* while leaving open the possibility that representational capacities become increasingly important within richer forms of mind, selfhood, reflective agency, language, and human interpretation.
-
-[[box:aps-box-meaning-develops-from-evaluative-significance]]
+Similar considerations apply to organised persistence. Representational capacities may contribute to the continuity of living organisation through navigation, resource acquisition, avoidance of harmful conditions, flexible regulation, or anticipation. Their contribution cannot be inferred from their presence alone, since representational activity may also be ineffective or maladaptive. Explaining how representation contributes to persistence therefore requires an account of the material relationships through which its consequences affect continued functioning.
 
 ## Representation and Artificial Systems
 
-Artificial systems provide an important reminder that representational sophistication and biological agency are different explanatory questions.
+Artificial systems provide a useful contrast because they expose the distinction between representational sophistication and biological organisation. Systems capable of manipulating symbols, maintaining internal models, generating predictions, or producing outputs concerning absent conditions may satisfy particular criteria of representation. APS does not require representational organisation to be exclusively biological.
 
-Some artificial systems can manipulate symbols, maintain internal states, model complex relations, generate predictions, and organise outputs in relation to conditions not immediately present. Depending upon the representational criterion being used, such systems may provide strong candidates for representational description.
+The presence of such capacities does not, however, establish biological agency. The latter concerns viability-oriented organisational activity, and its attribution depends upon the organisation of the system rather than upon representational sophistication considered independently.
 
-Nothing in APS requires representation to be exclusively biological.
+This distinction is not a general verdict concerning artificial cognition, artificial meaning, or the possibility of artificial life. It identifies a more limited explanatory boundary: representation alone is insufficient evidence for the viability-oriented, constraint-closed organisation through which APS characterises life.
 
-What does not follow is that representational capacity by itself establishes biological agency. Biological agency is viability-oriented organisational activity, and the presence of sophisticated information processing or representational structure does not by itself establish the organisation APS identifies with life.
+The broader significance of this comparison is that the criteria used to attribute representation should not be confused with those used to identify biological organisation. A system may satisfy one set of criteria without thereby satisfying the other.
 
-The comparison should therefore remain bounded. This article does not attempt to determine the complete status of artificial cognition, artificial meaning, or artificial agency. Its relevant conclusion is narrower:
+## Representational Attribution and Comparative Explanatory Gain
 
-**Representation alone is insufficient to establish biological agency.**
+The preceding discussion has concerned the theoretical and empirical commitments involved in attributing representation to a biological system. A related but distinct question arises when a representational account is claimed to provide additional explanatory gain.
 
-The broader comparison between artificial systems and biological organisation belongs to the dedicated APS treatment of artificial intelligence and biological agency.
+A biological system may possess representational organisation even where a mechanistic explanation already accounts adequately for the phenomenon under investigation. The mechanistic account might describe the processes through which a representational relationship is realised without employing representational vocabulary, or the two accounts might address complementary aspects of the same organisation. In either case, the absence of demonstrated comparative gain would not establish that representation is absent.
 
-## Where Representation Is Materially Organised
+Conversely, a representational model may provide useful predictions or a convenient description without establishing that the biological system possesses the representational organisation attributed to it by the model. The success of the model and the warrant for a particular biological attribution must therefore be assessed separately.
 
-If a biological system possesses representational organisation, its implementation may depend upon relations extending across different spatial and temporal extents.
+| Evidential question | Required achievement |
+|---|---|
+| Is representation attributable to the system? | Evidence supporting the proposed materially implemented representational relationship under a specified theoretical criterion. |
+| Does representation contribute to biological activity? | Evidence identifying the organisational role and consequences of that relationship. |
+| Does representational explanation provide additional gain? | Evidence that the account improves explanation of a specified target relative to the strongest relevant alternative. |
 
-Neural activity, memory systems, sensory organisation, bodily states, learned behavioural dispositions, environmental structures, and social or symbolic resources can all become relevant in particular cases. Their relevance cannot be inferred simply from the fact that they occur at different scales.
+The distinction has important consequences for comparative methodology. Where representational explanation is claimed to advance understanding, the relevant comparison must identify the specified phenomenon, the strongest available comparator, and the dependencies proposed by each account. The question is whether the representational explanation identifies an additional material dependency, establishes a consequential distinction, or provides explanatory resources not already supplied by the alternative.
 
-APS uses **Scale** to ask where the relevant organisation is materially implemented across spatial and temporal extents. The representational question is therefore not whether representation occurs at a particular biological level or whether cognition is inherently multiscale. It is which materially realised relations are necessary to the proposed representational capacity.
+Such a comparison may demonstrate additional explanatory gain, reveal complementarity, establish that the approaches address different questions, or find no additional gain for the target concerned. The available evidence may also leave the comparison unresolved. These outcomes concern the explanatory performance of the accounts under specified conditions; they should not be converted into universal conclusions about the existence or importance of representation.
 
-A neural state may be locally measurable while its representational role depends upon broader organism–environment relations. Conversely, a cognitive activity may depend upon widely distributed processes without representation itself being distributed across every contributing process.
+The same methodological discipline applies to APS itself. An APS account cannot claim priority merely because it distinguishes living organisation from representational content. Its explanatory contribution must be assessed against the strongest relevant alternatives, including those that make substantive representational commitments.
 
-Wider spatial extent does not imply richer representation, and distributed implementation does not automatically establish distributed representational content.
+## Representation Within the APS Explanatory Grammar
 
-The same applies temporally. A representational capacity may depend upon developmental history, learning, memory, or repeated organism–environment interaction. Such temporal dependencies matter where they make a demonstrable difference to the organisation under investigation.
+The place of representation within APS is best understood through its explanatory responsibility rather than through its position in a sequence of biological capacities. The following distinctions summarise the questions developed throughout this article.
 
-Scale-sensitive analysis therefore identifies **where representational dependencies are implemented**, not a hierarchy through which representation progressively emerges.
+| Concept | Principal explanatory question |
+|---|---|
+| Biological agency | What viability-oriented organisational activity occurs? |
+| Biological significance | What matters relative to viability, and why? |
+| Evaluation | How is activity modulated relative to viability? |
+| Information | What informational relationship is present? |
+| Semiosis | When and how does a difference function as a sign? |
+| Meaning | How is significance interpretively organised? |
+| Cognition | What additional capacities support flexible and integrated activity? |
+| Representation | What organisation warrants the attribution of a content-bearing or stand-in relation? |
+| Organised persistence | How is continuity maintained through change? |
 
-## Representation Within APS Explanatory Methodology
+These questions identify distinguishable but potentially complementary explanatory responsibilities. Their ordering does not establish a universal causal, constitutive, developmental, or evolutionary sequence. Particular biological processes may participate in several of the relationships simultaneously, and the dependencies among them may differ across systems and circumstances.
 
-APS does not derive representation from its conceptual architecture.
-
-Agency, Process, and Scale can help organise questions about a candidate representational system. Agency asks what viability-oriented activity is being performed. Process asks how the relevant organisation is maintained and transformed through time. Scale asks where the dependencies supporting that organisation are materially realised across spatial and temporal extents.
-
-None of these analytic projections establishes that representation is present.
-
-Likewise, the presence of biological significance, semiosis, information, cognition, memory, anticipation, or organised persistence does not logically entail representation. These concepts identify different explanatory relations whose connections must be demonstrated.
-
-A representational claim should therefore be treated as a **dependency hypothesis**. It proposes that some content-bearing or stand-in relation makes a material difference to the phenomenon being explained.
-
-Testing that hypothesis requires a specified explanandum. It requires identification of the proposed representational state or organisation, the content or target attributed to it, the material basis through which the relation is implemented, and an appropriate contrast showing what representational description adds.
-
-This makes null results possible. A detailed investigation may show that behaviour initially described as representational is explained adequately through non-representational regulation, learned dynamics, information-bearing correlations, or cognitive organisation without content-bearing states. In that case, APS should accept the null result.
-
-Conversely, where representational description identifies dependencies required to explain flexible activity concerning absent, possible, or counterfactual conditions, the representational hypothesis gains support.
-
-Representation is therefore neither assumed nor prohibited. It must earn its explanatory role.
-
-<div class="aps-diagram">
-
-  <a href="/assets/diagrams/philosophy-clarification-map.png" target="_blank" rel="noopener">
-    <img
-      src="/assets/diagrams/philosophy-clarification-map.png"
-      alt="APS clarification map"
-      loading="lazy"
-    />
-  </a>
-
-  <p class="aps-diagram-caption">
-    <strong>Representation Within APS.</strong>
-    APS distinguishes biological significance, semiosis, information, cognition, meaning, and representation. Representational explanation is warranted where a materially implemented content-bearing or stand-in relation adds explanatory work for a specified explanandum rather than merely redescribing biological responsiveness or cognitive organisation.
-  </p>
-
-</div>
-
-## Why Representation Matters
-
-The representation question matters because representational vocabulary can either clarify biological organisation or conceal what still needs to be explained.
-
-If every information-bearing state is a representation, representation adds little beyond information. If every viability-sensitive response represents the condition to which it responds, representation collapses into biological significance. If every memory or anticipation is representational by definition, the representation question is settled terminologically rather than empirically. If every cognitive process is assumed to manipulate representations, alternative explanations are excluded before comparison begins.
-
-A more discriminating account allows representation to perform substantive explanatory work where the evidence warrants it.
-
-This approach also protects APS from the opposite error. Rejecting representational foundationalism does not justify rejecting representation. Some biological systems may depend upon content-bearing states, internal models, symbolic relations, or other organisation for which representational explanation is indispensable.
-
-The methodological requirement is symmetry. Representational explanations should neither receive automatic priority nor be excluded because APS begins from living organisation. They should be assessed against the explanandum, evidence, material implementation, available alternatives, and explanatory contribution.
-
-This makes representation an empirical and explanatory question rather than a metaphysical commitment imposed in advance.
+The contribution of an explanatory grammar is to make these responsibilities explicit, thereby reducing the risk that evidence supporting one biological attribution will be treated as though it automatically establishes another. Whether this clarification produces measurable scientific or communicative benefits remains a further question for investigation.
 
 ## Conclusion
 
-Representation is not required for life, biological agency, Biological Evaluation, or biological significance. APS also does not build representation into its definition of cognition.
+Representation is neither an indispensable starting point for biological explanation nor a theoretical commitment that can be dismissed simply by emphasising living organisation. Its importance lies in the possibility that particular biological capacities depend upon materially implemented relationships through which states, processes, or structures function as standing in for, modelling, or carrying content concerning something else.
 
-Biological Evaluation generates significance because conditions differ in how they bear upon viability. Cognition develops when integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation. These relations establish increasingly rich biological organisation without representation having to be assumed at either stage.
+The challenge is to identify those relationships without conflating them with the more general phenomena of biological significance, regulation, information, semiosis, meaning, or cognition. These concepts may be closely integrated in living systems, but their integration is a substantive feature of biological organisation rather than a consequence of their proximity within a theoretical vocabulary.
 
-Representation becomes a further explanatory possibility where materially realised states or relations appear to stand in for, model, or carry content concerning conditions beyond their immediate causal occurrence. Absent conditions, possible futures, counterfactual alternatives, memory, simulation, and flexible planning can make this possibility increasingly plausible, but none establishes representation merely by being named.
+The distinction between representational attribution and comparative explanatory assessment is especially important. A representational relationship may be supported by evidence without providing an additional explanatory advantage over an existing account, while a successful representational model may leave unresolved whether its representational structure corresponds to organisation possessed by the biological system.
 
-A representational attribution therefore requires diagnostic scrutiny. What is represented? What materially implements the relation? How does the proposed representation guide activity concerning absent or possible conditions? Can appropriate use be distinguished from mismatch or misrepresentation? Most importantly, what does representational explanation add beyond biological significance, information, regulation, associative history, memory, anticipation, or cognition alone?
+**Evidence that a biological system possesses representational organisation and evidence that representational explanation provides additional explanatory gain are distinct evidential achievements.**
 
-These questions preserve the distinctions required by the wider APS architecture:
+By preserving this distinction, APS leaves representation available as a substantive theoretical and empirical possibility while requiring its organisational commitments and explanatory contribution to be made explicit.
 
-**Significance ≠ Meaning ≠ Representation.**
-
-They also prevent those distinctions from becoming an automatic sequence. Meaning and representation may interact within richer cognitive organisation, but their relation must be established rather than inferred from their position in a conceptual diagram.
-
-The resulting APS position is deliberately conditional. Representation is neither the foundation of biological organisation nor an illusion to be eliminated. It is a substantive explanatory hypothesis whose warrant depends upon the organisation, evidence, and explanandum of the biological system under investigation.
-
-## Key Point
-
-Representation should be attributed when a materially implemented state or organisation functions in relation to something beyond its immediate causal occurrence and when treating that relation as content-bearing or standing in for something adds explanatory work. Biological significance, information, memory, anticipation, semiosis, or cognition alone do not establish representation.
+The question is not whether biological explanation should begin or end with representation. It is where representation belongs in the explanation of particular biological phenomena, and what evidence warrants placing it there.
 
 ## Explanatory Architecture
 
 ### Central Question
 
-When, and on what evidence, does representational description become warranted in explaining a biological system?
+When, and on what evidence, is representational organisation attributable to a biological system, and under what conditions does representational explanation provide additional explanatory gain?
 
 ### Architectural Role
 
-This article provides the APS clarification and diagnostic framework for biological representation. It rejects representation as a prerequisite of life, biological agency, Biological Evaluation, significance, or cognition while leaving representation available as a substantive explanatory hypothesis for appropriate biological systems.
+This clarification article distinguishes representational attribution from neighbouring biological concepts and from comparative explanatory assessment. It identifies the organisational and evidential commitments introduced by representational claims without making representation either foundational or universally derivative.
 
-Its distinctive contribution is diagnostic. Rather than placing representation at a predetermined point in an organisational sequence, the article asks what materially implements a proposed representation, what the state or organisation represents, how it functions in relation to absent, possible, or counterfactual conditions, whether mismatch or misrepresentation can be specified, and what explanatory gain the representational description provides over weaker alternatives.
+Its investigative considerations are provisional rather than a validated diagnostic test.
 
 ### Preceding Explanatory Dependencies
 
-These concepts and articles establish resources required to formulate the representation question. They identify explanatory dependencies within APS rather than chronological stages, hierarchical levels, or a compulsory developmental sequence.
+The article draws upon the following conceptual resources:
 
-- Biological Agency
+- Living organisation
+- Biological agency
 - Viability
-- Biological Evaluation
-- Biological Significance
+- Biological significance
+- Biological evaluation
+- Information
 - Semiosis
-- Information in Biology
+- Meaning
+- Cognition
+- Organised persistence
+
+These resources help formulate the representation question without establishing that every representational capacity presupposes each of them. They identify explanatory relationships rather than chronological stages or a compulsory biological hierarchy.
+
+### Subsequent and Related Explanatory Developments
+
+The distinctions investigated here are developed or applied in discussions of:
+
 - Cognition — Where Does It Belong in Biology?
-- Meaning in Biology — An APS Clarification
-- Persistence — Organised Continuity Through Time
-
-### Diagnostic Considerations for Representation
-
-A representational interpretation becomes more strongly warranted where:
-
-- a materially realised state or organisation can be identified;
-- that state functions in relation to something beyond its immediate causal occurrence;
-- it contributes to activity concerning absent, possible, or counterfactual conditions;
-- a sufficiently determinate stand-in or content-bearing relation can be specified;
-- appropriate use can be distinguished from mismatch, error, or misrepresentation;
-- and representational description explains something not already adequately explained by biological significance, information, regulation, associative history, memory, anticipation, or cognition alone.
-
-These are diagnostic considerations rather than a frozen set of necessary and sufficient conditions.
-
-### Subsequent Explanatory Developments
-
-The distinctions established here are developed, tested, or extended in:
-
+- What Is Meaning?
 - Consciousness — An APS Clarification
 - Mind
 - Selfhood
 - Reflective Agency
-- What Is Meaning?
+- Why Life Is Not Information Processing
 - Why Life Is Not Active Inference
+- Why AI Is Not Biological Agency
 - APS and Contemporary Explanatory Approaches
-- APS and the Free Energy Principle: Organisation, Formalism, and Explanatory Comparison
+- APS and the Free Energy Principle
+
+These relationships identify complementary areas of inquiry rather than a predetermined sequence of organisational development.
 
 ### Related Explanatory Questions
 
-- Why does biological significance not establish representation?
+- What constitutes representational organisation under a specified theoretical account?
 - How does representation differ from information-bearing correlation?
-- When does a semiotic relation become representational?
-- Can cognition occur without representation?
-- What additional evidence warrants moving from cognition to representational explanation?
+- When does a semiotic relationship warrant representational attribution?
+- What relationships exist between representation and meaning?
+- What evidence distinguishes representational from non-representational cognition?
 - What distinguishes memory from representation of the past?
-- When does anticipation warrant representation of the future?
-- Why is counterfactual depth relevant to representational claims?
-- What role does misrepresentation play in identifying genuine representational content?
-- How can representational claims be materially implemented and empirically tested?
-- When is an internal model a model possessed by the biological system rather than a model used by the scientist?
-- Under what conditions does representational explanation provide explanatory gain?
+- When does anticipation warrant representation of possible future conditions?
+- What evidential role does counterfactual depth perform?
+- How can misrepresentation be distinguished from regulatory failure?
+- When does a scientific model correspond to representational organisation within the system itself?
+- What distinguishes evidence of representation from evidence of comparative explanatory gain?
 
 ### Position Within APS
 
-Representation is not a foundational component of APS and is not built into the definitions of life, agency, Biological Evaluation, significance, or cognition. It becomes relevant when the organisation of biological significance across time supports a substantive hypothesis that some materially realised state or relation functions as standing in for, modelling, or carrying content concerning something beyond its immediate occurrence.
+Representation is not a definitional requirement of life, biological agency, evaluation, significance, or cognition within APS. It remains available as a substantive explanatory hypothesis where the relevant representational commitments can be specified and investigated.
 
-The article therefore establishes a controlled boundary between cognition and representational explanation. Cognition makes the representation question increasingly substantive because cognitive systems organise significance across temporal and viability-relevant possibilities. It does not answer that question automatically.
+The article distinguishes representational attribution, organisational consequences, and comparative explanatory contribution.
 
-### Position Within the APS Corpus
+### Integration Within the APS Corpus
 
-This article is the principal APS treatment of **when and whether representational explanation is warranted in biological systems**. It follows the distinctions established in *Information in Biology — An APS Clarification*, *Meaning in Biology — An APS Clarification*, and *Cognition — Where Does It Belong in Biology?* while providing a diagnostic bridge toward later treatments of mind, selfhood, reflective agency, and meaning.
+This article provides the principal APS treatment of representational attribution and explanation. It complements the articles on biological significance, evaluation, information, semiosis, meaning, and cognition by clarifying a distinguishable set of explanatory responsibilities.
 
-Within the **Comparative Explanatory Approaches** programme, it also provides the methodological basis for assessing representational interpretations of predictive processing, generative models, and Active Inference. APS does not assume that such approaches are representational, non-representational, complementary, competing, redundant, or explanatorily subordinate. Those relations must be determined through target-matched comparison of the dependencies and evidence relevant to the specified explanandum.
+Within the Comparative Explanatory Approaches programme, it supports the assessment of representational interpretations of predictive processing, generative models, Active Inference, and other theoretical approaches.
+
+Together, these investigations contribute to an explanatory grammar in which conceptual relationships, material dependencies, and evidential responsibilities are made explicit without being imposed upon biological systems in advance.
