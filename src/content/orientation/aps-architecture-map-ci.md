@@ -6,30 +6,34 @@ type: orientation
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-22
-revised: 2026-09-14
+revised: 2026-12-03
 cluster: conceptual-foundations
 
 abstract: >
-  This article provides a conceptual map of the APS framework and explains
-  how its major pathways fit together. APS investigates living organisation
-  through a viability-oriented account of organised persistence. The framework
-  connects questions concerning persistence, development, ecology, evolution,
-  cognition, diagnosis, social organisation, and philosophy of biology within
-  an integrative analytic architecture organised through the complementary,
-  target-sensitive projections of Agency, Process, and Scale.
+  This article provides a visual and navigational guide to the Agency–Process–Scale
+  (APS) framework. It distinguishes the analytic structure, explanatory grammar,
+  and principal areas of inquiry through which APS investigates living
+  organisation. Seven complementary areas connect questions concerning
+  persistence, development, ecology and evolution, cognition, diagnosis,
+  social organisation, and philosophy of biology. Curated reading routes
+  enable readers to explore these areas according to their interests without
+  presupposing a universal explanatory hierarchy, causal sequence, or
+  compulsory progression through the framework.
 
 relatedGlossaryTerms:
+  - life
   - biological-agency
+  - process
+  - scale
   - viability
   - persistence
   - continuity
   - temporal-organisation
   - constraint
   - constraint-closure
-  - process
-  - scale
   - adaptation
   - evolution
+  - significance
   - evaluation
   - semiosis
   - meaning
@@ -41,511 +45,421 @@ relatedGlossaryTerms:
 
 relatedArticles:
   - what-is-aps
+  - the-core-structure-of-aps-how-the-framework-fits-together
+  - how-aps-concepts-fit-together
   - how-aps-explains-life
   - understanding-aps-the-structure-of-the-framework
-  - the-core-structure-of-aps-how-the-framework-fits-together
   - explanatory-geometry-of-biology
   - persistence-organised-continuity-through-time
-
   - temporal-organisation-and-organised-persistence
   - adaptation-how-living-systems-sustain-themselves-through-change
   - ecology-as-organised-persistence-across-scales
   - evolution
+  - cognition-where-does-it-belong-in-biology
   - diagnosis-as-continuity-analysis
   - aps-as-philosophy-biological-intelligibility
   - aps-and-contemporary-theories
   - how-to-read-this-aps-framework-website
-
 ---
+
+## Architecture Map at a Glance
+
+APS is a proposed explanatory grammar for biology that investigates living organisation through the complementary perspectives of Agency, Process, and Scale.
+
+The framework can be approached through three complementary architectural views:
+
+- **Explanatory Structure:** how APS investigates living organisation.
+- **Explanatory Grammar:** what explanatory questions its principal concepts identify.
+- **Architecture Map:** where those questions are investigated within APS.
+
+This article provides the third of these views, supported by the first two.
+
+Readers can explore seven principal areas of inquiry: persistence and temporality, developmental organisation, ecology and evolution, cognition and mind, diagnosis and evidence, social organisation, and philosophy and comparison.
+
+**These are complementary areas of investigation, not successive stages in a universal account of biological organisation.**
+
+**Where This Article Fits**
+
+*This article provides a visual and navigational guide to the APS framework. Its purpose is to help readers identify the questions, areas of inquiry, and articles most relevant to their interests.*
+
+*Readers seeking an accessible introduction to the framework should begin with [What Is APS?](/orientation/what-is-aps/). The principal account of its conceptual and explanatory architecture is provided in [The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/).*
+
+*[How APS Concepts Fit Together](/orientation/how-aps-concepts-fit-together/) complements these articles by examining the distinctions and relationships among the principal concepts of the framework.*
+
+## Contents
+
+- [Introduction](#introduction)
+- [The APS Explanatory Architecture](#the-aps-explanatory-architecture)
+- [Navigating Biological Inquiry](#navigating-biological-inquiry)
+- [Principal Areas of Inquiry](#principal-areas-of-inquiry)
+  - [Persistence and Temporality](#persistence-and-temporality)
+  - [Developmental Organisation](#developmental-organisation)
+  - [Ecology and Evolution](#ecology-and-evolution)
+  - [Cognition and Mind](#cognition-and-mind)
+  - [Diagnosis and Evidence](#diagnosis-and-evidence)
+  - [Social Organisation](#social-organisation)
+  - [Philosophy and Comparison](#philosophy-and-comparison)
+- [Using APS for Comparative Research](#using-aps-for-comparative-research)
+- [Conclusion](#conclusion)
+- [Explanatory Architecture](#explanatory-architecture)
 
 ## Introduction
 
-Within APS, life is characterised as:
+Biological inquiry addresses an extraordinary diversity of phenomena. The maintenance of cellular organisation, the development of organisms, ecological interactions, evolutionary transformation, cognitive capacities, and responses to perturbation all raise questions that differ in their explanatory targets, methods, and evidential requirements.
 
-> viability-oriented, constraint-closed organisation.
+APS seeks to make relationships among these questions more explicit without reducing their diversity to a single explanatory problem.
 
-APS investigates how such organisation maintains and re-establishes the conditions of its own persistence across change.
+Its biological foundations concern living organisation and organised persistence. Within APS, life is characterised as viability-oriented, constraint-closed organisation, and biological agency as viability-oriented organisational activity. These commitments provide a common conceptual foundation for investigating how living systems maintain and re-establish the conditions of their existence through change.
 
-As the framework has developed, it has expanded into a series of interconnected research and explanatory pathways addressing persistence, development, adaptation, ecology, evolution, cognition, diagnosis, social organisation, and philosophy of biology. These pathways are not independent research programmes gathered under a common label. Within APS, they are connected by shared questions concerning continuity, viability, living organisation, and organised persistence.
+However, a common conceptual foundation does not imply that every biological phenomenon requires the same explanation. Nor does it establish that all biological questions can be arranged within a universal causal hierarchy or developmental sequence.
 
-This article functions as a conceptual map of that architecture. Its purpose is not to replace the individual articles that develop particular parts of the framework, but to help readers understand how the major pathways fit together and to identify useful routes through the site depending on their interests and background.
+The purpose of this article is to make the organisation of the APS framework accessible. Rather than reproducing the detailed arguments developed elsewhere, it identifies the principal areas of inquiry, explains their distinctive concerns, and provides routes into the relevant literature and conceptual resources.
 
-APS is therefore organised not as a collection of isolated topics, but as an integrative analytic framework connecting different questions and explanatory targets across multiple domains of biological inquiry.
+## The APS Explanatory Architecture
 
-> **Where this article fits:** *The Core Structure of APS* provides the canonical account of the framework's conceptual architecture. This article serves a complementary role. Its purpose is to make that architecture visible, helping readers navigate the major pathways, domains, and reading routes that emerge from the wider APS framework.
+The architecture of APS distinguishes how living organisation is investigated, what questions its concepts identify, and how relationships among explanatory targets can be assessed.
 
-## The Explanatory Centre of APS
+These responsibilities are complementary but should not be conflated.
 
-<div class="aps-diagram">
-<a href="/assets/diagrams/explanatory-structure.png" target="_blank" rel="noopener">
-<img
-src="/assets/diagrams/explanatory-structure.png"
-alt="APS explanatory structure showing Agency, Process, and Scale as complementary analytic projections of living organisation"
-loading="lazy"
-/>
-</a>
-<p class="aps-diagram-caption"><strong>APS Explanatory Structure.</strong> Agency, Process, and Scale provide complementary analytic projections of one viability-oriented, constraint-closed living organisation. They distinguish explanatory questions without dividing biological reality into separate components or hierarchical levels.</p>
-</div>
+### Explanatory Structure
 
-*Figure: The core analytic structure of APS. Agency, Process, and Scale are complementary, target-sensitive analytic projections of the same living organisation. They distinguish different explanatory questions without dividing biological reality into components, levels, stages, or independent causes.*
+APS investigates living organisation through three complementary analytic projections:
 
-At the centre of APS lies its account of living organisation. Living systems actively maintain and re-establish conditions relevant to their continued viability while undergoing material, structural, developmental, and environmental change.
+- **Agency:** what living systems do through viability-oriented organisational activity.
+- **Process:** how organisational continuity is maintained despite change.
+- **Scale:** the spatial and temporal extents and materially implemented relations relevant to the phenomenon being explained.
 
-APS characterises life as viability-oriented, constraint-closed organisation and treats **organised persistence** as a principal explanatory target: how living organisation maintains continuity through ongoing change.
+These projections distinguish explanatory questions without dividing living organisation into separate components, levels, stages, or independent causes.
 
-APS investigates this organisation through three complementary analytic projections:
-
-- **Agency** — what living systems do: viability-oriented organisational activity;
-
-- **Process** — how continuity is maintained despite change through ongoing organisational activity;
-
-- **Scale** — where persistence is organised across the spatial and temporal extents and materially implemented relations relevant to the explanandum.
-
-Agency, Process, and Scale are not separate explanatory modules, biological components, levels, stages, or independent causes. They are analytic projections of the same living organisation, distinguishing different explanatory questions without dividing biological reality.
-
-Their relevance is target-relative. A particular biological explanandum may require one, two, or all three projections, and no projection has intrinsic causal or explanatory priority.
-
-Readers new to APS should begin with the core orientation sequence outlined below.
-
-## Core Orientation Pathway
-
-### Recommended Starting Sequence
-
-1. *What Is APS?*
-
-2. *Understanding APS — The Structure of the Framework*
-
-3. *Naturalising Life*
-
-4. *How APS Explains Life*
-
-5. *The Core Structure of APS — How the Framework Fits Together*
-
-6. *APS Architecture Map — Navigating the Framework*
-
-7. *How APS Concepts Fit Together*
-
-Together these articles introduce the central analytic architecture of APS and provide routes into the wider framework.
-
-## APS at a Glance
-
-The APS framework can be approached through several complementary architectural views. These include its methodological and analytic organisation, proposed dependency pathways linking biological and cognitive questions, and research architectures concerning significance and meaning.
-
-These views do not have identical evidential status. Some express canonical APS commitments, some organise explanatory questions, and others represent proposed dependency relations requiring proposition-specific assessment.
-
-<div class="aps-diagram">
-
-  <a href="/assets/diagrams/cognition-overall-architecture.png" target="_blank" rel="noopener">
-    <img
-      src="/assets/diagrams/cognition-overall-architecture.png"
-      alt="APS at a Glance showing methodological, analytic, dependency, cognition, and meaning architectures within the framework"
-      loading="lazy"
-    />
-  </a>
-
-  <p class="aps-diagram-caption">
-    <strong>APS at a Glance.</strong> This diagram provides a historical architectural overview of several APS pathways. Its methodological, analytic, dependency, cognition, and meaning structures should not be read as having identical evidential status. In particular, proposed dependency pathways require proposition-specific assessment and do not by themselves establish causal or developmental succession.
-  </p>
-
-</div>
-
-The remainder of this map directs readers into the principal domains through which these questions are developed. Each pathway investigates a different aspect of living organisation while remaining connected to the wider APS framework.
-
-## Major Continuity Architectures of APS
-
-The diagram below provides a structural overview of major pathways developed within APS.
-
-These pathways investigate different explanatory targets using APS concepts concerned with viability, persistence, continuity, and living organisation. Agency, Process, and Scale are used where the relevant explanatory question calls for those projections; they are not universally or equally required categories of biological explanation.
+Their relevance depends on the explanatory target. No projection has intrinsic causal or explanatory priority, and a particular investigation need not employ all three.
 
 <div class="aps-diagram aps-diagram-large">
-
-<a href="/assets/diagrams/architecture-map.png" target="_blank" rel="noopener">
-  <img
-    src="/assets/diagrams/architecture-map.png"
-    alt="APS architecture map showing Agency, Process, and Scale as complementary analytic projections and a proposed research pathway from agency toward reflective agency"
-    loading="lazy"
-  />
-</a>
-
-</div>
-
-*Figure: The core architecture of APS. Agency, Process, and Scale are complementary, target-sensitive analytic projections of living organisation. The diagram also identifies a proposed APS research pathway from biological agency toward increasingly integrated cognitive and reflective organisation; individual transitions within that pathway retain their proposition-specific evidential status.*
-
-## 1. Persistence and Temporal Organisation
-
-One major pathway within APS develops the temporal organisation of biological persistence.
-
-This pathway explores viability, continuity, adaptation, resilience, temporal organisation, and persistence across time and spatial extent. Within APS, organised persistence directs attention to how living systems maintain continuity through organised transformation rather than by remaining materially or structurally unchanged.
-
-### Key Articles
-
-- *[Persistence — Organised Continuity Through Time](/articles/persistence-organised-continuity-through-time/)*
-
-- *[Viability — The Organising Principle of Biological Persistence](/articles/viability-the-organising-principle-of-biological-persistence/)*
-
-- *[Temporal Organisation and Organised Persistence](/articles/temporal-organisation-and-organised-persistence/)*
-
-- *[Scale, Time, and Persistence](/articles/scale-time-persistence/)*
-
-## 2. Development and Organised Continuity
-
-A second major pathway examines how continuity can be investigated through developmental transformation.
-
-Within APS, development provides an important domain for examining organised persistence because growth, repair, adaptation, ageing, and developmental plasticity involve continuing organisation under changing conditions.
-
-### Key Articles
-
-- *[Development as Organised Persistence](/articles/development-as-organised-persistence/)*
-
-- *[The Developmental Organisation of Life](/articles/the-developmental-organisation-of-life/)*
-
-- *[Development and Biological Continuity](/articles/the-developmental-organisation-of-life/)*
-
-- *[Developmental Stability Is Not Rigidity](/articles/the-developmental-organisation-of-life/)*
-
-The APS developmental pathway therefore asks how living organisation maintains or reconstructs viable continuity across developmental change. This is an APS explanatory framing rather than evidence that organised persistence provides additional explanatory gain for every developmental target.
-
-## 3. Ecology, Adaptation, and Evolution
-
-APS develops an integrative research pathway connecting questions in ecology, adaptation, and evolution.
-
-Within this framework, ecological questions can be examined in relation to the spatial and temporal organisation of organism–environment persistence; adaptation in relation to the reorganisation of viable continuity under changing conditions; and evolution in relation to the historical transformation of organised persistence across generations.
-
-These are APS formulations of the relevant explanatory targets. Their integration within a common framework does not by itself establish additional explanatory power over established ecological, developmental, or evolutionary explanations.
-
-### Key Articles
-
-- *[Ecology as Organised Persistence Across Scales](/articles/ecology-as-organised-persistence-across-scales/)*
-
-- *[Adaptation — How Living Systems Sustain Themselves Through Change](/articles/adaptation-how-living-systems-sustain-themselves-through-change/)*
-
-- *[Evolution as the Historical Transformation of Organised Persistence](/articles/evolution/)*
-
-- *[Physiology and Evolution in APS — Two Temporal Perspectives on the Same Biological Organisation](/articles/physiology-and-evolution-in-aps-two-temporal-perspectives-on-the-same-biological-organisation/)*
-
-Within APS, evolutionary questions are organised through a connected conceptual sequence:
-
-**viability**  
-↓  
-
-**persistence**  
-↓  
-
-**variation**  
-↓  
-
-**adaptation**  
-↓  
-
-**inheritance**  
-↓  
-
-**fitness**  
-↓  
-
-**natural selection**  
-↓  
-
-**evolution**
-
-This sequence is an APS integrative formulation rather than a claim that these concepts constitute a single causal chain or replace established evolutionary mechanisms and explanations. It organises questions concerning how living organisation capable of persistence is historically transformed through variation, inheritance, selection, and other evolutionary processes.
-
-APS therefore resists reducing evolutionary explanation to any single explanatory factor. Its continuity-oriented formulation is intended to organise relations among biological organisation, development, ecology, inheritance, selection, and historical transformation without treating conceptual integration itself as evidence of comparator-relative explanatory superiority.
-
-## 4. Cognition, Information, and Meaning
-
-APS also develops a cognition-and-mind research pathway.
-
-Within APS, information, meaning, representation, and cognition are investigated in relation to viability-oriented living organisation rather than assumed to be defining properties of life. The framework asks whether and under what conditions increasingly integrated organisation supports cognitive capacities that are not exhausted by immediate or fixed regulation.
-
-### Key Articles and Glossary Entries
-
-- *[Evaluation](/glossary/evaluation/)*
-
-- *[Semiosis](/glossary/semiosis/)*
-
-- *[Meaning](/glossary/meaning/)*
-
-- *[Information](/glossary/information/)*
-
-- *[Representation](/glossary/representation/)*
-
-- *[Cognition](/glossary/cognition/)*
-
-- *[Consciousness](/glossary/consciousness/)*
-
-- *[Cognition — Where Does It Belong in Biology?](/articles/cognition-where-does-it-belong-in-biology/)*
-
-Within APS, the principal cognition-and-mind research pathway is organised as:
-
-**Life**  
-↓  
-**Agency**  
-↓  
-**Biological Evaluation**  
-↓  
-**Significance**  
-↓  
-**Integration**  
-↓  
-**Cognition**  
-↓  
-**Mind**  
-↓  
-**Selfhood**  
-↓  
-**Reflective Agency**  
-↓  
-**Meaning**
-
-This pathway represents an APS research architecture rather than a demonstrated causal, developmental, or chronological sequence. Its transitions retain proposition-specific evidential status and require independent assessment. The concepts are not separate substances, modules, components, or hierarchical levels.
-
-Within this architecture, **Biological Evaluation is the process through which agency generates significance**, while cognition concerns the organisation of biological significance across time. More diagnostically, biological agency becomes cognitive when integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation.
-
-A related research pathway examines possible relations among Biological Evaluation, Significance, Meaning, Value, Human Values, Shared Evaluation, Social Norms, Moral Evaluation, Morality, and Ethics.
-
-The diagram below summarises this Evaluation-to-Ethics Architecture.
-
-<div class="aps-diagram">
-
-  <a href="/assets/diagrams/cognition-evaluation-ethics.png" target="_blank" rel="noopener">
+  <a href="/assets/diagrams/explanatory-structure.png" target="_blank" rel="noopener">
     <img
-      src="/assets/diagrams/cognition-evaluation-ethics.png"
-      alt="APS proposed Evaluation-to-Ethics dependency architecture from Biological Evaluation and Significance to Moral Evaluation, Morality, and Ethics"
+      src="/assets/diagrams/explanatory-structure.png"
+      alt="The APS explanatory structure showing Agency, Process, and Scale as complementary, target-sensitive analytic projections of living organisation"
       loading="lazy"
     />
   </a>
-
   <p class="aps-diagram-caption">
-    <strong>The Evaluation-to-Ethics Architecture.</strong>
-    APS proposes this pathway as a research architecture connecting Biological Evaluation, Significance, Meaning, Value, Human Values, Shared Evaluation, Social Norms, Moral Evaluation, Morality, and Ethics. The arrows represent proposed dependencies rather than demonstrated causal or developmental succession. Individual transitions retain their proposition-specific evidential status, and biological viability, social persistence, consensus, or established norms do not by themselves establish moral legitimacy.
+    <strong>The APS Explanatory Structure.</strong> Agency, Process, and Scale provide complementary analytic projections of viability-oriented, constraint-closed living organisation. They distinguish explanatory questions without dividing biological reality into separate components or hierarchical levels.
   </p>
-
 </div>
 
-This architecture provides a research bridge between the cognition-and-mind and social-organisation domains. It asks how viability-relative biological significance may relate to increasingly integrated evaluative, cognitive, social, moral, and reflective organisation without treating those relations as a collectively demonstrated progression.
+Organised persistence is a principal explanatory target of APS rather than a fourth analytic projection. It concerns the continuity of living organisation through material, structural, developmental, and environmental change.
 
-In particular, the transition from social norms to morality is not licensed by persistence, stability, consensus, power, or collective success alone. Moral evaluation introduces the separate question of whether established expectations and practices are justified.
+### Explanatory Grammar
 
-[[box:cognition-pathway]]
+The APS explanatory grammar identifies distinct questions through the concepts used to investigate living organisation.
 
-## 5. Diagnosis, Resilience, and the Empirical Interface
+<div class="aps-diagram aps-diagram-large">
+  <a href="/assets/diagrams/explanatory-grammar.png" target="_blank" rel="noopener">
+    <img
+      src="/assets/diagrams/explanatory-grammar.png"
+      alt="The APS explanatory grammar identifying ten complementary explanatory questions concerning life, agency, organised persistence, affordance, significance, evaluation, semiosis, meaning, cognition, and value"
+      loading="lazy"
+    />
+  </a>
+  <p class="aps-diagram-caption">
+    <strong>The APS Explanatory Grammar.</strong> The principal concepts of APS identify distinct but potentially related explanatory questions concerning living organisation. Their arrangement does not establish a universal causal hierarchy, developmental sequence, or evolutionary pathway. Particular explanatory dependencies require independent specification and assessment.
+  </p>
+</div>
 
-APS also develops a diagnostic research pathway centred on perturbation, malfunction, continuity destabilisation, resilience, compensation, recovery, and breakdown.
+The questions represented in this diagram are:
 
-Within APS, diagnosis can therefore be investigated as:
+- **Life:** What constitutes living organisation?
+- **Agency:** What do living systems do to maintain viable organisation?
+- **Organised Persistence:** How is organisational continuity maintained through change?
+- **Affordance:** What possibilities for activity are available to a living system?
+- **Significance:** What matters to a living system relative to its viability?
+- **Evaluation:** How is activity modulated relative to viability?
+- **Semiosis:** Through what organisation do differences function as signs?
+- **Meaning:** How is what matters interpreted?
+- **Cognition:** What organisational capacities warrant the attribution of cognition?
+- **Value:** What warrants the attribution of importance, desirability, or normative standing?
 
-> continuity analysis within viability-oriented organised persistence.
+These questions identify explanatory responsibilities. They do not imply that every living system exhibits every phenomenon, that each concept corresponds to a distinct biological mechanism, or that the phenomena must arise in a particular order.
 
-### Key Articles
+### Explanatory Dependencies
 
-- *[Diagnosis as Continuity Analysis](/articles/diagnosis-as-continuity-analysis/)*
+Biological explanations frequently require relationships among phenomena, processes, structures, conditions, and organisational capacities to be established.
 
-- *[How to Diagnose a Biological System](/articles/how-to-diagnose-a-biological-system/)*
+APS distinguishes several kinds of explanatory dependency, including conceptual, constitutive, causal, organisational, developmental, evolutionary, and explanatory dependencies.
 
-- *[Malfunction](/glossary/malfunction/)*
+These relationships require different forms of justification. A conceptual relationship does not necessarily establish a causal dependency, and an organisational dependency does not by itself establish a developmental or evolutionary sequence.
 
-- *[Ecological Resilience](/glossary/ecological-resilience/)*
+**The explanatory grammar identifies questions. The dependency architecture investigates relationships. Neither determines the answers in advance.**
 
-This pathway investigates whether perturbation, resilience, repair, compensation, and breakdown can disclose organisational dependencies relevant to biological continuity. Such diagnostic use remains an APS research proposal; conceptual usefulness does not by itself establish a validated APS-specific diagnostic capacity or additional empirical explanatory gain.
+The detailed treatment of these distinctions is provided in [The Core Structure of APS](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/) and [The Explanatory Geometry of Biology](/articles/explanatory-geometry-of-biology/).
 
-## 6. Social Organisation and Distributed Continuity
+## Navigating Biological Inquiry
 
-APS also extends its research programme to questions concerning social organisation.
+The APS Architecture Map brings these architectural commitments into a navigational overview of the framework.
 
-This pathway investigates how communication, cooperation, institutions, culture, technology, and collective knowledge contribute to forms of continuity distributed across organisms, populations, institutions, and other materially realised social arrangements.
+<div class="aps-diagram aps-diagram-large">
+  <a href="/assets/diagrams/aps-navigation-map.png" target="_blank" rel="noopener">
+    <img
+      src="/assets/diagrams/aps-navigation-map.png"
+      alt="The APS Architecture Map showing seven complementary areas of inquiry connected by non-directional lines to the central APS explanatory grammar: persistence and temporality, developmental organisation, ecology and evolution, cognition and mind, diagnosis and evidence, social organisation, and philosophy and comparison"
+      loading="lazy"
+    />
+  </a>
+  <p class="aps-diagram-caption">
+    <strong>The APS Architecture Map — Navigating Biological Inquiry.</strong> Seven complementary areas of inquiry connected through the proposed APS explanatory grammar for biology. The connections indicate shared conceptual and navigational relationships rather than established biological dependencies, a compulsory reading sequence, or an explanatory hierarchy.
+  </p>
+</div>
 
-The extension does not require treating societies, institutions, cultures, or other large-scale systems as biological agents. Nor does Scale designate a higher biological level with intrinsic explanatory priority. Scale instead directs attention to the spatial and temporal extents and materially implemented relations relevant to a particular explanandum.
+The seven areas are distinguished by their principal questions rather than by a division of biological reality into independent domains. They overlap because living organisation can be investigated through different explanatory perspectives.
 
-### Key Articles
+For example, a study of regeneration may involve questions concerning developmental organisation, persistence, physiological regulation, and the evidence through which organisational dependencies are established. An investigation of adaptive behaviour may involve ecological conditions, evolutionary history, evaluation, and cognition.
 
-- *[The Social Organisation of Life](/articles/the-social-organisation-of-life/)*
+The map therefore provides several possible entry points into APS. Readers can move between areas as their explanatory interests develop.
 
-- *[Norms and Social Organisation](/articles/aps-and-norms/)*
+Those approaching APS for the first time may find the following introductory resources particularly useful:
 
-- *[The Social Layer Overview](/articles/the-social-organisation-of-life/)*
+- [What Is APS?](/orientation/what-is-aps/) — the purpose, foundations, and scientific ambitions of the framework.
+- [How APS Explains Life](/orientation/how-aps-explains-life/) — the application of APS to living organisation.
+- [The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/) — the principal account of the explanatory architecture.
+- [How APS Concepts Fit Together](/orientation/how-aps-concepts-fit-together/) — the distinctions and relationships among principal concepts.
+- [The APS Glossary — Why Definitions Matter](/orientation/the-aps-glossary-why-definitions-matter/) — the role of canonical definitions in maintaining conceptual coherence.
 
-This pathway therefore explores how APS concepts concerning continuity, evaluation, and organisation may be extended into social inquiry while preserving the distinction between biological viability, social persistence, normative organisation, and moral legitimacy.
+## Principal Areas of Inquiry
 
-## 7. Philosophy of Biology and Comparative Frameworks
+### Persistence and Temporality
 
-APS also positions itself in relation to broader traditions within philosophy and theoretical biology.
+**Guiding question: How is continuity maintained through change?**
 
-This pathway clarifies similarities and differences between APS and neighbouring approaches. Rather than presenting APS as an isolated or replacement theory, these articles situate it within ongoing debates concerning reductionism, emergence, autonomy, function, information, organisation, agency, and biological explanation.
+Living systems persist through continuing material exchange, physiological activity, structural transformation, and environmental interaction. Their continuity does not depend on remaining materially unchanged.
 
-Conceptual comparison can clarify explanatory targets, commitments, similarities, and differences, but such integration or comparison does not by itself demonstrate that APS is explanatorily superior to established alternatives. Claims of additional explanatory gain require target-matched comparative assessment.
+APS investigates persistence in relation to the organisation through which living systems maintain and re-establish conditions relevant to their viability. Temporal organisation is important because the activities that contribute to continuity occur over different durations and may depend on the coordination of processes extending across time.
 
-### Key Articles
+This area of inquiry examines the relationships among viability, continuity, persistence, adaptation, and temporal organisation. It asks how the continuity of living organisation can be explained without identifying persistence with static stability or assuming that every persistent system is living.
 
-- *[APS as Philosophy — A Viability-Oriented Account](/articles/aps-as-philosophy-biological-intelligibility/)*
+#### Recommended Reading
 
-- *[APS and Contemporary Explanatory Approaches](/articles/aps-and-contemporary-theories/)*
+- [Persistence — Organised Continuity Through Time](/articles/persistence-organised-continuity-through-time/)
+- [Viability — The Organising Principle of Biological Persistence](/articles/viability-the-organising-principle-of-biological-persistence/)
+- [Temporal Organisation and Organised Persistence](/articles/temporal-organisation-and-organised-persistence/)
+- [Scale, Time, and Persistence](/articles/scale-time-persistence/)
 
-- *[Why Philosophy of Biology Matters](/articles/why-philosophy-of-biology-matters/)*
+### Developmental Organisation
 
-- *[Why APS Is Not Holism](/articles/why-aps-is-not-holism/)*
+**Guiding question: How is living organisation transformed during development?**
 
-- *[Why APS Is Not Organicism](/articles/why-aps-is-not-organicism/)*
+Development provides a particularly informative context for investigating continuity through transformation. Growth, differentiation, regeneration, repair, developmental plasticity, and ageing involve changes in the organisation of living systems.
 
-- *[Why Life Is Not Computation](/articles/why-life-is-not-computation-an-aps-clarification/)*
+The explanatory challenge is not simply to describe those changes, but to establish how particular processes generate, maintain, modify, or reconstruct organisation.
 
-- *[Why Life Is Not Intelligence](/articles/why-life-is-not-intelligence-an-aps-clarification/)*
+APS approaches developmental questions through its concern with organised persistence while recognising the independent explanatory responsibilities of developmental mechanisms, genetic regulation, cellular interactions, environmental conditions, and evolutionary history.
 
-Together these articles clarify how APS relates to systems theory, autonomy theory, organisational approaches, computational biology, information-processing frameworks, and other contemporary perspectives within theoretical biology.
+Whether an APS formulation provides additional explanatory insight into a particular developmental phenomenon remains a question for comparative investigation.
 
-## Different Reading Pathways
+#### Recommended Reading
 
-Different readers often enter APS from different backgrounds and interests. The pathways below provide suggested routes through the framework depending on the questions readers wish to explore.
+- [Development as Organised Persistence](/articles/development-as-organised-persistence/)
+- [The Developmental Organisation of Life](/articles/the-developmental-organisation-of-life/)
 
-### For Readers New to APS
+### Ecology and Evolution
 
-Start with:
+**Guiding question: How does living organisation persist in environments and change across generations?**
 
-1. *What Is APS?*
+Living systems depend on relationships with their environments, while biological organisation is historically transformed through evolutionary processes.
 
-2. *Understanding APS*
+Ecology, adaptation, and evolution therefore provide related but distinct explanatory contexts. Ecological investigation addresses relationships among organisms and environments; physiological and developmental investigations may explain responses to changing conditions; evolutionary investigation addresses historical changes in populations and lineages.
 
-3. *Naturalising Life*
+APS seeks to relate these questions through its concern with living organisation and persistence without conflating their explanatory targets.
 
-4. *How APS Explains Life*
+Within this area, several distinctions are especially important:
 
-5. *The Core Structure of APS*
+- **Viability and persistence:** the conditions and organisational activities relevant to the continued existence of living systems.
+- **Variation:** differences among biological entities and the processes through which those differences arise.
+- **Adaptation:** adaptive responses and evolved adaptive characteristics, whose distinct explanatory contexts must be specified.
+- **Inheritance:** the transmission and reconstruction of biological characteristics across generations.
+- **Fitness:** reproductive contribution or expected reproductive success within a specified evolutionary context.
+- **Natural selection:** evolutionary change associated with heritable differences in reproductive success.
+- **Evolution:** historical biological transformation through selection, drift, mutation, gene flow, and other relevant processes.
 
-### For Readers Interested in Persistence and Temporality
+These concepts identify interconnected explanatory questions. They do not constitute a single causal chain.
 
-Recommended pathway:
+In particular, explaining how a characteristic contributes to present viability is not equivalent to explaining its evolutionary origin or historical maintenance.
 
-1. *Persistence — Organised Continuity Through Time*
+#### Recommended Reading
 
-2. *Viability — The Organising Principle of Biological Persistence*
+- [Ecology as Organised Persistence Across Scales](/articles/ecology-as-organised-persistence-across-scales/)
+- [Adaptation — How Living Systems Sustain Themselves Through Change](/articles/adaptation-how-living-systems-sustain-themselves-through-change/)
+- [Evolution as the Historical Transformation of Organised Persistence](/articles/evolution/)
+- [Physiology and Evolution in APS — Two Temporal Perspectives on the Same Biological Organisation](/articles/physiology-and-evolution-in-aps-two-temporal-perspectives-on-the-same-biological-organisation/)
 
-3. *Temporal Organisation and Organised Persistence*
+### Cognition and Mind
 
-4. *Scale, Time, and Persistence*
+**Guiding question: When are cognitive and mental explanations warranted?**
 
-5. *Adaptation — How Living Systems Sustain Themselves Through Change*
+The relationship between living organisation and cognition raises questions concerning biological significance, regulation, evaluation, information, semiosis, meaning, representation, and the organisational capacities associated with cognition and mind.
 
-### For Readers Interested in Development
+APS approaches these questions by distinguishing biological agency from cognition and by avoiding the assumption that all viability-oriented activity requires interpretation, representation, or mental organisation.
 
-Recommended pathway:
+Several distinctions guide this area of inquiry:
 
-1. *Development as Organised Persistence*
+- **Significance and evaluation:** what matters to a living system is distinct from how its activity is modulated relative to viability.
+- **Significance and meaning:** something can matter to a living system without being interpreted by it.
+- **Information and representation:** the availability or transmission of information does not by itself establish representational organisation.
+- **Agency and cognition:** viability-oriented organisational activity does not by itself warrant the attribution of cognition.
+- **Cognition and mind:** evidence supporting a cognitive attribution does not automatically establish every capacity associated with mind, consciousness, selfhood, or reflective agency.
 
-2. *Development and Biological Continuity*
+These distinctions preserve the possibility of biological continuity without assuming explanatory equivalence. The organisational relationships among the relevant phenomena must be investigated rather than inferred from their conceptual association.
 
-3. *Developmental Stability Is Not Rigidity*
+Questions concerning mind, selfhood, reflective agency, and meaning therefore remain legitimate areas of biological and philosophical investigation without being arranged into a compulsory succession of organisational achievements.
 
-4. *The Developmental Organisation of Life*
+#### Recommended Reading
 
-### For Evolutionary Theorists
+- [What Is Biological Significance?](/articles/what-is-biological-significance/)
+- [Evaluation — How Living Systems Modulate Activity Relative to Viability](/articles/evaluation-how-living-systems-modulate-activity-relative-to-viability/)
+- [What Is Meaning?](/articles/meaning/)
+- [Meaning in Biology — An APS Clarification](/articles/meaning-in-biology-an-aps-clarification/)
+- [Cognition — Where Does It Belong in Biology?](/articles/cognition-where-does-it-belong-in-biology/)
 
-Recommended pathway:
+#### Associated Glossary Entries
 
-1. *Evolution as the Historical Transformation of Organised Persistence*
+- [Evaluation](/glossary/evaluation/)
+- [Semiosis](/glossary/semiosis/)
+- [Meaning](/glossary/meaning/)
+- [Information](/glossary/information/)
+- [Representation](/glossary/representation/)
+- [Cognition](/glossary/cognition/)
+- [Consciousness](/glossary/consciousness/)
 
-2. *Variation*
+### Diagnosis and Evidence
 
-3. *Adaptation*
+**Guiding question: What can perturbation and recovery reveal about living organisation?**
 
-4. *Inheritance*
+The organisation of living systems can sometimes be investigated through the consequences of disruption. Perturbation, malfunction, compensation, repair, resilience, and breakdown may reveal relationships that are less apparent during ordinary functioning.
 
-5. *Fitness*
+APS approaches diagnosis through questions concerning the maintenance, destabilisation, and recovery of organised persistence.
 
-6. *Natural Selection*
+This approach directs attention to the conditions and activities upon which particular forms of biological continuity depend. However, establishing those dependencies requires appropriate empirical evidence. Observing disruption or recovery does not by itself identify the mechanisms responsible or establish the explanatory importance of a particular organisational relationship.
 
-7. *Biological Individual*
+The diagnostic programme therefore provides a context in which APS concepts and explanatory proposals can be investigated against established biological approaches.
 
-### For Readers Interested in Cognition, Information, and Meaning
+Its potential usefulness should be distinguished from demonstrated APS-specific diagnostic capacity.
 
-Recommended pathway:
+#### Recommended Reading
 
-1. **Biological Evaluation**
-2. **Biological Significance**
-3. **Cognition — Where Does It Belong in Biology?**
-4. **Information in Biology — An APS Clarification**
-5. **Semiosis — How Differences Come to Matter in Living Systems**
-6. **Representation — When and Whether It Arises in Biological Systems**
-7. **Meaning in Biology — An APS Clarification**
-8. **Mind, Selfhood, and Reflective Agency**
+- [Diagnosis as Continuity Analysis](/articles/diagnosis-as-continuity-analysis/)
+- [How to Diagnose a Biological System](/articles/how-to-diagnose-a-biological-system/)
+- [Malfunction](/glossary/malfunction/)
+- [Ecological Resilience](/glossary/ecological-resilience/)
 
-### For Readers Interested in Diagnosis and Empirical Application
+### Social Organisation
 
-Recommended pathway:
+**Guiding question: How is continuity organised through collective activity?**
 
-1. *Diagnosis as Continuity Analysis*
+Living organisms participate in collective activities that can contribute to forms of organisation extending beyond individual organisms.
 
-2. *How to Diagnose a Biological System*
+Communication, cooperation, cultural transmission, institutional practices, and technological arrangements provide contexts in which continuity may depend on relationships distributed across individuals, material resources, and environments.
 
-3. *Malfunction*
+APS explores whether its concepts concerning organisation, activity, continuity, and scale can contribute to the investigation of such phenomena.
 
-4. *Ecological Resilience*
+This extension requires particular care. The persistence of a society or institution does not establish that it is a biological agent, and the organisational relationships sustaining collective activity need not be equivalent to those constituting living organisms.
 
-### For Readers Interested in Social Organisation
+Similarly, biological significance, social persistence, normative expectations, and moral justification identify distinct explanatory and evaluative responsibilities.
 
-Recommended pathway:
+The existence, stability, or success of a social arrangement does not by itself establish its ethical legitimacy.
 
-1. *The Social Organisation of Life*
+The social extension of APS therefore remains a bounded research programme whose conceptual applicability and explanatory usefulness require independent assessment.
 
-2. *Social Continuity and Organised Persistence*
+#### Recommended Reading
 
-3. *APS and Norms*
+- [The Social Organisation of Life](/articles/the-social-organisation-of-life/)
+- [Norms and Social Organisation](/articles/aps-and-norms/)
 
-4. *Social Organisation and Distributed Persistence*
+### Philosophy and Comparison
 
-### For Philosophers of Biology
+**Guiding question: How do biological explanations relate, and how can they be assessed?**
 
-Recommended pathway:
+APS is situated within a wider landscape of biological and philosophical inquiry. Its concerns intersect with autonomy theory, organisational biology, systems theory, process philosophy, evolutionary biology, enactivism, biosemiotics, and other approaches to living organisation.
 
-1. *APS as Philosophy*
+Understanding these relationships is important both for clarifying what APS proposes and for determining whether its proposals provide anything beyond existing explanatory resources.
 
-2. *APS and Contemporary Explanatory Approaches*
+Conceptual comparison can identify similarities, differences, complementary perspectives, and disagreements concerning explanatory targets. It can also expose assumptions that might otherwise remain implicit.
 
-3. *Why Philosophy of Biology Matters*
+However, conceptual differentiation does not establish additional explanatory power. A distinctive formulation may express an established biological insight in different terminology without improving its explanation.
 
-4. *Why APS Is Not Holism*
+This area of inquiry therefore connects the conceptual development of APS with its scientific accountability.
 
-5. *Why APS Is Not Organicism*
+#### Recommended Reading
 
-## APS as an Organising Framework
+- [APS as Philosophy — A Viability-Oriented Account](/articles/aps-as-philosophy-biological-intelligibility/)
+- [APS and Contemporary Explanatory Approaches](/articles/aps-and-contemporary-theories/)
+- [Why Philosophy of Biology Matters](/articles/why-philosophy-of-biology-matters/)
+- [Why APS Is Not Holism](/articles/why-aps-is-not-holism/)
+- [Why APS Is Not Organicism](/articles/why-aps-is-not-organicism/)
+- [Why Life Is Not Computation](/articles/why-life-is-not-computation-an-aps-clarification/)
+- [Why Life Is Not Intelligence](/articles/why-life-is-not-intelligence-an-aps-clarification/)
 
-APS is not intended to replace existing biological research programmes or established biological explanations. It provides an integrative analytic framework for investigating questions concerning living organisation, viability, continuity, and organised persistence while remaining compatible with independently established mechanistic, developmental, evolutionary, ecological, physiological, and other biological explanations.
+## Using APS for Comparative Research
 
-Its principal demonstrated contribution at the present stage is bounded analytic and methodological organisation: clarifying explanatory targets, distinguishing questions, exposing dependencies for assessment, and connecting research pathways without treating conceptual integration itself as evidence of biological truth or explanatory superiority.
+The Architecture Map provides routes into the conceptual and empirical investigations developed within APS. It should not be interpreted as a map of established APS explanatory achievements.
 
-Within those limits, APS aims to provide:
+The framework proposes several potentially valuable contributions, including conceptual precision, explicit explanatory relationships, cross-domain integration, empirical assessability, and improved scientific communication. Whether these contributions are realised, and whether they provide advantages over established approaches, requires investigation.
 
-- an explicit organisational account of life within the framework;
+A comparative assessment should begin by identifying a particular explanatory target and determining how that target is addressed by the strongest relevant existing explanation.
 
-- a coherent analytic structure for investigating biological organisation;
+The assessment can then investigate whether APS:
 
-- ways of relating questions concerning mechanism, function, development, evolution, ecology, cognition, and diagnosis without collapsing their distinct explanatory targets;
+- clarifies the explanatory question or exposes an important distinction;
+- makes a relevant organisational relationship more explicit;
+- identifies an empirical dependency or evidential requirement;
+- provides a formulation that can be transferred usefully to another explanatory context; or
+- offers additional explanatory insight not already available through the established alternative.
 
-- and an integrative architecture through which claims about organised persistence can be formulated and subjected to further comparative and empirical assessment.
+Such investigations must remain open to different outcomes. APS may provide a positive contribution, a useful transfer of explanatory structure, or no demonstrable additional gain for the target under consideration.
 
-Agency, Process, and Scale provide complementary, target-sensitive analytic projections within this architecture. They are not universally necessary dimensions of biological explanation, and no projection has intrinsic causal or explanatory priority.
+These outcomes should be distinguished rather than treated as equivalent forms of success.
 
-Organised persistence is a principal APS explanatory target rather than a fourth projection. It identifies the problem of how living organisation maintains continuity through material, structural, developmental, and environmental change. Whether APS provides additional explanatory gain for a particular organised-persistence target must be established by target-matched comparison rather than inferred from the coherence of the framework.
+In particular, conceptual integration should not be confused with empirical confirmation, and the usefulness of an explanatory vocabulary should not be confused with the discovery of a new biological mechanism.
 
-Comparative explanatory methodology remains independently applicable. Its standards can be used to assess APS, neighbouring frameworks, and established biological explanations alike; they do not constitute substantive evidence for APS biological claims.
+The value of the APS research programme depends on its capacity to make these distinctions explicit and to revise its claims where comparative assessment warrants doing so.
 
-## How to Use This Map
+## Conclusion
 
-Readers do not need to follow every pathway in sequence.
+The APS Architecture Map provides a way of navigating a framework concerned with living organisation, biological agency, and organised persistence.
 
-Some will arrive through questions about evolution. Others may be interested primarily in development, cognition, diagnosis, ecology, social organisation, or philosophy of biology. The purpose of the architecture map is therefore not to prescribe a single route through APS but to make the structure of the framework visible so that readers can identify pathways most relevant to their interests.
+Its three complementary architectural views distinguish the analytic perspectives through which APS investigates living organisation, the explanatory questions identified by its principal concepts, and the areas of inquiry in which those questions are developed.
 
-As the framework continues to develop, additional pathways may emerge and existing research pathways may be revised as their individual propositions are assessed.
+Readers need not follow a single route through this material. The framework can be approached through questions concerning development, evolution, cognition, ecology, diagnosis, philosophy, or other aspects of biological organisation.
 
-Within APS, organised persistence remains a principal explanatory target.
+What connects these areas is not a universal sequence of biological phenomena, but a proposed explanatory grammar through which distinct questions, relationships, and evidential responsibilities can be formulated and assessed.
 
-Agency, Process, and Scale provide complementary analytic projections through which APS investigates living organisation where those projections are relevant to the explanandum.
+**The Architecture Map identifies where biological questions are investigated. It does not determine how those questions must be answered.**
 
-The various domains of APS provide research contexts in which questions concerning continuity, organisation, maintenance, transformation, and extension can be investigated without assuming that every domain requires the same explanatory categories or that conceptual integration demonstrates explanatory superiority.
+The framework's conceptual coherence provides a basis for investigation and communication. Its scientific usefulness and comparative explanatory achievements remain matters for assessment.
 
-## Key Point
+## Explanatory Architecture
 
-APS is best understood as an integrative analytic framework connecting multiple research and explanatory pathways rather than as a collection of independent topics or a universal explanatory grammar for biology.
+### Central Question
 
-Persistence, development, ecology, evolution, cognition, diagnosis, social organisation, and philosophy of biology raise different explanatory questions. APS provides a structured way of relating those questions through its concern with living organisation and organised persistence while preserving their target differences, proposition-specific evidential status, and the independence of established biological explanations.
+How can readers navigate the APS framework and identify the conceptual resources, explanatory questions, and areas of inquiry relevant to their interests?
 
-This architecture map is therefore a guide to the APS research programme: what its major pathways investigate, how they are related within the framework, and where claims require further empirical or comparative assessment.
+### Architectural Role
+
+This article provides the principal visual and navigational overview of APS. It distinguishes the explanatory structure, explanatory grammar, and areas of inquiry without reproducing the detailed conceptual and scholarly arguments developed elsewhere.
+
+### Preceding Explanatory Dependencies
+
+The map draws upon the APS account of living organisation, biological agency, organised persistence, and the complementary analytic projections of Agency, Process, and Scale. Its organisation also depends on the distinctions established within the APS explanatory grammar and dependency architecture.
+
+### Subsequent and Related Explanatory Developments
+
+The seven areas of inquiry provide routes into investigations of persistence, developmental organisation, ecology and evolution, cognition and mind, diagnosis and evidence, social organisation, and philosophy and comparison. These investigations may develop new explanatory relationships or revise existing proposals as evidence and argument warrant.
+
+### Related Explanatory Questions
+
+How are distinct biological questions related without being conflated? How should explanatory dependencies be specified? What distinguishes conceptual integration from empirical confirmation or additional explanatory gain? How can a common explanatory architecture preserve the diversity of biological inquiry?
+
+### Position Within APS
+
+The Architecture Map is an orientation resource rather than an independent biological theory or a demonstration of APS explanatory superiority. It makes the organisation of the framework accessible while preserving the distinct responsibilities of its conceptual, empirical, comparative, and philosophical investigations.
+
+### Integration Within the APS Corpus
+
+This article complements [What Is APS?](/orientation/what-is-aps/), [The Core Structure of APS](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/), and [How APS Concepts Fit Together](/orientation/how-aps-concepts-fit-together/). Together these resources introduce the purpose, architecture, conceptual relationships, and navigational organisation of the framework.
