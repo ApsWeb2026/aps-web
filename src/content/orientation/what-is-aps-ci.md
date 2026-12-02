@@ -119,7 +119,7 @@ The central framework commitment of APS is straightforward:
 
 This is a canonical APS commitment, not a claim that the definition has already been shown to be uniquely correct, necessary and sufficient, or superior to the strongest relevant alternatives.
 
-This definition identifies organisation, rather than persistence alone, as the starting point. Living systems are organised in ways that continually maintain and re-establish conditions required for their continued functioning. Some conditions support that continuation while others undermine it. APS describes this difference as **viability**.
+This definition identifies organisation, rather than persistence alone, as the starting point. Living systems are organised in ways that continually maintain and re-establish conditions required for their continued functioning. Viability concerns the conditions under which living organisation can continue. Because different conditions can support or undermine that continuation, living organisation establishes real differences in their biological significance. These differences do not depend upon their detection, evaluation, or interpretation by the living system.
 
 Living organisation is also **constraint-closed**. The processes of life are channelled and regulated by constraints that depend, directly or indirectly, upon the operation of other constraints within the same organisation. The organisation thereby participates in maintaining the conditions through which its own activity remains possible. Constraint closure and viability identify different features of this organisation: closure concerns the mutual maintenance of organisational constraints, while viability concerns the conditions under which the organisation can continue.
 
@@ -221,7 +221,9 @@ APS therefore asks a more limited comparative question:
 
 > How, where relevant, do different biological explanations bear upon living organisation and its continuity through change?
 
-Organised persistence can provide a candidate target for such comparison. Physiology may explain regulatory processes involved in maintaining functioning; development may explain organised transformation across a life course; ecology may explain organism–environment relations; APS formulates evolution as historical transformation of viability-oriented, persistence-sustaining organisation across generations; and APS investigates cognition in terms of the organisation of biological significance across time. These explanations retain their own explananda and standards of adequacy. Their possible relationship to organised persistence is something to be investigated, not assumed. The evolutionary formulation remains integrative: it did not demonstrate additional explanatory power on the tested developmental–evolutionary target.
+Organised persistence can provide a candidate target for such comparison. Physiology may explain regulatory processes involved in maintaining functioning; development may explain organised transformation across a life course; ecology may explain organism–environment relations; and APS formulates evolution as historical transformation of viability-oriented, persistence-sustaining organisation across generations. Cognition raises further questions concerning the organisational capacities that support flexible and integrated activity and the evidence that warrants their attribution as cognitive.
+
+These explanations retain their own explananda and standards of adequacy. Their possible relationship to organised persistence is something to be investigated, not assumed. The evolutionary formulation remains integrative: it did not demonstrate additional explanatory power on the tested developmental–evolutionary target.
 
 Agency, Process, and Scale can assist that investigation by directing attention to complementary aspects of the living organisation involved without requiring every biological explanation to employ all three projections. Agency asks what living systems do in relation to viability. Process asks how organisational continuity is maintained despite change. Scale asks which spatial and temporal extents, and which materially implemented relations among them, are relevant to the explanatory problem. The projections do not require every biological explanation to answer all three questions.
 
@@ -231,25 +233,21 @@ Relating explanations through organised persistence can clarify how their questi
 
 ## Cognition in APS
 
-Cognition provides an important test of the distinction between living organisation in general and capacities that arise only within some living systems. APS therefore investigates how cognition can arise within living organisation without identifying cognition with life itself.
+Cognition provides an important test of the distinction between the organisation characteristic of life and the additional capacities that particular living systems may exhibit. APS approaches cognition as a biological phenomenon without identifying cognition with life itself or assuming that every form of adaptive biological activity is cognitive.
 
-Life and cognition are not equivalent. All living systems exhibit biological agency, but biological agency does not by itself establish cognition. APS therefore begins with a distinction between the viability-oriented activity characteristic of life and the additional organisation required for cognitive activity.
+Living organisation establishes the conditions under which things can matter to a living system. Biological agency concerns the viability-oriented organisational activity of that system. **Biological significance** concerns the relevance of conditions, events, activities, or possibilities relative to viability, while **biological evaluation** concerns the modulation of activity relative to viability.
 
-A central step is **Biological Evaluation**: the process through which agency generates significance. Conditions encountered by a living system can differ in their consequences for viability, and organised activity can respond to those differences. APS calls the relationally real product of this evaluation **biological significance**.
+These distinctions matter because conditions can be biologically significant without being detected, evaluated, or interpreted by the living system. Conversely, evidence that a system modulates its activity relative to viability does not, by itself, establish that the activity is cognitive.
 
-But evaluation alone is not cognition. Immediate responses, fixed regulatory relations, and viability-sensitive activity can occur without the additional organisation APS associates with cognitive processes. Cognition requires biological significance to be integrated and organised across time so that activity can be modulated in relation to viability-relevant possibilities extending beyond the immediately present condition.
+The investigation of cognition therefore raises further explanatory questions. What organisational capacities enable a living system to integrate information, coordinate activity, learn from previous experience, or respond flexibly to changing circumstances? Under what conditions do such capacities warrant attribution as cognitive rather than being adequately explained through other forms of biological regulation?
 
-The resulting pathway can be stated in simplified form:
+Temporal organisation, integration, learning, and anticipation may contribute to cognitive activity, but their presence does not independently establish cognition. Their explanatory relevance must be demonstrated in relation to the particular system and phenomenon under investigation.
 
-> **Biological Agency → Biological Evaluation → Significance → Integration → Cognition**
+**Biological continuity does not entail explanatory equivalence.** Cognition can be investigated as materially realised within living organisation without treating it as an inevitable consequence of agency or as the culmination of a universal sequence of organisational achievements.
 
-This is an explanatory pathway, not a sequence of separate substances, modules, hierarchical levels, or inevitable evolutionary stages. Each distinction identifies additional organisational requirements relevant to the explanatory question being asked.
+The same discipline applies to meaning, mind, selfhood, and reflective agency. Each raises further explanatory questions whose answers require appropriate evidence. Their conceptual relationships do not independently establish causal, developmental, or evolutionary dependencies.
 
-APS therefore treats cognition as continuous with living organisation without collapsing cognition into life. Biological agency provides the organisational context within which cognition can arise, while cognition involves forms of integrated, temporally extended organisation that are not required for life as such.
-
-This section states APS propositions rather than comparator-validated conclusions. Biological Evaluation and significance remain conditional and untested as sources of additional explanatory gain, while the APS minimal-cognition discriminator remains an open, testable hypothesis.
-
-More elaborate forms of cognitive organisation may contribute to mind, selfhood, reflective agency, and meaning. APS investigates the biological-organisational pathway toward these phenomena while maintaining a boundary between explaining their organisational conditions and claiming to explain subjective experience itself.
+APS therefore investigates the organisational foundations of biological cognition while keeping two questions distinct: what evidence warrants the attribution of cognition, and what evidence establishes additional explanatory gain from an APS account? The former does not depend upon the latter, and neither can be settled by conceptual formulation alone.
 
 ## What APS Proposes to Add
 
@@ -269,15 +267,29 @@ APS is not a rejection of mechanisms. Mechanistic explanations remain indispensa
 
 APS is not a form of simple holism, nor is it a revival of classical organicism. Its explanatory position is organisational. Living systems contain components and mechanisms, but their biological significance can also depend upon the organisation within which their activities occur. APS investigates such organisational relations without treating the whole as an independent cause or assigning automatic explanatory priority to a larger scale.
 
-APS also does not identify life with cognition, computation, intelligence, consciousness, or information processing. These phenomena may occur within particular living systems and may require explanation in their own right, but none defines life as such. Life does not require cognition; cognition presupposes life.
+APS also does not identify life with cognition, computation, intelligence, consciousness, or information processing. These phenomena may occur within particular living systems and may require explanation in their own right, but none defines life as such. Biological agency does not presuppose cognition, and evidence of living organisation is not sufficient to establish cognitive organisation. Whether cognitive capacities can also be realised in non-living systems is a separate explanatory question.
 
 Nor does APS treat Agency, Process, and Scale as three constituents whose interaction produces life or organised persistence. They are complementary analytic projections of one living organisation: Agency concerns what living systems do; Process concerns how continuity is maintained despite change; and Scale concerns across what spatial and temporal extents, and through what materially implemented relations among them, persistence is organised.
 
 These distinctions belong to APS's organisational account of life. They provide claims to be investigated and compared, not an alternative biological substance, mechanism, or explanatory level.
 
-For readers interested in these distinctions, APS provides detailed clarification articles including:
+For readers interested in these distinctions, APS provides detailed clarification articles examining its relationships with other approaches to biological organisation and explanation:
 
-For a comparison of APS with other approaches to living organisation, see [**APS and Contemporary Theories**](/articles/aps-and-contemporary-theories/).
+- [**Why APS Is Not Hierarchical**](/articles/why-aps-is-not-hierarchical/)
+- [**Why APS Is Not Holism**](/articles/why-aps-is-not-holism/)
+- [**Why APS Is Not Organicism**](/articles/why-aps-is-not-organicism/)
+- [**Why Life Is Not a Machine**](/articles/why-life-is-not-a-machine/)
+- [**Why Life Is Not Autopoiesis**](/articles/why-life-is-not-autopoiesis/)
+- [**Why Life Is Not Enactivism**](/articles/why-life-is-not-enactivism/)
+- [**Why Life Is Not Computation**](/articles/why-life-is-not-computation-an-aps-clarification/)
+- [**Why Life Is Not Information Processing**](/articles/why-life-is-not-information-processing/)
+- [**Why Life Is Not Control Theory**](/articles/why-life-is-not-control-theory/)
+- [**Why Life Is Not Active Inference**](/articles/why-life-is-not-active-inference/)
+- [**Why Life Is Not DNA’s Way of Making More DNA**](/articles/why-life-is-not-dnas-way-of-making-more-dna/)
+- [**Why Life Is Not Intelligence**](/articles/why-life-is-not-intelligence-an-aps-clarification/)
+- [**Why AI Is Not Biological Agency**](/articles/why-ai-is-not-biological-agency/)
+
+For a broader comparison of APS with other approaches to living organisation, see [**APS and Contemporary Theories**](/articles/aps-and-contemporary-theories/).
 
 Together these articles locate APS more precisely within the wider landscape of contemporary biological explanation.
 
@@ -301,7 +313,11 @@ The same approach informs APS work on function, normativity, purpose, individual
 
 APS therefore does not seek to reduce biology to a single mechanism, component, theory, or explanatory vocabulary. It proposes an organisational account of Life and asks what explanatory work that account can do.
 
-Its success ultimately depends upon that test: **whether APS reveals explanatory relationships, distinctions, dependencies, or questions that the strongest relevant established explanations do not already provide.**
+IThe contribution of APS must be assessed at several distinct levels. Its conceptual precision, empirical assessability, explanatory coherence, integrative capacity, and communicative usefulness can each be investigated without presupposing additional comparative explanatory gain.
+
+Where APS claims an explanatory advance, however, the decisive question remains whether it enables us to explain, distinguish, or infer something beyond the strongest relevant established account of the same biological phenomenon.
+
+**The usefulness of an explanatory grammar and the demonstration of additional explanatory gain are distinct achievements, each requiring appropriate evidence.**
 
 APS investigates how living organisation works—and what explaining that organisation adds to biology.
 
@@ -314,22 +330,32 @@ APS investigates how living organisation works—and what explaining that organi
 
 For a comparison with other approaches in contemporary biology, see [**Five Perspectives on Biological Explanation**](/articles/five-perspectives-on-biological-explanation/).
 
-## Explanatory Architecture
+### Explanatory Architecture
 
-This article introduces APS through a sequence of related but distinct explanatory questions.
+### Central Question
 
-**Explanatory target:** living organisation and the conditions of its continuity through change.
+What is characteristic of living organisation, how can it be investigated, and what explanatory contribution might an organisational account of life provide to biology?
 
-**Starting proposal:** Life is viability-oriented, constraint-closed organisation. Viability concerns conditions relevant to the continuation of that organisation, while constraint closure concerns the mutual maintenance of organisational constraints.
+### Architectural Role
 
-**Activity:** biological agency identifies the viability-oriented organisational activity through which living organisation is enacted and sustained.
+This article serves as the principal introduction to APS as an integrative analytic framework, proposed explanatory grammar, and research programme in theoretical biology. It establishes the framework's central commitments and the conditions under which its explanatory contribution can be assessed.
 
-**Continuity:** organised persistence identifies the continuity of living organisation through change. It is therefore distinguished from the definition of Life rather than treated as another name for it.
+### Preceding Explanatory Dependencies
 
-**Analytic projections:** Agency, Process, and Scale direct distinct explanatory questions toward the same living organisation without implying that the organisation itself is divided into corresponding independent aspects or components. Agency asks what living systems do; Process asks how continuity is maintained despite change; Scale asks across what spatial and temporal extents, and through what materially implemented relations among them, persistence is organised. 
+As an introductory orientation article, it presupposes no prior familiarity with APS. Its starting commitments are Life as viability-oriented, constraint-closed organisation, biological agency as viability-oriented organisational activity, and organised persistence as continuity through change. These identify distinct but related explanatory responsibilities.
 
-**Extension:** APS can investigate how development, ecology, evolution, cognition, repair, resilience, and other biological phenomena bear upon living organisation where that relationship is relevant to the explanatory problem. These domains retain their own explananda, methods, and explanatory resources.
+### Subsequent and Related Explanatory Developments
 
-**Comparative test:** APS terminology does not by itself provide explanation. Where APS and another approach address the same explanatory target, any claimed explanatory gain must be established against the strongest relevant alternative. Where their targets differ, they cannot simply be ranked as competing explanations of the same phenomenon.
+The framework develops these commitments through investigations of viability, constraint closure, biological significance, evaluation, function, normativity, development, evolution, ecology, cognition, and other biological phenomena. Their relationships to living organisation require specification and evidence rather than derivation from a universal explanatory sequence.
 
-The resulting architecture is neither a hierarchy nor a causal sequence. It distinguishes the organisational proposal APS makes, the analytic projections through which that proposal can be investigated, and the comparative assessment required to determine what explanatory contribution APS actually provides.
+### Related Explanatory Questions
+
+How are conditions of viability maintained? How do organisational constraints participate in sustaining living activity? How is continuity maintained through change? Which materially implemented relationships and spatial and temporal extents are relevant to particular biological explanations? What evidence warrants the attribution of additional organisational capacities?
+
+### Position Within APS
+
+Agency, Process, and Scale provide complementary analytic projections of living organisation. They distinguish questions concerning activity, continuity through change, and spatial and temporal organisation without dividing living reality into separate components, hierarchical levels, or independent causes. APS uses these projections to formulate explanatory questions and investigate relevant dependencies.
+
+### Integration Within the APS Corpus
+
+This article provides the principal entry point to the conceptual, scientific, philosophical, and comparative investigations developed throughout APS. Its commitments are elaborated in the foundational articles, related orientation resources, and domain-specific investigations. The framework's conceptual and integrative usefulness remains open to assessment, while claims of additional explanatory gain require comparison with the strongest relevant accounts addressing the same explanatory target.
