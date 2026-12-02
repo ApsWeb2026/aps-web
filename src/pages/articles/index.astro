@@ -2,7 +2,6 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
-import StatusBadge from '@/components/StatusBadge.astro';
 import TypeBadge from '@/components/TypeBadge.astro';
 
 function formatDate(value?: string) {
@@ -29,50 +28,73 @@ const domainLabels: Record<string, string> = {
 };
 
 const articles = await getCollection('articles');
-const statusOrder: Record<string, number> = { canonical: 0, evolving: 1, draft: 2 };
+const orientation = await getCollection('orientation');
 
-articles.sort(
-  (a, b) =>
-    (statusOrder[a.data.status] ?? 9) - (statusOrder[b.data.status] ?? 9) ||
-    a.data.title.localeCompare(b.data.title),
+const entries = [...articles, ...orientation];
+
+entries.sort((a, b) =>
+  a.data.title.localeCompare(b.data.title, 'en-AU', {
+    sensitivity: 'base',
+  }),
 );
 ---
 
-<BaseLayout title="Articles" description="Research articles exploring Agency, Process, and Scale.">
+<BaseLayout
+  title="Articles"
+  description="Explore the complete alphabetical directory of APS scientific, conceptual, philosophical, and orientation articles."
+>
   <div class="content-wrapper">
     <Breadcrumb items={[{ label: 'Articles' }]} />
 
     <header class="page-header">
       <h1>Articles</h1>
       <p>
-        These articles develop and assess APS’s account of life as viability-oriented,
-        constraint-closed organisation and investigate how living organisation persists
-        through change. Canonical articles present the stabilised conceptual architecture
-        of the framework, while evolving and draft articles extend, refine, and integrate
-        its major explanatory pathways across biological organisation, evolution,
-        cognition, diagnosis, and philosophy of biology.
+        This alphabetical directory brings together the scientific, conceptual,
+        philosophical, and orientation articles of the Agency–Process–Scale
+        (APS) framework.
+      </p>
+      <p>
+        Orientation articles introduce the framework, explain its architecture,
+        and guide readers through its principal areas of inquiry. Other articles
+        develop and assess its biological foundations, explanatory concepts,
+        scientific propositions, and relationships with contemporary biology.
       </p>
     </header>
 
     <ul class="card-list">
       {
-        articles.map((entry) => (
+        entries.map((entry) => (
           <li class="card">
             <div class="card-header">
               <h3 class="card-title">
-                <a href={`/articles/${entry.data.slug}/`}>{entry.data.title}</a>
+                <a href={`/${entry.collection}/${entry.data.slug}/`}>
+                  {entry.data.title}
+                </a>
               </h3>
-              <span class={`badge badge-domain badge-domain-${entry.data.cluster}`}>
-              {domainLabels[entry.data.cluster] ?? entry.data.cluster}
-              </span>
 
-              {entry.data.role && <TypeBadge type={entry.data.role} />}
+              {entry.data.cluster && (
+                <span class={`badge badge-domain badge-domain-${entry.data.cluster}`}>
+                  {domainLabels[entry.data.cluster] ?? entry.data.cluster}
+                </span>
+              )}
+
+              {entry.collection === 'orientation' && (
+                <span class="badge badge-type badge-orientation">
+                  Orientation
+                </span>
+              )}
+
+              {'role' in entry.data && entry.data.role && (
+                <TypeBadge type={entry.data.role} />
+              )}
             </div>
 
             <p class="card-excerpt">{entry.data.abstract}</p>
 
             {entry.data.revised && (
-              <div class="card-meta">Revised: {formatDate(entry.data.revised)}</div>
+              <div class="card-meta">
+                Revised: {formatDate(entry.data.revised)}
+              </div>
             )}
           </li>
         ))
