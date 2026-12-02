@@ -6,8 +6,18 @@ type: orientation
 status: canonical
 canonical: true
 canonicalLockDate: 2026-10-28
-revised: 2026-10-28
+revised: 2026-12-03
 cluster: conceptual-foundations
+abstract: >
+  This article introduces the APS glossary as an interconnected conceptual
+  system that supports the formulation, interpretation, and assessment of
+  biological explanations. It explains how canonical definitions preserve
+  conceptual distinctions, make explanatory commitments explicit, and
+  maintain consistency across biological domains. By distinguishing
+  conceptual stability from immunity to revision, and architectural
+  coherence from demonstrated explanatory adequacy, the article establishes
+  why precise, systematically related definitions are integral to the APS
+  explanatory grammar rather than merely an aid to terminology.
 relatedGlossaryTerms:
   - life
   - biological-agency

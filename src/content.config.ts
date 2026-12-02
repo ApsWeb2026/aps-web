@@ -115,6 +115,7 @@ const orientation = defineCollection({
   schema: z.object({
     title: z.string(),
     slug: z.string(),
+    abstract: z.string(),
     status: statusEnum,
     canonical: z.boolean().default(false),
     canonicalLockDate: optionalDateString,
