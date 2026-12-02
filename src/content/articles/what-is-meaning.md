@@ -130,7 +130,7 @@ The APS definition is intended to identify what these investigations have in com
 
 The distinction also prevents meaning from being treated as a separate substance or an additional causal force acting upon otherwise physical processes. Interpretive organisation, wherever it occurs, must be realised through the activities and relationships of the relevant system. Its explanatory importance lies in the character of those relationships, not in the introduction of a non-material ingredient into biological or psychological explanation.
 
-[[box:significance-is-not-meaning]]
+[[box:what-aps-means-by-meaning]]
 
 ## The Organisational Foundations of Meaning
 
@@ -149,6 +149,30 @@ This distinction becomes especially clear when regulation fails. An organism may
 APS accordingly distinguishes significance from evaluation and both from meaning. Significance concerns what matters relative to viability; evaluation concerns the modulation of activity relative to viability; meaning concerns the interpretive organisation of significance. These distinctions need not correspond to separate mechanisms, and they do not imply that the phenomena occur in a fixed temporal order. A single biological process may participate in several of these relationships simultaneously.
 
 The organisational foundations of meaning thus establish an important starting point without resolving the entire problem. They explain why the investigation of interpretation must take seriously the organisation of living systems, while leaving open the question of what additional relationships, if any, particular forms of interpretation require.
+
+
+<div class="aps-diagram aps-diagram-large">
+  <a href="/assets/diagrams/philosophy-endogenous-normativity.png"
+     target="_blank" rel="noopener">
+    <img
+      src="/assets/diagrams/philosophy-endogenous-normativity.png"
+      alt="Endogenous normativity as an organisationally grounded distinction between conditions and activities that support or undermine biological viability"
+      loading="lazy"
+    />
+  </a>
+  <p class="aps-diagram-caption">
+    <strong>Endogenous Normativity in Biological Organisation.</strong>
+    Living organisation establishes real differences between
+    conditions and activities that support or undermine viability.
+    Biological significance concerns the relevance of such
+    conditions, while evaluation concerns the modulation of
+    activity relative to viability. The relationships illustrated
+    are conceptual rather than a universal causal or temporal
+    sequence. Biological normativity does not presuppose conscious
+    assessment, intention, or moral judgement.
+  </p>
+</div>
+
 
 ## Meaning-Making in Contemporary Theoretical Biology
 
@@ -209,6 +233,33 @@ The following distinctions summarise the principal explanatory responsibilities 
 
 These distinctions are intended to clarify the explanatory work undertaken by the respective concepts. They do not imply that each identifies an independently existing mechanism or that every explanation must address all of them. Their importance lies in preventing the investigation of one relationship from being mistaken for the successful explanation of another.
 
+
+[[box:meaning-evaluation-value-and-goal]]
+
+<div class="aps-diagram aps-diagram-large">
+  <a href="/assets/diagrams/philosophy-semiosis.png"
+     target="_blank" rel="noopener">
+    <img
+      src="/assets/diagrams/philosophy-semiosis.png"
+      alt="Significance, evaluation, semiosis, and meaning as distinct but potentially interrelated explanatory responsibilities within living organisation"
+      loading="lazy"
+    />
+  </a>
+  <p class="aps-diagram-caption">
+    <strong>Significance, Evaluation, Semiosis, and Meaning in APS.</strong>
+    Significance concerns what matters relative to viability;
+    evaluation concerns the modulation of activity relative to
+    viability; semiosis concerns the organisation through which
+    differences function as signs; and meaning concerns the
+    interpretive organisation of significance. These concepts
+    address distinct but potentially interrelated explanatory
+    questions. Their relationships require appropriate evidence
+    and do not constitute a universal causal, developmental,
+    or evolutionary sequence.
+  </p>
+</div>
+
+
 ## Interpretation Across Biological Organisation
 
 Once meaning is distinguished from linguistic understanding, the investigation of interpretation becomes a broader biological question. Organisms exhibit diverse capacities for selective responsiveness, physiological regulation, signalling, learning, memory, anticipation, and the coordination of activity across changing circumstances. These capacities can participate in forms of interpretive organisation, although their presence does not automatically establish that a particular account of meaning is warranted.
@@ -228,6 +279,29 @@ The same consideration applies to representation. Some forms of interpretation m
 The investigation of meaning across biological organisation consequently requires neither a universal hierarchy of interpretive capacities nor a sharp division between organisms that possess meaning and those that do not. Different forms of interpretation may involve different combinations of organisational relationships. Establishing their presence, material realisation, and explanatory importance is an empirical and theoretical responsibility.
 
 The detailed evidential requirements associated with these attributions are developed in [Meaning in Biology — An APS Clarification](/articles/meaning-in-biology-an-aps-clarification/).
+
+
+<div class="aps-diagram aps-diagram-large">
+  <a href="/assets/diagrams/meaning-interpretation.png"
+     target="_blank" rel="noopener">
+    <img
+      src="/assets/diagrams/meaning-interpretation.png"
+      alt="Living organisation grounds biological significance, while meaning concerns the interpretive organisation of significance. Something can matter to a living system without being interpreted by it."
+      loading="lazy"
+    />
+  </a>
+  <p class="aps-diagram-caption">
+    <strong>Meaning — The Interpretation of What Matters.</strong>
+    Living organisation establishes the conditions under which
+    things matter relative to viability. Significance concerns
+    that relevance, while meaning concerns its interpretive
+    organisation. Evidence of significance alone does not
+    establish interpretation. These distinctions identify
+    explanatory responsibilities rather than successive stages
+    in a universal causal, developmental, or evolutionary pathway.
+  </p>
+</div>
+
 
 ## Language, Understanding, and Human Meaning
 
@@ -254,6 +328,8 @@ The relationship between existential meaning and value is therefore more complex
 Human forms of meaning thus introduce explanatory questions concerning language, history, culture, identity, and value that cannot be answered through biological theory alone. Biological organisation supplies capacities and conditions relevant to these phenomena, but it does not independently establish the content of a linguistic convention, the adequacy of a historical interpretation, or the worth of a particular way of life.
 
 Recognising these additional responsibilities does not undermine the biological foundations of human understanding. It prevents an account of those foundations from being mistaken for a complete explanation of the phenomena they help make possible.
+
+[[box:biological-meaning-is-not-human-meaning]]
 
 ## Meaning and Reflective Agency
 
@@ -314,6 +390,8 @@ This approach also requires a distinction between conceptual clarification and c
 The scientific contribution of making these distinctions explicit must therefore be assessed through their application. In some cases, they may help identify an overlooked dependency or clarify the evidence required for an attribution. In others, they may reorganise relationships already adequately explained by established approaches. A warranted attribution of meaning and a demonstrated comparative explanatory advantage are distinct evidential achievements.
 
 The Matter-to-Mind programme provides an explanatory architecture for investigating these questions rather than an established universal history of the emergence of meaning.
+
+[[box:meaning-cognition-mind-selfhood]]
 
 ## Conclusion — The Interpretation of What Matters
 

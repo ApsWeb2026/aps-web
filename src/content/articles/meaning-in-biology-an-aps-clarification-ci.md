@@ -131,8 +131,6 @@ The distinction between significance and meaning makes it necessary to investiga
 
 The fundamental problem for biological inquiry is therefore to determine what organisation constitutes interpretation in the case under consideration. A definition identifies the phenomenon to be investigated, but cannot substitute for an account of its material realisation or for evidence that the relevant relationships are present.
 
-[[box:significance-and-related-concepts]]
-
 [[box:significance-is-not-meaning]]
 
 ## Endogenous Normativity and Sense-Making
@@ -177,6 +175,7 @@ Endogenous normativity thus establishes an important explanatory foundation, but
   </p>
 </div>
 
+
 ## Semiosis and Biological Interpretation
 
 The relationship between semiosis and meaning presents a particularly important theoretical challenge because interpretation is already central to influential traditions of semiotic explanation. APS characterises semiosis as the organisation through which differences function as signs. However, identifying semiosis and meaning as distinguishable explanatory responsibilities does not establish that the phenomena themselves can always be separated.
@@ -199,7 +198,7 @@ This possibility is theoretically important. APS would gain nothing merely by re
 
 The relationship between semiosis and meaning should therefore be treated as an investigative question whose resolution depends upon the theoretical account and biological phenomenon under consideration. Conceptual differentiation does not independently establish organisational differentiation.
 
-[[box:aps-box-semiosis-is-operational]]
+[[box:semiosis-and-biological-meaning]]
 
 <div class="aps-diagram aps-diagram-large">
   <a href="/assets/diagrams/philosophy-semiosis.png"
@@ -240,7 +239,7 @@ Human linguistic, symbolic, and reflective meaning makes this requirement partic
 
 The wider philosophical consequences of these differences are explored in [What Is Meaning?](/articles/meaning/). The responsibility of the present article is more restricted: to establish why the absence of language does not settle the question of biological interpretation and why the presence of adaptive activity does not settle it either.
 
-[[box:aps-box-meaning-develops-from-evaluative-significance]]
+[[box:biological-and-psychological-interpretation]]
 
 ## Interpretation and Alternative Explanatory Accounts
 
@@ -257,6 +256,8 @@ Deacon's (2011) investigation of the relationships among physical processes, con
 Such approaches must not be treated as establishing that informational and interpretive explanations are necessarily opposed. Different accounts of information make different commitments, and semantic or functional accounts may already incorporate relationships that a narrower statistical characterisation does not address. The appropriate question is whether the particular informational explanation establishes the organisation relevant to the proposed attribution of meaning.
 
 The distinctions among these uses of information are developed in [Information in Biology — An APS Clarification](/articles/information-in-biology-an-aps-clarification/).
+
+[[box:why-information-alone-is-not-enough]]
 
 ### Learning and cognition
 
