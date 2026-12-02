@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-14
-revised: 2026-11-26
+revised: 2026-12-02
 cluster: philosophy-of-biology
 role: synthesis
 
@@ -20,10 +20,10 @@ abstract: >
   analytic projections of one living organisation, and clarifies how
   philosophical claims about organisation and explanatory practice must remain
   answerable to specified explananda, materially implemented dependencies,
-  empirical evidence, relevant comparators, and explicit limits. It also
-  distinguishes these established foundations from the more exploratory APS
-  research architecture extending from life toward cognition, Mind, Selfhood,
-  Reflective Agency, and Meaning.
+  empirical evidence, relevant comparators, and explicit limits.
+  It also distinguishes these established foundations from the exploratory
+  APS research programme investigating relationships among living organisation,
+  interpretation, cognition, awareness, and reflective understanding.
 
 keyPoints:
   - APS is a comparative explanatory methodology for biology with philosophical commitments, not a philosophical system from which biology is derived.
@@ -33,7 +33,7 @@ keyPoints:
   - Explanatory claims are relative to specified explananda and relevant comparators.
   - Organisational or dependency claims require appropriate material and empirical warrant when presented as claims about biological reality.
   - Different explanatory approaches may answer different biological questions; plurality alone does not establish integration, complementarity, competition, or explanatory superiority.
-  - The pathway from Life toward Meaning is a research architecture whose individual relations require independent specification and support.
+  - The wider APS research architecture identifies explanatory questions and candidate dependencies whose relationships require independent specification and support.
   - APS's philosophical commitments remain open to comparative, empirical, and philosophical assessment.
 
 relatedGlossaryTerms:
@@ -347,92 +347,41 @@ Biological warrant must still come from the relevant science.
 
 ## From Biological Organisation Toward Cognition and Meaning
 
-APS also investigates a more ambitious question:
+The philosophical foundations of APS extend beyond questions concerning the constitution and maintenance of living organisation. They also provide a context for investigating how biological organisation supports capacities such as interpretation, learning, cognition, awareness, and reflective understanding. These questions connect theoretical biology with cognitive science, psychology, and philosophy, but their answers cannot be derived from the definition of life alone.
 
-> **How might biological organisation support increasingly complex forms of evaluation, significance, cognition, Mind, Selfhood, Reflective Agency, and Meaning?**
+The central methodological requirement is to distinguish the explanatory responsibilities of the concepts involved from the material relationships through which the corresponding phenomena may be realised.
 
-This question links biological organisation to problems traditionally distributed across biology, cognitive science, psychology and philosophy.
+### Significance, Evaluation, and Interpretation
 
-APS represents the research architecture as:
+Living organisation establishes conditions under which events, activities, relationships, and possibilities can matter to a living system. Biological significance concerns their relevance relative to viability. It is relationally grounded in the organisation of the system concerned and does not depend upon the system detecting, evaluating, or interpreting every significant condition.
 
-> **Life → Agency → Biological Evaluation → Significance → Integration → Cognition → Mind → Selfhood → Reflective Agency → Meaning**
+Biological evaluation concerns the modulation of activity relative to viability. Evaluative activity can alter the conditions under which subsequent activity occurs and thereby change the significance of those conditions. It does not, however, constitute a universal process through which significance is generated.
 
-The sequence is not a hierarchy, chronology, universal developmental trajectory or simple causal chain. Nor do the arrows establish the dependencies they represent; rather, they organise a research programme.
+The distinction is philosophically important because it separates the organisational conditions under which something matters from the activities through which a living system responds to what matters. It also allows questions about semiosis and meaning to be investigated without assuming that every significant relationship is necessarily semiotic or interpretive.
 
-Different relations within the architecture may involve different kinds of dependency, and those relations must be distinguished rather than subsumed under a single architectural notion. A conceptual dependency is not automatically a causal dependency. An explanatory dependency is not automatically an evolutionary sequence. A developmental prerequisite is not established merely because one concept appears earlier in the diagram.
+Semiosis concerns the organisation through which differences function as signs, while meaning concerns the interpretive organisation of significance. These concepts may identify overlapping aspects of biological organisation. Their conceptual differentiation does not establish that they must be realised through separate mechanisms or successive stages.
 
-The standing of each proposed dependency therefore depends upon the relation being asserted and the evidence appropriate to it.
+### Integration, Cognition, and Reflective Capacities
 
-### Biological Evaluation and Significance
+Living systems exhibit diverse forms of functional integration. The coordination of biological processes is indispensable to many forms of organised activity, but integration alone does not establish cognition.
 
-APS uses Biological Evaluation to identify the process through which biological agency generates significance.
+The attribution of cognition requires further explanatory justification. Questions concerning learning, memory, anticipation, flexible activity, and the integration of information across changing circumstances must be investigated in relation to the particular capacities and organisational mechanisms involved. Temporal organisation may be important to these investigations without supplying a sufficient definition of cognition.
 
-Living systems encounter conditions that differ in their consequences for viability. Their activity can discriminate among such conditions without requiring conscious judgment or representation.
+Similar considerations apply to mind, selfhood, and reflective agency. These concepts raise questions concerning the organisation of experience, the continuity and differentiation of self-related activity, and the capacities through which possibilities and commitments can become objects of reflection and deliberation.
 
-> **Biological Evaluation is the process through which agency generates significance.**
+Their inclusion within a common research programme does not establish a universal progression from one capacity to another. Nor does the continuity of living organisation establish the presence of subjective experience or reflective understanding.
 
-Significance is the relational consequence of that evaluation:
+### Meaning and the Boundary of the Programme
 
-> **Significance is a relationally real product of biological evaluation.**
+Meaning occupies an important position within this research programme because interpretation raises questions that cannot be resolved by identifying biological significance alone. Whether a living system interprets what matters, how such interpretation is materially realised, and how it relates to other forms of biological organisation remain substantive explanatory questions.
 
-It is neither an intrinsic property of an environmental object nor merely a projection by an external observer. A condition is significant in relation to the organisation for which it makes a viability-relevant difference.
+The investigation of human meaning introduces further considerations concerning language, culture, historical understanding, social organisation, and reflective activity. These phenomena are biologically grounded, but their biological conditions of possibility do not exhaust their explanation.
 
-### Integration and Cognition
+The Matter-to-Mind programme therefore investigates relationships among biological organisation, interpretation, cognition, awareness, and reflective understanding without presupposing a single developmental, evolutionary, or causal sequence.
 
-Significance relations do not necessarily remain isolated. Living activity can organise multiple viability-relevant differences into coordinated patterns.
+**An explanatory architecture is not necessarily an evolutionary history, a developmental pathway, or a causal hierarchy.**
 
-APS calls this **Integration**: the organisation of what matters into functional unity.
-
-Cognition introduces a further requirement.
-
-APS defines cognition as the **organisation of biological significance across time**. The current minimal-cognition programme sharpens this by requiring more than immediate or fixed regulation: integrated biological significance must modulate activity across a temporal field of viability-relevant possibilities.
-
-This distinction prevents cognition from becoming synonymous with life or regulation.
-
-Life does not require cognition; cognition presupposes life.
-
-### Mind, Selfhood, and Reflective Agency
-
-APS uses **Mind** for integrated evaluative cognitive processes that maintain a coherent self–world relation.
-
-**Selfhood** concerns continuity across change. It should not be equated with consciousness, personal identity or Reflective Agency.
-
-**Reflective Agency** introduces capacities through which possibilities, commitments and alternatives can themselves become objects of evaluation and deliberation.
-
-These concepts identify increasingly demanding organisational claims. Their inclusion within a common research architecture does not establish that every transition has already been biologically demonstrated.
-
-### Meaning and the boundary of the programme
-
-APS distinguishes biological Significance from Meaning.
-
-Meaning requires forms of organisation not exhausted by immediate viability-relative significance. Its precise relation to Mind, Selfhood, reflection, communication and social organisation remains an open research problem.
-
-APS can therefore investigate an organisational pathway from living matter toward increasingly sophisticated forms of awareness without claiming to have solved subjective experience.
-
-That boundary is important.
-
-The philosophical attractiveness of a continuous architecture from Life toward Meaning does not establish that nature implements every proposed transition in the way APS represents it. The architecture identifies questions and candidate dependencies for investigation. Individual claims must stand or fall by their own conceptual, comparative and empirical warrant.
-
-<div class="aps-diagram">
-  <a href="/assets/diagrams/conceptual-from-life-to-meaning.png" target="_blank" rel="noopener">
-    <img
-      src="/assets/diagrams/conceptual-from-life-to-meaning.png"
-      alt="APS research architecture from Life toward Meaning showing proposed relations requiring independent specification and warrant"
-      loading="lazy"
-    />
-  </a>
-  <p class="aps-diagram-caption">
-    <strong>From Life Toward Meaning — An APS Research Architecture.</strong>
-    APS investigates proposed relations among Life, Agency, Biological
-    Evaluation, Significance, Integration, Cognition, Mind, Selfhood,
-    Reflective Agency, and Meaning. The sequence organises research questions;
-    it is not a hierarchy, universal developmental trajectory, evolutionary
-    chronology, or simple causal chain. Individual relations may involve
-    different kinds of dependency and require independent conceptual, material,
-    comparative, and empirical warrant. Life does not require cognition;
-    cognition presupposes life.
-  </p>
-</div>
+The philosophical attractiveness of a unified account does not establish that nature implements every proposed relationship in the way that account represents it. Individual claims must stand or fall by their own conceptual, material, comparative, and empirical warrant.
 
 ## APS in Relation to Contemporary Philosophy of Biology
 
@@ -472,7 +421,7 @@ Enactive approaches have emphasised embodied activity, autonomy, sense-making an
 
 APS shares important questions with this tradition, particularly concerning agency and significance.
 
-But shared questions do not establish theoretical identity. APS distinguishes biological agency from cognition and places stronger conditions upon the transition to cognition. Comparative assessment therefore requires attention to the particular explanandum rather than broad claims that one framework encompasses another.
+Shared questions do not establish theoretical identity. APS distinguishes biological agency from cognition and does not assume that viability-oriented organisational activity is sufficient to establish cognitive or interpretive organisation. The extent to which this distinction differs substantively from particular enactive accounts must be established through comparison of their explanatory commitments, evidential requirements, and treatment of specified biological phenomena.
 
 ### Biosemiotics
 
@@ -480,7 +429,7 @@ Biosemiotics investigates signs, semiosis and meaning across living systems.
 
 APS likewise treats significance and meaning as legitimate natural phenomena, but it does not assume that every viability-relevant relation is therefore semiotic.
 
-Its own research sequence distinguishes Biological Evaluation, Significance, Integration, Cognition and Meaning. Whether and where semiosis should enter that architecture is a substantive question rather than something settled by terminology.
+APS distinguishes significance, evaluation, semiosis, meaning, and cognition according to their explanatory responsibilities. Whether these distinctions correspond to materially distinguishable organisational relationships, and whether their explicit articulation contributes additional explanatory value relative to established biosemiotic accounts, requires independent investigation.
 
 ### Explanatory pluralism
 
@@ -534,7 +483,7 @@ APS begins with biology. Its central concern is living organisation: how systems
 
 Those concerns have philosophical consequences. They raise questions about what kind of reality organisation possesses, how biological normativity can be naturalised, what function and purpose mean in living systems, how continuity can coexist with transformation, and how increasingly complex forms of cognition and meaning might relate to more basic forms of biological organisation.
 
-The philosophical foundations of APS clarify those commitments and questions. They do not supply an independent philosophical system from which biological conclusions follow, nor does their coherence establish the explanatory superiority of APS. Agency, Process and Scale remain analytic projections of one viability-oriented, constraint-closed organisation. Organised persistence identifies the problem of continuity through change rather than a second definition of Life. The wider architecture from Life toward Meaning organises research questions and proposed dependencies whose standing must be established individually.
+The philosophical foundations of APS clarify those commitments and questions. They do not supply an independent philosophical system from which biological conclusions follow, nor does their coherence establish the explanatory superiority of APS. Agency, Process and Scale remain analytic projections of one viability-oriented, constraint-closed organisation. Organised persistence identifies the problem of continuity through change rather than a second definition of Life. The wider APS research architecture organises questions concerning biological organisation, interpretation, cognition, awareness, and reflective understanding without presupposing a universal sequence of dependencies.
 
 The resulting relationship between biology and philosophy is therefore neither reduction nor philosophical governance. Biological inquiry supplies the phenomena, material organisation and empirical constraints; methodological analysis clarifies explananda, dependencies, comparators and standards of explanatory gain; and philosophical analysis makes explicit the conceptual and ontological commitments involved and tests their coherence and implications. Each contributes something different, and APS brings those tasks into relation while keeping their evidential responsibilities distinct.
 

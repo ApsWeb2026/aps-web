@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-02
-revised: 2026-10-20
+revised: 2026-12-02
 cluster: conceptual-foundations
 role: synthesis
 
@@ -377,44 +377,19 @@ Biological meaning establishes what matters.
 
 Cognition enables organisms to detect and use meaningful differences.
 
-Semiosis allows those meaningful differences to be represented, communicated, and acted upon through signs.
+SSemiosis concerns the organisation through which differences function as signs. Sign processes can participate in regulation, communication, learning, anticipation, and interpretation, although their particular explanatory roles must be established in relation to the biological systems under investigation.
 
-These processes are inseparable. Remove biological meaning and signs lose significance. Remove cognition and signs cannot be interpreted. Remove semiosis and the ability to engage with indirect information becomes greatly diminished.
+Biological significance, semiosis, cognition, and meaning address related but distinguishable questions. Their relationships cannot be established simply by arranging them within a common explanatory sequence. Evidence that a condition matters to a living system does not, by itself, establish that the system interprets that condition, represents it, or engages in cognitive activity.
 
-Seen in this way, semiosis forms a bridge between biological and human forms of meaning.
+The study of biological sign processes nevertheless provides an important context for investigating the relationship between nonhuman and human forms of meaning. Human language, writing, mathematics, art, science, law, religion, and other cultural practices depend upon capacities realised within living beings, while introducing forms of symbolic, historical, and social organisation that require further explanation.
 
-In nonhuman organisms, sign processes support adaptive regulation, communication, coordination, and anticipation. In humans, these same processes become elaborated through language, writing, mathematics, art, science, law, religion, and culture. Human symbolic systems are extraordinarily sophisticated, but they build upon capacities already present in more fundamental forms throughout the living world.
-
-This continuity helps explain how human meaning emerges without appearing suddenly or mysteriously. Language does not create meaning from nothing, nor do culture and symbolic thought create significance from nothing. Rather, they extend and transform processes through which living systems already engage with biologically meaningful aspects of their environments.
-
-As semiosis becomes increasingly sophisticated, signs come to represent not only food, danger, and opportunities for survival, but also memories, identities, values, beliefs, aspirations, and entire systems of knowledge. Meaning becomes distributed across communities, traditions, institutions, and cultures.
-
-The result is a new domain of significance: the uniquely human world of symbolic meaning.
-
-To understand the meaning of life in its fullest sense, we must therefore move beyond biological meaning, agency, cognition, and semiosis alone and examine how human beings transform these biological foundations into the rich worlds of purpose, morality, identity, culture, science, religion, and personal significance that characterise human life.
-
-<<div class="aps-diagram">
-  <a href="/assets/diagrams/conceptual-meaning.png">
-    <img
-      src="/assets/diagrams/conceptual-meaning.png"
-      alt="APS diagram showing the emergence of human meaning from biological meaning through agency, cognition, semiosis, and symbolic culture."
-    />
-  </a>
-  <p class="aps-diagram-caption">
-    <strong>From Biological Meaning to Human Meaning.</strong>
-    APS proposes that meaning originates when environmental differences become consequential for living systems engaged in organised persistence. Through agency, cognition, and semiosis, these relationships of significance become increasingly elaborate, eventually supporting language, culture, and the uniquely human forms of meaning associated with purpose, value, identity, morality, science, and understanding.
-  </p>
-</div>
+Biological continuity does not entail explanatory equivalence. Understanding human meaning requires attention both to its biological conditions of possibility and to the distinctive forms of interpretation, communication, understanding, and collective organisation through which human worlds are constituted.
 
 ## Human Meaning: Continuity Without Reduction
 
-By this point, a pattern has emerged.
+Living organisation establishes conditions under which things matter to living systems. Agency concerns viability-oriented organisational activity, while evaluation, semiosis, cognition, and meaning identify further explanatory questions about the organisation of living activity.
 
-Biological meaning arises when some conditions become consequential for the viability and organised persistence of living systems. Agency establishes and maintains these relationships of significance. Cognition enables organisms to detect, integrate, remember, and respond to meaningful differences. Semiosis extends significance through signs, signals, and representations.
-
-Human meaning develops from these foundations.
-
-At the same time, it cannot be fully reduced to them.
+Human meaning is biologically grounded, but its explanation also requires attention to language, culture, historical understanding, social relationships, and reflective activity. The biological conditions that make human meaning possible do not, by themselves, explain its particular forms or establish its normative authority.
 
 This balance between continuity and difference is central to the APS perspective. Human beings remain living organisms and therefore participate in the same fundamental biological processes found throughout the living world. Yet humans also possess distinctive capacities that allow meaning to expand into forms unknown elsewhere in nature.
 
