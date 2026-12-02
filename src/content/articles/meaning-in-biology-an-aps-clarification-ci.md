@@ -306,15 +306,27 @@ The difficulty is compounded by the diversity of phenomena to which biological m
 
 The following considerations provide a provisional framework for organising such investigations.
 
-| Investigative responsibility | Question and evidential requirement |
-|---|---|
-| 1. Specify the biological system | Identify the system whose interpretive organisation is being investigated, together with the relevant spatial and temporal extent of the phenomenon. |
-| 2. Establish biological significance | Identify the conditions, events, activities, or possibilities relevant to viability, distinguishing their biological relevance from their detection, evaluation, or interpretation. |
-| 3. Specify the proposed interpretive relation | Identify what is being interpreted and what organisation is proposed to constitute interpretation in this particular case. |
-| 4. Investigate organisational dependence | Establish the material processes, relationships, constraints, and histories supporting the proposed interpretation, including the consequences of perturbing relevant dependencies where feasible. |
-| 5. Examine context and history | Determine how the role of a difference changes with physiological condition, previous experience, environmental circumstances, or other organisational relationships. |
-| 6. Assess alternative explanations | Identify the strongest relevant accounts of the phenomenon and determine which observations discriminate among them and which remain compatible with several. |
-| 7. State the evidential verdict | Distinguish support for interpretive attribution from support for additional explanatory gain, identifying unresolved questions and limitations explicitly. |
+
+<div class="aps-diagram aps-diagram-large">
+  <a href="/assets/diagrams/meaning-investigation-table.png"
+     target="_blank" rel="noopener">
+    <img
+      src="/assets/diagrams/meaning-investigation-table.png"
+      alt="Seven evidential responsibilities for investigating biological meaning: specifying the biological system, establishing biological significance, specifying the proposed interpretive relation, investigating organisational dependence, examining context and history, assessing alternative explanations, and stating the evidential verdict."
+      loading="lazy"
+    />
+  </a>
+  <p class="aps-diagram-caption">
+    <strong>Investigating Biological Meaning — Seven Evidential Responsibilities.</strong>
+    These responsibilities provide a framework for investigating
+    interpretive organisation in living systems. They distinguish
+    the evidence required to warrant interpretive attribution
+    from the evidence required to establish additional explanatory
+    gain. The numbering identifies investigative responsibilities
+    rather than prescribing a compulsory sequence of inquiry.
+  </p>
+</div>
+
 
 These considerations are not presented as validated necessary and sufficient conditions for meaning. They do not establish universal operational thresholds, and they are not an APS-specific diagnostic test. Their purpose is to clarify the relationship between the attribution being proposed, the organisation required by that attribution, and the evidence available to support it.
 
@@ -358,15 +370,26 @@ Although these experiments concern different bee species and experimental arrang
 
 Their results should not be combined as though they constituted a single controlled comparison of interpretive organisation. They are relevant because they reveal different ways in which the behavioural role of a sensory difference depends upon more than its immediate physical properties or the current availability of reward.
 
-| Explanatory question | Evidential position |
-|---|---|
-| Can colour differences influence foraging-related activity? | Established within the respective experimental arrangements. |
-| Can previous experience alter or sustain the behavioural role of a colour? | Supported by the learning and retention experiments. |
-| Can behavioural preferences persist despite a more rewarding alternative? | Supported under the flower-constancy conditions investigated. |
-| Does sensitivity to reward establish effective evaluation in every circumstance? | No. Behaviour and its consequences require separate assessment. |
-| Do the observed relationships warrant investigation as sign-mediated organisation? | Yes, subject to specification of the relevant sign relation. |
-| Do the studies independently establish the APS attribution of meaning? | Not resolved by the reported findings alone. |
-| Does APS explain an additional material dependency beyond the established accounts? | Not tested. |
+- **Can colour differences influence foraging-related activity?**  
+  Established within the respective experimental arrangements.
+
+- **Can previous experience alter or sustain the behavioural role of a colour?**  
+  Supported by the learning and retention experiments.
+
+- **Can behavioural preferences persist despite a more rewarding alternative?**  
+  Supported under the flower-constancy conditions investigated.
+
+- **Does sensitivity to reward establish effective evaluation in every circumstance?**  
+  No. Behaviour and its consequences require separate assessment.
+
+- **Do the observed relationships warrant investigation as sign-mediated organisation?**  
+  Yes, subject to specification of the relevant sign relation.
+
+- **Do the studies independently establish the APS attribution of meaning?**  
+  Not resolved by the reported findings alone.
+
+- **Does APS explain an additional material dependency beyond the established accounts?**  
+  Not tested.
 
 The distinction between the last two questions is fundamental. It is possible that the organisation revealed by these experiments satisfies a defensible account of biological interpretation. It is also possible that the relevant relationships are already adequately explained through established theories of learning, memory, sensory organisation, and semiotic activity.
 

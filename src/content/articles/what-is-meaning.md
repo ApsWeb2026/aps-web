@@ -220,16 +220,14 @@ Similar considerations apply to value. The things that people value can shape th
 
 The following distinctions summarise the principal explanatory responsibilities involved.
 
-| Concept | Principal explanatory question |
-|---|---|
-| Significance | What matters relative to the relevant organisation or context? |
-| Evaluation | How is biological activity modulated relative to viability? |
-| Semiosis | When and how does a difference function as a sign? |
-| Information | What informational relationships are present? |
-| Function | What contribution or evolutionary history explains a biological structure or activity? |
-| Purpose | How is activity organised or directed relative to an outcome? |
-| Value | What is important, desirable, or normatively warranted? |
-| Meaning | How is significance interpretively organised? |
+- **Significance:** What matters relative to the relevant organisation or context?
+- **Evaluation:** How is biological activity modulated relative to viability?
+- **Semiosis:** When and how does a difference function as a sign?
+- **Information:** What informational relationships are present?
+- **Function:** What contribution or evolutionary history explains a biological structure or activity?
+- **Purpose:** How is activity organised or directed relative to an outcome?
+- **Value:** What is important, desirable, or normatively warranted?
+- **Meaning:** How is significance interpretively organised?
 
 These distinctions are intended to clarify the explanatory work undertaken by the respective concepts. They do not imply that each identifies an independently existing mechanism or that every explanation must address all of them. Their importance lies in preventing the investigation of one relationship from being mistaken for the successful explanation of another.
 

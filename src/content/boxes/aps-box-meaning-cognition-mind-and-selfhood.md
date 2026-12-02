@@ -12,12 +12,10 @@ cluster: cognition-and-mind
 
 Meaning, cognition, mind, and selfhood address related but distinguishable questions about biological organisation.
 
-| Concept | Principal explanatory question |
-|---|---|
-| Meaning | How is significance interpretively organised? |
-| Cognition | What capacities support flexible and integrated activity, and what warrants their attribution as cognitive? |
-| Mind | What organisation warrants the attribution of mental capacities and processes? |
-| Selfhood | What organisation warrants the attribution of a persisting self or organised perspective? |
+- **Meaning:** How is significance interpretively organised?
+- **Cognition:** What capacities support flexible and integrated activity, and what warrants their attribution as cognitive?
+- **Mind:** What organisation warrants the attribution of mental capacities and processes?
+- **Selfhood:** What organisation warrants the attribution of a persisting self or organised perspective?
 
 The relationships among these phenomena are subjects of biological and philosophical investigation rather than consequences of their conceptual arrangement.
 
