@@ -6,7 +6,7 @@ status: canonical
 canonical: true
 canonicalLockDate: 2026-05-05
 date: 2026-05-05
-revised: 2026-05-05
+revised: 2026-12-02
 cluster: cognition-and-mind
 relatedGlossaryTerms:
   - cognition
@@ -20,12 +20,14 @@ relatedArticles:
   - explanatory-geometry-of-biology
 ---
 
-Cognition is often interpreted through concepts derived from human psychology—perception, memory, reasoning, and decision-making. When these concepts are applied across biological systems, two contrasting interpretive tendencies can arise.
+Concepts such as perception, memory, decision-making, and interpretation have been developed through investigations of human and non-human activity. Extending these concepts across biological systems requires attention to the organisational relationships and evidential commitments associated with their use.
 
-One approach understands human cognition as a specialised form of more general biological organisation. On this view, cognitive capacities are grounded in viability-oriented activity through which organisms differentiate and respond to conditions relevant to their persistence. Human cognition is then a highly integrated and extended form of this broader biological organisation.
+Two complementary investigative approaches are possible. One examines the biological organisation underlying familiar psychological capacities and asks whether relevant organisational relationships occur in other systems. Another begins with an observed biological phenomenon and investigates whether psychological concepts provide an appropriate explanation of it.
 
-A second approach interprets other organisms through human psychological categories, attributing features such as perception, memory, or decision-making in ways that may depend on specifically human forms of organisation. While this can be heuristically useful, it risks projecting categories beyond the conditions under which they are well-defined.
+Neither approach establishes in advance that the capacity under investigation is universally present or restricted to particular organisms.
 
-APS clarifies this distinction by grounding cognition in biological organisation rather than in human psychological categories. What varies across organisms is not whether cognition is present, but how viability-oriented activity is organised, integrated, and extended across time.
+APS grounds the investigation of cognition and interpretation in living organisation while distinguishing biological agency from the additional capacities that may warrant cognitive or psychological attribution.
 
-This distinction reflects a more general feature of explanatory grammar: concepts can be extended across domains either by abstracting their organisational basis or by projecting domain-specific categories. Only the former preserves explanatory coherence.
+The use of psychological terminology can be scientifically productive when the relevant organisational relationships are specified and supported by evidence. It becomes problematic when similarities in behaviour or function are treated as sufficient evidence of equivalent underlying organisation.
+
+> **The extension of a psychological concept requires evidence that the relationships relevant to its explanatory use are present in the biological system under investigation.**

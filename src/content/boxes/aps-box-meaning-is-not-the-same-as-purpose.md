@@ -5,24 +5,23 @@ slug: meaning-is-not-the-same-as-purpose
 type: box
 status: canonical
 canonical: true
-revised: 2026-07-02
+revised: 2026-12-02
 ---
 
-The terms *meaning*, *purpose*, *function*, and *goal* are often used interchangeably, but they refer to different ideas. Meaning concerns significance; purpose concerns ends; function concerns roles within systems; goals concern directed outcomes.
+Meaning, significance, purpose, function, and goal address related but distinguishable explanatory questions.
 
-**Meaning** concerns significance. Something is meaningful when it matters or makes a difference within a particular context.
+| Concept | Explanatory question |
+|---|---|
+| Significance | What matters to a living system, and why? |
+| Meaning | How is significance interpretively organised? |
+| Purpose | In what sense is an activity or organisation directed towards an end? |
+| Function | What contribution or role does a component or activity perform, and what warrants its functional attribution? |
+| Goal | Towards what outcome is activity organised? |
 
-**Purpose** concerns what something is for. In everyday language, purpose often implies an intended end or reason for existence. Because of this, discussions of purpose can sometimes raise questions about design, intention, or ultimate aims.
+These distinctions do not imply that the corresponding biological relationships are independent. Nor do they establish that every instance of goal-directed activity involves interpretation, representation, or conscious intention.
 
-**Function** refers to what a component or process does within a larger system. The function of roots is to acquire water and nutrients; the function of the heart is to circulate blood. Functional explanations need not imply conscious intention or external design.
+Consider a plant growing towards light. Light may be biologically significant because of its contribution to photosynthesis and viability. Phototropic growth exhibits directional organisation, while photosynthesis performs important biological functions. These observations do not, by themselves, establish that the plant interprets light, consciously pursues a goal, or possesses an overarching purpose for its existence.
 
-**Goals** refer to directed outcomes toward which a system's activity is organized. Organisms often behave in ways that appear goal-directed because they regulate their activities in response to changing conditions. Such goals need not be consciously represented and do not require foresight or planning.
+Different theories of biological function and purpose make different explanatory commitments. Their adequacy must be assessed in relation to the particular phenomenon being investigated.
 
-These concepts overlap because things that are meaningful often influence goals, goals are frequently associated with functions, and purposes are often expressed through goals. Nevertheless, they should not be treated as identical.
-
-A plant growing toward light may exhibit goal-directed behaviour. Light has biological significance because it affects the plant's continued activity. Photosynthesis serves important biological functions. Yet none of these observations by themselves establish a broader purpose for the plant's existence.
-
-APS therefore treats meaning as a distinct concept. The central question is not whether life was designed for a particular purpose, but how living systems come to inhabit a world in which some conditions matter more than others.
-
-Understanding this distinction helps clarify the discussion that follows, where the focus shifts from purpose in general to the emergence of meaning within living systems themselves.
----
+> **What matters, how it is interpreted, what an activity contributes, and the outcome towards which it is directed are distinct explanatory questions.**

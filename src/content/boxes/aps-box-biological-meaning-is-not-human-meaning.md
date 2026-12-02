@@ -6,28 +6,19 @@ type: box
 status: canonical
 canonical: true
 cluster: philosophy
-revised: 2026-07-01
+revised: 2026-12-02
 ---
 
-Biological meaning and human meaning are closely related, but they are not the same thing.
+Biological and human meaning are related through their grounding in living organisation, but they need not involve identical forms of interpretation.
 
-**Biological meaning** arises whenever conditions become consequential for the viability and organised persistence of a living system. Water matters to a plant. Nutrients matter to a bacterium. A predator matters to a deer. These forms of significance exist because living systems must continually maintain themselves in changing environments.
+**Biological significance** concerns what matters relative to the viability of a living system. **Biological meaning** concerns the interpretive organisation of significance. Conditions may therefore matter to an organism without being interpreted by it.
 
-**Human meaning** builds upon these foundations but extends far beyond them. Through language, culture, symbolic thought, memory, imagination, morality, religion, science, and art, humans create forms of significance that cannot be reduced to immediate biological concerns.
+Where biological interpretation occurs, it need not involve language, symbolic thought, or reflective consciousness.
 
-The relationship between the two is therefore one of continuity rather than identity.
+Human meaning draws upon living organisation while incorporating additional linguistic, symbolic, cultural, social, and reflective relationships. Through these relationships, people can interpret their circumstances, understand their histories, pursue knowledge, create works of art, and commit themselves to purposes extending beyond their immediate biological interests.
 
-Human meaning does not appear independently of biology. Every human capacity for thought, communication, creativity, and reflection depends upon living systems capable of cognition and semiosis. In this sense, biological meaning provides the foundation upon which human meaning develops.
+The biological grounding of these capacities does not establish that their organisation or significance can be adequately explained through survival or reproduction alone. Nor does it establish a universal developmental sequence from biological responsiveness to human understanding.
 
-At the same time, human meaning cannot be fully explained by biological processes alone. People pursue knowledge, create works of art, defend moral principles, preserve cultural traditions, and devote themselves to causes that may extend beyond their own survival or reproduction. These activities emerge from biological beings, but they introduce new symbolic, social, and reflective dimensions of significance.
+APS therefore distinguishes biological continuity from explanatory identity. Human meaning depends upon living organisation, but understanding its particular forms requires attention to the additional relationships through which human interpretation is constituted.
 
-APS therefore rejects both extremes.
-
-It rejects the view that human meaning is completely separate from the rest of life.
-
-It also rejects the view that human meaning can be reduced to survival, reproduction, or any other single biological function.
-
-Human meaning is best understood as an emergent elaboration of biological meaning. It grows from the same living foundations that make significance possible throughout the biological world while developing distinctive forms of value, purpose, and understanding that characterize human life.
-
-Recognizing this relationship helps explain how meaning can be both biologically grounded and genuinely human.
----
+> **Biological continuity does not entail explanatory equivalence.**

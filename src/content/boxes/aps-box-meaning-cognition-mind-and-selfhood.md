@@ -6,27 +6,27 @@ type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-05
-revised: 2026-07-05
+revised: 2026-12-02
 cluster: cognition-and-mind
 ---
 
-Meaning, cognition, mind, and selfhood are closely related concepts within APS, but they refer to different aspects of biological organisation.
+Meaning, cognition, mind, and selfhood address related but distinguishable questions about biological organisation.
 
-**Meaning** concerns significance. A condition is meaningful when it matters within the viability-oriented organisation of a living system. Meaning reflects the stabilisation of biological significance through ongoing patterns of evaluation and agency.
+| Concept | Principal explanatory question |
+|---|---|
+| Meaning | How is significance interpretively organised? |
+| Cognition | What capacities support flexible and integrated activity, and what warrants their attribution as cognitive? |
+| Mind | What organisation warrants the attribution of mental capacities and processes? |
+| Selfhood | What organisation warrants the attribution of a persisting self or organised perspective? |
 
-**Cognition** concerns the organisation of significance across time. Through cognition, meaningful conditions can be retained, coordinated, anticipated, and utilised in adaptive regulation. Cognition allows biological significance to influence activity beyond the immediate circumstances in which it arises.
+The relationships among these phenomena are subjects of biological and philosophical investigation rather than consequences of their conceptual arrangement.
 
-**Mind** concerns the integrated organisation of evaluative cognitive processes through which an agent maintains a coherent relationship with itself and its world. Mind emerges when cognitive organisation becomes sufficiently integrated to support ongoing agent–world coherence.
+Interpretive organisation may participate in cognitive activity, while cognitive capacities may transform the ways in which significance is interpreted. Particular forms of mind and selfhood may depend upon extensive integration, memory, embodiment, and temporal organisation.
 
-**Selfhood** concerns the persistence of that organised relationship through time. It reflects the stabilisation of an evaluative perspective within ongoing biological organisation and allows continuity to be maintained despite continual change in structure, activity, and circumstance.
+However, evidence for meaning does not independently establish cognition, evidence for cognition does not independently establish mind, and evidence for mental activity does not independently establish every form of selfhood.
 
-Meaning  
-↓  
-Cognition  
-↓  
-Mind  
-↓  
-Selfhood
+Nor does distinguishing these explanatory responsibilities establish that the corresponding phenomena must arise separately or in a prescribed order.
 
-Meaning identifies significance. Cognition organises significance across time. Mind integrates cognitive significance into a coherent relationship between agent and world. Selfhood stabilises that relationship around a persistent perspective. Although these concepts build upon one another, they should not be treated as interchangeable. Each represents a distinct organisational development within the broader architecture of biological agency and evaluation.
----
+APS investigates their relationships through the organisation of living activity, its transformation through time, and the spatial and temporal dependencies through which particular capacities are realised.
+
+> **An explanatory architecture is not necessarily an evolutionary history, a developmental pathway, or a causal hierarchy.**

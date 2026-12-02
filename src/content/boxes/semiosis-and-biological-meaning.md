@@ -6,28 +6,20 @@ type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-06-01
-revised: 2026-06-01
+revised: 2026-12-02
 cluster: cognition-and-mind
 ---
 
-Meaning becomes biologically significant when differences begin to function
-as signs.
+**Semiosis** concerns the organisation through which differences function as signs. **Meaning** concerns the interpretive organisation of significance.
 
-A sign is something that stands in a systematic relationship to conditions
-relevant to viability. A chemical gradient may indicate nutrients. A signal
-may indicate physiological conditions. A sound may indicate danger.
+These explanatory responsibilities are closely related, but their relationship depends upon the theoretical account and biological phenomenon under investigation.
 
-Semiosis is the process through which living systems produce, interpret,
-and utilise such signs.
+A chemical difference, colour, or sound may participate in a sign relation through its role within living organisation. Establishing such a relation requires more than demonstrating physical covariance or differential responsiveness.
 
-The significance of semiosis lies in its ability to connect organisms to
-continuity-relevant conditions that may not be immediately available
-through direct interaction.
+Some accounts of semiosis, particularly those drawing upon Peircean semiotics, already incorporate interpretation within their characterisation of sign relations. An adequate semiotic explanation may therefore discharge the explanatory responsibilities that APS associates with meaning.
 
-Through semiosis, organisms become capable of responding not only to what
-is present but also to what signs indicate.
+Other accounts may establish more restricted signalling or coding relationships without resolving the question of interpretive organisation.
 
-Meaning therefore becomes operational.
+The APS distinction does not require semiosis and meaning to constitute separate mechanisms or successive organisational stages. It makes explicit the relationships that an explanation must establish and the evidence relevant to their attribution.
 
-Semiosis is the continuity architecture through which biological
-significance becomes organised and actionable.
+> **Conceptual differentiation does not independently establish organisational differentiation.**

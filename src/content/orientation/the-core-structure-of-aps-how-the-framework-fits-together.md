@@ -6,7 +6,7 @@ type: orientation
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-10
-revised: 2026-11-24
+revised: 2026-12-02
 cluster: conceptual-foundations
 
 abstract: >
@@ -733,27 +733,21 @@ Biological evaluation generates significance because living systems distinguish 
 
 Meaning emerges when significance becomes organised within increasingly coherent patterns of activity.
 
-The relationship can be summarised as follows:
+The relationship between significance and meaning can be understood through their distinct explanatory responsibilities:
 
-Significance and Meaning
+> **Significance concerns what matters relative to viability.**
+>
+> **Meaning concerns the interpretive organisation of significance.**
 
-> Significance = What Matters
+Living organisation establishes conditions under which events, activities, and possibilities can matter to a living system. Whether those conditions are detected, evaluated, or interpreted requires further investigation.
 
-> Meaning = Organised Significance
+[[box:significance-is-not-meaning]]
 
-This formulation captures both continuity and difference.
+Meaning is therefore grounded in biological significance without being identical to it. Where interpretive organisation occurs, it may participate in cognitive, social, linguistic, or reflective activity.
 
-Meaning depends upon significance. Without significance, nothing matters.
+These relationships do not establish a universal developmental or evolutionary sequence. Nor does the distinction between significance and meaning establish that they must be realised through separate mechanisms.
 
-[[box:significance-and-meaning]]
-
-Without meaning, significance remains insufficiently organised to support the more sophisticated forms of cognition, mind, selfhood, and reflective agency characteristic of complex living systems.
-
-The distinction also clarifies why meaning occupies two positions within the broader architecture. Its roots appear early because significance already introduces biological meaning.
-
-Its fullest expression appears later because reflective meaning requires cognition, mind, selfhood, and reflective agency.
-
-Meaning therefore possesses both biological depth and reflective sophistication.
+Within the APS explanatory architecture, significance and meaning identify complementary explanatory responsibilities whose material relationships must be established through appropriate biological and philosophical investigation.
 
 ## Extending the Architecture
 
