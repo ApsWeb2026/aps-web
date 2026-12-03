@@ -1,20 +1,34 @@
 ---
 date: 2026-04-16
-title: "How APS Explains Life — A Two-Step Guide"
+title: "How APS Explains Life — A Worked Introduction"
 slug: how-aps-explains-life
 type: orientation
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-26
-revised: 2026-09-07
+revised: 2026-12-03
 cluster: conceptual-foundations
 abstract: >
-  This page provides one of the clearest entry points into the APS framework.
-  APS approaches biological explanation through two linked steps: identifying
-  viability-oriented organised persistence as a principal explanatory target
-  within APS, and clarifying the explanatory architecture through which APS
-  investigates that target. Together, these steps provide the basic
-  explanatory orientation underlying the wider APS framework.
+  This article introduces the Agency–Process–Scale (APS) framework through
+  a worked example of planarian regeneration. It demonstrates how APS
+  identifies biological explanatory targets, investigates living organisation
+  through three complementary analytic perspectives, makes explanatory
+  dependencies explicit, and assesses its contribution against established
+  biological accounts. Research on cellular replacement, positional
+  information, molecular signalling, and bioelectric regulation provides
+  the empirical foundation. The example distinguishes conceptual
+  clarification and explanatory integration from additional substantive
+  explanatory gain, illustrating both the potential usefulness and the
+  scientific responsibilities of APS as a proposed explanatory grammar
+  for biology.
+keyPoints:
+  - APS investigates living organisation through complementary perspectives of Agency, Process, and Scale.
+  - Organised persistence identifies a phenomenon requiring explanation rather than an additional biological mechanism.
+  - Planarian regeneration illustrates how anatomical organisation can be re-established despite tissue loss and cellular replacement.
+  - Established regeneration biology already integrates molecular, cellular, tissue, physiological, and temporal relationships.
+  - APS makes explanatory targets, organisational commitments, dependencies, and evidential responsibilities explicit.
+  - Comparative investigations of planarian regeneration identified analytic and integrative utility but did not establish additional substantive explanatory gain.
+  - Conceptual clarity, explanatory integration, communicative usefulness, and comparative explanatory gain require distinct forms of assessment.
 relatedGlossaryTerms:
   - viability
   - persistence
@@ -22,445 +36,304 @@ relatedGlossaryTerms:
   - process
   - scale
   - biological-organisation
-  - adaptation
   - continuity
   - perturbation
   - mechanism
   - development
-  - resilience
   - temporal-organisation
 relatedArticles:
   - biological-explanation-what-needs-to-be-explained
   - biological-explanation-and-organised-persistence
   - explanatory-geometry-of-biology
   - persistence-organised-continuity-through-time
-  - viability-the-organising-principle-of-biological-persistence
   - temporal-organisation-and-organised-persistence
   - the-developmental-organisation-of-life
   - diagnosis-as-continuity-analysis
-  - reductionism-in-biology-an-aps-clarification
-  - why-life-is-not-computation-an-aps-clarification
-  - why-life-is-not-intelligence-an-aps-clarification
-  - naturalising-life
   - the-core-structure-of-aps-how-the-framework-fits-together
+  - how-should-scientific-explanations-be-compared
+  - what-counts-as-explanatory-gain
 references:
-  - id: spencer-2026-agency-defining-activity-life
-    authors: Spencer, R. D.
-    year: 2026
-    title: "Agency as the Defining Activity of Life: A Viability-Oriented Framework Integrating Process and Scale"
-    journal-or-publisher: Biological Theory
-    doi: 10.1007/s13752-026-00547-6
-  - id: nicholson-2025-what-is-life-revisited
-    authors: Nicholson, D. J.
-    year: 2025
-    title: What Is Life? Revisited
-    journal-or-publisher: Cambridge University Press
-    doi: 10.1017/9781009127318
-  - id: moreno-mossio-2015-biological-autonomy
-    authors: Moreno, A.; Mossio, M.
-    year: 2015
-    title: "Biological Autonomy: A Philosophical and Theoretical Enquiry"
-    journal-or-publisher: Springer
-    doi: 10.1007/978-94-017-9837-2
-  - id: deacon-2011-incomplete-nature
-    authors: Deacon, T. W.
-    year: 2011
-    title: "Incomplete Nature: How Mind Emerged from Matter"
-    journal-or-publisher: W. W. Norton & Company
+  - spencer-2026-agency-defining-activity-life
+  - moreno-mossio-2015-biological-autonomy
+  - montevil-mossio-2015-closure-constraints
+  - tanaka-reddien-2011-cellular-basis-animal-regeneration
+  - reddien-2018-planarian-regeneration
+  - witchley-et-al-2013-muscle-planarian-regeneration
+  - durant-et-al-2019-bioelectric-planarian-polarity
+  - levin-pietak-bischof-2019-planarian-anatomical-homeostasis
 ---
+
+## At a Glance
+
+How does the APS framework contribute to biological explanation?
+
+This article examines a familiar but remarkable biological phenomenon: the capacity of planarian flatworms to reconstruct anatomical organisation following substantial tissue loss.
+
+Established regeneration biology already provides sophisticated explanations of this capacity. APS does not seek to replace these explanations. Instead, it makes explicit the biological questions being addressed, the organisational relationships involved, and the evidence required to assess explanatory claims.
+
+The example illustrates a central distinction:
+
+**Making the structure of a biological explanation explicit can be valuable without establishing a new biological explanation.**
+
+## Where This Article Fits
+
+[What Is APS?](/orientation/what-is-aps/) introduces the framework and its principal biological commitments. [The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/) explains its analytic structure, explanatory grammar, and dependency architecture.
+
+The present article demonstrates how these resources can be applied to an actual biological problem. It also introduces the comparative responsibilities through which the scientific contribution of APS is assessed.
+
+Readers interested in the wider research programme, completed investigations, and outstanding scientific questions can consult the [Research](/research/) page.
+
+## Contents
+
+- [Introduction](#introduction)
+- [A Biological Problem — Planarian Regeneration](#a-biological-problem--planarian-regeneration)
+- [What Regeneration Biology Already Explains](#what-regeneration-biology-already-explains)
+- [Applying Agency, Process, and Scale](#applying-agency-process-and-scale)
+- [APS at Work](#aps-at-work)
+- [From Concepts to Explanatory Dependencies](#from-concepts-to-explanatory-dependencies)
+- [What Does APS Add?](#what-does-aps-add)
+- [What Evidence Would Establish Explanatory Gain?](#what-evidence-would-establish-explanatory-gain)
+- [Beyond Regeneration](#beyond-regeneration)
+- [Conclusion](#conclusion)
+- [Explanatory Architecture](#explanatory-architecture)
 
 ## Introduction
 
-Every scientific framework begins with a question.
+Living systems must continually work to remain possible.
 
-Physics seeks to explain the organisation of matter and energy. Chemistry seeks to explain the transformation of substances. Geology seeks to explain the dynamics of planetary systems. Biology confronts a different challenge because living systems are not merely objects occupying space. They actively maintain themselves, regulate their activities, repair damage, adapt to changing circumstances, and preserve continuity despite continual transformation.
+Their constituents undergo transformation and replacement, their internal conditions fluctuate, and their surroundings continually present new opportunities and disturbances. Yet living organisation can persist through these changes because biological activities contribute to maintaining or re-establishing the conditions under which that organisation can continue.
 
-The question is therefore not simply:
+This relationship between activity, organisation, and continuity provides a principal explanatory orientation for the Agency–Process–Scale framework (Spencer 2026). It also connects APS with contemporary accounts of biological autonomy, in which living systems are understood through the mutually sustaining relationships that constitute their organisation (Moreno and Mossio 2015; Montévil and Mossio 2015).
 
-> What are living things made of?
+APS identifies organised persistence as a principal phenomenon requiring explanation. Its analytic perspectives of Agency, Process, and Scale investigate how biological activities contribute to continuity, how organisation is maintained or transformed through time, and how relevant relationships extend across spatial and temporal extents.
 
-Nor is it merely:
+These perspectives are not additional biological mechanisms. Nor do they establish in advance which organisational relationships will prove necessary in a particular explanation.
 
-> What mechanisms operate within them?
-
-The deeper question is:
-
-> What kind of organisation allows living systems to remain viable through time despite continual change?
-
-APS begins with this explanatory problem.
-
-Rather than treating classification, structure, information processing, computation, mechanism, or other explanatory approaches as competitors that must be displaced, APS asks a particular organisational question: how do living systems maintain viable continuity through continual change? Clarifying this question establishes a principal explanatory target within APS.
-
-This article provides one of the clearest entry points into the APS framework because it introduces two explanatory steps that organise the project. The first identifies viability-oriented organised persistence as a principal APS explanatory target. The second clarifies the analytic architecture through which APS investigates that target.
+To understand their contribution, it is helpful to examine an actual biological problem.
 
 [[box:what-biological-explanation-explains]]
 
-> **Where this article fits:** *Naturalising Life* explains the APS naturalisation programme and how APS seeks to render biological concepts scientifically intelligible. This article develops the APS account of biological explanation once a principal explanatory target has been identified.
+## A Biological Problem — Planarian Regeneration
 
-> APS takes viability-oriented organised persistence as a principal explanatory target for understanding living organisation. The present article introduces the explanatory logic through which that target becomes intelligible. Readers seeking the wider conceptual architecture that emerges from this explanatory foundation should continue to *The Core Structure of APS*.
+Planarians are free-living flatworms renowned for their regenerative capacities. In extensively studied species, surviving fragments can reconstruct missing anatomical structures following amputation, providing experimental access to the cellular and organisational processes involved in regeneration.
 
-The naturalisation programme relevant to this explanatory approach is developed in *Naturalising Life*, which examines how APS seeks to make its biological concepts scientifically intelligible through naturalisation and conceptual closure.
+The phenomenon presents a particularly informative biological problem. Regeneration requires more than the production of replacement cells. New cells must differentiate appropriately, tissues must become organised in relation to one another, and anatomical structures must develop in positions consistent with the organisation of the regenerating animal.
 
-**## Why Explanation Matters**
+Two complementary questions arise. How is correct anterior–posterior organisation re-established following amputation? And how is anatomical organisation reconstructed despite substantial tissue loss and subsequent cellular replacement?
 
-Scientific explanation is never simply a matter of accumulating facts. Before explanation can proceed, it must first identify what requires explanation. Different sciences focus on different phenomena because they are organised around different explanatory questions, and biology is no exception.
+These questions concern related aspects of the same biological phenomenon, but they direct attention towards different explanatory responsibilities.
 
-For much of its history, biology has addressed questions concerning mechanisms, structures, genes, behaviours, populations, development, ecology, and evolutionary change. These and other explanatory practices remain legitimate on their own terms. APS asks an additional organisational question: how do biological phenomena participate in the maintenance and transformation of living organisation?
+Regeneration is especially informative because perturbation makes organisational relationships experimentally accessible. Activities and dependencies that are difficult to distinguish during ordinary maintenance can become more apparent when organisation is disrupted and subsequently reconstructed.
 
-This question shifts the explanatory emphasis within APS toward organised persistence. Genes, mechanisms, behaviour, development, ecology, and other phenomena may become relevant to this inquiry where their relations to the persistence of living systems are at issue. Their explanatory significance is not thereby exhausted by that relationship.
+Anatomical reconstruction does not, however, establish that every physiological function has recovered. Nor does the regeneration of separate fragments resolve the philosophical question of numerical organismal identity. Anatomical recovery, functional recovery, viability, and individuality must be distinguished when formulating explanatory claims.
 
-The result is a distinctive APS explanatory orientation. APS begins with the continuity of living systems and asks how such continuity becomes possible. Within APS, viability orientation characterises the organisation of this persistence, while constraint closure identifies how the conditions supporting that organisation are recursively maintained.
+## What Regeneration Biology Already Explains
 
-**## Step One — What Needs to Be Explained?**
+Regeneration has long been investigated through the relationships between cellular replacement, developmental regulation, and anatomical pattern formation. Research across regenerative animals has established that replacing missing material requires both the production of appropriate cell types and the organisation of those cells within developing tissues (Tanaka and Reddien 2011).
 
-Every explanatory framework identifies the phenomena and questions to which it gives particular explanatory priority.
+In planarians, a population of adult stem cells known as neoblasts provides the cellular basis for tissue replacement. Their proliferation and differentiation contribute to the reconstruction of missing structures. However, the production of new cells does not by itself explain why a head develops at one end of a regenerating fragment and a tail at the other.
 
-APS treats viability-oriented organised persistence as a principal explanatory target for understanding living organisation. Its central question is how living systems maintain and re-establish viable continuity through time despite continual transformation.
+Research on positional information addresses this further problem. Witchley et al. (2013) demonstrated that planarian muscle cells express position control genes and provide instructions relevant to regeneration. Existing differentiated tissues therefore participate in the organisation of subsequent anatomical reconstruction rather than merely providing a passive environment for newly generated cells.
 
-Living systems exist under conditions that continually alter the circumstances of persistence. They experience perturbation, resource limitations, injury, developmental transformation, ecological change, ageing, competition, and uncertainty. Yet living organisation can remain continuous through such change.
+Molecular signalling, including Wnt and notum activity, contributes to the regulation of anterior–posterior identity. The relationships between stem-cell activity, positional information, wound responses, and molecular signalling are central to contemporary accounts of planarian regeneration (Reddien 2018).
 
-APS therefore asks:
+Physiological organisation also contributes to anatomical patterning. Durant et al. (2019) demonstrated that experimental alteration of early bioelectric states following injury can influence subsequent gene expression and regenerative anatomy. Such findings establish that physiological activity can participate in the regulation of developmental outcomes. They complement wider investigations of anatomical homeostasis through biophysical and computational approaches (Levin et al. 2019).
 
-> How does viability-oriented continuity remain possible despite continual transformation?
+Taken together, these studies provide a sophisticated account of regeneration that connects molecular, cellular, tissue, physiological, and anatomical processes.
 
-This question places continuity at the centre of the APS explanatory project.
+It would therefore be misleading to contrast APS with a version of regeneration biology concerned only with isolated molecular mechanisms. Contemporary regeneration research already investigates the organisation and coordination of mechanisms across multiple spatial and temporal extents.
 
-Organisms are not static objects. Within the APS account, they are investigated as continuity-preserving processes whose persistence depends upon organisational relationships that must continually be regenerated, maintained, repaired, and adapted across changing conditions. Once continuity becomes the explanatory target, many familiar biological phenomena acquire a new interpretation. Development becomes important because continuity must be preserved through transformation. Adaptation becomes important because continuity must remain viable under changing conditions. Repair becomes important because continuity must survive disruption. Resilience becomes important because continuity must recover from perturbation. Ecology becomes important because continuity depends upon organism–environment relations.
+This established body of explanation provides the appropriate starting point for assessing APS.
 
-Within this APS inquiry, these phenomena can be investigated through their contributions to organised persistence.
+## Applying Agency, Process, and Scale
 
-<div class="aps-diagram">
+APS approaches the regeneration problem through three complementary analytic perspectives. Each directs attention towards a different aspect of the biological organisation under investigation, while remaining connected to the same empirical phenomenon.
 
-  <a href="/assets/diagrams/temporal-organisation-visual.png" target="_blank" rel="noopener">
+### Agency — Organisational Activity
 
-    <img
+APS defines biological agency as viability-oriented organisational activity.
 
-      src="/assets/diagrams/temporal-organisation-visual.png"
+In planarian regeneration, this perspective directs attention towards the activities through which surviving living organisation responds to disruption and contributes to anatomical reconstruction. Wound responses, cellular proliferation, differentiation, signalling, and pattern regulation become relevant not simply as events occurring within a fragment, but through their contributions to the organisation being maintained or re-established.
 
-      alt="Temporal Organisation and Organised Persistence"
+The attribution of agency does not require that the planarian consciously intends to regenerate, represents a completed anatomical form, or understands the consequences of its activity. Describing regenerative activity as goal-directed need not imply psychological intention or cognition.
 
-      loading="lazy"
+Nor does successful anatomical reconstruction alone establish every claim about viability-oriented organisation. The relationship between particular activities and the conditions of continued living organisation remains an empirical responsibility.
 
-    />
+### Process — Continuity Through Change
 
+The Process perspective investigates the temporal organisation of regeneration.
+
+A regenerating fragment undergoes substantial material and structural transformation. Cells proliferate and differentiate, gene expression changes, tissues are remodelled, and missing structures develop. The explanatory problem concerns how these transformations participate in the continuation and reconstruction of living organisation.
+
+Organised persistence does not mean that all components remain unchanged. Indeed, the regenerative phenomenon demonstrates that the maintenance or re-establishment of organisation can depend upon extensive material replacement.
+
+The continuity of living organisation must therefore be investigated through the organisation of change rather than through an assumption of material invariance.
+
+### Scale — Relationships Across Extents
+
+The Scale perspective investigates relationships across relevant spatial and temporal extents.
+
+Planarian regeneration involves molecular signalling, cellular activity, tissue organisation, physiological regulation, and anatomical pattern formation. These are not necessarily independent levels arranged in a fixed explanatory hierarchy. Their relationships must be established through the biological organisation and experimental evidence relevant to the particular phenomenon.
+
+The findings of Witchley et al. (2013), for example, connect gene expression in differentiated muscle cells with positional organisation relevant to subsequent regeneration. The experiments of Durant et al. (2019) connect early physiological events with later molecular and anatomical outcomes.
+
+Such relationships illustrate the explanatory responsibilities of Scale. They do not establish that APS discovered these relationships or that established regeneration biology requires APS terminology to explain them.
+
+## APS at Work
+
+The following diagram brings together the principal responsibilities of the worked investigation. It distinguishes the biological question, established evidence, APS analytic perspectives, and comparative assessment.
+
+<div class="aps-diagram aps-diagram-large">
+  <a href="/assets/diagrams/aps-at-work.png" target="_blank" rel="noopener">
+    <img src="/assets/diagrams/aps-at-work.png" alt="APS at Work: four investigative responsibilities applied to planarian regeneration. Specify the biological question, establish the biological evidence, apply Agency, Process, and Scale, and assess the explanatory contribution. The recorded findings establish analytic and integrative utility but no additional substantive explanatory gain beyond the strongest established regeneration account." loading="lazy" />
   </a>
-
   <p class="aps-diagram-caption">
-
-    <strong>Temporal Organisation and Organised Persistence.</strong>
-
-    Living systems maintain continuity not by remaining unchanged but by continually reorganising themselves through development, regulation, repair, adaptation, and environmental interaction. Biological persistence is therefore an achievement of temporal organisation rather than static structure.
-
+    <strong>APS at Work — From Biological Evidence to Explanatory Assessment.</strong>
+    A worked example of planarian regeneration. The upper arrows represent
+    investigative responsibilities, not a causal or developmental sequence.
+    The lower illustrations represent a schematic sequence of anatomical
+    regeneration, not experimental observations or evidence of complete
+    physiological recovery. Click the image to enlarge.
   </p>
-
 </div>
 
-**### Viability and Organised Persistence**
+The diagram distinguishes four responsibilities that can be revisited as an investigation develops:
 
-APS does not treat persistence as mere duration.
+- **Specify the biological question:** Identify the phenomenon requiring explanation, including recovery of anterior–posterior organisation and anatomical reconstruction despite tissue loss and cellular replacement.
+- **Establish the biological evidence:** Examine the contributions of neoblast activity, positional information, molecular signalling, and physiological or bioelectric regulation.
+- **Apply APS:** Investigate viability-oriented organisational activity through Agency, continuity through transformation through Process, and relationships across spatial and temporal extents through Scale.
+- **Assess the explanatory contribution:** Determine whether APS clarifies the explanatory target, integrates existing evidence, identifies additional dependencies, or establishes an explanatory consequence not adequately supplied by the strongest existing account.
 
-A rock may persist for thousands of years while remaining largely unchanged. Biological persistence is fundamentally different because organisms persist through ongoing activity. They regulate internal conditions, acquire resources, respond to challenges, repair damage, and continually reorganise themselves in ways that contribute to continued viability.
+In this case, the comparative investigations identified analytic, explanatory-target-clarifying, and integrative utility. They did not demonstrate additional substantive explanatory gain.
 
-Persistence therefore becomes an organisational achievement. What requires explanation is not simply that living systems continue to exist, but that they remain viable despite continual change.
+These responsibilities describe a method of inquiry rather than a universal sequence through which biological phenomena arise.
 
-APS captures this insight through the concept of viability-oriented organised persistence.
+## From Concepts to Explanatory Dependencies
 
-Organised persistence names a principal phenomenon APS seeks to explain: the continuity of living organisation across time. Within the APS account, viability orientation characterises the organisation of this continuity, because living activity is organised around preserving the conditions required for continued existence. Constraint closure helps explain how such continuity is sustained, because the processes of the system contribute to maintaining the constraints that make those processes possible.
+The explanatory grammar of APS distinguishes biological questions. Its dependency architecture investigates the relationships through which answers to those questions become connected.
 
-Living systems are viability-oriented organised continuities.
+The distinction is important because identifying a relationship conceptually is not equivalent to establishing it biologically.
 
-APS seeks to explain how such continuities become possible.
+Consider the relationship between positional information and anatomical reconstruction. Research on planarian muscle establishes that existing differentiated tissues participate in positional regulation. APS can identify this relationship as relevant to the organisation of regenerative activity and to continuity through material transformation.
 
-**### Development and the Explanatory Target**
+The biological dependency, however, must be established through evidence concerning the activities and relationships involved. Its existence does not follow from the definition of Agency, Process, Scale, or organised persistence.
 
-One consequence of this perspective is the elevated importance of development.
+Different explanatory claims also require different kinds of evidence. Experimental manipulation can support causal claims about the influence of physiological states on subsequent anatomical outcomes. Establishing that a particular relationship contributes to the constitution or continued maintenance of living organisation requires further specification of the organisation, its conditions of viability, and the role of that relationship.
 
-Biology commonly studies development as a distinct domain among others. APS gives development particular explanatory prominence where continuity through transformation is at issue.
+The same biological relationship may participate in several explanatory accounts, but these accounts need not make identical claims.
 
-Organisms persist through continual developmental transformation. Growth, repair, regulation, learning, adaptation, ageing, ecological responsiveness, and behavioural change all involve developmental processes operating across different timescales. Within APS, development can therefore be investigated as a major continuity architecture through which organised persistence is maintained.
+APS therefore seeks to make the nature of an explanatory dependency explicit without treating conceptual, causal, constitutive, organisational, developmental, evolutionary, and explanatory relationships as interchangeable.
 
-The developmental organisation of life reveals that living systems do not merely undergo development. They persist through development. This insight helps explain why development occupies such a prominent place within APS. Development is one of the principal forms of temporal organisation through which APS investigates the maintenance and transformation of viable continuity.
+## What Does APS Add?
 
-**### Perturbation and the Visibility of Organisation**
+The contribution of APS cannot be established merely by demonstrating that its concepts can be applied to regeneration.
 
-The APS perspective also changes how perturbation is understood.
+The relevant comparative question is whether the APS analysis provides something that the strongest established biological account does not already supply.
 
-Disruptions are often treated as unfortunate complications that interfere with the normal functioning of biological systems. APS instead treats perturbation as explanatorily valuable because it reveals continuity-preserving organisation that may otherwise remain hidden.
+Completed APS investigations examined two aspects of planarian regeneration: relationships across spatial and temporal extents, and the reconstruction of anatomical organisation despite substantial material disruption.
 
-Repair becomes visible when damage occurs. Resilience becomes visible when continuity is threatened. Regulation becomes visible when conditions change. Adaptation becomes visible when organisms encounter novelty. Perturbation therefore exposes organisational relationships that are often concealed during ordinary functioning.
+In the first investigation, Scale provided an explicit way of organising relationships between molecular, cellular, tissue, physiological, and anatomical processes. However, these relationships were already investigated within the established regeneration literature. The analysis did not identify an additional biological dependency attributable to APS.
 
-For this reason, APS regards vulnerability not as an accidental feature of life but as one of the clearest windows into biological organisation. Systems reveal what they depend upon, how they preserve continuity, and what capacities they possess for recovery when those capacities are tested.
+In the second investigation, organised persistence clarified the continuity problem presented by anatomical reconstruction. It provided a common explanatory context for the relationships between tissue loss, positional regulation, cellular replacement, and anatomical recovery. Nevertheless, the strongest established regeneration account already identified important mechanisms and relationships through which reconstruction occurs.
 
-[[box:description-is-not-explanation]]
+A subsequent [comparative investigation of biological dependency claims](/research/auditing-dependency-claims-biological-explanation/) sharpened judgements about what existing regeneration explanations could establish.
 
-[[box:perturbation-reveals-organisation]]
+The recorded contribution is therefore bounded. APS provided analytic and organising utility, clarification of the explanatory target, and integration within the analysis. It did not establish additional substantive biological explanatory gain.
 
-The first step of APS can therefore be summarised quite simply. APS identifies viability-oriented organised persistence as a principal explanatory target for understanding living organisation: how living systems maintain continuity despite continual transformation, perturbation, and environmental change.
+This is an informative result rather than a reason to weaken the comparator or redefine the criteria of success.
 
-**## Step Two — How Does APS Organise Explanation?**
+**APS can help organise an explanation without thereby supplying an additional biological explanation.**
 
-Identifying organised persistence as a principal explanatory target within APS is only the first step.
+Whether this more explicit organisation improves scientific practice or reader understanding remains a separate question requiring independent assessment.
 
-Once that target has been identified, a second question immediately emerges:
+## What Evidence Would Establish Explanatory Gain?
 
-> How does APS organise explanation around it?
+A stronger comparative result would require APS to make an identifiable difference to the explanation of the specified biological phenomenon.
 
-This question lies at the heart of the APS framework. APS answers it through Agency, Process, and Scale. Together they provide a structured analytic architecture within APS: complementary analytic relationships through which APS investigates viability-oriented organised persistence.
+For example, an APS analysis might identify a materially implemented organisational dependency that is relevant to anatomical reconstruction but absent or inadequately represented in the strongest established regeneration account.
 
-Agency, Process, and Scale are not merely three topics within biology, nor are they requirements imposed upon biological explanation generally. They are analytic projections of one viability-oriented, constraint-closed organisation. Agency concerns what living systems do; Process concerns how continuity is maintained despite change; Scale concerns where persistence is organised across spatial and temporal extents.
+The proposed dependency would need to be specified independently of the outcome it is intended to explain. Its explanatory relevance would need to be demonstrated through evidence showing how it changes an account of regenerative organisation, discriminates between alternative explanations, supports a new prediction, or establishes a consequential counterfactual relationship.
 
-APS therefore adopts an explicitly organisational perspective. It asks how activities, processes, constraints, relationships, and interactions are organised in ways that maintain, re-establish, or transform viable continuity. Mechanisms, components, structures, historical relations, and other explanatory resources retain their independent importance; APS relates them to organised persistence where doing so contributes additional explanatory understanding.
+Such evidence need not necessarily involve the discovery of a new molecular mechanism. A previously unrecognised relationship between established mechanisms could also constitute an explanatory advance if its consequences were independently established.
 
-This leads directly to the central explanatory architecture of APS.
+Conversely, redescribing an established relationship as an instance of Scale, Agency, or organised persistence would not by itself constitute additional substantive explanatory gain.
 
-Within APS, living systems are investigated through the organisation of Agency, Process, and Scale in relation to viability-oriented organised persistence. This analytic architecture structures the APS account without being proposed as the necessary or exhaustive architecture of biological explanation generally.
+The relevant distinction is not between explanations that use APS terminology and those that do not. It is between contributions that change what can be explained and those that change how an existing explanation is formulated, organised, or communicated.
 
-The remainder of the framework develops this explanatory architecture in increasingly detailed ways.
+The procedures through which these contributions can be distinguished are developed in [How Should Scientific Explanations Be Compared?](/articles/how-should-scientific-explanations-be-compared/) and [What Counts as Explanatory Gain?](/articles/what-counts-as-explanatory-gain/).
 
-**### Mechanism and the APS Explanatory Question**
+## Beyond Regeneration
 
-APS does not reject mechanistic explanation.
+Planarian regeneration provides a particularly accessible illustration of the relationship between biological activity, organisational transformation, and continuity.
 
-Mechanisms remain indispensable within biology. Organisms regulate physiological conditions through mechanisms, repair damage through mechanisms, adapt behaviour through mechanisms, develop through mechanisms, and reproduce through mechanisms.
+Comparable questions arise in other areas of biology. Physiological regulation investigates how activities contribute to maintaining conditions of functioning. Developmental biology investigates the transformation of living organisation. Ecology examines relationships between organisms and their surroundings, while evolutionary biology investigates historical changes in living organisation across generations.
 
-The question is therefore not whether mechanisms matter.
+APS proposes that a common explanatory grammar can help formulate and relate questions arising within these different fields.
 
-The question for APS is whether a mechanistic account by itself answers the particular organisational question APS poses about viable continuity.
+This does not mean that all biological phenomena can be explained through the same mechanisms, that every APS concept is required in every investigation, or that explanatory relationships established in regeneration can be transferred unchanged to other biological contexts.
 
-APS asks questions about organised persistence that are not always identical to the explanatory targets of particular mechanistic accounts.
+The potential usefulness of the grammar lies in providing conceptual resources through which distinct explanatory questions can be formulated, their relationships investigated, and their evidential responsibilities assessed.
 
-Mechanistic explanations can establish how particular activities occur. APS additionally asks how relevant mechanisms participate in the organisation through which viability is maintained, re-established, or transformed.
+Whether these resources produce additional scientific or communicative benefits must be established in the contexts in which they are applied.
 
-A repair mechanism may restore damaged tissue. A regulatory mechanism may stabilise physiological conditions. A behavioural mechanism may guide adaptive activity. Where the explanandum concerns organised persistence, APS asks how such mechanisms contribute to the continuing organisation of the living system.
+## Conclusion
 
-This organisational question supplements rather than invalidates mechanistic explanation. Its relevance depends upon the explanandum.
+Planarian regeneration demonstrates how living organisation can undergo substantial material transformation while re-establishing important anatomical relationships.
 
-**### Agency, Process, and Scale**
+Established regeneration biology explains this capacity through interconnected cellular, molecular, tissue, and physiological processes. APS approaches these explanations through complementary perspectives of Agency, Process, and Scale, making explicit the organisational activity, temporal transformation, and cross-extent relationships relevant to the biological problem.
 
-APS investigates organised persistence through three analytic projections:
+The worked example also demonstrates the importance of comparative accountability. Although APS clarified and organised aspects of the explanation, the investigations did not establish an additional biological dependency or additional substantive explanatory gain beyond the strongest established account.
 
-- Agency;
+This distinction is central to the scientific identity of APS.
 
-- Process;
+**APS does not replace established biological explanations. It proposes an explanatory grammar through which their targets, organisational commitments, relationships, and evidential responsibilities can be made explicit and assessed.**
 
-- Scale.
+Its value must ultimately be judged through the work that this grammar enables, not simply through the range of biological phenomena to which its concepts can be applied.
 
-Agency concerns what living systems do. Process concerns how continuity is maintained despite change. Scale concerns where persistence is organised across spatial and temporal extents.
+## Explanatory Architecture
 
-These are not separate components, causal sources, or levels. They are analytic projections of one viability-oriented, constraint-closed organisation rather than components of reality.
+### Central Question
 
-Their explanatory value lies in the different perspectives they provide upon the same organised living system. APS relates them where doing so clarifies how living organisation is enacted, maintained, re-established, or transformed.
+How can the APS explanatory grammar be applied to a particular biological phenomenon, and how can its contribution be assessed against established biological explanations?
 
-They therefore constitute the central analytic architecture used by APS for this inquiry, not obligatory dimensions of biological explanation generally.
+### Architectural Role
 
-<div class="aps-diagram">
+This article provides a worked introduction to APS. It connects the framework's conceptual commitments and analytic perspectives with empirical evidence, explanatory dependencies, and comparative scientific assessment.
 
-  <a href="/assets/diagrams/explanatory-structure.png" target="_blank" rel="noopener">
+### Preceding Explanatory Dependencies
 
-    <img
+The discussion draws upon the APS characterisation of life as viability-oriented, constraint-closed organisation; biological agency as viability-oriented organisational activity; and organised persistence as continuity of living organisation through change.
 
-      src="/assets/diagrams/explanatory-structure.png"
+It also presupposes the distinction between Agency, Process, and Scale as complementary analytic perspectives rather than independent mechanisms or hierarchical levels.
 
-      alt="APS explanatory structure integrating agency, process, and scale within organised persistence"
+### Subsequent and Related Explanatory Developments
 
-      loading="lazy"
+The worked example connects with investigations of developmental organisation, biological regulation, temporal organisation, perturbation and recovery, and the comparative assessment of scientific explanations.
 
-    />
+These developments extend particular explanatory questions without constituting a compulsory progression through the framework.
 
-  </a>
+### Related Explanatory Questions
 
-  <p class="aps-diagram-caption">
+- How is living organisation maintained through material transformation?
+- What distinguishes anatomical reconstruction from the recovery of viable functioning?
+- How do molecular, cellular, tissue, and physiological relationships contribute to regenerative organisation?
+- What evidence establishes an organisational dependency?
+- When does conceptual clarification become additional substantive explanatory gain?
 
-    <strong>APS Explanatory Structure.</strong>
+### Position Within APS
 
-    APS investigates organised persistence through Agency, Process, and Scale as complementary analytic projections of living organisation. Within the framework, viability orientation characterises persistence in relation to viability, while constraint closure identifies organisational dependencies through which conditions of continuation may be maintained.
+This article occupies the intersection of biological explanation, conceptual architecture, empirical investigation, and scientific accountability.
 
-  </p>
+Its principal responsibility is to demonstrate the application and assessment of APS rather than provide a comprehensive account of regeneration biology or establish a new theory of regeneration.
 
-</div>
+### Integration Within the APS Corpus
 
-The explanatory structure illustrated above provides the conceptual centre of the APS framework. Rather than treating biological phenomena as isolated domains, APS provides a shared analytic architecture through which their relations to organised persistence can be investigated where relevant.
+[What Is APS?](/orientation/what-is-aps/) introduces the framework's principal commitments.
 
-Agency, Process, and Scale identify complementary analytic projections of viability-oriented, constraint-closed organisation. They do not by themselves explain how new organisational regimes arise.
+[The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/) develops its analytic structure, explanatory grammar, and dependency architecture.
 
-Where APS investigates the emergence of new forms of living organisation, an additional explanatory question becomes relevant:
+[APS Architecture Map — Navigating the Framework](/orientation/aps-architecture-map/) locates the principal areas of biological inquiry within the framework.
 
-How did the organisation through which persistence is achieved become transformed?
+[Biological Explanation — What Needs to Be Explained](/articles/biological-explanation-what-needs-to-be-explained/) examines the formulation of explanatory targets.
 
-This question concerns organisational transition rather than the maintenance of an already established regime.
-
-APS explains cross-scale influence through materially implemented constraints that alter the conditions under which constituent processes occur. Wider organisational relations do not supersede local causation; they modify the organisational context within which local causal processes operate.
-
-**### Developmental Organisation and Continuity**
-
-The importance of development becomes even clearer at this stage.
-
-Where organised persistence is the explanatory target within APS and Agency, Process, and Scale provide complementary analytic projections, developmental organisation becomes a major target of investigation where continuity through transformation is the explanandum.
-
-Development involves transformation across time and can coordinate physiological, behavioural, ecological, and organisational processes relevant to continuity. Within APS, developmental organisation provides a way of investigating how persistence remains viable through transformation rather than despite it.
-
-This insight extends far beyond embryology or growth. Repair, adaptation, learning and ageing can each involve developmental processes across different temporal extents. APS therefore investigates important forms of continuity as developmentally organised.
-
-APS consequently treats developmental organisation as a major continuity architecture where persistence through transformation is the explanandum.
-
-**### Ecological and Organism–Environment Relations**
-
-Biological continuity depends upon materially realised organism–environment relations.
-
-Living systems depend upon continual interaction with their environments. Resources must be acquired, opportunities may be exploited, risks must be managed, and environmental conditions must remain sufficiently supportive for viability to be maintained.
-
-Organism–environment relations therefore become important to the APS explanation of organised persistence.
-
-APS rejects the image of organisms as self-contained entities operating independently of their surroundings. Living systems are materially situated in and coupled to environments that shape resources, constraints, perturbations, and opportunities relevant to viability. These organism–environment relations can therefore matter to development, adaptation, and persistence without implying that the wider ecological context is itself a viability-oriented biological agent.
-
-APS therefore includes ecological as well as organisational relations where they are required to explain the persistence of the living system under investigation. Within this APS inquiry, explaining organised persistence may require attention to how continuity depends upon interacting organism–environment relations.
-
-**### Repair, Resilience, and Organised Continuity**
-
-A particularly revealing consequence of the APS approach concerns repair and resilience.
-
-Repair and resilience are often studied as specialised biological topics. APS gives them particular explanatory importance where they reveal how continuity is preserved under conditions of challenge and disruption.
-
-Repair can show how continuity is restored. Resilience can show how continuity recovers. Regulation can show how continuity is stabilised. Adaptation can show how continuity is reorganised. Where these processes contribute to maintaining or re-establishing viable organisation, they can illuminate persistence as an active organisational achievement rather than passive endurance.
-
-This helps explain why APS places such emphasis upon perturbation. Disruptions can reveal organisational dependencies relevant to the maintenance of viability. When systems are challenged, relationships contributing to persistence may become visible in ways that ordinary functioning can conceal.
-
-Within APS, repair and resilience can therefore illuminate organisational dependencies relevant to viable continuity beyond their immediate biological contexts.
-
-**## From Biological Explanation to the Wider Framework**
-
-The first step identifies a principal APS explanatory target. The second specifies the analytic architecture through which APS investigates it.
-
-Together these steps establish the explanatory orientation of the wider framework.
-
-Once continuity becomes the explanatory target and organised persistence becomes the explanatory focus, domains that are often treated separately can be related within APS where their explananda bear upon the organisation and transformation of living persistence.
-
-Within APS, development, ecology, evolution, cognition and social organisation can each be investigated in relation to different forms or transformations of organised persistence. Their inclusion in this shared architecture does not establish that APS has demonstrated additional explanatory gain for each domain, nor does it replace their independently established biological explanations.
-
-Within APS, these domains can, where relevant, be compared through a recurring explanatory concern:
-
-> How is viability-oriented continuity preserved across changing conditions and timescales?
-
-The wider APS framework develops this question across multiple domains of biological organisation. Where organised persistence is relevant to the explanandum, each domain may contribute a different perspective and identify different mechanisms, processes, scales, and relationships bearing upon continuity.
-
-Within APS they can be related through a shared analytic architecture organised around a recurring biological concern:
-
-> the maintenance of viable continuity through continual transformation.
-
-The full dependency architecture linking life, agency, biological evaluation, significance, integration, cognition, mind, selfhood, reflective agency, and meaning is developed in *The Core Structure of APS*. That article provides the canonical account of how the explanatory foundations introduced here become organised into the wider APS framework.
-
-**## What APS Changes in Explanatory Emphasis**
-
-Every explanatory framework highlights some features of the world while treating others as secondary.
-
-The proposed contribution of APS lies not simply in the concepts it introduces but in the explanatory organisation it proposes for relating biological phenomena. By placing viability-oriented organised persistence at the centre of its own explanatory inquiry, APS changes the explanatory emphasis through which familiar biological phenomena are interpreted and connected within the framework.
-
-Many traditional approaches begin with structures, mechanisms, genes, behaviours, populations, or informational processes and then attempt to explain life through them. APS begins with a different question:
-
-> How does continuity remain viable through time?
-
-Once this question becomes central within APS, the explanatory emphasis changes.
-
-Within this APS perspective, persistence is investigated not as static endurance but as an active organisational achievement. Stability is investigated not as immobility but as the regulated preservation of continuity through change. Development becomes especially relevant where continuity through transformation is the explanandum. Ecology becomes relevant where organism–environment relations bear upon the conditions of persistence. Repair and resilience can provide windows into continuity-preserving organisation when disruption and recovery are under investigation.
-
-This shift does not discard existing biology.
-
-APS seeks to relate and, where explanatory gain results, integrate it.
-
-Mechanisms remain important. Genes remain important. Evolution remains important. Physiology remains important. Within APS, these phenomena can additionally be investigated through their contributions to organised persistence without implying that this exhausts their explanatory significance in biology.
-
-APS therefore offers an organisational reconstruction centred on continuity rather than components alone. The resulting framework can relate domains often studied separately while preserving the independent explanatory contributions generated within them.
-
-**## Continuity Architectures Across the Living World**
-
-One consequence of the APS perspective is the recognition that continuity can be investigated through multiple interacting architectures.
-
-Within APS, development, ecology, evolution, cognition and social organisation can be investigated as different contexts in which the organisation or transformation of continuity is relevant.
-
-These domains differ enormously in their mechanisms, timescales, and forms of organisation. Within APS, they can nevertheless be related through a recurring explanatory concern.
-
-Within APS, each can be investigated in relation to the organisation and transformation of viable continuity through time.
-
-This insight helps explain why APS repeatedly returns to concepts such as organised persistence, viability, temporal organisation, adaptation, resilience, repair, and continuity. These are not isolated topics scattered throughout the framework. Within APS, they recur because each can bear upon questions concerning the organisation and transformation of viable continuity.
-
-Within APS, life's persistence is investigated as organised continuity.
-
-The various domains of APS explore how this organisation occurs across different biological domains. The framework therefore has a cumulative conceptual structure: different domains can contribute distinct perspectives on continuity-preserving organisation while their independent explanatory status remains separately assessable.
-
-**### From Development to Social Organisation**
-
-The developmental and social synthesis articles illustrate this cumulative structure particularly clearly.
-
-Within APS, development is investigated in relation to continuity through the trajectory of individual organisms, while social organisation is investigated in relation to ways interactions among organisms, populations, institutions, and technologies can alter conditions relevant to biological and collective continuity.
-
-Neither domain replaces the other. They address different explanatory contexts and spatial and temporal extents at which relations relevant to persistence may be investigated.
-
-The developmental organisation of life examines viability through transformation, while the social organisation of life examines how collective organisation can modify conditions relevant to persistence across larger historical and organisational extents.
-
-Together they motivate a bounded APS proposition:
-
-> relations relevant to organised persistence can become distributed across interacting biological and social contexts without implying that every participating system is itself a viability-oriented biological agent.
-
-This proposition guides inquiry within the wider framework where such distributed relations are relevant to the explanandum.
-
-**## The APS Perspective**
-
-APS can therefore be summarised as an explanatory reorientation.
-
-It begins with a central APS question:
-
-> How do living systems maintain viable continuity despite continual transformation?
-
-It then develops an organisational framework for investigating that question.
-
-A principal explanatory target is viability-oriented organised persistence.
-
-The analytic architecture is provided by Agency, Process, and Scale as analytic projections of one viability-oriented, constraint-closed organisation.
-
-The wider explanatory domains investigate different forms and transformations of organised persistence without requiring their independent biological explanations to be reduced to this APS architecture.
-
-Development, ecology, evolution, cognition, physiology, diagnosis, and social organisation can therefore be related within APS where their connection to organised persistence provides genuine explanatory understanding.
-
-APS approaches living organisation through continuity, organisation, viability, and persistence. These commitments define its explanatory orientation rather than prescribing the necessary structure of biological explanation generally.
-
-**## Where to Go Next**
-
-A useful next step is:
-
-1. *Understanding APS* — a guide to navigating the major domains and pathways of the framework.
-
-2. *The Core Structure of APS* — the canonical account of how the major concepts and domains of APS form a unified explanatory architecture.
-
-3. *APS Architecture Map* — a visual guide to the organisation of the framework.
-
-4. *How APS Concepts Fit Together* — an exploration of how key APS concepts relate to one another within the wider architecture.
-
-These articles explain how the wider framework is organised and how its central concepts relate to one another.
-
-Readers interested in particular continuity architectures may then explore:
-
-- *The Developmental Organisation of Life*
-
-- *The Social Organisation of Life*
-
-- *Persistence — Organised Continuity Through Time*
-
-- *Viability — The Organising Principle of Biological Persistence*
-
-- *Temporal Organisation and Organised Persistence*
-
-**## Key Point**
-
-APS proceeds through two linked explanatory steps.
-
-First, it identifies a principal explanatory target:
-
-> viability-oriented organised persistence.
-
-Second, it develops an APS analytic architecture for investigating that target:
-
-> Agency, Process, and Scale as analytic projections of one viability-oriented, constraint-closed organisation.
-
-This analytic architecture organises explanation within APS. It is not proposed as the necessary or exhaustive architecture of biological explanation generally.
-
-From this foundation, APS investigates relationships among development, ecology, evolution, cognition, physiology, diagnosis, social organisation, and other biological domains while allowing their independent explanatory contributions to remain independently assessable.
+The [Research](/research/) page records completed investigations, comparative findings, unresolved questions, and the continuing assessment of the scientific contribution of APS.
