@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: '2026-05-29'
-revised: 2026-12-03
+revised: 2026-12-04
 cluster: methodology-and-explanation
 role: core
 
@@ -66,6 +66,7 @@ references:
   - mossio-saborido-moreno-2009-functions
   - montevil-mossio-2015-closure-constraints
   - love-lugar-2013-dimensions-of-integration
+  - peeters-simons-2026-empirical-philosophy
 ---
 
 **Where This Article Fits**
@@ -156,6 +157,8 @@ Organised persistence gives APS a way to formulate questions about both continui
 The APS grammar has potential foundational generality because it addresses the organisation characteristic of living systems across the biological domain. That is a claim about the reach of its explanatory target. Its adequacy for a particular problem depends on the evidence and on what other accounts of the same problem already establish.
 
 Making the grammar explicit has value in its own right. Readers can assess its starting point, trace what follows from its definitions, and identify where a biological claim requires independent evidence. For example, the APS definition of cognition includes integrated biological significance. Whether a particular cognitive capacity depends on a specific form of integration is an empirical question about the organism.
+
+The relationship between an explanatory grammar and empirical investigation is reciprocal. Concepts help researchers formulate questions and identify relevant evidence, while scientific practice can expose limitations in those concepts and motivate their refinement (Peeters and Simons 2026). The APS explanatory grammar must therefore remain open to revision where biological evidence reveals inadequacies in its definitions, distinctions, or proposed explanatory relationships.
 
 A shared vocabulary can also make explanations easier to communicate. That benefit can be tested by asking readers from different specialisms to assess the same evidence using comparably detailed accounts. Greater accuracy in identifying the claims and their evidential limits, or less time to reach an equally accurate judgement, would count as a communicative improvement.
 

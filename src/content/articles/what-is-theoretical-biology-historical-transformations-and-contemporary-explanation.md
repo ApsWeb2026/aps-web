@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-08-17
-revised: 2026-12-01
+revised: 2026-12-04
 cluster: methodology-and-explanation
 role: synthesis
 
@@ -102,6 +102,7 @@ references:
   - baedke-bohm-reiners-selbach-2025-kant-to-holism
   - anderson-et-al-2027-leiden-declaration
   - spencer-2026-agency-defining-activity-life
+  - peeters-simons-2026-empirical-philosophy
 ---
 
 **Where This Article Fits**
@@ -475,6 +476,8 @@ Conceptual clarification can establish that apparently similar claims address di
 Formal representation can establish relationships among variables, assumptions, or possible system states.
 
 Empirical investigation can establish the existence, organisation, or causal consequences of particular processes.
+
+The relationship between theoretical development and empirical practice is reciprocal. Empirical investigation not only tests theoretical claims but can also expose inadequacies in existing concepts and generate new explanatory questions. Recent work in empirical philosophy of science has emphasised the emergence and refinement of philosophical concepts through sustained engagement with scientific practice (Peeters and Simons 2026).
 
 Explanatory integration can establish relationships among findings previously investigated within separate domains.
 

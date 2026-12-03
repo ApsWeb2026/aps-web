@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-04-11
-revised: 2026-11-14
+revised: 2026-12-04
 cluster: philosophy-of-biology
 role: core
 
@@ -22,13 +22,6 @@ abstract: >
   of teleology. Its scope becomes clearer when we distinguish the evolutionary
   history of a capacity, its contribution to viability in a particular context,
   and the direction of developmental change.
-
-inBrief: >
-  Teleonomy names a family of naturalistic accounts of biological
-  goal-directedness. APS locates a basic form of purposiveness in the activity
-  through which living systems sustain the conditions of their own viability.
-  Developmental direction and evolutionary consequences require further
-  explanation at their respective scales.
 
 keyPoints:
   - Pittendrigh, Mayr, and Monod used teleonomy to address overlapping questions about adaptation, inherited organisation, and goal-directed activity.

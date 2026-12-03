@@ -1,24 +1,29 @@
 ---
 date: 2026-04-30
-title: "APS Box — Why APS Replaces Placeholder Concepts"
+title: "APS Box — When Concepts Become Explanatory Placeholders"
 slug: why-aps-replaces-placeholder-concepts
 type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-04-30
-revised: 2026-04-30
+revised: 2026-12-04
 ---
 
-Biological explanation often relies on concepts such as emergence, information, design, and cognition to describe complex organisation and system-wide behaviour. These terms capture real features of living systems, but they are frequently used as explanatory placeholders: they mark phenomena without specifying the organisational conditions that produce and sustain them.
+Concepts such as emergence, information, design, and cognition perform important explanatory work in biology. However, even scientifically valuable concepts can become explanatory placeholders when their use identifies a phenomenon without establishing the relations through which it is produced, maintained, or transformed.
 
-APS clarifies these concepts by grounding them in viability-oriented, constraint-closed organisation. Rather than treating them as explanatory primitives, it shows how they arise from the structured organisation of activity in living systems.
+Whether a concept functions as an explanatory placeholder depends on how it is used in relation to a particular explanatory question, not on the concept itself.
 
-- **Emergence** refers to the reorganisation of constraint-closed systems across scale and time  
-- **Information** reflects differences that matter for viability through evaluation and semiosis  
-- **Cognition** arises when evaluative activity becomes sufficiently integrated and temporally extended  
-- **Design** is the structured organisation of activity through which systems sustain their own persistence  
+APS encourages the explicit formulation of the explanatory responsibilities associated with such concepts.
 
-These are not separate explanatory domains, but different expressions of the same underlying organisation. APS replaces placeholder concepts with an explicit account of how biological systems are organised, maintained, and transformed.
+- **Emergence:** What properties or patterns arise through the organisation and interaction of biological processes, and what relations account for their occurrence?
+- **Information:** What differences, correlations, or relations are being characterised, and what evidence establishes their relevance to the biological phenomenon under investigation?
+- **Cognition:** What organisation integrates biological significance across time, and what evidence distinguishes cognitive activity from immediate or fixed regulation?
+- **Design:** What organisational features require explanation, and what evolutionary, developmental, or functional relations account for them?
 
-**Key Point**  
-APS does not eliminate concepts such as emergence, information, design, and cognition, but re-specifies them within a unified framework of viability-oriented, constraint-closed organisation.
+These questions are related but not interchangeable. Their answers may require different concepts, methods, evidence, and explanatory approaches.
+
+Viability-oriented organisational analysis may help clarify some of these explanatory responsibilities. Whether it supplies additional explanatory relations must be established for the particular explanandum and assessed against the strongest relevant established account.
+
+APS does not replace established biological concepts merely by redescribing them in organisational terms. Its proposed explanatory grammar seeks to clarify the questions those concepts address, the relationships requiring investigation, and the evidence needed to support particular explanations.
+
+**Key Point:** A concept becomes an explanatory placeholder when naming a phenomenon is mistaken for explaining it. The explanatory contribution of APS must satisfy the same standard.

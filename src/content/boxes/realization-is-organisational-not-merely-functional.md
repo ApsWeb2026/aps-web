@@ -1,25 +1,29 @@
 ---
 date: 2026-05-12
-title: "APS Box — Realization Is Organisational, Not Merely Functional"
+title: "APS Box — Realisation, Functional Equivalence, and Biological Organisation"
 slug: realization-is-organisational-not-merely-functional
 type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-12
-revised: 2026-05-12
+revised: 2026-12-04
 cluster: methodology-and-explanation
 ---
 
-In classical functionalist accounts, two systems may count as equivalent if they perform sufficiently similar causal or computational roles. APS argues that this criterion is insufficient for biological explanation because it abstracts away from the organisational conditions that make living activity possible.
+Materially different systems may realise comparable capacities. Whether they are equivalent depends on the capacity under investigation, the criteria of comparison, and the explanatory question being addressed.
 
-In APS, realization is not understood primarily as abstract input-output equivalence. Rather, realization concerns participation within viability-oriented, constraint-closed organisation.
+Functional equivalence can be sufficient for some explanatory purposes. However, demonstrating that two systems produce comparable outputs or perform comparable causal roles does not necessarily establish that they possess equivalent biological organisation.
 
-Biological systems are not merely collections of mechanisms performing isolated functions. They are temporally extended organisations whose processes contribute to sustaining the conditions of their own persistence. Functions therefore derive explanatory significance from their role within organised self-maintaining systems.
+APS distinguishes three explanatory questions:
 
-For this reason, materially distinct systems may realise comparable biological capacities only insofar as they participate in sufficiently similar forms of persistence-maintaining organisation. What unifies realizations is not identical material structure, nor abstract computation alone, but organisational participation within living systems.
+- **Realisation:** Through what material processes, structures, and relations is a particular capacity implemented?
+- **Organisational contribution:** How, if at all, does that capacity contribute to maintaining the conditions of viability of a living system?
+- **Living organisation:** Does the system itself instantiate viability-oriented, constraint-closed organisation?
 
-APS therefore rejects both strict substrate essentialism and unrestricted substrate neutrality.
+These questions are related but not interchangeable. Comparable capacities need not be implemented through identical mechanisms, and their realisation does not necessarily establish equivalent contributions to living organisation.
 
-A system does not become biologically equivalent merely because it reproduces selected behavioural outputs or formal causal patterns. A computational simulation of metabolism, for example, does not thereby become metabolically alive, and a system that reproduces selected behavioural features associated with cognition does not necessarily instantiate biological cognition unless those activities contribute to the persistence-maintaining organisation of the system itself.
+A computational simulation of metabolism, for example, may reproduce selected metabolic relationships without materially performing metabolism. Similarly, reproducing selected behavioural features associated with cognition does not by itself establish that a system possesses the organisation required for biological cognition.
 
-APS consequently treats realization as organisationally constrained. Biological capacities may be implemented through diverse mechanisms and structures, but those realizations remain governed by the requirements of viability, persistence, and constraint closure.
+Where the explanatory target concerns organised persistence, the material and organisational conditions through which a capacity contributes to continued viability become directly relevant. Their importance must be established for the particular system rather than assumed from the general architecture of APS.
+
+**Key Point:** Equivalence of selected capacities does not by itself establish equivalence of biological organisation. What counts as equivalent realisation depends on the explanatory question and the evidence available.

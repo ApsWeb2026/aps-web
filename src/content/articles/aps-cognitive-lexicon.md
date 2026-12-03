@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-06-22
-revised: 2026-09-17
+revised: 2026-12-04
 cluster: cognition-and-mind
 role: clarification
 
@@ -23,12 +23,6 @@ abstract: >
   identical mechanisms, experiences, minds, or cognitive status. The lexicon
   therefore functions as a conceptual guardrail supporting comparative
   biological inquiry while preventing mentalistic drift and category errors.
-
-inBrief: >
-  APS provides a disciplined framework for interpreting cognitive language
-  across biological systems. Cognitive terms are translated into
-  organisational descriptions grounded in viability-oriented agency rather
-  than assumptions about human mental states.
 
 keyPoints:
   - APS interprets cognitive language through viability-oriented organisation.

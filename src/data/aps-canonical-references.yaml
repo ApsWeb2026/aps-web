@@ -9927,3 +9927,54 @@ references:
     status: verified
     authority: Oxford University Press / Oxford Academic
     verifiedDate: 2026-12-03
+- id: peeters-simons-2026-empirical-philosophy
+  type: journal-article
+  authors: Peeters, J., & Simons, M.
+  year: 2026
+  title: 'The multi-tool of empirical philosophy: A framework for philosophy of science'
+  journal: Studies in History and Philosophy of Science
+  volume: '120'
+  article-number: '102251'
+  doi: 10.1016/j.shpsa.2026.102251
+  verification:
+    status: verified
+    authority: Elsevier / ScienceDirect; PubMed
+    verifiedDate: '2026-12-03'
+- id: broad-1925-mind-place-nature
+  type: book
+  authors: Broad, C. D.
+  year: 1925
+  title: The Mind and Its Place in Nature
+  publisher: Routledge & Kegan Paul
+  verification:
+    status: verified
+    authority: Stanford Encyclopedia of Philosophy
+    verifiedDate: '2026-12-04'
+- id: bedau-1997-weak-emergence
+  type: journal-article
+  authors: Bedau, M. A.
+  year: 1997
+  title: Weak Emergence
+  journal: Noûs
+  volume: '31'
+  issue: 's11'
+  pages: 375–399
+  doi: 10.1111/0029-4624.31.s11.17
+  verification:
+    status: verified
+    authority: Wiley
+    verifiedDate: '2026-12-04'
+- id: wimsatt-1997-aggregativity-emergence
+  type: journal-article
+  authors: Wimsatt, W. C.
+  year: 1997
+  title: 'Aggregativity: Reductive Heuristics for Finding Emergence'
+  journal: Philosophy of Science
+  volume: '64'
+  issue: 'S4'
+  pages: S372–S384
+  doi: 10.1086/392615
+  verification:
+    status: verified
+    authority: Cambridge University Press
+    verifiedDate: '2026-12-04'
