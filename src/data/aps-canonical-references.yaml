@@ -9902,3 +9902,28 @@ references:
     status: verified
     authority: Elsevier / ScienceDirect
     verifiedDate: '2026-12-02'
+- id: brigandt-2010-epistemic-goal-concept
+  type: journal-article
+  authors: Brigandt, I.
+  year: 2010
+  title: 'The Epistemic Goal of a Concept: Accounting for the Rationality of Semantic Change and Variation'
+  journal: Synthese
+  volume: '177'
+  issue: '1'
+  pages: 19–40
+  doi: 10.1007/s11229-009-9623-8
+  verification:
+    status: verified
+    authority: ORCID / University of Alberta / SSRN
+    verifiedDate: 2026-12-03
+- id: chang-2004-inventing-temperature
+  type: book
+  authors: Chang, H.
+  year: 2004
+  title: 'Inventing Temperature: Measurement and Scientific Progress'
+  publisher: Oxford University Press
+  doi: 10.1093/0195171276.001.0001
+  verification:
+    status: verified
+    authority: Oxford University Press / Oxford Academic
+    verifiedDate: 2026-12-03

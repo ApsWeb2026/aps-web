@@ -8,6 +8,7 @@ canonical: true
 canonicalLockDate: 2026-10-28
 revised: 2026-12-03
 cluster: conceptual-foundations
+
 abstract: >
   This article introduces the APS glossary as an interconnected conceptual
   system that supports the formulation, interpretation, and assessment of
@@ -18,6 +19,7 @@ abstract: >
   coherence from demonstrated explanatory adequacy, the article establishes
   why precise, systematically related definitions are integral to the APS
   explanatory grammar rather than merely an aid to terminology.
+
 relatedGlossaryTerms:
   - life
   - biological-agency
@@ -25,143 +27,253 @@ relatedGlossaryTerms:
   - scale
   - constraint-closure
   - viability
+  - significance
+  - meaning
+
 relatedArticles:
   - aps-as-an-organised-conceptual-system-why-definitions-form-a-system
   - aps-glossary-as-conceptual-infrastructure
   - what-is-aps
+  - the-core-structure-of-aps-how-the-framework-fits-together
+  - aps-challenges-limitations-and-future-directions
+
+references:
+  - brigandt-2010-epistemic-goal-concept
+  - chang-2004-inventing-temperature
+  - mitchell-2003-biological-complexity
+  - spencer-2026-agency-defining-activity-life
 ---
 
 **Where This Article Fits**
 
-*This orientation article introduces readers to the APS glossary and explains why its definitions matter for understanding the framework. It provides an accessible starting point rather than a detailed account of conceptual organisation or glossary governance. Readers seeking the underlying methodological rationale should consult *APS as an Organised Conceptual System — Why Definitions Form a System*. *The practical organisation, maintenance, and revision of canonical terminology are examined in *The APS Glossary as Conceptual Infrastructure*.*
+*This article introduces the [APS Glossary](/glossary/) and explains why precise, systematically related definitions matter for understanding the framework.*
+
+*It provides an accessible introduction rather than a detailed account of conceptual organisation or glossary governance. Readers seeking the underlying methodological rationale should consult [APS as an Organised Conceptual System — Why Definitions Form a System](/articles/aps-as-an-organised-conceptual-system-why-definitions-form-a-system/). The organisation, maintenance, and revision of canonical terminology are examined in [The APS Glossary as Conceptual Infrastructure](/articles/aps-glossary-as-conceptual-infrastructure/).*
 
 ## Introduction
 
-The APS Glossary is the conceptual foundation of APS. It defines the core terms used throughout the framework and clarifies how those terms relate to one another within a unified explanatory framework.
+Biological explanation depends not only upon the evidence available to investigators but also upon the concepts through which biological questions are formulated and interpreted. Concepts help determine which phenomena are distinguished, which relationships become objects of investigation, and which conclusions can legitimately be drawn from the available evidence.
 
-In biology, definitions are often treated as secondary to empirical investigation. Terms such as life, function, adaptation, and information are widely used, but are not always defined in a consistent or explicit way. This can lead to ambiguity, where different explanations rely on different implicit assumptions about what these terms mean.
+Familiar terms such as life, function, agency, adaptation, and information can perform different explanatory roles in different scientific contexts. This diversity is not necessarily a deficiency. Biological inquiry often requires concepts adapted to particular phenomena, theoretical commitments, and investigative purposes.
 
-APS treats definitions as central to explanation. Biological theory depends on a clear account of what is being explained, which requires that key concepts are defined consistently and in alignment with the organisation of living systems.
+Brigandt (2010) develops this point through an account of scientific concepts that distinguishes their reference, inferential role, and epistemic goal. Scientific concepts do more than identify objects or phenomena: they support particular forms of reasoning and contribute to the intellectual objectives of scientific investigation. Changes in conceptual meaning can therefore be rational and scientifically productive when they respond to changing explanatory requirements.
 
-In APS, life is defined as viability-oriented, constraint-closed organisation: the organisation through which a system sustains its own persistence. This definition establishes the basis for understanding agency, normativity, function, and evolution within a single framework.
+Difficulties arise, however, when different meanings are conflated or when an explanatory argument depends upon an unacknowledged change in the meaning of a central concept.
 
-The glossary therefore functions not as a list of terms, but as an interconnected system of concepts. Each entry contributes to a broader explanatory framework in which definitions are linked, mutually supporting, and grounded in a shared account of biological organisation.
+The APS glossary addresses this problem within the Agency–Process–Scale framework. It establishes stable definitions, clarifies conceptual distinctions, and makes the relationships among concepts available for examination.
 
-Using the glossary ensures that APS content remains consistent, transparent, and conceptually coherent. It provides a clear reference point for understanding how the framework defines its central ideas and how those ideas are applied across different domains of biology.
+Its purpose is not to impose a universal biological vocabulary. Rather, it provides the conceptual infrastructure through which APS claims can be formulated, interpreted, compared, and assessed.
 
-## Why APS Readers Should Begin with the Glossary
+The glossary is therefore more than a collection of definitions. It is an interconnected conceptual system that supports the APS explanatory grammar.
 
-APS uses many familiar words, including life, agency, function, purpose, cognition, value, morality, and significance. These words often carry multiple meanings in biology, philosophy, and everyday language.
+## Using the APS Glossary
 
-Within APS, however, such terms are defined in precise and controlled ways. Their meanings are not determined by common usage but by their place within the explanatory architecture of the framework.
+APS employs many familiar words, including life, agency, purpose, significance, meaning, cognition, and value. These words have extensive histories in biology, philosophy, and everyday language.
 
-As a result, readers who rely solely on ordinary-language interpretations may misunderstand the claims being made. A term that appears familiar may perform a specialised explanatory role within APS.
+Their meanings within APS are specified according to the explanatory responsibilities they perform. A familiar word may therefore have a more restricted or differently organised meaning than readers ordinarily expect.
 
-The glossary therefore serves a function beyond simple reference. It establishes the meanings through which APS explanations are constructed and interpreted. Understanding those meanings provides the foundation for understanding the framework itself.
+For example, biological agency in APS does not presuppose conscious intention, deliberation, or representation. Biological significance does not require that a living system interprets or experiences the conditions that matter to it.
 
-For this reason, new readers are encouraged to consult glossary entries whenever they encounter unfamiliar terminology or concepts whose meaning appears broader or narrower than expected.
+Such distinctions are important because ordinary-language assumptions can introduce explanatory commitments that APS does not make. A reader who associates agency exclusively with conscious intention may misunderstand the biological conception of agency developed within APS, just as a reader who equates significance with meaning may overlook the distinction between viability-relevant conditions and their interpretation.
 
-**Key Point**
+Readers are encouraged to consult the glossary whenever a concept is unfamiliar, its meaning appears uncertain, or its explanatory role differs from that encountered elsewhere.
 
-The APS glossary is not simply a reference tool. It is the starting point for understanding how the framework is constructed.
+There is no requirement to study the entire glossary before reading APS articles. It is a resource that can be consulted according to the questions and interests of individual readers.
+
+**The glossary supports understanding throughout an investigation rather than prescribing a compulsory starting point or reading sequence.**
 
 ## Canonical Definitions and Conceptual Discipline
 
-APS uses canonical definitions as stable reference points for interpreting its principal concepts. Their purpose is to make explanatory commitments explicit, preserve important distinctions, and maintain consistency across articles, glossary entries, diagrams, and research programmes.
+APS uses canonical definitions as stable reference points for its principal concepts. Their purpose is to make explanatory commitments explicit, preserve important distinctions, and maintain consistency across articles, diagrams, glossary entries, and research investigations.
 
-These definitions are not interchangeable descriptions, but neither are they immune to revision. Changes in wording can alter the meaning of related claims and therefore require careful assessment.
+The foundational APS account of biological agency places viability-oriented organisation at the centre of its characterisation of living systems (Spencer 2026). APS expresses its present characterisation of life as viability-oriented, constraint-closed organisation.
 
-For example, *viability-oriented, constraint-closed organisation* is the canonical APS formulation of life. Its controlled use helps readers understand what APS proposes. The definition does not, by itself, establish that the proposed account is biologically adequate or superior to established alternatives.
+Consistent use of this formulation enables readers to identify the biological commitment being made and examine its relationship to established accounts of living organisation. The definition does not, by itself, establish that the proposed account is biologically adequate, empirically sufficient, or superior to alternative characterisations.
 
-APS therefore combines conceptual stability with revision-open development. Definitions may be clarified, refined, or reconsidered where scientific evidence, philosophical argument, or explanatory requirements justify doing so.
+Canonical status therefore has a particular function. It establishes the governed meaning of a concept within APS rather than conferring scientific confirmation upon that concept.
 
-**Key Point**
+The relationship between conceptual stability and scientific development is particularly important. Scientific concepts are not always established in their definitive form before empirical investigation begins. Chang's (2004) historical study of temperature measurement demonstrates how concepts, instruments, standards, and empirical knowledge can develop through reciprocal refinement. His account of epistemic iteration illustrates how scientific understanding can improve through the successive correction and development of resources that were themselves initially imperfect.
 
-Canonical definitions preserve the consistency and interpretability of APS claims while remaining open to justified revision.
+A comparable methodological lesson applies to the APS glossary. Definitions provide the stability required for coherent investigation, while the results of investigation may reveal deficiencies in those definitions or in the relationships proposed among them.
 
-## Why Precision Matters in APS
+Definitions may therefore be clarified, refined, or reconsidered where biological evidence, philosophical argument, or explanatory requirements justify revision. Because concepts participate in an interconnected system, such revisions must also consider their consequences for related definitions and explanatory claims.
 
-APS does not seek to regulate everyday language. Rather, it distinguishes between descriptive flexibility and explanatory commitment. In ordinary contexts, biological terms may be used loosely or metaphorically. In scientific explanation, however, the meaning of key terms must remain stable if claims are to be comparable, testable, and cumulative.
+**Canonical definitions provide conceptual stability, not immunity from revision.**
 
-For this reason, APS treats core definitions as canonical anchors within a controlled explanatory grammar. This is not unusual in science: disciplines such as physics and chemistry depend on stable definitions to ensure that results can be interpreted consistently across contexts. APS extends this principle to biological explanation, where conceptual ambiguity has historically been tolerated.
+## Why Precision Matters
 
-The aim is not to restrict expression, but to preserve coherence. Definitions can be elaborated and applied in different contexts, but their core structure must remain stable. In this way, precision supports, rather than limits, the practical use of biological concepts.
+APS does not seek to regulate everyday language or require other biological approaches to adopt its terminology.
 
-**Key Point**
-APS constrains meaning in explanation, not language in general.
+Its concern is with the relationship between meaning and explanatory commitment. If the meaning of a concept changes during an argument, the relationship between the premises, evidence, and conclusion may become unclear.
 
-## From Definitions to System
+Consider the distinction between biological significance, evaluation, and meaning.
 
-The APS glossary does not function as a list of independent entries. Its definitions form an organised conceptual system in which each term is constrained by its relations to others.
+- **Significance:** The relevance of conditions, events, activities, or possibilities relative to the viability of a living system.
+- **Evaluation:** The modulation of activity relative to viability.
+- **Meaning:** The interpretive organisation of significance.
 
-This means that:
-- definitions cannot be modified in isolation
-- conceptual changes propagate across the framework
-- coherence depends on maintaining these relationships
+These concepts address related but distinct biological questions. Something can matter to a living system without being evaluated or interpreted by that system.
 
-## The Positive Value of an Interconnected Conceptual System
+For example, a toxic substance may be detrimental to the viability of an organism even when the organism possesses no capacity to detect its presence. Its biological significance does not depend upon its detection. Whether the organism modulates its activity in relation to that substance is a further question, as is whether any such response involves interpretation.
 
-The value of the APS glossary lies not only in the precision of individual definitions but also in their systematic relationships. By connecting concepts within a shared account of living organisation, APS seeks to reduce ambiguity, expose explanatory assumptions, preserve distinctions among biological domains, and support cumulative conceptual development.
+Maintaining these distinctions prevents an explanation of biological significance from inadvertently becoming a claim about evaluation, interpretation, or cognition.
 
-This architecture offers several related advantages. Conceptual precision helps prevent different meanings from being conflated. Explicit dependencies make relationships among concepts open to examination and criticism. Consistent terminology supports comparison across biological domains, while the organisation of the glossary allows conceptual revisions to be assessed for their consequences elsewhere in the framework.
+Precision therefore supports scientific inquiry by making it clearer what is being claimed, what further commitments are involved, and what evidence would be required.
 
-These advantages depend on the framework remaining open to correction. Canonical definitions provide stability, not immunity from revision. Where biological evidence, philosophical argument, or changing explanatory requirements reveal deficiencies, definitions and their relationships may require controlled adjustment. Similarly, cross-domain integration must preserve genuine biological differences rather than obscure them through a common vocabulary.
+Nevertheless, conceptual precision should not be confused with universal conceptual uniformity. As Brigandt (2010) demonstrates through the history and use of the gene concept, variation in scientific concepts can be justified by differences in epistemic goals. Different biological disciplines may legitimately employ related concepts in different ways because they investigate different phenomena or pursue different explanatory objectives.
 
-The resulting system is intended to improve biological intelligibility by making conceptual relationships more explicit, coherent, and accessible. Its architectural coherence is a positive feature of APS, although coherence alone does not establish biological adequacy, additional empirical explanatory power, or superiority over established approaches.
+The APS commitment to canonical definitions is consequently a commitment to internal conceptual discipline rather than a judgement against the conceptual diversity of biological science.
 
-**Key Point**
+Within APS, a concept can retain a stable meaning while performing different explanatory work in different biological contexts. Its recurrence does not establish that it is necessary for every biological explanation.
 
-The APS glossary provides a coherent, revisable conceptual architecture whose precision, explicit dependencies, and cross-domain relationships can contribute to biological understanding.
+The aim of conceptual discipline is not to restrict expression but to preserve the intelligibility and comparability of explanatory claims.
 
-### Definitions and Dependency Pathways
+**APS constrains meaning in explanation, not language in general.**
 
-APS uses pathways to represent proposed relationships among concepts and explanatory claims.
+## From Definitions to an Interconnected Conceptual System
+
+The value of the APS glossary lies not only in the precision of individual definitions but also in their systematic relationships.
+
+Concepts are distinguished partly through their relationships to other concepts. Understanding biological agency, for example, requires attention to viability and organisational activity, while understanding meaning requires distinguishing significance from interpretation.
+
+These relationships enable conceptual assumptions to be identified and examined. They also allow changes in one definition to be assessed for their consequences elsewhere in the framework.
+
+The organisation of concepts within a common framework raises an important question concerning the relationship between integration and diversity. Mitchell's (2003) account of integrative pluralism recognises that the complexity of biological phenomena often requires multiple explanatory approaches. Scientific integration need not depend upon reducing those approaches to a single privileged theory or form of explanation.
+
+APS adopts a comparable commitment at the level of its explanatory grammar. Its glossary provides common conceptual resources through which different biological questions can be related without assuming that they require identical explanations.
+
+An interconnected conceptual system offers several potential advantages:
+
+- **Conceptual discrimination:** Related phenomena can be distinguished without treating them as entirely independent.
+- **Explanatory transparency:** The commitments associated with particular concepts can be made explicit.
+- **Cross-domain consistency:** Concepts can be applied in different biological contexts without unnecessary changes in their meaning.
+- **Cumulative development:** Revisions can be assessed in relation to their consequences for the wider conceptual architecture.
+- **Scientific accountability:** Claims can be examined without ambiguity about the concepts through which they are expressed.
+
+These advantages depend upon the system remaining responsive to evidence and criticism.
+
+Conceptual integration must preserve genuine biological differences rather than obscure them through a common vocabulary. A coherent conceptual system may improve the intelligibility of an explanation without establishing its empirical adequacy or additional explanatory power.
+
+The value of the glossary therefore depends upon both the precision of its definitions and the explanatory work those definitions enable.
+
+## Definitions, Explanatory Questions, and Dependencies
+
+The APS explanatory grammar distinguishes biological questions that require different kinds of explanation.
+
+The glossary supports this grammar by stabilising the concepts through which those questions are formulated.
 
 For example:
 
-Life → Agency → Biological Evaluation → Significance
+- **Life:** What constitutes living organisation?
+- **Agency:** What do living systems do in relation to their viability?
+- **Organised persistence:** How is organisational continuity maintained through change?
+- **Significance:** What matters to a living system relative to its viability?
+- **Evaluation:** How is activity modulated relative to viability?
+- **Meaning:** How is what matters interpreted?
+- **Cognition:** What organisational capacities warrant the attribution of cognition?
 
-Such a pathway is not automatically a temporal sequence, causal chain, developmental progression, or established biological dependency. The meaning of each relationship depends upon the particular claim being made.
+These are complementary explanatory questions rather than successive stages of biological organisation.
 
-The glossary helps readers interpret these pathways by providing stable definitions for the concepts involved. It makes the proposed relationships easier to specify, examine, and criticise.
+Their relationships must be investigated rather than inferred from the order in which the concepts are presented.
 
-However, definitions do not establish the existence of the relationships represented. Biological dependencies require appropriate evidence, while claims of additional explanatory gain require comparison with established alternatives.
+The APS dependency architecture distinguishes conceptual, constitutive, causal, organisational, developmental, evolutionary, and explanatory relationships. Each identifies a different kind of claim and carries corresponding evidential responsibilities.
 
-The detailed specification and assessment of these relationships are addressed in *The APS Glossary as Conceptual Infrastructure* and the specialised APS material on architectural dependency.
+A relationship between definitions may help establish a conceptual distinction. It does not, by itself, establish that one biological capacity causes another, that one process is necessary for another, or that particular capacities emerge in a predetermined developmental or evolutionary sequence.
 
-**Key Point**
+For example, the definition of meaning as the interpretive organisation of significance establishes a conceptual relationship between meaning and significance. It does not establish the biological mechanisms through which interpretation occurs, the conditions under which interpretive capacities arise, or the evolutionary history of those capacities.
 
-Stable definitions make pathway claims intelligible; evidence and argument determine whether those claims are justified.
+These remain matters for biological and philosophical investigation.
 
-## Definitions and Explanatory Grammar
+Stable definitions make dependency claims intelligible. Evidence and argument determine whether those claims are justified.
 
-APS does not treat definitions as isolated statements about individual concepts. Definitions also help determine how concepts may be related within explanations.
+The glossary, explanatory grammar, and dependency architecture consequently perform complementary but distinct responsibilities.
 
-For example, the APS definitions of Life, Agency, Biological Evaluation, Significance, Cognition, Values, and Social Norms make it possible to construct explanatory relationships between these concepts. Because their meanings are stabilised, explanations can be developed without repeatedly redefining the terms involved.
+**Definitions establish what concepts mean. The explanatory grammar distinguishes the questions they address. The dependency architecture investigates their relationships. Evidence and argument determine which claims are warranted.**
 
-In this respect, definitions contribute to what APS calls explanatory grammar: the structured set of conceptual relationships through which explanations are constructed, evaluated, and communicated.
+The wider organisation of these resources is developed in [The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/).
 
-Just as grammatical rules help organise language into meaningful sentences, explanatory grammar helps organise concepts into meaningful explanations. It does not determine what must be explained, but it helps regulate how explanations are formulated and connected.
+## Definitions and Scientific Accountability
 
-The glossary therefore performs a role beyond definition. It establishes a controlled conceptual structure through which APS explanations can be formulated, related, evaluated, and refined without implying that other biological approaches must adopt the same definitions.
+Conceptual precision is an important condition of scientific assessment, but it is not a substitute for that assessment.
 
+A definition may be internally coherent while failing to distinguish the biological phenomena it is intended to identify. A conceptual distinction may be philosophically defensible while proving unnecessary in a particular biological explanation.
 
-**Key Point**
+Similarly, a coherent relationship among concepts does not establish the existence of a corresponding biological dependency.
 
-The APS glossary stabilises the explanatory grammar through which APS explanations are constructed.
+The philosophical literature considered here provides reasons for taking conceptual organisation seriously. Brigandt (2010) demonstrates the importance of epistemic goals in understanding scientific concepts and their development. Chang (2004) illustrates the reciprocal refinement of conceptual and empirical resources, while Mitchell (2003) establishes the importance of integration that remains sensitive to explanatory diversity.
+
+These contributions provide an intellectual context for the APS glossary. They do not independently validate its particular definitions or establish the scientific usefulness of its explanatory grammar.
+
+The scientific contribution of the APS glossary must therefore be distinguished from the empirical and comparative standing of the claims formulated through it.
+
+Its immediate responsibility is to make those claims intelligible, consistent, and open to examination. Whether its distinctions improve biological investigation, scientific communication, or comparative explanation requires further assessment appropriate to the proposed contribution.
+
+A glossary can help expose ambiguity, circularity, conceptual conflation, and unsupported explanatory assumptions. Whether its use improves scientific reasoning in practice remains a legitimate object of investigation rather than a consequence that follows automatically from its systematic organisation.
+
+These responsibilities are examined in [APS — Scientific Accountability, Challenges, and Limitations](/orientation/aps-challenges-limitations-and-future-directions/).
 
 ## Conclusion
 
-The APS glossary serves several interconnected functions within the framework.
+The APS glossary provides a stable but revisable conceptual infrastructure for the framework.
 
-It provides a reference point for the definitions used throughout APS. It helps maintain consistency across articles, glossary entries, and research projects. It supports dependency pathways by stabilising the concepts through which explanatory relationships are articulated. It also contributes to the explanatory grammar through which APS explanations are constructed and connected.
+It clarifies the meanings of central concepts, preserves distinctions among biological questions, supports the formulation of explanatory relationships, and enables claims to be examined consistently across the APS corpus.
 
-For these reasons, the glossary is more than a collection of definitions. It functions simultaneously as a reference resource, a conceptual map, and part of the explanatory infrastructure of the framework.
+Its interconnected organisation is important because biological concepts rarely perform their explanatory work in isolation. Their contribution to inquiry depends partly upon how they relate to other concepts, biological phenomena, and explanatory responsibilities.
 
-Understanding APS therefore begins not only with its theories and pathways, but with the concepts that make those theories and pathways possible.
+Contemporary philosophy of science provides substantial grounds for recognising the importance of this conceptual work. Scientific concepts participate in the pursuit of epistemic goals, develop through interaction with empirical investigation, and contribute to explanations that may require the integration of diverse perspectives.
 
-For a fuller account of how APS concepts form an organised system, see *APS as an Organised Conceptual System — Why Definitions Form a System*.
+Nevertheless, conceptual coherence does not establish empirical adequacy, and canonical definitions do not determine the outcomes of biological investigations.
 
-For a full account, see:
-APS as an Organised Conceptual System and Why Definitions Form a System
+**The value of the APS glossary lies not simply in defining biological terms, but in making the explanatory commitments associated with those terms explicit, intelligible, and assessable.**
 
+Readers can consult the [APS Glossary](/glossary/) alongside any article or research investigation according to their particular interests and explanatory questions.
+
+## Explanatory Architecture
+
+### Central Question
+
+Why are precise, systematically related definitions important for formulating, interpreting, and assessing biological explanations within APS?
+
+### Architectural Role
+
+This article introduces the glossary as the conceptual infrastructure of the APS explanatory grammar. It distinguishes the stabilisation of conceptual meaning from the investigation of biological relationships and the assessment of scientific claims.
+
+### Preceding Explanatory Dependencies
+
+The discussion draws upon the distinction between concepts, biological phenomena, explanatory questions, and evidential responsibilities.
+
+It also presupposes that stable definitions can support scientific inquiry without determining its empirical conclusions, and that conceptual revision may be justified by changing evidence, argument, or explanatory requirements.
+
+### Subsequent and Related Explanatory Developments
+
+The glossary supports conceptual clarification, the formulation of explanatory questions, the investigation of dependencies, comparative assessment, and the governed revision of APS terminology.
+
+These responsibilities operate throughout the framework rather than constituting a compulsory sequence of conceptual development.
+
+### Related Explanatory Questions
+
+- What distinguishes a conceptual definition from a substantive biological claim?
+- How do scientific concepts contribute to particular epistemic goals?
+- How can stable concepts perform different explanatory work across biological contexts?
+- When is variation in conceptual meaning scientifically justified?
+- What distinguishes conceptual relationships from biological dependencies?
+- How should revisions to canonical definitions be assessed?
+- When does conceptual precision contribute to scientific explanation?
+
+### Position Within APS
+
+This article occupies the intersection of conceptual foundations, explanatory grammar, scientific communication, and methodological accountability.
+
+Its principal responsibility is to introduce the purpose and practical value of the glossary rather than provide a comprehensive account of APS conceptual governance.
+
+### Integration Within the APS Corpus
+
+[What Is APS?](/orientation/what-is-aps/) introduces the framework's principal commitments.
+
+[The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/) explains the relationship between analytic structure, explanatory grammar, and dependency architecture.
+
+[APS as an Organised Conceptual System — Why Definitions Form a System](/articles/aps-as-an-organised-conceptual-system-why-definitions-form-a-system/) develops the methodological rationale for an interconnected conceptual system.
+
+[The APS Glossary as Conceptual Infrastructure](/articles/aps-glossary-as-conceptual-infrastructure/) examines the organisation, maintenance, and revision of canonical terminology.
+
+[APS — Scientific Accountability, Challenges, and Limitations](/orientation/aps-challenges-limitations-and-future-directions/) establishes the standards through which conceptual and scientific claims should be assessed.
