@@ -240,19 +240,19 @@ APS contributes a cross-scale organisational perspective where materially implem
 
 ## Cognition Within Living Organisation
 
-APS locates cognition within, rather than prior to, living organisation.
+APS locates cognition within, rather than prior to, living organisation. This biological continuity does not, however, establish explanatory equivalence between cognition and the more general activity characteristic of living systems.
 
-Biological agency is viability-oriented organisational activity. Biological evaluation is the process through which agency generates significance. Cognition requires a further form of organisation in which integrated biological significance can modulate activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation.
+Biological agency is viability-oriented organisational activity. Biological significance concerns what matters to a living system relative to its viability, while biological evaluation concerns the modulation of activity relative to viability. Conditions can therefore be biologically significant without being detected, evaluated, interpreted, or experienced by the system.
 
-This preserves an important dependency without claiming that physiology, development, ecology, evolution, and cognition all operate according to one demonstrated explanatory principle.
+The APS cognitive threshold concerns a particular form of organisation in which integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation. Whether this form of organisation is present requires evidence beyond that establishing biological agency, evaluation, or adaptive responsiveness.
 
-Cognition can therefore be investigated in relation to the same living organisation addressed elsewhere in APS while retaining explananda, evidence, mechanisms, and diagnostic requirements specific to cognition.
+Cognition can therefore be investigated in relation to the same living organisation addressed elsewhere in APS while retaining explanatory targets, evidence, mechanisms, and diagnostic requirements specific to cognition. The relationships among significance, evaluation, semiosis, meaning, cognition, and more elaborated forms of cognitive organisation must be investigated individually rather than inferred from a predetermined explanatory sequence.
 
 [[box:cognition-pathway]]
 
 [[box:what-aps-means-by-cognition]]
 
-The inclusion of cognition within APS consequently extends the range of phenomena to which the framework can be applied. It does not by itself establish additional explanatory gain or a universal explanatory grammar across biological domains.
+The inclusion of cognition within APS consequently extends the range of phenomena to which its explanatory grammar can be applied. It does not by itself establish additional explanatory gain, demonstrate particular biological dependencies, or establish the universal adequacy of that grammar across biological domains.
 
 ## Conceptual Constraint and Explanatory Coherence
 

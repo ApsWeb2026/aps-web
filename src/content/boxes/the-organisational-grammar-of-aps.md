@@ -36,7 +36,7 @@ APS does not organise inquiry around a single privileged explanatory principle o
 
 - **Biological agency** is viability-oriented organisational activity.
 
-- **Semiosis** belongs to an APS research pathway investigating how viability-relevant differences may acquire biological significance; its stronger dependency claims require independent assessment.
+- **Semiosis** concerns the organisation through which differences function as signs. Whether and how semiotic organisation contributes to biological activity requires investigation; biological significance does not presuppose semiosis.
 
 - **Resolution** identifies the explanatory granularity at which organisation is described or analysed.
 

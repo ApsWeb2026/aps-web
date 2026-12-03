@@ -1,49 +1,39 @@
 ---
-title: Cognition Pathway
+title: Cognition and Its Explanatory Relationships
 slug: cognition-pathway
 type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-17
 date: 2026-05-17
-revised: 2026-09-17
+revised: 2026-12-03
 cluster: cognition-and-mind
 
 summary: >
-  This box summarises the APS cognition pathway as an explanatory dependency
-  architecture. It identifies relations among biological organisation, cognition,
-  and later forms of cognitive organisation without treating those relations as
-  chronology, hierarchy, progression, or automatic entailment.
+  This box distinguishes related explanatory questions concerning biological
+  organisation, significance, evaluation, cognition, meaning, mind, selfhood,
+  and reflective agency. It treats their explanatory relationships as matters
+  for investigation rather than as a predetermined dependency sequence.
 ---
 
-Within APS, the cognition pathway is an explanatory dependency architecture for distinguishing related organisational questions without treating one term as automatically producing the next.
+APS distinguishes cognition from the more general organisation and activity characteristic of living systems. Understanding cognition requires attention to several related biological and explanatory questions, but their relationship should not be represented as a universal sequence.
 
-The pathway can be summarised as:
+- **Life:** What distinguishes living organisation?
+- **Biological agency:** How is biological activity organised relative to viability?
+- **Biological significance:** What matters to a living system relative to its viability?
+- **Biological evaluation:** How is biological activity modulated relative to viability?
+- **Semiosis:** Through what organisation do differences function as signs?
+- **Meaning:** How is biological significance interpretively organised?
+- **Integration:** How are activities, conditions, and organisational relationships coordinated?
+- **Cognition:** How is biological significance organised across time?
+- **Mind:** What forms of organisation warrant the attribution of mentality?
+- **Selfhood:** What forms of organisation warrant the attribution of a self?
+- **Reflective agency:** Under what conditions can an agent reflect upon and modify its own activity?
 
-Life  
-↓  
-Biological Agency  
-↓  
-Biological Evaluation  
-↓  
-Significance  
-↓  
-Integration  
-↓  
-Cognition  
-↓  
-Mind  
-↓  
-Selfhood  
-↓  
-Reflective Agency  
-↓  
-Meaning
+These questions distinguish explanatory responsibilities rather than successive stages of biological organisation. Their order of presentation does not establish causal, constitutive, developmental, evolutionary, or explanatory priority.
 
-The arrows express explanatory dependency rather than chronology, ontogeny, evolutionary succession, hierarchy, levels of organisation, increasing complexity, or automatic production of the next term. Earlier terms identify explanatory conditions relevant to later terms, but they do not by themselves establish that the later organisation is present.
+Biological significance does not presuppose evaluation, semiosis, meaning, or cognition. Conditions can matter to living systems without those systems detecting, interpreting, or experiencing them. Equally, the presence of biological agency, evaluation, or organisational integration does not by itself establish cognition.
 
-The sequence does not describe separate substances, modules, components, or universally necessary stages through which organisms pass. It provides an APS research architecture for distinguishing related organisational questions while preserving the proposition-specific evidential status of each dependency.
+APS investigates the conditions under which particular forms of cognitive organisation arise, the material processes and constraints that sustain them, and their relationships to other forms of biological organisation. Proposed dependencies must be specified and assessed individually rather than inferred from the arrangement of concepts within the framework.
 
-Within this architecture, APS investigates how Biological Agency, Biological Evaluation, Significance, and Integration provide pre-cognitive explanatory dependencies; how cognition organises biological significance across time; and how Mind, Selfhood, Reflective Agency, and Meaning raise further organisational questions without being entailed by cognition alone.
-
-The pathway therefore organises APS research questions without itself establishing that every proposed dependency has been biologically demonstrated.
+**The biological continuity of life and cognition does not establish their explanatory equivalence. The relationships among agency, significance, evaluation, semiosis, meaning, cognition, mind, and selfhood are matters for investigation, not conclusions established by the architecture of APS.**
