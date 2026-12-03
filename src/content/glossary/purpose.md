@@ -8,7 +8,7 @@ inBrief: "Purpose is the viability-oriented organisation of activity that sustai
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-16
-revised: 2026-07-28
+revised: 2026-12-03
 cluster: conceptual-foundations
 
 seeAlso:
@@ -28,7 +28,6 @@ seeAlso:
 relatedArticles:
   - aps-architecture-map
   - what-is-aps
-  - understanding-aps-the-structure-of-the-framework
   - the-core-structure-of-aps-how-the-framework-fits-together
   - explanatory-geometry-of-biology
   - aps-as-philosophy-biological-intelligibility
@@ -323,7 +322,7 @@ Purpose therefore emerges naturally from the organisation of living systems them
 ### Orientation
 
 - *[What Is APS?](/orientation/what-is-aps/)*
-- *[Understanding APS — The Structure of the Framework](/orientation/understanding-aps-the-structure-of-the-framework/)*
+- *[The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/)*
 - *[APS Architecture Map — Navigating the Framework](/orientation/aps-architecture-map/)*
 
 ### Core Framework

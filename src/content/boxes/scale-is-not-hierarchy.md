@@ -6,7 +6,7 @@ type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-06-10
-revised: 2026-09-09
+revised: 2026-12-03
 cluster: conceptual-foundations
 seeAlso:
   - scale
@@ -17,7 +17,7 @@ seeAlso:
 associatedPages:
   - why-aps-is-not-hierarchical
   - explanatory-geometry-of-biology
-  - understanding-aps-the-structure-of-the-framework
+  - the-core-structure-of-aps-how-the-framework-fits-together
 ---
 
 Scale should not be confused with hierarchy.

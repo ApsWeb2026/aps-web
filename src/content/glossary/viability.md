@@ -11,7 +11,7 @@ inBrief: >
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-22
-revised: 2026-11-01
+revised: 2026-12-03
 cluster: conceptual-foundations
 
 seeAlso:
@@ -32,7 +32,6 @@ seeAlso:
 relatedArticles:
   - aps-architecture-map
   - what-is-aps
-  - understanding-aps-the-structure-of-the-framework
   - the-core-structure-of-aps-how-the-framework-fits-together
   - explanatory-geometry-of-biology
   - aps-as-philosophy-biological-intelligibility
@@ -309,7 +308,7 @@ Within APS, it specifies conditions relative to which what living systems do can
 
 - *[What Is APS?](/orientation/what-is-aps/)*
 
-- *[Understanding APS — The Structure of the Framework](/orientation/understanding-aps-the-structure-of-the-framework/)*
+- *[The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/)*
 
 - *[APS Architecture Map — Navigating the Framework](/orientation/aps-architecture-map/)*
 

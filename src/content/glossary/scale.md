@@ -6,7 +6,7 @@ type: glossary
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-16
-revised: 2026-09-03
+revised: 2026-12-03
 cluster: conceptual-foundations
 definition: >
   In APS, Scale is the analytic projection that asks across what materially
@@ -31,7 +31,6 @@ seeAlso:
 relatedArticles:
   - aps-architecture-map
   - what-is-aps
-  - understanding-aps-the-structure-of-the-framework
   - the-core-structure-of-aps-how-the-framework-fits-together
   - explanatory-geometry-of-biology
   - why-aps-is-not-hierarchical
@@ -273,7 +272,7 @@ Agency, Process, and Scale are complementary, target-sensitive analytic projecti
 
 - [What Is APS?](/orientation/what-is-aps/)
 
-- [Understanding APS — The Structure of the Framework](/orientation/understanding-aps-the-structure-of-the-framework/)
+- [The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/)
 
 - [APS Architecture Map — Navigating the Framework](/orientation/aps-architecture-map/)
 

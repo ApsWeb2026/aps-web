@@ -1,32 +1,36 @@
 ---
 date: 2026-04-14
-title: How to Read APS
+title: "A Reader's Guide to APS"
 slug: how-to-read-this-aps-framework-website
 type: orientation
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-16
-revised: 2026-09-27
+revised: 2026-12-03
 cluster: conceptual-foundations
+
 abstract: >
-  This page explains how APS_WEB is organised and provides recommended
-  pathways through the APS framework. APS is presented not as a collection of standalone essays, but as an interconnected research corpus organised around its comparative explanatory methodology, canonical concepts and questions, and domain-specific research programmes.
+  This article provides a practical guide to exploring the Agency–Process–Scale
+  framework according to readers' interests, questions, and investigative
+  purposes. It introduces the complementary responsibilities of the orientation
+  articles, glossary, scholarly articles, explanatory resources, and research
+  programme. By distinguishing navigational relationships from biological
+  dependencies and scientific validation, it explains how readers can use APS
+  as an interconnected, revision-open research corpus without following a
+  prescribed reading sequence.
+
 relatedArticles:
-  - aps-architecture-map
   - what-is-aps
-  - understanding-aps-the-structure-of-the-framework
+  - the-core-structure-of-aps-how-the-framework-fits-together
+  - aps-architecture-map
   - how-aps-explains-life
+  - the-aps-glossary-why-definitions-matter
+  - aps-challenges-limitations-and-future-directions
   - explanatory-geometry-of-biology
-  - aps-as-philosophy-biological-intelligibility
   - aps-and-contemporary-theories
-  - description-explanation-and-definition-in-biology
-  - why-aps-reframes-biology
-  - why-aps-is-not-holism
-  - why-aps-is-not-organicism
-  - why-life-is-not-computation-an-aps-clarification
-  - why-life-is-not-intelligence-an-aps-clarification
-  - why-ai-is-not-biological-agency
+
 relatedGlossaryTerms:
+  - life
   - biological-agency
   - process
   - scale
@@ -34,273 +38,361 @@ relatedGlossaryTerms:
   - constraint-closure
   - persistence
   - biological-organisation
-  - normativity
-  - cognition
-  - semiosis
-  - mechanism
-  - holism
-  - organicism
 ---
+
+## At a Glance
+
+APS can be explored according to the biological questions, conceptual distinctions, or scientific problems that interest you.
+
+- To understand what APS proposes, begin with [What Is APS?](/orientation/what-is-aps/).
+- To see how APS approaches a biological problem, consult [How APS Explains Life — A Worked Introduction](/orientation/how-aps-explains-life/).
+- To understand its conceptual organisation, consult [The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/).
+- To explore particular biological topics, browse the [Articles](/articles/) or consult the [APS Architecture Map](/orientation/aps-architecture-map/).
+- To clarify terminology, use the [Glossary](/glossary/).
+- To examine the scientific standing of APS, consult [Research](/research/) and [APS — Scientific Accountability, Challenges, and Limitations](/orientation/aps-challenges-limitations-and-future-directions/).
+
+There is no compulsory reading sequence.
+
+**Where This Article Fits**
+
+*This article explains how to use the APS website as an interconnected intellectual and research resource.*
+
+*It complements the other orientation articles by helping readers identify material relevant to their particular interests. It does not attempt to reproduce their accounts of the framework's biological commitments, conceptual architecture, explanatory practice, or scientific responsibilities.*
+
+*The [APS Architecture Map — Navigating the Framework](/orientation/aps-architecture-map/) provides a complementary overview of the principal areas of biological inquiry addressed within APS.*
+
+## Contents
+
+- [Introduction](#introduction)
+- [Finding Your Starting Point](#finding-your-starting-point)
+- [Understanding the Website's Resources](#understanding-the-websites-resources)
+- [Exploring Biological Questions](#exploring-biological-questions)
+- [Understanding APS in Relation to Other Approaches](#understanding-aps-in-relation-to-other-approaches)
+- [Assessing the Scientific Standing of APS](#assessing-the-scientific-standing-of-aps)
+- [Reading APS as a Connected Framework](#reading-aps-as-a-connected-framework)
+- [Conclusion](#conclusion)
+- [Explanatory Architecture](#explanatory-architecture)
 
 ## Introduction
 
-APS is best approached not as a collection of isolated essays, but as an interconnected research corpus organised around a comparative explanatory methodology for biology, an account of viability-oriented living organisation, and the problem of organised persistence.
+The Agency–Process–Scale framework is presented through an interconnected collection of scholarly articles, conceptual definitions, explanatory resources, comparative investigations, and research assessments.
 
-As the framework has expanded, it has developed into a network of interconnected concepts, pathways, glossary entries, canonical articles, clarification pieces, diagnostic analyses, and domain-specific investigations. These materials are intended to be read in relation to one another rather than as entirely independent contributions. Understanding APS therefore involves understanding how the various parts of the framework relate within the wider corpus.
+These materials address different biological questions and perform different intellectual responsibilities. Some introduce the framework, others develop its conceptual distinctions, and others investigate biological phenomena or assess particular explanatory claims.
 
-This page explains how the site is organised and suggests pathways through the framework for readers with different backgrounds and interests. Its purpose is not to provide a comprehensive overview of APS itself—that role is fulfilled by the orientation sequence and the architecture map—but to help readers navigate the site effectively and identify productive routes through its major conceptual areas.
+Readers therefore need not approach APS through a single sequence of articles. Someone interested in biological agency may begin with the framework's foundational commitments, while someone investigating cognition, development, or evolution may enter through a more specialised article. A reader primarily interested in scientific evaluation may proceed directly to the research programme.
 
-APS approaches biological intelligibility through questions concerning viability-oriented organisation and organised persistence. It asks how mechanisms, processes, constraints, activities, histories, and organism–environment relations contribute to the organisation and continuity relevant to particular biological explananda. Agency, Process, and Scale provide complementary analytic projections through which such questions can be investigated without determining in advance what an adequate biological explanation must contain.
+The website is designed to support these different approaches while maintaining conceptual consistency and making relationships among its resources accessible.
 
-[[box:what-biological-explanation-explains]]
+**The purpose of APS navigation is to help readers pursue questions, not to prescribe the order in which those questions must be asked.**
 
-[[box:how-to-read-aps-as-a-coherent-framework]]
+## Finding Your Starting Point
 
-Readers seeking a conceptual overview of how the major areas of APS fit together should begin with:
+The orientation articles provide complementary introductions to different aspects of APS.
 
-> **[APS Architecture Map — Navigating the Framework](/orientation/aps-architecture-map/)**
+### Understanding the Framework
 
-That article explains the overall architecture of the framework. The present page explains how readers can move through it.
+- **[What Is APS?](/orientation/what-is-aps/):** Introduces the identity, purpose, foundational biological commitments, and proposed scientific contribution of the framework. This is the most direct general introduction.
 
-## The Core Orientation Sequence
+- **[The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/):** Explains how Agency, Process, and Scale, the explanatory grammar, and the dependency architecture perform complementary responsibilities within APS.
 
-Readers new to APS should usually begin with the core orientation pathway.
+- **[How APS Explains Life — A Worked Introduction](/orientation/how-aps-explains-life/):** Uses a biological example to demonstrate how APS formulates explanatory questions, examines established biological accounts, and assesses its potential contribution.
 
-This sequence introduces the central concepts of the framework, explains how they fit together, and gradually introduces the broader conceptual and methodological architecture of APS.
+- **[APS Architecture Map — Navigating the Framework](/orientation/aps-architecture-map/):** Provides an overview of the principal areas of inquiry and helps readers identify relationships among biological questions and research domains.
 
-1. **[What Is APS?](/orientation/what-is-aps/)**
-2. **[How APS Explains Life — A Two-Step Guide](/orientation/how-aps-explains-life/)**
-3. **[Understanding APS — The Structure of the Framework](/orientation/understanding-aps-the-structure-of-the-framework/)**
-4. **[The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/)**
-5. **[The Explanatory Geometry of Biology — How APS Organises Biological Explanation](/articles/explanatory-geometry-of-biology/)**
-6. **[APS as Philosophy — A Viability-Oriented Account of Biological Reality](/articles/aps-as-philosophy-biological-intelligibility/)**
-7. **[APS and Contemporary Explanatory Approaches](/articles/aps-and-contemporary-theories/)**
+### Interpreting and Assessing the Framework
 
-Together these pages introduce APS's central concepts, methodological organisation, and philosophical background.
+- **[The APS Glossary — Why Definitions Matter](/orientation/the-aps-glossary-why-definitions-matter/):** Explains why precise, systematically related definitions are important for formulating, interpreting, and assessing APS claims.
 
-Readers who wish to understand how the various conceptual domains connect across the site should then continue with:
+- **[APS — Scientific Accountability, Challenges, and Limitations](/orientation/aps-challenges-limitations-and-future-directions/):** Examines the scientific commitments, evidential responsibilities, unresolved challenges, limitations, and conditions under which APS claims should be supported, revised, or rejected.
 
-> **[APS Architecture Map — Navigating the Framework](/orientation/aps-architecture-map/)**
+These articles are designed to be read independently or in combination according to the needs of the reader.
 
-## Orientation Pages, Glossary Entries, and Canonical Articles
+Their complementary responsibilities do not establish a hierarchy of intellectual importance or a compulsory order of study.
 
-APS_WEB is organised so that different types of pages perform different functions within the corpus.
+## Understanding the Website's Resources
 
-### Orientation Pages
+Different resources within the APS website serve different purposes. Recognising these purposes helps readers distinguish the organisation of the corpus from the organisation of biological explanation.
 
-Orientation pages introduce the framework and its conceptual and methodological organisation.
+### Orientation Articles
 
-Their purpose is to:
+Orientation articles introduce APS, explain its principal commitments, and help readers understand how its conceptual, explanatory, and methodological resources relate to one another.
 
-- introduce central APS concepts;
-- explain how those concepts fit together;
-- clarify the organisation of the framework;
-- and provide pathways into more specialised areas of investigation.
+They provide accessible entry points into the wider framework without attempting to reproduce the detailed arguments developed in specialised articles.
 
-These pages are intended to function as entry points into the wider architecture of APS.
+### Glossary
 
-### Glossary Entries
+The [APS Glossary](/glossary/) provides the canonical definitions and conceptual distinctions used throughout the framework.
 
-The **[Glossary](/glossary/)** provides the conceptual vocabulary through which APS operates.
+It is more than a dictionary of unfamiliar terms. It helps readers identify the explanatory commitments associated with familiar biological concepts whose meanings may differ across scientific and philosophical traditions.
 
-Entries define and stabilise key concepts such as viability, persistence, agency, process, scale, normativity, semiosis, cognition, adaptation, and evolution. The glossary is not intended to function as an isolated dictionary. It provides conceptual infrastructure by maintaining canonical definitions, distinctions, and documented conceptual relationships across the APS corpus.
+Readers are encouraged to consult the glossary whenever clarification is useful rather than attempting to learn its entire vocabulary before exploring APS.
 
-This infrastructure supports consistent interpretation without itself establishing biological dependencies or explanatory claims.
+Canonical definitions establish stable meanings within the framework. They do not, by themselves, establish the empirical adequacy of the claims expressed through them.
 
-Readers will often find it useful to move repeatedly between glossary entries and articles as relationships among concepts become relevant to particular questions.
+### Scholarly Articles
 
-### Canonical Articles
+The [Articles](/articles/) directory provides access to the scholarly and orientation articles within the APS corpus.
 
-Canonical articles develop particular APS concepts, arguments, methodological questions, and domain applications in greater depth.
+Individual articles develop particular biological questions, conceptual distinctions, philosophical arguments, methodological proposals, comparative assessments, and domain-specific investigations.
 
-These articles explore topics such as biological organisation, persistence, development, ecology, evolution, cognition, diagnosis, semiosis, normativity, systems theory, and biological explanation. They are extensively cross-linked so that readers can identify relevant relationships among questions, concepts, and research domains.
+Some establish foundational commitments, others integrate material across domains, and others clarify specific problems or investigate particular applications.
 
-Cross-linking records the organisation of the APS corpus. It does not imply that every connection is a biological dependency or an established explanatory relation.
+Readers may enter the article collection through a subject of interest and use its associated glossary terms, related articles, and internal links to explore relevant material.
+
+### Explanatory Boxes
+
+Throughout the APS website, explanatory boxes highlight important conceptual distinctions, summarise arguments, clarify recurring misunderstandings, and identify methodological or evidential responsibilities.
+
+Some recur across articles because the same distinctions are relevant to different biological questions.
+
+They supplement the surrounding discussion rather than constitute a separate reading sequence or establish explanatory relationships independently of the arguments they accompany.
+
+### Diagrams and Comparative Resources
+
+Diagrams, conceptual maps, and comparative tables provide visual resources for understanding biological relationships, explanatory distinctions, and the organisation of the APS corpus.
+
+Their interpretation depends upon their particular purpose.
+
+A conceptual map may indicate relationships among questions. A comparative table may distinguish the commitments of different explanatory approaches. A biological diagram may represent a mechanism, organisational relationship, or proposed dependency.
+
+These visual relationships should not be treated as equivalent.
+
+In particular, a connection between concepts or articles does not establish a causal, developmental, evolutionary, or organisational dependency between the biological phenomena they concern.
+
+### Explanatory Architecture
+
+Many APS articles conclude with an Explanatory Architecture section.
+
+This section identifies the article's central question, architectural role, explanatory dependencies, related developments, and position within the wider APS corpus.
+
+Its purpose is to make the intellectual relationships of an article more accessible. It is not a substitute for the article's argument, nor does its inclusion establish the scientific adequacy of that argument.
+
+Readers can use these sections to identify relevant conceptual and explanatory connections without assuming that every relationship represents an established biological dependency.
 
 ### Research
 
-The **[APS Research](/research/)** programme records the assessment of APS claims, methods, and applications against evidence, relevant alternatives, limitations, and failure conditions.
+The [APS Research](/research/) page records investigations into the scientific and intellectual contributions proposed for APS.
 
-Readers should use the Research pathway when the question is not simply **what APS proposes**, but **what particular APS claims have so far been tested, what those investigations established, and what remains unestablished**. Conceptual architecture, website integration, and research status should therefore not be treated as interchangeable forms of scientific support.
+It distinguishes the formulation of claims from their assessment and provides access to comparative investigations, methodological developments, unresolved questions, and recorded limitations.
 
-## Major Reading Pathways Through APS
+Readers interested in what APS has established, rather than simply what it proposes, should consult this resource directly.
 
-Different readers often arrive at APS with different questions and backgrounds.
+**The resources used to communicate an explanatory architecture should not be confused with the explanatory architecture itself.**
 
-The pathways below provide suggested routes through the framework depending on the topics readers wish to explore.
+## Exploring Biological Questions
 
-## For Readers New to APS
+APS addresses biological questions across a range of domains. The following suggestions provide entry points rather than comprehensive inventories or prescribed pathways.
 
-Readers encountering APS for the first time should begin with the orientation sequence described above.
+The [Articles](/articles/) directory and [APS Architecture Map](/orientation/aps-architecture-map/) provide access to further material.
 
-The purpose of this pathway is to introduce the central APS commitments and distinctions before moving into more specialised areas.
+### What Constitutes Living Organisation?
 
-Recommended sequence:
+Readers interested in the nature of life, biological agency, organismal organisation, viability, and autonomy may begin with [What Is APS?](/orientation/what-is-aps/) and the associated glossary entries.
 
-1. **[What Is APS?](/orientation/what-is-aps/)**
-2. **[How APS Explains Life — A Two-Step Guide](/orientation/how-aps-explains-life/)**
-3. **[Understanding APS — The Structure of the Framework](/orientation/understanding-aps-the-structure-of-the-framework/)**
-4. **[The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/)**
+These resources introduce the distinction between what constitutes living organisation, what living systems do, and how their organisation continues through change.
 
-Together these pages introduce viability-oriented organisation, organised persistence, and the basic conceptual and methodological organisation through which APS approaches questions of biological explanation.
+The [Core Structure of APS](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/) explains how these questions relate to the wider explanatory grammar.
 
-## For Philosophers of Biology
+### How Does Living Organisation Continue Through Change?
 
-Readers interested in philosophical questions concerning explanation, organisation, reductionism, emergence, normativity, function, and biological intelligibility may wish to begin with the following sequence.
+Questions concerning biological persistence, adaptation, development, repair, and resilience are examined throughout the APS corpus.
 
-Recommended pathway:
+Useful starting points include:
 
-- **[Description, Explanation, and Definition in Biology](/articles/description-explanation-and-definition-in-biology/)**
-- **[The Explanatory Geometry of Biology](/articles/explanatory-geometry-of-biology/)**
-- **[APS as Philosophy — A Viability-Oriented Account of Biological Reality](/articles/aps-as-philosophy-biological-intelligibility/)**
-- **[APS and Contemporary Explanatory Approaches](/articles/aps-and-contemporary-theories/)**
+- [Persistence — Organised Continuity Through Time](/articles/persistence-organised-continuity-through-time/)
+- [Adaptation — How Living Systems Sustain Themselves Through Change](/articles/adaptation-how-living-systems-sustain-themselves-through-change/)
+- [The Developmental Organisation of Life](/articles/the-developmental-organisation-of-life/)
 
-These articles examine APS's approach to questions of biological explanation, organisation, mechanism, history, normativity, and biological intelligibility.
+These articles examine the organisation of continuity and transformation without treating biological persistence as a substitute for mechanistic, developmental, or evolutionary explanation.
 
-## For Biologists
+### How Are Organisms Related to Their Environments and Histories?
 
-Readers primarily interested in biological theory may begin with the orientation sequence and then move directly into the persistence, adaptation, ecology, evolution, and diagnostic pathways.
+The ecological and evolutionary articles examine organism–environment relationships, adaptation, ecological organisation, inheritance, selection, and the historical transformation of living systems.
 
-Recommended starting points:
+Readers can explore these topics through the article directory and the relevant glossary entries.
 
-- **[What Is APS?](/orientation/what-is-aps/)**
-- **[How APS Explains Life — A Two-Step Guide](/orientation/how-aps-explains-life/)**
-- **[Persistence — Organised Continuity Through Time](/articles/persistence-organised-continuity-through-time/)**
-- **[Adaptation — How Living Systems Sustain Themselves Through Change](/articles/adaptation-how-living-systems-sustain-themselves-through-change/)**
-- **[Diagnosis as Continuity Analysis](/articles/diagnosis-as-continuity-analysis/)**
+APS distinguishes questions about the present organisation of living systems from questions about the historical processes through which that organisation arose.
 
-These materials examine how APS uses questions of biological organisation and continuity alongside established mechanistic, historical, developmental, evolutionary, and other biological explanations.
+These questions are related, but neither can automatically substitute for the other.
 
-## For Readers Interested in Development
+### What Distinguishes Biological Significance, Meaning, and Cognition?
 
-Development occupies an important position within APS because it provides a particularly clear context in which biological continuity occurs through substantial transformation.
+The cognition-and-mind articles investigate the relationships among biological agency, significance, evaluation, semiosis, information, meaning, representation, cognition, and other capacities.
 
-Readers interested in developmental theory, developmental organisation, developmental plasticity, stability, repair, and continuity may begin with:
+Useful starting points include:
 
-- **[Development as Organised Persistence](/articles/development-as-organised-persistence/)**
-- **[Development and Biological Continuity](/articles/the-developmental-organisation-of-life/)**
-- **[Developmental Stability Is Not Rigidity](/articles/the-developmental-organisation-of-life/)**
-- **[The Developmental Organisation of Life](/articles/the-developmental-organisation-of-life/)**
+- [What Is Biological Significance?](/articles/what-is-biological-significance/)
+- [What Is Meaning?](/articles/meaning/)
+- [Meaning in Biology — An APS Clarification](/articles/meaning-in-biology-an-aps-clarification/)
+- [Cognition — Where Does It Belong in Biology?](/articles/cognition-where-does-it-belong-in-biology/)
 
-These articles investigate development in relation to biological continuity, transformation, stability, repair, and viability.
+These resources address related but distinguishable explanatory questions.
 
-## For Readers Interested in Evolution
+Readers need not interpret them as successive stages of biological organisation. Whether particular capacities depend upon others, and under what conditions, remains a matter for conceptual and empirical investigation.
 
-APS investigates evolution in relation to the historical transformation of living organisation across generations.
+### What Can Malfunction, Perturbation, and Recovery Reveal?
 
-Readers interested in evolutionary theory should begin with glossary entries on evolution, inheritance, adaptation, fitness, natural selection, and evaluation before moving into the associated articles.
+Diagnostic investigations examine biological organisation through perturbation, breakdown, repair, resilience, and recovery.
 
-Recommended pathway:
+Useful starting points include:
 
-- glossary entries on evolution, inheritance, adaptation, fitness, and natural selection;
-- articles on organised persistence and evolutionary history;
-- articles examining relations between evolutionary change and viability-oriented organisation.
+- [How to Diagnose a Biological System](/articles/how-to-diagnose-a-biological-system/)
+- [Diagnosis as Continuity Analysis](/articles/diagnosis-as-continuity-analysis/)
 
-APS asks how evolutionary history transforms the structures, processes, and relations through which living systems maintain continuity. This framing does not redefine evolution as organised persistence or replace established evolutionary mechanisms and explanatory targets.
+These articles investigate how disruptions to biological activity can help reveal organisational relationships and conditions relevant to continued functioning.
 
-### For Readers Interested in Cognition, Information, and Meaning
+Questions concerning the identification of living systems and the evidential status of proposed biosignatures are also addressed in [APS — Scientific Accountability, Challenges, and Limitations](/orientation/aps-challenges-limitations-and-future-directions/).
 
-APS investigates cognition in relation to Biological Evaluation, Significance, Integration, temporal organisation, and viability-relevant possibilities, while treating semiosis, information, representation, mind, and meaning as related but distinguishable explanatory questions.
+### How Has Biological Explanation Developed?
 
-Readers interested in this domain may begin with:
+The history-of-ideas articles examine the historical transformation of biological knowledge and explanatory practice.
 
-- glossary and article material on Biological Evaluation and Biological Significance;
+They explore the development of natural history, classification, evolutionary theory, experimental biology, molecular biology, ecology, and contemporary theoretical perspectives.
 
-- **Cognition — Where Does It Belong in Biology?** and related cognition articles;
+These articles help situate APS within the longer history of biological inquiry without presenting that history as a progression towards APS.
 
-- **Information in Biology — An APS Clarification**;
+Readers interested in the diversity and development of biological explanation can locate these articles through the [Articles](/articles/) directory.
 
-- **Semiosis — How Differences Come to Matter in Living Systems**;
+### How Might APS Relate to Social Organisation?
 
-- **Representation — When and Whether It Arises in Biological Systems**;
+The social organisation articles explore questions concerning collective activity, norms, institutions, culture, and continuity.
 
-- **Meaning in Biology — An APS Clarification**;
+They examine possible relationships between biological and social organisation while recognising that the participation of living agents in a larger system does not establish that the larger system itself possesses biological agency or viability-oriented, constraint-closed organisation.
 
-- and subsequent material concerning Mind, Selfhood, Reflective Agency, and Meaning.
+Readers should distinguish exploratory extensions of APS from established biological commitments.
 
-This is a reading pathway rather than a biological sequence. APS does not treat semiosis, information, meaning, or representation as compulsory intermediate stages between Biological Evaluation and cognition. Proposed dependencies within the cognition-and-mind research programme retain their proposition-specific evidential status and require independent assessment.
+The applicability of APS concepts beyond their primary biological domain requires independent justification, and the scientific standing of such extensions remains open to investigation.
 
-## For Readers Interested in Diagnosis and Life Detection
+## Understanding APS in Relation to Other Approaches
 
-APS develops a diagnostic pathway centred on perturbation, malfunction, resilience, continuity analysis, and questions of biological identification.
+APS engages with established biological and philosophical traditions, including autonomy theory, process philosophy, mechanistic explanation, systems biology, evolutionary biology, enactivism, and biosemiotics.
 
-Recommended starting points include:
+Different kinds of articles perform different responsibilities in this engagement.
 
-- **[How to Diagnose a Biological System](/articles/how-to-diagnose-a-biological-system/)**
-- **[Diagnosis as Continuity Analysis](/articles/diagnosis-as-continuity-analysis/)**
-- articles on biosignatures, malfunction, breakdown, resilience, and organised persistence.
+- **Life demarcation articles:** Examine why a particular property, process, formalism, or capacity may be insufficient by itself to constitute or define living organisation.
 
-These materials investigate how perturbation, malfunction, repair, resilience, and recovery can inform analysis of biological organisation and continuity.
+- **APS identity and clarification articles:** Distinguish APS commitments from alternative characterisations and clarify possible misunderstandings.
 
-## For Readers Interested in Social Organisation
+- **Comparative explanatory articles:** Examine the relationship between APS and established explanatory approaches, including whether APS contributes anything beyond what those approaches already provide.
 
-APS includes domain-specific investigations of social organisation, shared evaluation, norms, institutions, culture, collective continuity, and related questions.
+Useful introductory resources include:
 
-Readers interested in social continuity, norms, collective persistence, social coordination, and cultural organisation may begin with:
+- [APS and Contemporary Explanatory Approaches](/articles/aps-and-contemporary-theories/)
+- [The Explanatory Geometry of Biology](/articles/explanatory-geometry-of-biology/)
+- [Description, Explanation, and Definition in Biology](/articles/description-explanation-and-definition-in-biology/)
 
-- **[The Social Organisation of Life](/articles/the-social-organisation-of-life/)**
-- **[Social Continuity and Organised Persistence](/articles/the-social-organisation-of-life/)**
-- **[APS and Norms](/articles/aps-and-norms/)**
-- related articles on social organisation, institutions, and distributed persistence.
+Readers should not interpret the clarification articles as general dismissals of alternative approaches. Their purpose is to establish distinctions, identify areas of convergence, and make explanatory commitments more explicit.
 
-These investigations examine how individual evaluative organisation may relate to collective and social organisation while preserving distinctions among organismal agency, social organisation, and wider systems. Participation by living agents in a larger system does not by itself establish that the larger system possesses biological agency or viability-oriented, constraint-closed organisation.
+Conceptual difference is not evidence of explanatory superiority. A comparative claim requires an assessment of the strongest relevant alternative against a sufficiently matched explanatory target.
 
-## Distinction and Comparative Pathways
+## Assessing the Scientific Standing of APS
 
-APS contains several kinds of articles that clarify conceptual boundaries and relations to neighbouring explanatory approaches. Their functions should not be conflated.
+Readers may approach APS with different kinds of critical questions.
 
-**Life Demarcation** articles ask why a particular property, process, formalism, or capacity is insufficient by itself to constitute or define living organisation. **APS Identity and Clarification** articles address characterisations that would misidentify APS or clarify particular APS commitments. **Comparative Explanatory Approaches** articles examine relations between APS and developed neighbouring approaches where sufficiently matched explanatory targets permit substantive comparison.
+They may wish to know whether its definitions are coherent, whether its conceptual distinctions correspond to biologically important differences, whether its explanatory architecture helps organise investigation, or whether its applications provide additional explanatory results.
 
-These articles do not treat conceptual difference as evidence of explanatory superiority. Non-identity, conceptual clarification, and comparative assessment perform different explanatory functions, and claims of additional explanatory gain require target-matched comparison.
+These questions require different forms of assessment.
 
-These articles should not be understood as dismissals of alternative approaches. APS draws from and engages with systems theory, autonomy theory, process philosophy, evolutionary biology, ecology, cognitive science, and related traditions. The purpose of clarification articles is to examine where APS converges with existing approaches, where it differs from them, and how APS uses viability-oriented organisation and organised persistence in framing particular biological questions.
+The two principal resources for examining them are:
 
-Recommended clarification articles include:
+- **[APS — Scientific Accountability, Challenges, and Limitations](/orientation/aps-challenges-limitations-and-future-directions/):** Explains the standards through which APS claims should be evaluated and identifies continuing scientific challenges.
 
-- **[Why APS Reframes Biology](/articles/why-aps-reframes-biology/)**
-- **[Why APS Is Not Holism](/articles/why-aps-is-not-holism/)**
-- **[Why APS Is Not Organicism](/articles/why-aps-is-not-organicism/)**
-- **[Why Life Is Not Computation](/articles/why-life-is-not-computation-an-aps-clarification/)**
-- **[Why Life Is Not Intelligence](/articles/why-life-is-not-intelligence-an-aps-clarification/)**
-- **[Why AI Is Not Biological Agency](/articles/why-ai-is-not-biological-agency/)**
+- **[APS Research](/research/):** Records the investigation of particular claims, the outcomes of comparative assessments, methodological developments, and unresolved questions.
 
-Taken together, these articles help situate APS within the broader landscape of contemporary theoretical biology and philosophy of biology.
+A reader should distinguish what APS proposes from what its investigations have established.
+
+An article may articulate a coherent conceptual distinction without demonstrating its empirical usefulness. A worked example may illustrate the application of APS without establishing additional explanatory gain. A comparative investigation may identify a methodological contribution, establish a distinctive result, or conclude that the strongest established account already supplies the relevant explanation.
+
+These are different intellectual outcomes.
+
+The research programme is intended to make such differences explicit rather than treat every investigation as confirmation of APS.
+
+**The scientific standing of APS cannot be inferred from the coherence, extent, or interconnection of its website.**
 
 ## Reading APS as a Connected Framework
 
-APS is not intended to be read through a single rigid sequence.
+The APS corpus is organised to support movement among biological questions, conceptual distinctions, explanatory approaches, and research investigations.
 
-Some readers will move from orientation pages into philosophical questions. Others may begin with evolution, development, cognition, diagnosis, ecology, or social organisation. The framework has therefore been designed to support movement across interconnected pathways while maintaining consistent conceptual organisation.
+Cross-links, related articles, glossary entries, explanatory boxes, diagrams, and architectural summaries help readers identify relevant connections.
 
-Cross-links, related articles, glossary integration, conceptual clusters, and pathway diagrams support this form of navigation. Readers are encouraged to move among concepts, domains, and explanatory questions as their interests develop.
+Those connections must nevertheless be interpreted according to their particular responsibilities.
 
-APS is best approached as an interconnected and revision-open conceptual, methodological, and research framework rather than as a static body of doctrine. The framework becomes easier to navigate as relationships among its concepts, questions, articles, and domain programmes become visible.
+A hyperlink may indicate thematic relevance. A glossary relationship may identify a conceptual distinction. A diagram may illustrate a proposed organisational relationship. An explanatory dependency may express a substantive biological or methodological claim requiring independent justification.
 
-These relationships should nevertheless be interpreted according to their type. A cross-link may indicate conceptual relevance, a reading pathway may indicate useful sequence, and a pathway arrow may express a proposed dependency requiring separate assessment. Connectivity within the website should not itself be treated as evidence of biological dependency or explanatory success.
+These relationships are not interchangeable.
 
-## Continue Reading
+Readers are encouraged to move between articles and glossary entries, follow questions into unfamiliar biological domains, and consult the research programme whenever the evidential standing of a claim becomes important.
 
-Readers seeking a broader overview of how the major domains of APS fit together should continue with:
+There is no expectation that every reader will explore the entire corpus. The usefulness of the website depends upon its ability to support particular interests and investigations while making their wider intellectual context accessible.
 
-- **[APS Architecture Map — Navigating the Framework](/orientation/aps-architecture-map/)**
-- **[The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/)**
-- **[The Explanatory Geometry of Biology](/articles/explanatory-geometry-of-biology/)**
+**Navigational relationships should not be mistaken for biological dependencies, and recommended reading pathways should not be mistaken for explanatory hierarchies.**
 
-Readers seeking the conceptual foundations of the framework should continue with:
+## Conclusion
 
-- **[What Is APS?](/orientation/what-is-aps/)**
-- **[Understanding APS — The Structure of the Framework](/orientation/understanding-aps-the-structure-of-the-framework/)**
-- **[How APS Explains Life — A Two-Step Guide](/orientation/how-aps-explains-life/)**
+The APS website brings together conceptual, biological, philosophical, methodological, and research resources within an interconnected framework.
 
-Readers interested in broader theoretical implications should continue with:
+Its orientation articles introduce the framework and its principal responsibilities. The glossary maintains conceptual precision. Scholarly articles develop particular arguments and investigations. Explanatory resources support understanding, while the research programme examines the scientific standing of particular claims.
 
-- **[APS as Philosophy — A Viability-Oriented Account of Biological Reality](/articles/aps-as-philosophy-biological-intelligibility/)**
-- **[APS and Contemporary Explanatory Approaches](/articles/aps-and-contemporary-theories/)**
+These resources are complementary rather than successive.
 
-## Key Point
+Readers may begin with the nature of life, a biological phenomenon, a philosophical problem, a conceptual distinction, or a question about the scientific usefulness of APS.
 
-APS is most effectively approached as an interconnected research corpus organised around a comparative explanatory methodology for biology rather than as a collection of standalone essays.
+The purpose of the website's organisation is to make those investigations easier to pursue without determining their conclusions in advance.
 
-Orientation pages introduce the framework and provide navigation. Glossary entries maintain canonical terminology, distinctions, and documented conceptual relationships. Canonical articles develop particular concepts, arguments, methodological questions, and applications. Clarification articles situate APS relative to neighbouring approaches. Developmental, ecological, evolutionary, cognitive, diagnostic, and social pathways guide readers into more specialised programmes.
+**Readers should be able to enter APS through the questions that interest them and discover the conceptual, explanatory, and evidential resources needed to investigate those questions.**
 
-Together these components form an organised and revision-open APS corpus. Their interconnection supports navigation and conceptual consistency without establishing the scientific status of every relationship represented within them.
+To begin exploring, consult [What Is APS?](/orientation/what-is-aps/), browse the [Articles](/articles/), use the [Glossary](/glossary/), or examine the [Research](/research/) programme.
+
+## Explanatory Architecture
+
+### Central Question
+
+How can readers identify and use the conceptual, explanatory, and research resources relevant to their particular questions and interests?
+
+### Architectural Role
+
+This article provides navigational infrastructure for the APS corpus. It distinguishes the responsibilities of orientation articles, glossary entries, scholarly articles, explanatory resources, and research assessments.
+
+Its role is to support access to the explanatory architecture rather than establish biological dependencies or substantive scientific claims.
+
+### Preceding Explanatory Dependencies
+
+The discussion presupposes the distinction between conceptual architecture, explanatory architecture, scientific assessment, and reader navigation.
+
+It also draws upon the principle that different intellectual resources can perform complementary responsibilities without constituting a compulsory sequence.
+
+### Subsequent and Related Explanatory Developments
+
+The article supports exploration of foundational biological questions, conceptual distinctions, domain-specific investigations, comparative explanatory approaches, and scientific assessment.
+
+The particular relationships explored depend upon the reader's questions rather than a predetermined order of inquiry.
+
+### Related Explanatory Questions
+
+- How do different intellectual resources contribute to biological understanding?
+- What distinguishes a conceptual relationship from a biological dependency?
+- How can an interconnected corpus preserve explanatory diversity?
+- What distinguishes the presentation of a scientific claim from its evidential assessment?
+- How can conceptual and explanatory organisation support accessible scientific communication?
+
+### Position Within APS
+
+This article occupies the reader-facing interface between the conceptual architecture, explanatory architecture, scholarly corpus, and research programme.
+
+Its principal responsibility is navigational and communicative rather than the development of a new biological theory or explanatory mechanism.
+
+### Integration Within the APS Corpus
+
+[What Is APS?](/orientation/what-is-aps/) introduces the framework's identity and foundational commitments.
+
+[The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/) explains its conceptual and explanatory organisation.
+
+[How APS Explains Life — A Worked Introduction](/orientation/how-aps-explains-life/) illustrates its explanatory practice through a biological example.
+
+[APS Architecture Map — Navigating the Framework](/orientation/aps-architecture-map/) provides an overview of its principal areas of inquiry.
+
+[The APS Glossary — Why Definitions Matter](/orientation/the-aps-glossary-why-definitions-matter/) explains the role of conceptual infrastructure.
+
+[APS — Scientific Accountability, Challenges, and Limitations](/orientation/aps-challenges-limitations-and-future-directions/) examines the standards through which APS claims should be assessed.
+
+The [Articles](/articles/), [Glossary](/glossary/), and [Research](/research/) collections provide continuing access to the scholarly, conceptual, and investigative resources of the framework.

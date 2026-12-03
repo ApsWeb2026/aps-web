@@ -20,7 +20,7 @@ abstract: >
   biological question.
 
 relatedArticles:
-  - understanding-aps-the-structure-of-the-framework
+  - how-to-read-this-aps-framework-website
   - the-core-structure-of-aps-how-the-framework-fits-together
   - what-does-aps-mean-by-an-analytic-projection
   - how-aps-explains-life
@@ -371,10 +371,16 @@ APS investigates how living organisation works—and what explaining that organi
 
 ## Continuing Through APS
 
-1. [**Understanding APS**](/orientation/understanding-aps-the-structure-of-the-framework/) maps the framework’s main concepts, questions, and reading routes.
-2. [**Naturalising Life**](/articles/naturalising-life/) explains how APS develops and assesses its account of life.
-3. [**How APS Explains Life**](/orientation/how-aps-explains-life/) introduces the questions APS asks about the organisation and persistence of living systems.
-4. [**The Core Structure of APS**](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/) shows how the framework’s main concepts and explanatory distinctions fit together.
+Readers can explore the framework through several complementary resources, depending on their questions and interests:
+
+- [**The Core Structure of APS**](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/) — how the framework's principal concepts, explanatory questions, and dependencies fit together.
+- [**How APS Explains Life — A Worked Introduction**](/orientation/how-aps-explains-life/) — an illustration of APS explanatory practice and its comparative assessment.
+- [**APS Architecture Map**](/orientation/aps-architecture-map/) — a visual guide to the framework and its principal areas of inquiry.
+- [**The APS Glossary — Why Definitions Matter**](/orientation/the-aps-glossary-why-definitions-matter/) — the conceptual infrastructure supporting precise biological reasoning.
+- [**APS — Scientific Accountability, Challenges, and Limitations**](/orientation/aps-challenges-limitations-and-future-directions/) — how APS claims should be assessed and what remains to be established.
+- [**A Reader's Guide to APS**](/orientation/how-to-read-this-aps-framework-website/) — guidance on navigating the website and identifying relevant resources.
+
+For a more detailed examination of how biological concepts become scientifically intelligible, see [**Naturalising Life**](/articles/naturalising-life/).
 
 For a comparison with other approaches in contemporary biology, see [**Five Perspectives on Biological Explanation**](/articles/five-perspectives-on-biological-explanation/).
 

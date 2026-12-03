@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-04-18
-revised: 2026-09-17
+revised: 2026-12-03
 cluster: methodology-and-explanation
 role: synthesis
 abstract: >
@@ -38,7 +38,7 @@ relatedGlossaryTerms:
 
 relatedArticles:
   - what-is-aps
-  - understanding-aps-the-structure-of-the-framework
+  - the-core-structure-of-aps-how-the-framework-fits-together
   - explanatory-geometry-of-biology
   - persistence-organised-continuity-through-time
   - scale-how-life-is-coordinated-across-space-and-time

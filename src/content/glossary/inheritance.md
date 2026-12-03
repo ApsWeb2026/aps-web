@@ -6,7 +6,7 @@ type: glossary
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-16
-revised: 2026-09-30
+revised: 2026-12-03
 cluster: evolutionary-dynamics
 
 definition: >
@@ -245,7 +245,7 @@ Inheritance therefore identifies a distinctive dimension of organised biological
 ### Orientation
 
 - *[What Is APS?](/orientation/what-is-aps/)*
-- *[Understanding APS — The Structure of the Framework](/orientation/understanding-aps-the-structure-of-the-framework/)*
+- *[The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/)*
 - *[APS Architecture Map — Navigating the Framework](/orientation/aps-architecture-map/)*
 
 ### Core Framework

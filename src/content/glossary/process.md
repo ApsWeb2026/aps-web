@@ -6,7 +6,7 @@ type: glossary
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-22
-revised: 2026-09-08
+revised: 2026-12-03
 cluster: conceptual-foundations
 definition: >
   In APS, Process is the analytic projection concerned with how continuity is
@@ -30,7 +30,6 @@ seeAlso:
 relatedArticles:
   - aps-architecture-map
   - what-is-aps
-  - understanding-aps-the-structure-of-the-framework
   - the-core-structure-of-aps-how-the-framework-fits-together
   - explanatory-geometry-of-biology
   - aps-as-philosophy-biological-intelligibility
@@ -251,7 +250,7 @@ Within the APS analytic architecture, Process is one of three complementary, tar
 
 - [What Is APS?](/orientation/what-is-aps/)
 
-- [Understanding APS — The Structure of the Framework](/orientation/understanding-aps-the-structure-of-the-framework/)
+- [The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/)
 
 - [APS Architecture Map — Navigating the Framework](/orientation/aps-architecture-map/)
 

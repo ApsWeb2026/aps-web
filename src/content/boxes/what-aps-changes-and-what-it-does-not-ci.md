@@ -6,10 +6,10 @@ type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-10
-revised: 2026-08-22
+revised: 2026-12-03
 associatedPages:
   - /orientation/what-is-aps/
-  - /orientation/how-aps-concepts-fit-together/
+  - /orientation/the-core-structure-of-aps-how-the-framework-fits-together/
   - /articles/aps-as-philosophy/
   - /articles/description-explanation-and-definition-in-biology/
   - /articles/why-life-is-not-a-machine/

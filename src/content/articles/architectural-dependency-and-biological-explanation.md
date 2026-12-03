@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-13
-revised: 2026-09-03
+revised: 2026-12-03
 cluster: methodology-and-explanation
 role: core
 abstract: >
@@ -46,7 +46,6 @@ relatedGlossaryTerms:
   - organised-persistence
 relatedArticles:
   - what-is-aps
-  - understanding-aps-the-structure-of-the-framework
   - the-core-structure-of-aps-how-the-framework-fits-together
   - biological-organisation
   - biological-explanation-and-organised-persistence

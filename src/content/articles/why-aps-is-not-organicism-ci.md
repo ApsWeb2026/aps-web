@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-28
-revised: 2026-11-01
+revised: 2026-12-03
 cluster: philosophy-of-biology
 role: clarification
 
@@ -50,7 +50,7 @@ relatedArticles:
   - explanatory-priority-is-not-ontological-priority
   - why-life-is-not-autopoiesis
   - why-life-is-not-a-machine
-  - understanding-aps-the-structure-of-the-framework
+  - the-core-structure-of-aps-how-the-framework-fits-together
 
 references:
   - id: nicholson-gawne-2015

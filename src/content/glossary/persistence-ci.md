@@ -11,7 +11,7 @@ inBrief: >
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-22
-revised: 2026-08-27
+revised: 2026-12-03
 cluster: conceptual-foundations
 
 seeAlso:
@@ -30,7 +30,6 @@ seeAlso:
 relatedArticles:
   - aps-architecture-map
   - what-is-aps
-  - understanding-aps-the-structure-of-the-framework
   - the-core-structure-of-aps-how-the-framework-fits-together
   - explanatory-geometry-of-biology
   - scale-time-persistence

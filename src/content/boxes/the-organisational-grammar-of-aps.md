@@ -6,7 +6,7 @@ status: canonical
 canonical: true
 canonicalLockDate: 2026-05-06
 date: 2026-05-06
-revised: 2026-09-02
+revised: 2026-12-03
 cluster: methodology-and-explanation
 seeAlso:
   - viability
@@ -19,7 +19,7 @@ seeAlso:
   - resolution
 associatedPages:
   - what-is-aps
-  - understanding-aps-the-structure-of-the-framework
+  - the-core-structure-of-aps-how-the-framework-fits-together
   - explanatory-geometry-of-biology
   - aps-and-contemporary-theories
 ---

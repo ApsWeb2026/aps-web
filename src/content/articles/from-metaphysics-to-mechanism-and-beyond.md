@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-04-16
-revised: 2026-10-17
+revised: 2026-12-03
 cluster: philosophy-of-biology
 role: core
 abstract: >
@@ -21,7 +21,7 @@ relatedGlossaryTerms:
   - persistence
   - evolution
 relatedArticles:
-  - aps-viability-oriented-framework
+  - what-is-aps
   - explanatory-priority-is-not-ontological-priority
   - what-is-life-a-biological-question-revisited
   - cognition-from-life-to-mind-continuity-without-mentalism

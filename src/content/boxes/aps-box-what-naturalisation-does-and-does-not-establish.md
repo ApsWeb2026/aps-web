@@ -6,12 +6,12 @@ type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-09-02
-revised: 2026-09-02
+revised: 2026-12-03
 cluster: methodology-and-explanation
 associatedPages:
   - /articles/naturalising-life/
   - /orientation/what-is-aps/
-  - /orientation/how-aps-concepts-fit-together/
+  - /orientation/the-core-structure-of-aps-how-the-framework-fits-together/
 ---
 
 Naturalisation can clarify how a difficult biological concept might be formulated in scientifically tractable terms. It does not by itself demonstrate that the resulting formulation is correct, biologically necessary, empirically validated, or explanatorily superior to alternatives.

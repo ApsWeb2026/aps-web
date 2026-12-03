@@ -10,28 +10,28 @@
     "lockedSince": "2026-05-29"
   },
   "glossary/function": {
-    "hash": "7edb8bb8ab032444",
-    "revised": "2026-09-29",
+    "hash": "a1987b480ea6f8e1",
+    "revised": "2026-12-03",
     "lockedSince": "2026-05-16"
   },
   "glossary/process": {
-    "hash": "b8188fc09ce1dc6e",
-    "revised": "2026-09-08",
+    "hash": "12e113a31fc121d2",
+    "revised": "2026-12-03",
     "lockedSince": "2026-05-22"
   },
   "glossary/scale": {
-    "hash": "65a176581d29b1cb",
-    "revised": "2026-09-03",
+    "hash": "ed815c9c7053ff53",
+    "revised": "2026-12-03",
     "lockedSince": "2026-05-16"
   },
   "orientation/what-is-aps": {
-    "hash": "85e8933340ac110e",
+    "hash": "d4d23a8a61a200c9",
     "revised": "2026-12-03",
     "lockedSince": "2026-05-26"
   },
   "glossary/constraint-closure": {
-    "hash": "5ac0c175a34a60bd",
-    "revised": "2026-11-01",
+    "hash": "914a0f2091f8a38b",
+    "revised": "2026-12-03",
     "lockedSince": "2026-05-22"
   },
   "glossary/life": {
@@ -45,18 +45,18 @@
     "lockedSince": "2026-04-08"
   },
   "glossary/normativity": {
-    "hash": "b6d4137ed387ecc3",
-    "revised": "2026-10-01",
+    "hash": "81f0dfb8819dbed6",
+    "revised": "2026-12-03",
     "lockedSince": "2026-05-16"
   },
   "glossary/persistence": {
     "hash": "59c872a1979a5343",
-    "revised": "2026-08-27",
+    "revised": "2026-12-03",
     "lockedSince": "2026-05-22"
   },
   "glossary/purpose": {
-    "hash": "b1b470d27be036f5",
-    "revised": "2026-07-28",
+    "hash": "6f0c12df4a9af528",
+    "revised": "2026-12-03",
     "lockedSince": "2026-05-16"
   },
   "orientation/how-to-read": {
@@ -86,7 +86,7 @@
   },
   "articles/biological-organisation": {
     "hash": "c594956e4ceae0c1",
-    "revised": "2026-10-25",
+    "revised": "2026-12-03",
     "lockedSince": "2026-08-23"
   },
   "articles/evolution": {
@@ -95,8 +95,8 @@
     "lockedSince": "2026-05-28"
   },
   "articles/explanatory-grammar": {
-    "hash": "ed132ce5ed628564",
-    "revised": "2026-11-19",
+    "hash": "dba4e08759798695",
+    "revised": "2026-12-03",
     "lockedSince": "2026-05-29"
   },
   "articles/function": {
@@ -140,8 +140,8 @@
     "lockedSince": "2026-03-21"
   },
   "glossary/adaptation": {
-    "hash": "575e1e4567be108a",
-    "revised": "2026-09-25",
+    "hash": "6cf94556615c98f5",
+    "revised": "2026-12-03",
     "lockedSince": "2026-05-16"
   },
   "glossary/biological-organisation": {
@@ -150,8 +150,8 @@
     "lockedSince": "2026-04-08"
   },
   "glossary/evolution": {
-    "hash": "ccebf4dc7cc2369b",
-    "revised": "2026-09-25",
+    "hash": "b6b28b2b3bd9e94a",
+    "revised": "2026-12-03",
     "lockedSince": "2026-05-16"
   },
   "glossary/explanatory-grammar": {
@@ -266,7 +266,7 @@
   },
   "articles/aps-diagnostics-empirical-tractability": {
     "hash": "71d1029c7273da06",
-    "revised": "2026-10-16",
+    "revised": "2026-12-03",
     "lockedSince": "2026-04-18"
   },
   "articles/aps-glossary-as-constraint-closed-conceptual-system": {
@@ -366,12 +366,12 @@
   },
   "articles/continuity-architecture-of-life": {
     "hash": "73f429814d250742",
-    "revised": "2026-11-24",
+    "revised": "2026-12-03",
     "lockedSince": "2026-06-01"
   },
   "articles/continuity-structure-of-biological-organisation": {
     "hash": "140ce7e6a9ae9fb9",
-    "revised": "2026-07-28",
+    "revised": "2026-12-03",
     "lockedSince": "2026-05-17"
   },
   "articles/cultural-inheritance": {
@@ -546,12 +546,12 @@
   },
   "articles/from-life-to-explanation-emerging-architecture": {
     "hash": "02ff935894129b22",
-    "revised": "2026-09-17",
+    "revised": "2026-12-03",
     "lockedSince": "2026-04-18"
   },
   "articles/from-metaphysics-to-mechanism-and-beyond": {
     "hash": "e76a745f82e983f4",
-    "revised": "2026-10-17",
+    "revised": "2026-12-03",
     "lockedSince": "2026-04-16"
   },
   "articles/from-viability-to-normativity": {
@@ -716,7 +716,7 @@
   },
   "articles/reframing-biology-how-aps-reorganises-core-concepts": {
     "hash": "c15ed65fae21d0bb",
-    "revised": "2026-10-17",
+    "revised": "2026-12-03",
     "lockedSince": "2026-04-16"
   },
   "articles/repair-and-regeneration": {
@@ -786,7 +786,7 @@
   },
   "articles/temporal-organisation-and-organised-persistence": {
     "hash": "07db21737c297786",
-    "revised": "2026-06-15",
+    "revised": "2026-12-03",
     "lockedSince": "2026-05-22"
   },
   "articles/the-cognitive-organisation-of-life": {
@@ -810,8 +810,8 @@
     "lockedSince": "2026-06-01"
   },
   "articles/explanatory-geometry-of-biology": {
-    "hash": "4abd537ba2c66dcc",
-    "revised": "2026-11-24",
+    "hash": "db6d01320f3d47e5",
+    "revised": "2026-12-03",
     "lockedSince": "2026-06-16"
   },
   "articles/the-social-organisation-of-life": {
@@ -886,12 +886,12 @@
   },
   "articles/why-aps-is-not-organicism": {
     "hash": "6fd96c0c7a373041",
-    "revised": "2026-11-01",
+    "revised": "2026-12-03",
     "lockedSince": "2026-05-28"
   },
   "articles/why-aps-reframes-biology": {
     "hash": "574e760490d3d872",
-    "revised": "2026-11-12",
+    "revised": "2026-12-03",
     "lockedSince": "2026-05-12"
   },
   "articles/why-cognition-cannot-be-separated-from-organised-persistence": {
@@ -1101,12 +1101,12 @@
   },
   "glossary/information": {
     "hash": "7ed3008f7c92185d",
-    "revised": "2026-07-28",
+    "revised": "2026-12-03",
     "lockedSince": "2026-05-17"
   },
   "glossary/inheritance": {
-    "hash": "f0aaa917aebd3bb0",
-    "revised": "2026-09-30",
+    "hash": "5153b5b083b6204d",
+    "revised": "2026-12-03",
     "lockedSince": "2026-05-16"
   },
   "glossary/institutions": {
@@ -1140,8 +1140,8 @@
     "lockedSince": "2026-05-17"
   },
   "glossary/mechanism": {
-    "hash": "a935e21b28b49626",
-    "revised": "2026-07-28",
+    "hash": "fccfd6271b3a867c",
+    "revised": "2026-12-03",
     "lockedSince": "2026-05-16"
   },
   "glossary/morphogenesis": {
@@ -1236,7 +1236,7 @@
   },
   "glossary/representation": {
     "hash": "aefa2021eedcba6d",
-    "revised": "2026-07-28",
+    "revised": "2026-12-03",
     "lockedSince": "2026-05-17"
   },
   "glossary/resilience": {
@@ -1325,17 +1325,17 @@
     "lockedSince": "2026-04-12"
   },
   "glossary/viability-orientation": {
-    "hash": "985a92b6b8e38413",
-    "revised": "2026-07-28",
+    "hash": "954c8415882377eb",
+    "revised": "2026-12-03",
     "lockedSince": "2026-05-16"
   },
   "glossary/viability": {
-    "hash": "beb0cf1abcb96f2e",
-    "revised": "2026-11-01",
+    "hash": "518ff076869f37e0",
+    "revised": "2026-12-03",
     "lockedSince": "2026-05-22"
   },
   "orientation/aps-architecture-map": {
-    "hash": "b03694da0607385e",
+    "hash": "438d6dcdbaf0d310",
     "revised": "2026-12-03",
     "lockedSince": "2026-05-22"
   },
@@ -1360,8 +1360,8 @@
     "lockedSince": "2026-05-26"
   },
   "orientation/how-to-read-this-aps-framework-website": {
-    "hash": "f4eb78d44a6462b6",
-    "revised": "2026-09-27",
+    "hash": "3a10e3694a417d6e",
+    "revised": "2026-12-03",
     "lockedSince": "2026-05-16"
   },
   "orientation/navigating-aps-conceptual-guideposts": {
@@ -1631,7 +1631,7 @@
   },
   "articles/naturalising-life": {
     "hash": "f08f94bd2220c543",
-    "revised": "2026-09-02",
+    "revised": "2026-12-03",
     "lockedSince": "2026-07-08"
   },
   "articles/what-are-social-norms": {
@@ -1701,7 +1701,7 @@
   },
   "articles/architectural-dependency-and-biological-explanation": {
     "hash": "bf5eff6c32dbaf5f",
-    "revised": "2026-09-03",
+    "revised": "2026-12-03",
     "lockedSince": "2026-07-13"
   },
   "glossary/architectural-dependency": {
@@ -1786,7 +1786,7 @@
   },
   "articles/biological-organisation-and-the-organisation-of-explanation": {
     "hash": "aeb620d60f7e4ee3",
-    "revised": "2026-08-18",
+    "revised": "2026-12-03",
     "lockedSince": "2026-07-22"
   },
   "articles/function-as-operational-organisation": {
@@ -1851,7 +1851,7 @@
   },
   "articles/why-aps": {
     "hash": "baa8c35f1ceab388",
-    "revised": "2026-11-12",
+    "revised": "2026-12-03",
     "lockedSince": "2026-07-28"
   },
   "glossary/survival": {

@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-12
-revised: 2026-11-12
+revised: 2026-12-03
 cluster: methodology-and-explanation
 role: anchor
 
@@ -48,7 +48,7 @@ relatedGlossaryTerms:
 
 relatedArticles:
   - what-is-aps
-  - understanding-aps-the-structure-of-the-framework
+  - the-core-structure-of-aps-how-the-framework-fits-together
   - explanatory-geometry-of-biology
   - aps-as-philosophy-biological-intelligibility
   - organisational-realism-in-biology

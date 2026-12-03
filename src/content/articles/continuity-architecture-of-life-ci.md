@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-06-01
-revised: 2026-11-24
+revised: 2026-12-03
 cluster: conceptual-foundations
 role: synthesis
 
@@ -43,7 +43,7 @@ relatedArticles:
   - the-cognitive-organisation-of-life
   - the-social-organisation-of-life
   - the-core-structure-of-aps-how-the-framework-fits-together
-  - aps-viability-oriented-framework
+  - what-is-aps
 
 relatedGlossaryTerms:
   - organised-persistence

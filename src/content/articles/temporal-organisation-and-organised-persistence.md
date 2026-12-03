@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-22
-revised: 2026-06-15
+revised: 2026-12-03
 cluster: conceptual-foundations
 role: core
 
@@ -49,7 +49,7 @@ relatedArticles:
   - evolution
   - diagnosis-as-continuity-analysis
   - explanatory-geometry-of-biology
-  - understanding-aps-the-structure-of-the-framework
+  - the-core-structure-of-aps-how-the-framework-fits-together
   - organisational-realism-in-biology
   - adaptation-how-living-systems-sustain-themselves-through-change
   - persistence-organised-continuity-through-time

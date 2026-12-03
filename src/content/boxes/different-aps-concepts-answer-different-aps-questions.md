@@ -6,9 +6,9 @@ type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-10
-revised: 2026-08-23
+revised: 2026-12-03
 associatedPages:
-  - /orientation/how-aps-concepts-fit-together/
+  - /orientation/the-core-structure-of-aps-how-the-framework-fits-together/
   - /articles/aps-as-philosophy/
   - /articles/explanation-in-biology/
   - /articles/what-is-biological-agency/

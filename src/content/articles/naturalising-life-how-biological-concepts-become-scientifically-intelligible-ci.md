@@ -10,7 +10,7 @@ description: >
   or explanatory superiority.
 type: article
 date: 2026-07-08
-revised: 2026-09-02
+revised: 2026-12-03
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-08
@@ -59,8 +59,6 @@ relatedGlossaryItems:
 
 relatedArticles:
   - what-is-aps
-  - understanding-aps-the-structure-of-the-framework
-  - how-aps-concepts-fit-together
   - from-metaphysics-to-mechanism-and-beyond
   - how-did-matter-become-aware-of-itself
   - how-aps-explains-life

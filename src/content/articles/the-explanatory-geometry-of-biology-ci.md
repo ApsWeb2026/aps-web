@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-06-16
-revised: 2026-11-24
+revised: 2026-12-03
 cluster: methodology-and-explanation
 role: core
 abstract: >
@@ -49,7 +49,6 @@ relatedArticles:
   - biological-explanation-and-organised-persistence
   - aps-architecture-map
   - explanatory-grammar
-  - understanding-aps-the-structure-of-the-framework
   - the-core-structure-of-aps-how-the-framework-fits-together
   - why-aps-is-not-hierarchical
   - scale-time-persistence
@@ -355,10 +354,11 @@ The broader philosophical implications of this explanatory structure are develop
 ## Related Orientation Articles
 
 - *[What Is APS?](/orientation/what-is-aps/)*
-- *[How APS Explains Life — A Two-Step Guide](/orientation/how-aps-explains-life/)*
-- *[Understanding APS — The Structure of the Framework](/orientation/understanding-aps-the-structure-of-the-framework/)*
 - *[The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/)*
+- *[How APS Explains Life — A Worked Introduction](/orientation/how-aps-explains-life/)*
 - *[APS Architecture Map — Navigating the Framework](/orientation/aps-architecture-map/)*
+- *[The APS Glossary — Why Definitions Matter](/orientation/the-aps-glossary-why-definitions-matter/)*
+- *[APS — Scientific Accountability, Challenges, and Limitations](/orientation/aps-challenges-limitations-and-future-directions/)*
 
 ## Conclusion
 

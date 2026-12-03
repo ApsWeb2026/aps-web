@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-22
-revised: 2026-08-18
+revised: 2026-12-03
 cluster: methodology-and-explanation
 role: synthesis
 
@@ -59,7 +59,6 @@ relatedArticles:
   - how-aps-explains-life
   - the-core-structure-of-aps-how-the-framework-fits-together
   - aps-architecture-map
-  - how-aps-concepts-fit-together
   - architectural-dependency-and-biological-explanation
   - what-is-life-a-biological-question-revisited
   - agency-as-the-defining-activity-of-life

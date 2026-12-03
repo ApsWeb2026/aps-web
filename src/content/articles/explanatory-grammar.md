@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: '2026-05-29'
-revised: 2026-11-19
+revised: 2026-12-03
 cluster: methodology-and-explanation
 role: core
 
@@ -47,7 +47,7 @@ relatedGlossaryTerms:
 
 relatedArticles:
   - what-is-aps
-  - understanding-aps-the-structure-of-the-framework
+  - the-core-structure-of-aps-how-the-framework-fits-together
   - explanatory-geometry-of-biology
   - analysis-synthesis-and-the-direction-of-explanation
   - biological-causation-from-mechanism-to-organised-persistence
@@ -70,7 +70,7 @@ references:
 
 **Where This Article Fits**
 
-*This Core article takes the [APS framework overview](/orientation/understanding-aps-the-structure-of-the-framework/) as its starting point. It explains how Agency, Process, and Scale organise inquiry into living organisation and organised persistence, and asks how a shared technical vocabulary can connect specialist explanations.*
+*This Core article develops the account of explanatory architecture introduced in [The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/). It explains how Agency, Process, and Scale organise inquiry into living organisation and organised persistence, and asks how a shared conceptual vocabulary can help connect specialist explanations.*
 
 *[Explanatory Geometry of Biology](/articles/explanatory-geometry-of-biology/) develops the question of explanatory direction. [From Matter to Mind](/articles/from-matter-to-mind-an-exercise-in-biological-explanation/) shows how the distinctions made here work in two comparative cases.*
 
@@ -173,7 +173,7 @@ This article makes explicit the relationships among viability-oriented organisat
 
 ### Preceding Explanatory Dependencies
 
-The account draws on the definitions of viability, constraint closure, and organised persistence to specify its explanatory target. [Understanding APS — The Structure of the Framework](/orientation/understanding-aps-the-structure-of-the-framework/) develops those relationships. Mechanistic explanation, explanatory pluralism, and organisational accounts of function provide scholarly context and points of comparison.
+The account draws on the definitions of viability, constraint closure, and organised persistence to specify its explanatory target. [The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/) develops the distinctions among these concepts and their explanatory relationships. Mechanistic explanation, explanatory pluralism, and organisational accounts of function provide scholarly context and points of comparison.
 
 ### Subsequent and Related Explanatory Developments
 

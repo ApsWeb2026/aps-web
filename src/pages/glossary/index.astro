@@ -1,9 +1,7 @@
-
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
-import StatusBadge from '@/components/StatusBadge.astro';
 import TypeBadge from '@/components/TypeBadge.astro';
 
 function formatDate(value?: string) {
@@ -35,7 +33,7 @@ glossary.sort((a, b) => a.data.title.localeCompare(b.data.title));
 
 <BaseLayout
   title="Glossary"
-  description="The conceptual spine of the APS framework — precise definitions of key terms."
+  description="Canonical definitions, conceptual distinctions, and explanatory relationships within the Agency–Process–Scale (APS) framework."
 >
   <div class="content-wrapper">
     <Breadcrumb items={[{ label: 'Glossary' }]} />
@@ -43,8 +41,9 @@ glossary.sort((a, b) => a.data.title.localeCompare(b.data.title));
     <header class="page-header">
       <h1>Glossary</h1>
       <p>
-        The conceptual spine of the APS framework. Each entry provides a precise definition, brief
-        summary, and links to related concepts.
+        The conceptual infrastructure of APS. Each entry provides a precise
+        definition, a brief explanation, and links to related concepts and
+        relevant biological investigations.
       </p>
     </header>
 
@@ -58,31 +57,44 @@ glossary.sort((a, b) => a.data.title.localeCompare(b.data.title));
 
       <p>
         The APS glossary is more than an alphabetical collection of biological
-        definitions. It presents an interconnected system of concepts intended
-        to make important relationships within and across biological disciplines
-        more explicit. For example, biological function is considered in relation
-        to viability, agency, adaptation, normativity and cognition. These
-        concepts are not independent: clarifying or revising one may have
-        implications for how others are understood.
+        definitions. It provides a stable conceptual vocabulary through which
+        biological questions can be distinguished, explanatory relationships
+        investigated, and scientific claims assessed. Its purpose is to make
+        biological reasoning more explicit without prescribing a single form
+        of biological explanation.
       </p>
 
       <p>
-        The glossary therefore provides an accessible entry point to the
-        <strong>explanatory architecture of APS</strong> — the relationships
-        among biological concepts, explanatory dependencies and disciplinary
-        perspectives. It seeks to make these connections visible without
-        reducing the diversity of biological explanations to a single model.
+        <strong>Definitions establish what concepts mean. The explanatory grammar
+        distinguishes the questions they address. The dependency architecture
+        investigates their relationships. Evidence and argument determine which
+        claims are warranted.</strong>
+      </p>
+
+      <p>
+        These responsibilities are complementary but distinct. Concepts may
+        be related without one being a necessary biological precondition of
+        another, and a concept may retain a stable meaning while performing
+        different explanatory work in different biological contexts.
+        Canonical definitions provide conceptual stability, not immunity
+        from revision.
       </p>
 
       <p>
         Developed through philosophical analysis and systematic conceptual
-        investigation, with AI assistance, this architecture is itself a
-        subject of continuing research. Its coherence and breadth can be
-        examined, but its scientific usefulness, accessibility and comparative
-        advantages remain open questions. In particular, does making conceptual
-        relationships explicit help readers understand and navigate biological
-        explanations, and how does this approach compare with established
-        alternatives?
+        investigation, with AI assistance, the glossary forms part of the
+        continuing APS research programme. Its conceptual coherence can be
+        examined directly, while its scientific usefulness, communicative
+        effectiveness, and comparative explanatory contribution require
+        appropriate investigation.
+      </p>
+
+      <p>
+        For a fuller account of the relationship between definitions,
+        explanatory questions, and biological evidence, see
+        <a href="/orientation/the-aps-glossary-why-definitions-matter/">
+          The APS Glossary — Why Definitions Matter
+        </a>.
       </p>
     </section>
 
@@ -96,22 +108,29 @@ glossary.sort((a, b) => a.data.title.localeCompare(b.data.title));
       </h2>
 
       <p>
-        APS distinguishes biological agency from cognition.
-        <a href="/glossary/biological-agency/">Biological agency</a>
-        concerns viability-oriented organisational activity, while
-        <a href="/glossary/cognition/">cognition</a>
-        involves the additional organisation of biological significance
-        across time. On this account, living activity does not automatically
-        qualify as cognitive.
+        APS distinguishes
+        <a href="/glossary/biological-agency/">biological agency</a>
+        from
+        <a href="/glossary/cognition/">cognition</a>.
+        Biological agency concerns viability-oriented organisational activity.
+        Whether such activity also qualifies as cognitive is a further
+        explanatory question requiring additional organisational commitments
+        and appropriate evidence.
       </p>
 
       <p>
-        Readers can examine these definitions, follow the reasoning behind
-        the distinction, and consider its limitations. This illustrates how
-        the glossary connects concepts while preserving important differences
-        between them. It presents an APS philosophical proposal, not proof
-        that its account of cognition is uniquely correct or scientifically
-        superior.
+        The distinction illustrates why conceptual relationships must not
+        be confused with biological equivalence. Establishing that a living
+        system exhibits biological agency does not, by itself, establish
+        that the system is cognitive.
+      </p>
+
+      <p>
+        Readers can examine the definitions, follow their connections to
+        relevant articles, and assess the reasoning and evidence supporting
+        the distinction. The glossary thereby makes an APS conceptual
+        proposal available for critical examination without presuming its
+        scientific superiority.
       </p>
     </section>
 

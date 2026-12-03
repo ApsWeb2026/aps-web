@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-04-18
-revised: 2026-10-16
+revised: 2026-12-03
 cluster: diagnostics-and-empirical-tractability
 role: synthesis
 abstract: >
@@ -26,7 +26,7 @@ relatedGlossaryTerms:
 relatedArticles:
   - explanatory-geometry-of-biology
   - from-life-to-explanation-emerging-architecture
-  - understanding-aps-the-structure-of-the-framework
+  - the-core-structure-of-aps-how-the-framework-fits-together
   - life-detection-in-aps-biosignatures-organisation-and-evidence
 ---
 

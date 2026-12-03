@@ -6,7 +6,7 @@ type: orientation
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-28
-revised: 2026-11-12
+revised: 2026-12-03
 cluster: philosophy-of-biology
 role: anchor
 abstract: >
@@ -54,7 +54,7 @@ relatedArticles:
   - scale-how-life-is-coordinated-across-space-and-time
   - biological-explanation-what-needs-to-be-explained
   - aps-architecture-map
-  - how-aps-concepts-fit-together
+  - the-core-structure-of-aps-how-the-framework-fits-together
   - research-streams-in-aps-programmatic-pathways-of-inquiry
 
 references:

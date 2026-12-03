@@ -71,7 +71,7 @@ relatedGlossaryTerms:
 relatedArticles:
   - what-is-aps
   - how-aps-explains-life
-  - understanding-aps-the-structure-of-the-framework
+  - the-aps-glossary-why-definitions-matter
   - explanatory-geometry-of-biology
   - aps-architecture-map
   - persistence-organised-continuity-through-time

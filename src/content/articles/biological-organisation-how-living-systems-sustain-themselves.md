@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-08-23
-revised: 2026-10-25
+revised: 2026-12-03
 cluster: conceptual-foundations
 role: core
 abstract: >
@@ -41,7 +41,6 @@ relatedGlossaryTerms:
 relatedArticles:
   - agency-as-the-defining-activity-of-life
   - what-is-aps
-  - understanding-aps-the-structure-of-the-framework
   - the-core-structure-of-aps-how-the-framework-fits-together
   - persistence-organised-continuity-through-time
   - viability-the-organising-principle-of-biological-persistence

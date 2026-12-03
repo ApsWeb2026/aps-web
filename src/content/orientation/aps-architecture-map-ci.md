@@ -46,9 +46,10 @@ relatedGlossaryTerms:
 relatedArticles:
   - what-is-aps
   - the-core-structure-of-aps-how-the-framework-fits-together
-  - how-aps-concepts-fit-together
   - how-aps-explains-life
-  - understanding-aps-the-structure-of-the-framework
+  - the-aps-glossary-why-definitions-matter
+  - aps-challenges-limitations-and-future-directions
+  - how-to-read-this-aps-framework-website
   - explanatory-geometry-of-biology
   - persistence-organised-continuity-through-time
   - temporal-organisation-and-organised-persistence
@@ -59,7 +60,6 @@ relatedArticles:
   - diagnosis-as-continuity-analysis
   - aps-as-philosophy-biological-intelligibility
   - aps-and-contemporary-theories
-  - how-to-read-this-aps-framework-website
 ---
 
 ## Architecture Map at a Glance
@@ -84,7 +84,7 @@ Readers can explore seven principal areas of inquiry: persistence and temporalit
 
 *Readers seeking an accessible introduction to the framework should begin with [What Is APS?](/orientation/what-is-aps/). The principal account of its conceptual and explanatory architecture is provided in [The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/).*
 
-*[How APS Concepts Fit Together](/orientation/how-aps-concepts-fit-together/) complements these articles by examining the distinctions and relationships among the principal concepts of the framework.*
+*[A Reader's Guide to APS](/orientation/how-to-read-this-aps-framework-website/) complements these articles by explaining how readers can navigate the framework's conceptual, scholarly, and investigative resources.*
 
 ## Contents
 
@@ -215,13 +215,14 @@ For example, a study of regeneration may involve questions concerning developmen
 
 The map therefore provides several possible entry points into APS. Readers can move between areas as their explanatory interests develop.
 
-Those approaching APS for the first time may find the following introductory resources particularly useful:
+Those approaching APS for the first time may find the following complementary resources particularly useful:
 
 - [What Is APS?](/orientation/what-is-aps/) — the purpose, foundations, and scientific ambitions of the framework.
-- [How APS Explains Life](/orientation/how-aps-explains-life/) — the application of APS to living organisation.
-- [The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/) — the principal account of the explanatory architecture.
-- [How APS Concepts Fit Together](/orientation/how-aps-concepts-fit-together/) — the distinctions and relationships among principal concepts.
+- [How APS Explains Life — A Worked Introduction](/orientation/how-aps-explains-life/) — a worked illustration of APS explanatory practice.
+- [The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/) — the principal account of the explanatory grammar and dependency architecture.
 - [The APS Glossary — Why Definitions Matter](/orientation/the-aps-glossary-why-definitions-matter/) — the role of canonical definitions in maintaining conceptual coherence.
+- [APS — Scientific Accountability, Challenges, and Limitations](/orientation/aps-challenges-limitations-and-future-directions/) — the scientific commitments, evidential responsibilities, and limitations of the framework.
+- [A Reader's Guide to APS](/orientation/how-to-read-this-aps-framework-website/) — guidance on finding resources relevant to particular biological questions and interests.
 
 ## Principal Areas of Inquiry
 
@@ -462,4 +463,4 @@ The Architecture Map is an orientation resource rather than an independent biolo
 
 ### Integration Within the APS Corpus
 
-This article complements [What Is APS?](/orientation/what-is-aps/), [The Core Structure of APS](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/), and [How APS Concepts Fit Together](/orientation/how-aps-concepts-fit-together/). Together these resources introduce the purpose, architecture, conceptual relationships, and navigational organisation of the framework.
+This article complements [What Is APS?](/orientation/what-is-aps/), [The Core Structure of APS](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/), and [A Reader's Guide to APS](/orientation/how-to-read-this-aps-framework-website/). Together these resources introduce the purpose, explanatory architecture, conceptual relationships, and navigational organisation of the framework while preserving their distinct responsibilities.
