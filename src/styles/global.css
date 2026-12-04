@@ -1708,10 +1708,6 @@ main .content-wrapper .article-body h3 a {
   text-decoration: none;
 }
 
-.aps-diagram a img {
-  cursor: zoom-in;
-}
-
 .diagram a:hover img,
 .diagram a:hover svg,
 .figure a:hover img,
@@ -2212,4 +2208,12 @@ main .article-body h3 {
 
 .aps-concept-table td:last-child {
   width: 40%;
+}
+
+/* Preserve the enlargement cue for linked APS diagrams */
+.aps-diagram a,
+.aps-diagram a:hover,
+.aps-diagram a img,
+.aps-diagram a img:hover {
+  cursor: zoom-in !important;
 }
