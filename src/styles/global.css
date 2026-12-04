@@ -1699,6 +1699,7 @@ main .content-wrapper .article-body h3 a {
   display: block;
   margin: 0 auto;
   transition: box-shadow 160ms ease;
+}
 
 .diagram a,
 .figure a,
@@ -1771,6 +1772,7 @@ main .content-wrapper .article-body h3 a {
   margin: 0 auto;
   border-radius: 18px;
   transition: box-shadow 160ms ease;
+}
 
 .diagram-link:hover .architecture-diagram {
   box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
@@ -2208,12 +2210,4 @@ main .article-body h3 {
 
 .aps-concept-table td:last-child {
   width: 40%;
-}
-
-/* Preserve the enlargement cue for linked APS diagrams */
-.aps-diagram a,
-.aps-diagram a:hover,
-.aps-diagram a img,
-.aps-diagram a img:hover {
-  cursor: zoom-in !important;
 }
