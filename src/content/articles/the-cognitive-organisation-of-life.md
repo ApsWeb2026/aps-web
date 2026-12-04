@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-09-11
-revised: 2026-09-11
+revised: 2026-12-05
 cluster: cognition-and-mind
 role: core
 abstract: >
@@ -159,15 +159,24 @@ The governing question is therefore:
 
 Without that question, cognition risks becoming a label for biological sophistication rather than an explanatory category.
 
-<div class="aps-diagram">
-  <a href="/assets/diagrams/cognition-organisation.png" target="_blank" rel="noopener">
+<div class="aps-diagram aps-diagram-large">
+  <a href="/assets/diagrams/cognition-architecture.png"
+     target="_blank" rel="noopener">
     <img
-      src="/assets/diagrams/cognition-organisation.png"
-      alt="Cognitive organisation within living agency. Retained conditions, present conditions, and viability-relevant possibilities contribute to the integration of biological significance across time, which modulates present activity and changes organism–environment conditions within ongoing living organisation."
+      src="/assets/diagrams/cognition-architecture.png"
+      alt="Three complementary explanatory domains distinguish living organisation, cognitive organisation, and the empirical requirements of cognitive attribution without imposing a universal explanatory sequence."
       loading="lazy"
     />
   </a>
-  <p class="aps-diagram-caption"><strong>Cognitive Organisation Within Living Agency.</strong> Cognition integrates biological significance across time so that retained conditions, present circumstances, and viability-relevant possibilities can modulate present activity. Cognitive organisation is materially implemented within living agency, but regulation, temporal extension, complexity, or non-neural organisation alone do not establish cognition.</p>
+  <p class="aps-diagram-caption">
+    <strong>Where Cognition Belongs in Biological Organisation.</strong>
+    Biological agency, significance, evaluation, integration,
+    and regulation identify related explanatory questions.
+    Cognition is the organisation of biological significance
+    across time. Cognitive attribution requires independent
+    explanatory and empirical warrant assessed against an
+    adequate non-cognitive comparator.
+  </p>
 </div>
 
 ## 5. Material Implementation Without Neural Exclusivity

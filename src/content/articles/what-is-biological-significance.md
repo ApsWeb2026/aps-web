@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-05
-revised: 2026-12-02
+revised: 2026-12-05
 cluster: cognition-and-mind
 role: core
 
@@ -189,21 +189,21 @@ The distinction does not impose a universal temporal sequence. It identifies dif
 
 
 <div class="aps-diagram aps-diagram-large">
-  <a href="/assets/diagrams/cognition-significance.png"
+  <a href="/assets/diagrams/significance-evaluation.png"
      target="_blank" rel="noopener">
     <img
-      src="/assets/diagrams/cognition-significance.png"
-      alt="Biological significance and evaluation as distinct but potentially reciprocal organisational relationships"
+      src="/assets/diagrams/significance-evaluation.png"
+      alt="Biological significance and evaluation as distinct but potentially reciprocal explanatory relationships. Three illustrative situations distinguish significance without evaluation, evaluation without success, and evaluative activity modifying subsequent significance."
       loading="lazy"
     />
   </a>
   <p class="aps-diagram-caption">
-    <strong>Biological Significance and Evaluation.</strong>
-    Significance concerns what matters relative to viability;
-    evaluation concerns how activity is modulated relative to
-    viability. Significant conditions need not be detected or
-    acted upon, while evaluative activity may alter the
-    significance of subsequent conditions.
+    <strong>Biological Significance and Evaluation in APS.</strong>
+    Significance concerns what matters relative to viability.
+    Evaluation is the modulation of biological activity according
+    to viability-relevant differences. Significance does not
+    presuppose evaluation, although evaluative activity may
+    modify subsequent significance.
   </p>
 </div>
 

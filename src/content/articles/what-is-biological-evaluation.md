@@ -5,378 +5,517 @@ date: 2026-07-02
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-04
-revised: 2026-07-05
+revised: 2026-12-05
 type: article
 cluster: cognition-and-mind
 role: synthesis
 
 abstract: >
-  Biological evaluation is the process through which living systems distinguish
-  conditions according to their significance for viability, functional
-  integrity, and adaptive persistence. In APS, evaluation emerges directly from
-  biological agency and provides the foundation for adaptive regulation,
-  meaning, cognition, mind, selfhood, values, and morality. By explaining how
-  significance arises within living systems, biological evaluation serves as a
-  central bridge between biological organization and human experience.
+  Biological evaluation is the modulation of biological
+  activity according to viability-relevant differences.
+  This article develops the Agency–Process–Scale (APS)
+  account of evaluation through engagement with
+  organisational autonomy theory, biological regulation,
+  adaptivity, and enactive approaches to cognition.
+  It distinguishes the significance of conditions for
+  living systems from the material organisation through
+  which biological activity is modulated in relation to
+  those conditions. Biological significance need not
+  presuppose evaluation, although evaluative activity
+  may modify subsequent relations of significance.
+  Evaluation does not independently establish meaning,
+  cognition, representation, or subjective experience.
+  The article examines the organisational and evidential
+  requirements of evaluative attribution across biological
+  contexts while distinguishing viability-relative
+  responsiveness from philosophical claims concerning
+  intrinsic biological normativity. Its comparative
+  explanatory contribution remains a matter for
+  investigation.
 
 keyPoints:
-  - Biological evaluation is the process through which living systems distinguish conditions according to their significance for viability and adaptive persistence.
-  - Evaluation emerges directly from biological agency and provides the basis for adaptive regulation.
-  - Evaluation establishes biological significance, explaining why some conditions matter while others do not.
-  - Meaning emerges from evaluated significance.
-  - Cognition develops through the organization of biologically significant information.
-  - Mind and selfhood emerge through increasingly integrated forms of evaluative cognition.
-  - Human values and morality arise through reflective forms of evaluation.
-  - Biological evaluation is the process through which agency generates significance.
+  - Biological evaluation is the modulation of biological activity according to viability-relevant differences.
+  - Biological significance does not presuppose detection or evaluation.
+  - Evaluation concerns the organisation of biological activity rather than the creation of significance.
+  - Evaluative activity may modify subsequent relations of biological significance.
+  - Evaluation need not involve conscious judgement, interpretation, or representation.
+  - Evaluative attribution requires evidence of materially implemented dependencies between viability-relevant differences and biological activity.
+  - Evaluation, regulation, and adaptivity identify related but distinguishable explanatory questions.
+  - Biological evaluation is not independently sufficient for meaning or cognition.
+  - Viability-relative consequences do not independently establish intrinsic normativity or moral value.
+  - Conceptual clarification does not establish additional comparative explanatory gain.
 
 relatedGlossaryTerms:
   - biological-agency
   - biological-evaluation
   - biological-imperative
   - viability
+  - significance
+  - information
+  - integration
   - meaning
   - cognition
-  - mind
-  - selfhood
-  - reflective-agency
+  - normativity
   - biological-value
   - teleology
 
 relatedArticles:
+  - explanatory-grammar
   - what-is-life-a-biological-question-revisited
   - biological-agency-as-the-activity-of-self-maintenance
+  - what-is-biological-significance
   - why-do-organisms-have-goals
+  - purpose-the-organisation-of-viability-oriented-activity
+  - meaning
   - cognition-where-does-it-belong-in-biology
-  - what-is-the-meaning-of-life
+  - normativity-in-biology-why-some-things-matter-to-living-systems
+  - aps-and-autonomy-theory
+  - aps-and-biosemiotics
 
 references:
-  - id: spencer-2026-agency-defining-activity-life
-    authors: Spencer, R. D.
-    year: 2026
-    title: "Agency as the Defining Activity of Life: A Viability-Oriented Framework Integrating Process and Scale"
-    journal: Biological Theory
-    doi: 10.1007/s13752-026-00547-6
-
-  - id: maturana-varela-1980-autopoiesis-cognition
-    authors: Maturana, H. R., & Varela, F. J.
-    year: 1980
-    title: Autopoiesis and Cognition
-    publisher: D. Reidel Publishing Company
-
-  - id: di-paolo-2005-autopoiesis-adaptivity-agency
-    authors: Di Paolo, E. A.
-    year: 2005
-    title: Autopoiesis, Adaptivity, Teleology, Agency
-    journal: Phenomenology and the Cognitive Sciences
-    volume: "4(4)"
-    pages: "429–452"
-    doi: 10.1007/s11097-005-9002-y
-
-  - id: di-paolo-buhrmann-barandiaran-2022-sensorimotor-life
-    authors: Di Paolo, E. A., Buhrmann, T., & Barandiaran, X. E.
-    year: 2022
-    title: "Sensorimotor Life: An Enactive Proposal"
-    publisher: Oxford University Press
-
-  - id: thompson-2007-mind-in-life
-    authors: Thompson, E.
-    year: 2007
-    title: "Mind in Life: Biology, Phenomenology, and the Sciences of Mind"
-    publisher: Harvard University Press
-
-  - id: gibson-1979-ecological-approach-visual-perception
-    authors: Gibson, J. J.
-    year: 1979
-    title: The Ecological Approach to Visual Perception
-    publisher: Houghton Mifflin
-
-  - id: hoffmeyer-2008-biosemiotics
-    authors: Hoffmeyer, J.
-    year: 2008
-    title: "Biosemiotics: An Examination into the Signs of Life and the Life of Signs"
-    publisher: University of Scranton Press
-
-  - id: mossio-saborido-moreno-2009-organizational-functions
-    authors: Mossio, M., Saborido, C., & Moreno, A.
-    year: 2009
-    title: An Organizational Account of Biological Functions
-    journal: British Journal for the Philosophy of Science
-    volume: "60(4)"
-    pages: "813–841"
-    doi: 10.1093/bjps/axp036
-
-  - id: moreno-mossio-2015-biological-autonomy
-    authors: Moreno, A., & Mossio, M.
-    year: 2015
-    title: "Biological Autonomy: A Philosophical and Theoretical Enquiry"
-    publisher: Springer
-
-  - id: bich-mossio-2015-organizational-closure-function
-    authors: Bich, L., & Mossio, M.
-    year: 2015
-    title: Organizational Closure and the Concept of Function
-    journal: Synthese
-    volume: "192(11)"
-    pages: "3547–3572"
-    doi: 10.1007/s11229-014-0516-2
+  - spencer-2026-agency-defining-activity-life
+  - maturana-varela-1980-autopoiesis-cognition
+  - di-paolo-2005-autopoiesis-adaptivity
+  - barandiaran-di-paolo-rohde-2009-defining-agency
+  - moreno-mossio-2015-biological-autonomy
+  - mossio-saborido-moreno-2009-functions
+  - bich-ruiz-mirazo-moreno-2016-regulation
+  - bitbol-luisi-2004-autopoiesis-with-without-cognition
+  - sourjik-wingreen-2012-bacterial-chemotaxis
+  - thompson-2007-mind-in-life
+  - di-paolo-buhrmann-barandiaran-2017-sensorimotor-life
+  - hoffmeyer-2008-biosemiotics
+  - peeters-simons-2026-empirical-philosophy
 ---
+
+**Where This Article Fits**
+
+*This Synthesis article belongs to the APS Cognition and Mind cluster and examines the organisation through which biological activity is modulated according to viability-relevant differences. It distinguishes evaluation from biological significance, regulation, adaptivity, meaning, and cognition while investigating the organisational relationships that may connect these phenomena. Its central architectural commitment is to distinguish what matters to living systems from how their activity is organised in relation to what matters.*
 
 ## Introduction
 
-Living systems do not merely exist within their environments. They continuously encounter conditions that differ in their consequences for continued functioning and persistence. A bacterium moves toward nutrients and away from toxins. A plant alters its growth in response to light, water, and competition. Animals assess opportunities, dangers, and social relationships. Humans evaluate not only physical conditions but also beliefs, values, and goals.
+Living systems encounter conditions that differ in their consequences for continued functioning and persistence. Changes in temperature, nutrient availability, water supply, chemical composition, tissue integrity, and interactions with other organisms may support, disrupt, or transform the conditions under which living organisation is maintained.
 
-What unites these diverse examples is that living systems do not treat all conditions as equivalent. Some conditions matter more than others. Some contribute to continued functioning, while others threaten it. Across all forms of life, organisms must continually distinguish among these possibilities.
+Living systems also exhibit remarkable capacities to modify their activity in relation to such differences. Cells alter metabolic activity under changing conditions. Bacteria modify movement in response to chemical gradients. Plants adjust growth, physiology, and resource allocation. Animals coordinate physiological regulation and behaviour across changing circumstances.
 
-APS refers to this process as biological evaluation.
+These observations raise two distinguishable biological questions.
 
-Biological evaluation is the process through which living systems distinguish internal and external conditions according to their significance for viability, functional integrity, and adaptive persistence. Through evaluation, organisms identify what supports or undermines their continued existence and regulate their activity accordingly.
+What matters to a living system?
 
-Although often overlooked, biological evaluation occupies a central position within living systems. It helps explain how the world becomes significant for organisms, how agency acquires direction, and how increasingly complex forms of significance contribute to the emergence of meaning, cognition, mind, selfhood, values, and morality. In this sense, biological evaluation forms one of the principal bridges between biological organization and human experience.
+How is the activity of that system organised in relation to what matters?
 
-<div class="aps-diagram">
-  <a href="/assets/diagrams/cognition-significance.png">
-    <img
-      src="/assets/diagrams/cognition-significance.png"
-      alt="How Evaluation Creates Significance"
-    />
-  </a>
-  <p class="aps-diagram-caption">
-    <strong>How Evaluation Creates Significance.</strong> Living systems distinguish conditions according to their consequences for viability and adaptive persistence. Through biological evaluation, environmental conditions become significant, guiding regulation and behaviour.
-  </p>
-</div>
+The first concerns biological significance. The second introduces the explanatory question addressed here: biological evaluation.
 
+**Biological evaluation is the modulation of biological activity according to viability-relevant differences.**
 
-## Why Living Systems Must Distinguish What Matters
+Evaluation, in this sense, does not require conscious judgement, deliberate choice, mental representation, or reflective understanding. It concerns materially implemented relationships through which differences relevant to viability participate in the organisation of biological activity.
 
-Living systems face a fundamental challenge.
+The distinction between significance and evaluation is central to this account. Conditions may matter to living systems without those systems detecting, evaluating, interpreting, or experiencing them.
 
-The environments in which organisms exist contain countless physical, chemical, and biological conditions. Most are irrelevant at any given moment. Some support continued functioning. Others threaten it. To persist, organisms must distinguish among these possibilities and respond appropriately.
-
-This requirement arises directly from the nature of life itself. Living systems do not persist automatically. They maintain themselves through ongoing regulation, continuously compensating for internal change and environmental disturbance. Such regulation is only possible if organisms distinguish conditions according to their significance.
-
-A living system that treated all conditions as equally important could not regulate itself effectively. It could not preferentially acquire resources, avoid damaging circumstances, repair disruptions, coordinate development, or adapt to changing environments. Persistence therefore depends not only on detecting conditions but also on distinguishing which conditions matter.
-
-Biological evaluation provides this capacity. Through evaluation, organisms transform a world of innumerable possibilities into a world structured by significance. In doing so, they establish the basis for adaptive regulation, behaviour, cognition, and ultimately the more complex forms of meaning and value that emerge later in evolution.
-
-Biological evaluation is therefore not an optional feature of life. It is a fundamental consequence of living as an organized, self-maintaining system.
-
-## Evaluation and Agency
-
-In APS, biological agency refers to the capacity of living systems to initiate, regulate, and coordinate interactions that sustain functional integrity and adaptive persistence.
-
-Agency necessarily involves evaluation.
-
-An organism capable of acting but incapable of distinguishing favourable from unfavourable conditions would have no basis for adaptive regulation. It could not preferentially acquire resources, avoid threats, repair damage, coordinate growth, or modify behaviour in response to changing circumstances. Without some means of distinguishing what matters, agency would be directionless.
-
-For this reason, biological evaluation emerges directly from agency. The capacity to regulate oneself presupposes the capacity to distinguish conditions according to their significance for continued functioning. Agency explains why organisms act. Evaluation explains how organisms distinguish what those actions should be directed toward.
-
-This relationship is one of the central insights of APS. Agency introduces active regulation into biology, while evaluation introduces significance. Together they explain how living systems become oriented toward conditions that support persistence and away from conditions that undermine it.
-
-Biological evaluation may therefore be understood as the process through which agency generates significance.
+Biological evaluation therefore concerns how living activity is organised in relation to significance, rather than how significance necessarily comes into existence.
 
 ## What Is Biological Evaluation?
 
-Biological evaluation is the process through which living systems distinguish conditions according to their significance for viability, functional integrity, and adaptive persistence.
+In ordinary language, evaluation commonly refers to the assessment of something according to a standard. A person evaluates an argument, assesses a risk, compares alternatives, or judges the desirability of a possible outcome.
 
-Evaluation is not conscious judgement, moral reasoning, or human preference. Rather, it is the more fundamental biological process through which living systems differentiate among conditions in ways that influence their continued organization.
+Applied to biology, such language can suggest that organisms must possess an internal assessor, represent alternative possibilities, or understand the consequences of their actions.
 
-A cell detecting membrane damage, a root responding to moisture gradients, an immune system discriminating between threat and non-threat, and a human reflecting on a difficult decision all involve evaluation, despite their enormous differences in complexity. In each case, conditions are distinguished according to what they mean for the continued functioning of the system.
+APS does not use biological evaluation in this psychological sense.
 
-The defining feature of evaluation is therefore not consciousness but significance. Evaluation establishes which conditions matter and which do not. It determines what is relevant to the organism, what requires a response, and what can be ignored.
+The concept identifies relationships between viability-relevant differences and the organisation of biological activity. These relationships may be realised through biochemical, physiological, developmental, behavioural, or other materially implemented processes.
 
-Seen in this way, biological evaluation provides the foundation for many phenomena often discussed separately within biology. Adaptive regulation, behaviour, cognition, meaning, and value all depend upon prior distinctions concerning significance. Before organisms can learn, remember, anticipate, choose, or reflect, conditions must first matter.
+A change in intracellular conditions may alter enzyme activity. A disturbance to membrane integrity may initiate repair processes. A change in water availability may modify stomatal behaviour or growth. Differences in chemical concentrations may alter bacterial movement.
 
-Evaluation establishes this biological significance.
+Whether such phenomena warrant description as biological evaluation depends upon the organisation of the relevant activity and its relationship to viability.
 
-## Evaluation Across Life
+Three distinctions are important.
 
-Biological evaluation appears throughout the living world.
+- **Viability-relevant difference:** A difference in conditions that bears upon the maintenance, disruption, or transformation of living organisation.
+- **Modulation of activity:** A materially implemented change in biological activity associated with such a difference.
+- **Evaluative organisation:** The relationship through which the modulation of activity is organised relative to viability.
 
-Single cells regulate nutrient uptake, stress responses, repair mechanisms, and metabolic activity according to changing internal and external conditions. Even at this scale, organisms distinguish conditions that support continued functioning from those that threaten it.
+These distinctions identify explanatory responsibilities rather than a compulsory sequence of events.
 
-Bacteria alter movement in response to chemical gradients, adjusting behaviour according to opportunities and constraints within their environments. These responses are not random. They reflect distinctions concerning biological significance.
+Evaluation is not simply the occurrence of change in a living system. Nor is it established merely because an activity has beneficial consequences.
 
-Plants continuously evaluate light availability, water conditions, soil chemistry, herbivory, competition, and seasonal cues. Through changes in growth, physiology, signalling, and resource allocation, they regulate their activity in relation to conditions that matter for persistence and reproduction.
+An evaluative explanation must identify how relevant differences participate in the organisation of activity and establish why that organisation is biologically consequential.
 
-Animals extend these capacities through increasingly sophisticated sensory systems, learning processes, memory, anticipation, and behavioural flexibility. Their evaluations become more integrated, allowing organisms to respond to complex and rapidly changing environments.
+## Evaluation and Biological Agency
 
-Humans expand evaluation still further through language, symbolic thought, culture, and reflection. In addition to evaluating immediate biological conditions, humans evaluate beliefs, goals, social norms, values, and moral commitments.
+APS characterises biological agency as viability-oriented organisational activity (Spencer 2026).
 
-Despite these differences in complexity, a common principle remains visible across all forms of life. Organisms continuously distinguish conditions according to their significance for continued functioning and adaptive persistence. The specific mechanisms differ, but the underlying process remains remarkably consistent.
+This formulation identifies the activity through which living systems participate in maintaining and transforming the conditions of their own persistence.
 
-Biological evaluation therefore appears to be a general feature of biological agency rather than a specialized capacity confined to particular groups of organisms. It is one of the most fundamental ways in which living systems engage with the world.
+Biological evaluation addresses a more specific explanatory question: how is such activity modulated according to differences relevant to viability?
 
-[[box:significance-is-not-consciousness]]
+The distinction is important because the attribution of agency does not independently explain the particular regulatory, developmental, or behavioural organisation through which a living system responds to changing conditions.
 
-## Evaluation and Meaning
+The intellectual foundations of this distinction extend beyond APS.
 
-Biological evaluation provides the foundation for meaning.
+Autopoietic theory characterises living systems through the organisation of processes that continually produce and maintain the systems themselves (Maturana and Varela 1980). Organisational autonomy theory develops accounts of biological individuality, functional organisation, and the mutual dependencies through which living systems maintain themselves (Moreno and Mossio 2015).
 
-Meaning is often associated with language, symbols, concepts, or conscious reflection. Yet living systems encounter meaningful conditions long before such capacities appear. To understand how meaning emerges, it is necessary to begin with significance.
+Di Paolo (2005) distinguishes the maintenance of autopoietic organisation from adaptivity, drawing attention to the capacities through which organisms regulate their relationships with conditions affecting continued existence.
 
-Through biological evaluation, organisms distinguish conditions according to their consequences for continued functioning and persistence. Some conditions support viability, others threaten it, and many remain irrelevant. In making these distinctions, organisms establish significance. Conditions come to matter because they influence the organism's ability to maintain itself and respond effectively to its circumstances.
+Barandiaran et al. (2009) similarly examine individuality, normativity, and asymmetry as important dimensions of agency.
 
-Meaning emerges from this significance.
+These approaches provide substantial intellectual precedents for investigating the relationship between living organisation and viability-oriented activity.
 
-A nutrient source matters because it contributes to continued functioning. A toxin matters because it threatens that functioning. A social signal matters because it alters future interactions. In each case, the condition acquires meaning because it has been evaluated as significant for the organism.
+APS uses biological evaluation to make explicit the explanatory question concerning the modulation of that activity according to viability-relevant differences.
 
-Meaning therefore does not originate with language, culture, or conscious awareness. At its most fundamental level, meaning arises whenever conditions matter to a living system. Biological evaluation creates the distinctions through which significance emerges, and meaning is the expression of that significance relative to an agent.
+Evaluation is not an additional substance, faculty, or causal force operating alongside biological agency. It identifies a particular aspect of the organisation of biological activity that requires investigation.
 
-From an APS perspective, meaning is not imposed upon life from the outside. It emerges from the ongoing evaluative activity of living systems themselves. Evaluation generates significance; meaning is significance as it exists for an agent.
+## Significance Is Not Evaluation
 
-This relationship provides a naturalized account of meaning grounded in biological agency while preserving continuity between biological and human forms of significance.
+Biological significance concerns the relevance of conditions, events, activities, or possibilities relative to the viability of a living system.
 
-[[box:evaluation-meaning-and-cognition]]
+A condition may be biologically significant whether or not the organism possesses the means to detect or respond to it.
 
-## Evaluation and Cognition
+An undetected toxic compound may disrupt cellular metabolism. An environmental disturbance may damage tissues before protective responses occur. A pathogen may compromise biological organisation before effective recognition or defence is established.
 
-Once significance exists, organisms face a further challenge.
+In each case, the significance of the condition is not created by its detection or evaluation.
 
-Conditions that matter must be detected, integrated, remembered, compared, anticipated, and coordinated with action. As organisms interact with increasingly complex and changing environments, the management of significance itself becomes a biological problem.
+It arises from the relationship between the condition and the organisation whose viability is affected.
 
-This challenge gives rise to cognition.
+Evaluation concerns a different relationship.
 
-Evaluation and cognition are therefore closely related but distinct. Evaluation establishes significance. Cognition organizes significance.
+Where an organism possesses mechanisms through which relevant differences modulate activity, those mechanisms may contribute to an evaluative organisation.
 
-In APS, cognition refers to the processes through which living systems detect, integrate, retain, anticipate, and act upon biologically significant information. Cognition builds upon evaluation rather than replacing it. Without evaluation there would be no basis for distinguishing which information matters and which does not. Information could be processed, but it would possess no biological relevance.
+For example, declining water availability may be significant for a plant because it threatens hydration, physiological functioning, and continued growth. Changes in hydraulic conditions, chemical signalling, and guard-cell activity may contribute to the regulation of stomatal aperture.
 
-Evaluation supplies this relevance.
+The significance of declining water availability is distinguishable from the organisation of the processes through which stomatal activity is modified.
 
-Cognition extends it through memory, learning, anticipation, flexible behaviour, and context-sensitive regulation. These capacities allow organisms to manage increasingly complex worlds of significance and to coordinate responses across longer timescales and broader environmental contexts.
+The relationship is nevertheless reciprocal.
 
-For this reason, APS treats cognition as the informational elaboration of biological evaluation. Evaluation identifies what matters. Cognition develops the capacity to organize, retain, and act upon what matters.
+Changes in stomatal aperture alter transpiration, gas exchange, and plant water relations. Such activity may consequently alter the conditions under which subsequent environmental differences become significant.
 
-Seen in this way, cognition is not an isolated faculty added to living systems. It emerges from the increasingly sophisticated organization of significance generated through biological evaluation.
+Evaluative activity can therefore modify relations of significance without being a universally necessary condition for their existence.
 
-## Evaluation, Mind, and Selfhood
+The distinction can be expressed through three complementary propositions.
 
-As evaluative and cognitive processes become increasingly integrated, organisms develop more coherent and flexible relationships with themselves and their environments. Significance is no longer processed in isolated ways but becomes coordinated across multiple timescales, contexts, and forms of interaction. The organism increasingly functions as a unified centre through which significance is interpreted, organized, and acted upon.
+- **Significance without evaluation:** Conditions may bear upon viability without participating in the modulation of activity through an evaluative organisation.
+- **Evaluation in relation to significance:** Biological activity may be modulated according to differences that bear upon viability.
+- **Modification of significance through activity:** Evaluative activity may transform the organism, its surroundings, and the viability-relevant relationships between them.
 
-This growing integration provides the foundation for mind.
+These propositions do not establish a universal causal hierarchy.
 
-APS defines mind as the integrated organization of evaluative cognitive processes through which an agent maintains a coherent relationship with itself and its world. Mind therefore represents neither a departure from biological processes nor a mysterious addition to them. Rather, it emerges through the increasing integration of evaluative and cognitive activity.
+They distinguish relationships whose organisation must be investigated in particular biological systems.
 
-The emergence of mind also supports the emergence of selfhood.
-
-As evaluative and cognitive processes become increasingly organized around the continuity of a particular agent, a stable centre of significance develops. Experiences, actions, memories, anticipations, and interactions become coordinated around the ongoing persistence of a living system. The organism no longer merely responds to significant conditions; it becomes the continuing locus for whom those conditions are significant.
-
-APS defines a self as an organized centre of agency, evaluation, cognition, and interaction that maintains continuity across changing conditions.
-
-Selfhood therefore does not appear suddenly with human reflection or language. Instead, it emerges gradually from increasingly integrated forms of biological organization. The complexity of selfhood varies enormously across living systems, but its roots lie in the same evaluative processes that support agency, meaning, and cognition.
-
-From this perspective, mind and selfhood are not separate from biological evaluation. They are increasingly sophisticated expressions of the organization of significance. Evaluation establishes significance, cognition organizes significance, mind integrates significance, and selfhood becomes a continuing centre of significance.
-
-<div class="aps-diagram">
-  <a href="/assets/diagrams/cognition-evaluation.png">
+<div class="aps-diagram aps-diagram-large">
+  <a href="/assets/diagrams/significance-evaluation.png"
+     target="_blank" rel="noopener">
     <img
-      src="/assets/diagrams/cognition-evaluation.png"
-      alt="From Biological Agency to Morality"
+      src="/assets/diagrams/significance-evaluation.png"
+      alt="Biological significance and evaluation as distinct but potentially reciprocal explanatory relationships. Three illustrative situations distinguish significance without evaluation, evaluation without success, and evaluative activity modifying subsequent significance."
+      loading="lazy"
     />
   </a>
   <p class="aps-diagram-caption">
-    <strong>From Biological Agency to Morality.</strong> Biological evaluation generates significance, providing the bridge through which biological agency gives rise to meaning, cognition, mind, selfhood, values, and morality. The visual depicts explanatory continuity rather than a hierarchy of levels.
+    <strong>Biological Significance and Evaluation in APS.</strong>
+    Significance concerns what matters relative to viability.
+    Evaluation is the modulation of biological activity according
+    to viability-relevant differences. Significance does not
+    presuppose evaluation, although evaluative activity may
+    modify subsequent significance.
   </p>
 </div>
 
+## The Material Organisation of Evaluation
 
-## Evaluation, Values, and Morality
+Biological evaluation is realised through material processes.
 
-Biological evaluation should not be confused with human values or morality.
+It does not require an organism to possess an explicit representation of viability, an internal description of its goals, or an understanding of the consequences of its activity.
 
-A plant evaluating water availability is not making a moral judgement. A bacterium moving toward nutrients is not pursuing an ethical ideal. The evaluative processes found throughout life are concerned with biological significance rather than moral justification.
+Research on biological regulation provides important resources for explaining how such organisation is achieved.
 
-Nevertheless, these processes provide the foundation upon which more complex forms of significance can emerge.
+Bich et al. (2016) develop an organisational account of regulation that examines how living systems control their own constitutive processes. Their analysis draws attention to the organisation through which regulatory processes modify biological activity under changing conditions.
 
-As cognition, mind, and selfhood become increasingly sophisticated, organisms acquire the capacity to evaluate not only environmental conditions but also their own actions, goals, and patterns of behaviour. In humans, language, symbolic thought, culture, and social learning greatly expand this capacity. Evaluation is no longer confined to immediate biological concerns but extends to social relationships, shared norms, long-term aspirations, and abstract ideals.
+This provides a more specific explanatory foundation than the general observation that organisms respond to their environments.
 
-This transition gives rise to values.
+Different biological mechanisms may contribute to evaluative organisation.
 
-Values emerge when reflective agents organize significance into relatively stable patterns of preference, commitment, and concern. What matters is no longer determined solely by immediate biological circumstances but also by personal histories, cultural traditions, social institutions, and collective forms of understanding.
+- **Biochemical regulation:** Changes in molecular concentrations or metabolic conditions modify enzyme activity, signalling, or metabolic pathways.
+- **Physiological regulation:** Differences in internal or external conditions alter activities associated with water balance, temperature regulation, resource acquisition, or other aspects of continued functioning.
+- **Developmental modulation:** Environmental and internal differences participate in the regulation of growth, differentiation, and developmental trajectories.
+- **Behavioural modulation:** Differences encountered through interaction with the environment alter patterns of movement or other activity.
 
-Morality emerges through a further elaboration of evaluation.
+These examples identify candidate domains of evaluation rather than establish that every instance of biochemical, physiological, developmental, or behavioural change is evaluative.
 
-Reflective agents do not merely evaluate conditions and actions. They also evaluate the standards by which evaluations themselves should be judged. Questions of fairness, responsibility, obligation, harm, and justice arise when individuals and communities reflect upon how significance ought to be interpreted and acted upon within shared social worlds.
+The explanatory responsibility is to identify the relevant material dependencies.
 
-From an APS perspective, morality therefore represents a highly sophisticated form of reflective evaluation. It is continuous with the evaluative processes found throughout life while remaining irreducible to them. Human morality cannot be reduced to biological regulation, but neither does it emerge from nowhere. It develops through increasingly complex forms of significance grounded in biological agency.
+### Bacterial Chemotaxis
 
-A broad APS pathway may therefore be summarized as:
+Bacterial chemotaxis provides a useful illustration.
 
-Agency
-    ↓
-Biological Evaluation
-    ↓
-Meaning
-    ↓
-Cognition
-    ↓
-Mind
-    ↓
-Selfhood
-    ↓
-Reflective Agency
-    ↓
-Values
-    ↓
-Morality
+In well-studied bacterial systems, molecular mechanisms couple changes in chemical conditions to modifications of movement. Receptor activity, intracellular signalling, adaptation mechanisms, and motor activity participate in the organisation of chemotactic behaviour (Sourjik and Wingreen 2012).
 
-This pathway does not describe a hierarchy of levels. Rather, it describes an explanatory continuity through which increasingly sophisticated forms of significance emerge from living organization.
+Such mechanisms can be investigated without assuming that bacteria consciously assess their surroundings, understand chemical gradients, or represent future opportunities.
 
-## Why Information Alone Is Not Enough
+An APS evaluative description draws attention to the relationship between chemical differences, the modulation of movement, and the conditions of bacterial functioning and persistence.
 
-Many contemporary theories emphasize information as a defining feature of living systems. Information is undoubtedly important. Organisms detect signals, transmit information, store memories, and coordinate behaviour through complex informational processes.
+However, this description does not replace the mechanistic explanation of chemotaxis.
 
-Yet information alone cannot explain significance.
+Nor does movement towards a particular chemical independently establish that the chemical is beneficial under every circumstance. The biological consequences depend upon the organism, the substance, its concentration, and the surrounding conditions.
 
-Information may exist without mattering to the system that processes it. A thermometer detects temperature changes, but the information carries no significance for the thermometer itself. The device registers differences without distinguishing whether those differences support or undermine its continued existence.
+The contribution of the evaluative description depends upon whether it helps identify or clarify consequential relationships that are not already adequately expressed by the existing explanation.
 
-Living systems differ in a crucial respect.
+## Evaluation, Regulation, and Adaptivity
 
-Organisms do not merely process information. They evaluate information according to its significance for viability, functioning, and adaptive persistence. The same signal may be beneficial, harmful, or irrelevant depending upon the organism, its current condition, and the broader context in which it exists.
+Evaluation is closely related to biological regulation, but the concepts address different explanatory questions.
 
-Evaluation therefore explains something that information alone cannot explain: why certain conditions matter.
+Regulation concerns the organisation through which biological processes are controlled or modified.
 
-Information processing describes how signals are detected, transmitted, stored, and transformed. Biological evaluation explains why those signals acquire significance in the first place.
+Evaluation concerns the relationship between viability-relevant differences and the modulation of activity.
 
-This distinction is essential for understanding life. Living systems are not simply information-processing machines. They are systems that process information in relation to their own continued existence. Evaluation transforms information into significance, providing the foundation upon which meaning, cognition, and behaviour become possible.
+Adaptivity concerns capacities through which living systems modify their activity or organisation in relation to changing conditions affecting viability.
 
-[[box:why-information-alone-is-not-enough]]
+These explanatory concerns frequently overlap.
 
-## Why Biological Evaluation Matters
+A regulatory mechanism may realise an evaluative relationship. An evaluative relationship may contribute to adaptive activity. Adaptive activity may modify the regulatory organisation through which subsequent differences affect biological processes.
 
-Biological evaluation helps explain a remarkable range of phenomena that are often treated separately within biology, cognitive science, philosophy, and the human sciences.
+Nevertheless, none of these relationships should be assumed merely from the terminology employed.
 
-It contributes to:
+A mechanism may regulate a particular variable without establishing that the variable is directly relevant to viability under the conditions being investigated.
 
-adaptive regulation,
-biological function,
-behaviour,
-development,
-cognition,
-meaning,
-learning,
-value formation,
-moral reflection.
+A response may be organised relative to historically recurrent conditions while producing detrimental consequences in a novel environment.
 
-More fundamentally, biological evaluation helps explain how the world becomes significant for living systems.
+An activity may contribute to persistence without demonstrating the more specific capacities associated with adaptivity.
 
-Without evaluation, biology could describe structures, mechanisms, physiological processes, developmental pathways, and evolutionary change. What would remain unclear is why any of these conditions matter to organisms themselves. Biological systems would appear as complex mechanisms rather than as agents engaged in the ongoing task of sustaining themselves within changing environments.
+Di Paolo's (2005) account of adaptivity is particularly important here because it examines the regulation of living systems in relation to conditions affecting continued existence.
 
-Evaluation addresses this gap.
+Organisational accounts of biological function similarly investigate the contribution of biological structures and activities to the maintenance of the organisation within which they occur (Mossio et al. 2009).
 
-It explains how organisms distinguish among possibilities, how significance emerges from biological organization, and how increasingly complex forms of significance contribute to cognition, mind, selfhood, and morality.
+APS does not replace these accounts by introducing evaluation as an alternative mechanism.
 
-For this reason, biological evaluation occupies a unique position within APS. It is not simply another biological process among many others. It functions as a bridge connecting biological organization and human experience, linking the dynamics of living systems with the emergence of meaning, values, and moral reflection.
+Rather, the concept of evaluation identifies a question that can be investigated through these and other explanatory approaches: how do viability-relevant differences participate in the organisation of biological activity?
+
+## Evaluation and Information
+
+Biological evaluation must also be distinguished from information processing.
+
+Information-related descriptions may identify correlations, signal transmission, discrimination, storage, or transformations within biological systems.
+
+Such descriptions do not independently establish the significance of the conditions involved.
+
+A signal may correlate reliably with an environmental difference without that difference bearing upon the viability of the system receiving it. Conversely, a condition may have substantial consequences for viability without being detected or represented by any informational process within the organism.
+
+Information, significance, and evaluation therefore address distinguishable explanatory questions.
+
+- **Information:** What differences, correlations, or signal-related dependencies are present?
+- **Significance:** How do the relevant conditions bear upon viability?
+- **Evaluation:** How do viability-relevant differences participate in the modulation of biological activity?
+
+A satisfactory biological explanation may require connections among all three.
+
+The identification of those connections depends upon the particular system and the phenomenon being investigated.
+
+Evaluation does not transform otherwise insignificant information into significance as a matter of conceptual necessity.
+
+It concerns the organisation of activity in relation to differences whose biological relevance must itself be established.
+
+## Evaluation, Meaning, and Cognition
+
+The relationship between evaluation and cognition has been a central concern of approaches that investigate continuity between living organisation and mind.
+
+Autopoietic and enactive traditions have developed influential accounts of the relationships among autonomy, adaptivity, sense-making, embodied activity, and cognition (Maturana and Varela 1980; Di Paolo 2005; Thompson 2007; Di Paolo et al. 2017).
+
+Biosemiotic approaches have similarly investigated the relationships among biological organisation, signs, interpretation, and meaning (Hoffmeyer 2008).
+
+These traditions provide substantial resources for examining how living systems engage with their environments.
+
+They also raise important questions concerning the explanatory requirements of cognitive and interpretive attribution.
+
+Bitbol and Luisi (2004), for example, examine the relationship between autopoiesis and cognition in the context of attempts to characterise life at its boundary.
+
+APS distinguishes these explanatory concerns rather than treating them as interchangeable descriptions of living organisation.
+
+### Evaluation and Meaning
+
+Within APS, meaning is the interpretive organisation of significance.
+
+Evaluation does not independently establish interpretation.
+
+A biological response may be modulated according to a viability-relevant difference without demonstrating that the difference participates in an interpretive relationship.
+
+Whether a difference functions as a sign, and whether its organisation warrants an attribution of meaning, requires further investigation.
+
+This distinction does not restrict meaning to language or conscious understanding. It requires that the attribution of meaning be supported by evidence appropriate to the interpretive organisation being proposed.
+
+Something can matter to a living system without being meaningful to it.
+
+Likewise, a living system may modify its activity in relation to what matters without that activity independently establishing meaning.
+
+### Evaluation and Cognition
+
+Within APS, cognition is the organisation of biological significance across time.
+
+Evaluation may participate in cognitive organisation, but the attribution of evaluation is not independently sufficient for the attribution of cognition.
+
+The fact that a biological system responds selectively, regulates its activity, or retains the consequences of previous interactions does not settle whether the relevant organisation warrants a cognitive explanation.
+
+APS provisionally investigates cognitive attribution through the ways in which integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation.
+
+This discriminator is an empirically vulnerable proposal rather than an additional definition of cognition or a settled criterion applicable to every biological system.
+
+The explanatory question is whether the phenomenon under investigation requires the identification of cognitive organisation beyond what an adequate non-cognitive account already establishes.
+
+Evaluation may be an important component of such organisation.
+
+Its presence does not settle the cognitive attribution.
+
+## Evaluation and Biological Normativity
+
+The concept of evaluation appears to introduce a normative dimension into biological explanation.
+
+Living systems encounter conditions that differ in their consequences for continued functioning. Some activities contribute to the maintenance of organisation, while others undermine it.
+
+These asymmetries can be investigated empirically.
+
+The effects of a disturbance upon metabolism, tissue integrity, regulatory stability, or continued functioning may be measured. The contribution of a regulatory activity to the maintenance of biological organisation may be examined experimentally.
+
+Organisational autonomy theory and enactive approaches have developed accounts in which the conditions of living organisation provide an endogenous basis for biological normativity (Di Paolo 2005; Moreno and Mossio 2015).
+
+APS engages with these accounts while distinguishing two explanatory responsibilities.
+
+The first concerns the empirical identification of differences in consequences relative to viability.
+
+The second concerns the philosophical interpretation of these differences as constituting intrinsic biological norms.
+
+The demonstration of viability-relative consequences does not independently settle the philosophical status of biological normativity.
+
+Nor does biological evaluation independently establish moral value.
+
+A bacterium modifying its movement or a plant regulating water loss is not thereby making a moral judgement.
+
+Human ethical evaluation involves additional explanatory considerations, including reflective agency, social relationships, shared practices, justification, and normative reasoning.
+
+These considerations cannot be derived solely from the existence of biological evaluation.
+
+Continuity between biological and human forms of evaluation remains an important subject of investigation. It should not be assumed through the extension of a common vocabulary.
+
+## Evidential Requirements and Explanatory Contribution
+
+The concept of biological evaluation is useful only insofar as its application clarifies biological organisation and supports accountable explanatory claims.
+
+The attribution of evaluation should therefore be accompanied by explicit evidential responsibilities.
+
+- **Identification of the system:** Establish the living organisation and the relevant spatial and temporal context.
+- **Identification of viability-relevant differences:** Determine how the conditions under investigation bear upon continued functioning or organised persistence.
+- **Identification of activity modulation:** Establish what biological activity changes in relation to those differences.
+- **Identification of material dependencies:** Investigate the mechanisms and organisational relationships through which differences participate in the modulation of activity.
+- **Assessment of biological consequences:** Determine how the resulting activity affects the relevant conditions of viability.
+- **Assessment of alternative explanations:** Examine whether existing mechanistic, physiological, developmental, regulatory, or organisational accounts already adequately explain the phenomenon.
+
+These responsibilities do not constitute a universal experimental protocol or a validated set of operational thresholds.
+
+Their purpose is to identify the questions that must be addressed when an evaluative description is proposed.
+
+The appropriate variables, measurement procedures, interventions, and standards of evidence will depend upon the biological system and the explanatory target.
+
+An APS account should distinguish evidence that a condition is significant from evidence that biological activity is evaluatively organised in relation to it.
+
+It should also distinguish the identification of evaluative organisation from claims that the concept of evaluation provides additional explanatory gain.
+
+Existing biological approaches may already establish the relevant material and organisational dependencies.
+
+In such cases, APS may provide a useful clarification or coordination of explanatory questions without introducing a new biological explanation.
+
+Conversely, making the relationship between viability-relevant differences and activity modulation explicit may help identify neglected dependencies, clarify comparisons among biological systems, or generate further investigable questions.
+
+Whether these possibilities are realised must be established through comparative investigation.
+
+Conceptual analysis and empirical inquiry can contribute reciprocally to this assessment, allowing biological findings to inform conceptual revision and conceptual distinctions to guide further investigation (Peeters and Simons 2026).
+
+The scientific value of biological evaluation therefore depends not merely upon its conceptual distinctness but upon what its application enables investigators to establish.
 
 ## Conclusion
 
-Living systems are not passive collections of parts responding mechanically to external forces. They continuously distinguish conditions according to their significance for continued functioning and persistence. Through this process, organisms transform a world of innumerable possibilities into a world structured by what matters.
+Biological evaluation identifies an important aspect of the organisation of living activity.
 
-This process is biological evaluation.
+It concerns the modulation of biological activity according to viability-relevant differences.
 
-Biological evaluation emerges directly from agency and provides the foundation from which increasingly sophisticated forms of significance develop. Meaning emerges from significance. Cognition organizes significance. Mind integrates significance. Selfhood becomes a continuing centre of significance. Reflective agents transform significance into values and morality.
+This formulation does not require organisms to represent their goals, interpret their circumstances, understand the consequences of their activity, or consciously judge alternative possibilities.
 
-APS therefore treats biological evaluation as one of the central processes of living systems. It does not replace agency, cognition, meaning, or morality. Instead, it explains how these domains are connected through a continuous process of increasingly complex evaluative organization.
+It also does not make evaluation the source of all biological significance.
 
-To understand how living systems act, learn, adapt, create meaning, and develop moral worlds, we must first understand how they distinguish what matters.
+Conditions may matter to living systems without being detected or evaluated. Where biological activity is modulated in relation to such conditions, the resulting organisation may contribute to regulation, adaptivity, and the transformation of subsequent relations of significance.
 
-Biological Evaluation is the process through which agency generates significance.
+Evaluation may also participate in more complex forms of interpretive and cognitive organisation.
+
+The attribution of these additional capacities requires further explanatory and empirical warrant.
+
+APS distinguishes these questions to clarify the relationships among living organisation, biological activity, significance, interpretation, and cognition without imposing a universal explanatory hierarchy.
+
+Its contribution depends upon whether these distinctions improve the identification, coordination, or investigation of consequential biological dependencies.
+
+**What matters to a living system and how that system modulates its activity in relation to what matters are distinct biological questions.**
+
+---
+
+## Explanatory Architecture
+
+### Central Question
+
+How is biological activity modulated according to viability-relevant differences, and what distinguishes this organisation from biological significance, regulation, adaptivity, meaning, and cognition?
+
+### Architectural Role
+
+This Synthesis article develops the APS account of biological evaluation through engagement with organisational autonomy theory, biological regulation, adaptivity, and enactive approaches to cognition.
+
+Its distinctive responsibility is to clarify the relationship between viability-relevant differences and the material organisation of biological activity.
+
+It distinguishes evaluative organisation from the existence of significance and from the additional organisational requirements associated with meaning, cognition, and subjective experience.
+
+### Preceding Explanatory Dependencies
+
+[What Is Life?](/articles/what-is-life-a-biological-question-revisited/) establishes the foundational APS characterisation of living organisation.
+
+[Biological Agency as the Activity of Self-Maintenance](/articles/biological-agency-as-the-activity-of-self-maintenance/) develops the relationship between living organisation and viability-oriented activity.
+
+[What Is Biological Significance?](/articles/what-is-biological-significance/) establishes the distinction between conditions that matter relative to viability and the organisation through which living systems may respond to them.
+
+[APS and Autonomy Theory](/articles/aps-and-autonomy-theory/) situates these questions within established investigations of biological autonomy, functional organisation, and regulation.
+
+These accounts provide explanatory resources for investigating evaluation without establishing a compulsory causal or developmental sequence.
+
+### Subsequent and Related Explanatory Developments
+
+[What Is Meaning?](/articles/meaning/) investigates the interpretive organisation of significance.
+
+[Cognition — Where Does It Belong in Biology?](/articles/cognition-where-does-it-belong-in-biology/) examines the organisation of biological significance across time and the evidential responsibilities of cognitive attribution.
+
+[Purpose — The Organisation of Viability-Oriented Activity](/articles/purpose-the-organisation-of-viability-oriented-activity/) examines the organisation of activity relative to persistence without presupposing intention.
+
+[Normativity in Biology — Why Some Things Matter to Living Systems](/articles/normativity-in-biology-why-some-things-matter-to-living-systems/) examines the relationships between viability-relative consequences and biological normativity.
+
+[APS and Biosemiotics](/articles/aps-and-biosemiotics/) develops the wider theoretical relationships among significance, signs, interpretation, and living organisation.
+
+### Related Explanatory Questions
+
+- What distinguishes biological significance from biological evaluation?
+- Which material dependencies warrant an evaluative description?
+- How do regulatory mechanisms realise viability-relative modulation of activity?
+- How does evaluative activity modify subsequent relations of significance?
+- What distinguishes evaluation from adaptivity?
+- When does evaluative organisation participate in interpretation or cognition?
+- How do viability-relative consequences relate to biological normativity?
+- What evidence would demonstrate additional explanatory gain from identifying evaluative organisation?
+
+### Position Within APS
+
+Biological evaluation identifies the explanatory question of how viability-relevant differences participate in the modulation of biological activity.
+
+Agency, Process, and Scale provide complementary analytic projections through which the material and organisational dependencies of evaluation can be investigated.
+
+The concept does not introduce an independent causal force, establish a universal hierarchy of biological capacities, or make meaning and cognition necessary conditions of life.
+
+Its scientific contribution depends upon the explanatory relationships it helps identify and the evidence supporting them.
+
+### Integration Within the APS Corpus
+
+This article connects the foundational APS accounts of life, biological agency, viability, and significance with investigations of regulation, adaptivity, meaning, cognition, and normativity.
+
+Its distinctive contribution is to distinguish the biological relevance of conditions from the organisation through which biological activity is modulated in relation to those conditions.
+
+It provides a conceptual resource for examining continuity and differentiation across biological systems while preserving the distinct explanatory responsibilities of the companion articles.
+
+Its central architectural commitment is to distinguish what matters biologically from how living activity is organised in relation to what matters.

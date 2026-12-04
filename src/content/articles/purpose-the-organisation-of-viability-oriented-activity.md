@@ -6,36 +6,40 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-28
-revised: 2026-07-26
-
+revised: 2026-12-05
 cluster: philosophy-of-biology
 role: core
 
 abstract: >
-  Biological explanation has long struggled to account for the pervasive use of
-  purposive language without appealing either to external design, conscious
-  intention, or irreducible teleology. APS argues that this difficulty arises
-  because purposiveness is a genuine organisational feature of living systems
-  rather than an explanatory illusion. Purpose is naturalised as the
-  organisation of viability-oriented activity through which living systems
-  actively maintain and re-establish the conditions of their own organised
-  persistence. Purpose therefore reflects neither represented future goals nor
-  mystical final causes, but the present organisation of biological activity
-  relative to viability. This account explains why purposive language remains
-  indispensable throughout biology while preserving fully naturalistic
-  explanation through biological agency, organised persistence, endogenous
-  normativity, and continuity-preserving organisation.
+  Biological explanation routinely employs purposive language
+  without necessarily attributing conscious intention, represented
+  goals, or external design to living systems. APS defines purpose
+  as the organisation of activity relative to viability-oriented
+  organised persistence. This article develops that account through
+  engagement with organisational autonomy theory, biological
+  function, agency, evolutionary explanation, and contemporary
+  discussions of teleology and teleonomy. It distinguishes the
+  organisational orientation of biological activity from its
+  mechanistic realisation, evolutionary history, viability-relative
+  consequences, and possible cognitive organisation. Purpose,
+  significance, evaluation, normativity, and semiosis address
+  related but distinguishable explanatory questions rather than
+  successive stages of biological organisation. The article
+  identifies the evidential responsibilities of purposive
+  explanation while recognising that its additional comparative
+  explanatory contribution remains a matter for investigation.
 
 keyPoints:
   - Purpose is the organisation of activity relative to viability-oriented organised persistence.
-  - Biological purposiveness is an organisational feature of living systems rather than evidence of external design or conscious intention.
-  - Purpose is enacted through present biological activity rather than caused by represented future goals.
-  - Agency realises purposive organisation through viability-oriented activity.
-  - Function operationalises purposive organisation within living systems.
-  - Mechanisms realise purposive organisation without independently explaining purposiveness.
-  - Normativity emerges because continuity-preserving organisation can succeed or fail.
-  - Teleonomy describes the real organisational orientation of living systems toward viability-oriented persistence.
-  - APS naturalises purposiveness while preserving the explanatory legitimacy of purposive language in biology.
+  - Biological purposiveness need not involve conscious intention, represented future goals, or external design.
+  - Purpose concerns the present organisation of activity rather than causal influence exerted by future states.
+  - Agency and purpose identify distinguishable aspects of viability-oriented biological activity.
+  - Organisational and evolutionary accounts of function address related but distinguishable explanatory questions.
+  - Mechanistic explanation may establish the material dependencies through which purposive organisation is realised.
+  - Biological significance does not presuppose evaluation, interpretation, or cognition.
+  - Viability-relative differences in consequences do not independently establish intrinsic biological normativity.
+  - Teleonomy provides an important historical and contemporary context for investigating biological purposiveness.
+  - The legitimacy and comparative contribution of purposive explanation depend upon the explanatory target and supporting evidence.
 
 relatedGlossaryTerms:
   - purpose
@@ -46,7 +50,8 @@ relatedGlossaryTerms:
   - normativity
   - teleonomy
   - biological-organisation
-  - evaluation
+  - biological-evaluation
+  - significance
   - semiosis
   - mechanism
   - adaptation
@@ -54,287 +59,519 @@ relatedGlossaryTerms:
   - scale
 
 relatedArticles:
+  - explanatory-grammar
   - agency-as-the-defining-activity-of-life
   - function-and-normativity-why-biological-organisation-matters
   - function-as-operational-organisation
   - biological-goals-without-mentalism
   - mentalistic-language-in-biology-why-it-persists-and-how-aps-clarifies-it
-  - mentalistic-terms-in-biology-what-aps-accepts-rejects-and-reframes
   - normativity-in-biology-why-some-things-matter-to-living-systems
+  - what-is-biological-significance
+  - what-is-biological-evaluation
   - semiosis-how-differences-come-to-matter-in-living-systems
-  - evaluation-how-living-systems-modulate-activity-relative-to-viability
   - adaptation-how-living-systems-sustain-themselves-through-change
   - why-life-is-not-a-machine
   - why-aps-is-not-organicism
   - explanatory-priority-is-not-ontological-priority
-
-researchStreams: []
+  - aps-and-autonomy-theory
 
 references:
-
-  - id: aristotle-physics
-    authors: Aristotle
-    year: "c. 350 BCE"
-    title: Physics
-    publisher: Oxford University Press
-
-  - id: jonas-1966-phenomenon-life
-    authors: Jonas, H.
-    year: 1966
-    title: The Phenomenon of Life
-    publisher: Harper & Row
-
-  - id: rosen-1991-life-itself
-    authors: Rosen, R.
-    year: 1991
-    title: "Life Itself: A Comprehensive Inquiry into the Nature, Origin, and Fabrication of Life"
-    publisher: Columbia University Press
-
-  - id: deacon-2011-incomplete-nature
-    authors: Deacon, T. W.
-    year: 2011
-    title: Incomplete Nature
-    publisher: W. W. Norton & Company
-
-  - id: moreno-mossio-2015-biological-autonomy
-    authors: Moreno, A.; Mossio, M.
-    year: 2015
-    title: "Biological Autonomy: A Philosophical and Theoretical Enquiry"
-    publisher: Springer
-
-  - id: mossio-2023-organization-biology
-    authors: Mossio, M.
-    year: 2023
-    title: Organization in Biology
-    publisher: Springer
-
-  - id: walsh-2015-organisms-agency-evolution
-    authors: Walsh, D. M.
-    year: 2015
-    title: Organisms, Agency, and Evolution
-    publisher: Cambridge University Press
-
-  - id: mayr-1988-new-philosophy-biology
-    authors: Mayr, E.
-    year: 1988
-    title: Toward a New Philosophy of Biology
-    publisher: Harvard University Press
-
-  - id: monod-1971-chance-necessity
-    authors: Monod, J.
-    year: 1971
-    title: Chance and Necessity
-    publisher: Alfred A. Knopf
-
-  - id: spencer-2026-agency-defining-activity-life
-    authors: Spencer, R. D.
-    year: 2026
-    title: Agency as the Defining Activity of Life
-    journal: Biological Theory
-    publisher: Springer Nature
-    doi: 10.1007/s13752-026-00547-6
+  - jonas-1966-phenomenon-life
+  - monod-1971-chance-necessity
+  - mayr-1974-teleological-teleonomic
+  - mayr-1988-new-philosophy-biology
+  - rosen-1991-life-itself
+  - mossio-saborido-moreno-2009-functions
+  - deacon-2011-incomplete-nature
+  - moreno-mossio-2015-biological-autonomy
+  - walsh-2015-organism-agency
+  - mossio-bich-2017-biological-organisation-teleological
+  - okasha-2018-agents-goals-evolution
+  - mossio-2023-organization-biology
+  - dresow-love-2023-teleonomy
+  - okasha-2024-concept-agent-biology
+  - spencer-2026-agency-defining-activity-life
 ---
 
-## Purpose — The Organisation of Viability-Oriented Activity
+**Where This Article Fits**
 
-Biology is saturated with purposive language. Physiologists describe the heart as maintaining circulation and the kidneys as regulating fluid and electrolyte balance. Ecologists describe animals as seeking resources, avoiding predators, and reproducing under changing environmental conditions. Plant biologists describe roots as growing towards water and nutrients, shoots as orienting towards light, and damaged tissues as activating repair and defence responses.
+*This Core article belongs to the APS Philosophy of Biology cluster and develops the account of purpose as the organisation of activity relative to viability-oriented organised persistence. It situates biological purposiveness within established investigations of teleology, teleonomy, organisational autonomy, biological function, agency, and evolution. Its central architectural commitment is to distinguish the organisation of activity relative to persistence from the material mechanisms, evolutionary histories, viability-relative consequences, and cognitive capacities through which particular forms of purposive activity may be explained.*
 
-Such descriptions are not confined to popular biology. They permeate physiology, ecology, developmental biology, plant biology, behaviour, and evolutionary explanation, where living systems are routinely described as organising activity around survival, reproduction, repair, regulation, and persistence.
+## Introduction
 
-Does purposive language merely provide a convenient shorthand for mechanistic and evolutionary explanation, or does it identify an organisational feature of living systems that any adequate biological explanation must itself explain?
+Biology is saturated with purposive language.
 
-Organisms regulate themselves, repair damage, seek resources, avoid threats, adapt to changing conditions, maintain internal organisation, and preserve continuity across time.
+Physiologists describe the heart as maintaining circulation and the kidneys as regulating fluid and electrolyte balance. Ecologists describe animals as seeking resources, avoiding predators, and reproducing under changing environmental conditions. Plant biologists describe roots as growing towards water and nutrients, shoots as orienting towards light, and damaged tissues as activating repair and defence responses.
 
-Such descriptions are not confined to popular biology. They permeate physiology, ecology, developmental biology, behaviour, and evolutionary explanation, where living systems are routinely described as acting for survival, reproduction, repair, regulation, or persistence.
+Such descriptions are not confined to popular biology. They permeate physiology, ecology, developmental biology, plant biology, behaviour, and evolutionary explanation.
 
-The persistence of this language poses a longstanding scientific and philosophical question. Does it merely provide a convenient shorthand for underlying physical and evolutionary processes, or does it identify a genuine feature of living organisation that biological explanation must account for?
+Their persistence raises a longstanding scientific and philosophical question.
 
-Living systems are organised around the maintenance and re-establishment of the conditions of their own persistence, yet purposive language has long remained philosophically controversial.
+What does purposive language identify in biological explanation, and what warrants its use?
 
-Some traditions interpret purposiveness as evidence of external design, conscious intention, or irreducible teleology. Others seek to eliminate purposive language altogether, treating it as a convenient way of describing processes that can ultimately be explained entirely through mechanistic or evolutionary accounts.
+One possibility is that purposive descriptions provide convenient summaries of processes whose explanation is already supplied by mechanistic or evolutionary accounts. Another is that they identify organisational relationships that require explicit investigation. In some contexts, purposive descriptions may also attribute cognitive capacities, represented goals, or conscious intentions.
 
-APS rejects both alternatives.
+These possibilities should not be conflated.
 
-Purpose is neither externally imposed nor an explanatory illusion. It is a real organisational feature of living systems that arises from the viability-oriented organisation of biological activity through which organisms actively maintain and re-establish the conditions of their own persistence.
+The scientific legitimacy of purposive language depends upon the explanatory commitments carried by its particular use and the evidence supporting them.
 
-This article argues that purposiveness can be naturalised without appealing to conscious intention, represented future goals, or mystical teleology. In doing so, it explains why purposive language remains both scientifically legitimate and biologically indispensable.
+Within the Agency–Process–Scale (APS) framework:
+
+**Purpose is the organisation of activity relative to viability-oriented organised persistence.**
+
+This definition identifies an organisational aspect of biological activity without requiring conscious intention, represented future goals, external design, or causal influence exerted by future states.
+
+The proposal belongs within an established tradition of investigating biological purposiveness through the organisation of living systems. Its distinctive explanatory contribution, if any, must be assessed in relation to that tradition and to the biological phenomena being explained.
+
+## The Historical Problem of Biological Purpose
+
+Questions concerning purpose have accompanied biological inquiry since antiquity.
+
+Classical teleological approaches sought to understand biological structures and activities partly in relation to the ends they serve. The development of modern mechanistic science subsequently raised questions about whether such explanations were compatible with naturalistic accounts of causation.
+
+Evolutionary biology transformed the problem by providing a historical explanation of how apparently purposive structures and activities could arise without conscious design.
+
+Natural selection made it possible to explain the prevalence of functional biological traits through differences in survival and reproduction across generations. It thereby removed the necessity of appealing to external foresight when explaining the emergence of biological adaptations.
+
+Nevertheless, evolutionary history does not exhaust the questions that can be asked about the present organisation of living systems.
+
+Investigators may ask how a particular trait arose, how its activity is materially realised, how it contributes to the organisation of an organism, and how that contribution changes under different circumstances.
+
+These questions are related but not identical.
+
+Mayr (1974, 1988) examined the legitimacy of goal-directed and teleonomic descriptions within evolutionary biology, while Monod (1971) placed teleonomy within an account of living organisation compatible with naturalistic evolutionary explanation.
+
+Other traditions have investigated purposiveness through the distinctive organisation of living systems themselves. Jonas (1966), Rosen (1991), and Deacon (2011), despite substantial differences in their theoretical commitments, examine relationships among living organisation, persistence, dependence, and the apparent directedness of biological activity.
+
+Contemporary organisational autonomy theory has developed more explicit accounts of the relationships among biological organisation, function, regulation, and teleology (Moreno and Mossio 2015; Mossio and Bich 2017).
+
+APS therefore does not introduce the naturalisation of biological purpose as an unexplored theoretical problem.
+
+It contributes to an existing investigation by distinguishing the explanatory questions associated with viability-oriented activity, its organisation, and the conditions of its persistence.
 
 ## Purpose as Viability-Oriented Organisation
 
-If purpose is neither imposed from outside living systems nor reducible to metaphor, what kind of biological phenomenon is it?
+Within APS, life is characterised as viability-oriented, constraint-closed organisation, while biological agency is characterised as viability-oriented organisational activity (Spencer 2026).
 
-APS answers this question by treating purpose not as a property added to organisms, but as an aspect of their organisation.
+Purpose concerns the organisation of that activity relative to viability-oriented organised persistence.
 
-In APS, purpose is the organisation of activity relative to viability-oriented organised persistence.
+Living systems depend upon the maintenance of conditions compatible with their continued organisation. Their activities may contribute to maintaining, restoring, or transforming those conditions.
 
-Living systems continuously organise activity such that some conditions preserve continuity, some trajectories support viability, some reorganisations restore persistence, and some conditions threaten organisational collapse. Purpose therefore concerns the organisation of these viability-relative differences rather than the pursuit of externally represented goals.
+A metabolic process may contribute to the maintenance of cellular organisation. A regulatory response may help preserve physiological functioning. A repair process may restore damaged structures. A behavioural activity may modify the relationship between an organism and its surroundings.
 
-Purpose is not something added to living systems from outside, nor is it an independent force directing biological activity. It arises from the organisation through which living systems actively maintain and re-establish the conditions of their own persistence.
+The purposive character attributed to such activity concerns the organisation through which it relates to the conditions of living persistence.
 
-To describe a living system as purposive is therefore to say that it differentiates among conditions relative to viability, modulates activity accordingly, and continuously regulates its own organisation in ways that sustain organised persistence across changing circumstances.
+This is not equivalent to the claim that every biological activity is beneficial.
 
-Purpose is enacted in the present through viability-oriented biological activity. It is not caused by future states but by the ongoing organisation through which living systems preserve the conditions of their own persistence.
+Living systems may respond inadequately, suffer regulatory failure, encounter novel environmental conditions, or exhibit activities whose consequences undermine their continued functioning.
+
+Nor does the occurrence of a beneficial consequence independently establish purposive organisation.
+
+An accidental event may benefit an organism without being part of an organisation through which biological activity is directed relative to viability.
+
+A purposive explanation must therefore identify more than an outcome.
+
+It must establish the material and organisational relationships through which activity is organised relative to the conditions of persistence.
+
+Purpose, in this sense, does not introduce an additional force acting upon biological mechanisms. It identifies an explanatory relationship within their organisation.
 
 ## Organised Persistence and Continuity Regulation
 
-If living systems are continually changing, in what sense do they persist?
+Living systems persist through change.
 
-This question lies at the heart of biological explanation. Organisms undergo continuous material turnover, developmental transformation, energetic fluctuation, ecological perturbation, repair, adaptive reconstruction, and ongoing interaction with their environments. Almost every aspect of their material composition and activity changes over time.
+They undergo material turnover, metabolic fluctuation, developmental transformation, environmental perturbation, repair, and ongoing interactions with their surroundings.
 
-Yet living systems do not merely endure these changes—they preserve their organisation through them. Biological persistence is therefore not the maintenance of static material structure but the active maintenance and re-establishment of organisational continuity across continual change.
+Biological persistence is therefore not equivalent to the preservation of an unchanging material structure.
 
-APS describes this as organised persistence.
+APS uses organised persistence to identify continuity maintained through the organisation of changing biological processes.
 
-Purpose concerns the viability-oriented organisation through which this continuity is maintained.
+The relationship between organisation and persistence is central to organisational autonomy theory, which investigates how living systems maintain themselves through mutually dependent processes and constraints (Moreno and Mossio 2015; Mossio 2023).
 
-Living systems actively regulate the conditions required for their own persistence by sustaining metabolic organisation, developmental continuity, ecological coordination, behavioural regulation, and adaptive responsiveness. These activities do not preserve a fixed state; they preserve the organisational conditions under which the system continues to exist as the same living individual.
+Within APS, purpose identifies the organisation of activity relative to such persistence.
 
-Purpose therefore reflects the continuity-oriented organisation of biological activity rather than the pursuit of externally represented future goals. Living systems persist because they continuously regulate the conditions of their own persistence.
+This does not mean that organisms must preserve a fixed physiological state or follow a predetermined trajectory.
 
-## Purpose, Agency, and Normativity
+Development may transform the organisation of an organism. Adaptive activity may alter its relationships with environmental conditions. Repair may restore some dependencies while modifying others.
 
-If purpose organises biological activity, why do some conditions become significant to living systems while others do not?
+Persistence may therefore involve substantial reorganisation rather than the simple restoration of an earlier state.
 
-APS answers this question through the organisational relationship between agency, purpose, and normativity.
+The relevant explanatory question concerns which organisational dependencies are maintained, transformed, or re-established through biological activity and how these changes bear upon viability.
 
-Agency is the viability-oriented activity through which living systems actively maintain and re-establish the conditions of their own organised persistence. Purpose is the organisational orientation of that activity relative to viability. Neither concept is intelligible in isolation; agency enacts the activity through which purpose is realised, while purpose describes the organisational orientation that gives that activity biological significance.
+Purpose identifies the orientation of activity relative to those conditions.
 
-Normativity follows because viability-oriented organisation can succeed or fail.
+It does not independently explain the mechanisms through which continuity is achieved, nor does it guarantee that continuity will be maintained.
 
-Some organisational states stabilise persistence, support continuity, restore degraded organisation, or preserve viability. Others undermine persistence, disrupt continuity, or contribute to organisational collapse.
+## Purpose and Biological Agency
 
-This asymmetry is intrinsic to living organisation. It is not imposed by an external observer, moral judgement, or conscious evaluation. Rather, it arises because living systems continuously regulate activity relative to the conditions required for their own persistence.
+Agency and purpose are closely related within APS, but they address distinguishable explanatory questions.
 
-Purpose therefore helps explain why some conditions matter biologically. Living systems differentiate among environmental and internal conditions according to their consequences for viability, making some states biologically favourable, others unfavourable, and still others irrelevant.
+Biological agency concerns viability-oriented organisational activity.
 
-Agency, purpose, and normativity therefore describe analytically distinct but organisationally inseparable aspects of viability-oriented organised persistence. Together they explain how living systems generate biological significance through the ongoing organisation of their own activity.
+Purpose concerns the organisation of activity relative to viability-oriented organised persistence.
 
-## Purpose and Function
+The distinction is not between an activity and an additional entity that directs it.
 
-How do biological functions become functions?
+Rather, agency identifies the activity of the living system, while purpose identifies an organisational relationship between that activity and the conditions of persistence.
 
-This question lies at the centre of the philosophy of biology. Hearts pump blood, leaves photosynthesise, roots absorb water, kidneys regulate electrolyte balance, and immune cells eliminate pathogens. Biology routinely describes these activities as the functions of particular structures or processes. Yet what makes these contributions functional rather than merely causal remains a matter of longstanding philosophical debate.
+The same biological phenomenon may therefore be investigated through both concepts.
 
-APS argues that functions cannot be understood independently of the purposive organisation of living systems.
+Consider a plant responding to declining water availability.
 
-Purpose concerns the viability-oriented organisation of biological activity as a whole. Function concerns the specific contributions that processes, structures, or behaviours make to maintaining and re-establishing that organisation. Function is therefore not an intrinsic property of a component but a relational property arising from its contribution to the organised persistence of the living system.
+An investigation of agency may examine the activities through which the plant modifies its physiological organisation and environmental relationships.
 
-Purpose therefore has explanatory priority over function. Living systems are not purposive because they possess functions. Rather, processes become functional because they contribute to a system whose activity is already organised around viability-oriented persistence.
+An investigation of purpose may examine how those activities are organised relative to the maintenance of hydration, physiological functioning, and continued growth.
 
-A metabolic pathway, repair mechanism, developmental process, behavioural response, or physiological regulation is functional because it contributes to maintaining the organisational conditions through which the living system continues to exist.
+A mechanistic investigation may identify the hydraulic, chemical, cellular, and physiological dependencies through which those activities are realised.
 
-APS therefore naturalises biological function without appealing to external design, historical selection alone, or observer-imposed purpose. Functions derive their biological significance from their present contribution to viability-oriented organised persistence.
+An evolutionary investigation may examine how the relevant capacities arose and were maintained across generations.
+
+These investigations need not compete for explanatory priority. Their relationship depends upon the particular question being addressed.
+
+Walsh (2015) and Okasha (2018, 2024) provide important resources for investigating the role of organisms, agency, and goal-directed descriptions in evolutionary and biological explanation.
+
+Their work also draws attention to the different explanatory responsibilities carried by agential language.
+
+Within APS, attributing purpose does not independently establish that an organism possesses an intention, evaluates alternatives cognitively, or represents a future outcome.
+
+Those attributions require additional evidence.
+
+## Purpose and Biological Function
+
+Biological function is one of the principal contexts in which purposive language occurs.
+
+Hearts pump blood, leaves photosynthesise, roots absorb water, and kidneys regulate aspects of the internal environment. Such descriptions identify contributions that biological structures and processes make within wider systems.
+
+However, what makes a contribution a biological function rather than merely a causal effect remains a substantive philosophical question.
+
+Evolutionary accounts of function investigate the historical relationships through which traits have been selected or maintained. Organisational accounts investigate the contributions of structures and processes to the maintenance of the organisation upon which they themselves depend.
+
+The organisational account developed by Mossio et al. (2009) is particularly relevant to APS because it identifies functional relationships through the organisation of living systems rather than through beneficial consequences alone.
+
+Moreno and Mossio (2015) develop these relationships within a broader account of biological autonomy.
+
+APS distinguishes purpose from function without assuming that one concept must have universal explanatory priority over the other.
+
+- **Purpose:** How is biological activity organised relative to viability-oriented organised persistence?
+- **Function:** What contribution does a particular structure, process, or activity make within the relevant biological organisation?
+- **Evolutionary history:** How did the relevant trait, capacity, or organisational relationship arise and persist across generations?
+
+The precise relationship among these questions depends upon the explanatory target and the account of function being employed.
+
+A physiological investigation of cardiac function may focus upon the contribution of circulation to the maintenance of tissues and organs. An evolutionary investigation may focus upon the historical development and modification of circulatory systems.
+
+Both may be relevant to understanding the purposive organisation of biological activity.
+
+Neither is made redundant by the other.
+
+APS's organisational characterisation of purpose therefore does not require the rejection of evolutionary accounts of function or the claim that present contribution is sufficient to establish every functional attribution.
 
 ## Mechanistic Realisation of Purposive Organisation
 
-If living systems are composed of mechanisms, why are mechanistic descriptions alone insufficient to explain biological purposiveness?
+Mechanistic explanation has transformed biology by identifying the processes through which living systems regulate, develop, repair, reproduce, and interact with their environments.
 
-Mechanistic explanation has transformed modern biology by revealing how metabolic pathways, signalling systems, neural circuits, developmental processes, physiological regulation, and behavioural interactions generate the activities of living organisms. APS fully accepts the indispensable role of mechanistic explanation in biology.
+A naturalistic account of purpose must remain compatible with these achievements.
 
-The question is not whether living systems are mechanistically realised, but whether mechanisms alone explain why those activities are organised around the maintenance of viability.
+Purposive organisation is materially realised. It does not operate independently of biochemical, physiological, developmental, behavioural, or ecological processes.
 
-APS argues that they do not.
+The relevant question is whether a particular explanation identifies the organisational dependencies through which activity relates to the conditions of persistence.
 
-Mechanisms explain how particular biological processes occur. They do not, by themselves, explain why those processes constitute the organised activity of a living system rather than an arbitrary collection of causal interactions. That explanatory step requires reference to the viability-oriented organisation within which mechanistic processes acquire their biological significance.
+A mechanistic explanation may already establish those dependencies.
 
-Mechanisms therefore realise purposive organisation without independently constituting purposiveness. Metabolic pathways, developmental programmes, repair mechanisms, behavioural responses, and physiological regulation are biologically intelligible because they contribute to maintaining and re-establishing the organised persistence of the organism.
+For example, an investigation of physiological regulation may identify the components of a regulatory system, their interactions, the conditions under which their activities change, and the consequences of those changes for continued functioning.
 
-APS therefore preserves mechanistic biology while locating mechanistic explanation within a broader organisational framework. Mechanisms explain the realisation of biological activity; purposive organisation explains why those mechanisms together constitute the organised persistence of a living system.
+Where these relationships are adequately established, a purposive description may summarise or clarify the organisation already explained.
+
+In other cases, an investigation may establish how a local mechanism operates while leaving unresolved how its activity contributes to wider biological organisation.
+
+Additional organisational investigation may then be required.
+
+The distinction is therefore not between mechanisms that explain how biological activity occurs and purpose that necessarily supplies an otherwise missing explanation.
+
+It is between different explanatory targets and the evidence required to address them.
+
+An organisational account may identify dependencies that a particular mechanistic investigation has not considered. A sufficiently comprehensive mechanistic account may already identify those same dependencies.
+
+APS should not assume the inadequacy of mechanistic explanation in advance.
+
+Its contribution must be established through the relationships that its organisational perspective helps identify, clarify, or investigate.
 
 ## Purpose Without Representation or Design
 
-Must biological purpose depend upon mental representation or external design?
+Purposive activity is often associated with conscious intention, foresight, explicit goal representation, or deliberate planning.
 
-This question has long divided philosophy and biology. Purposive behaviour is often associated with conscious intention, symbolic representation, explicit goal-directed planning, or intelligent design. If these assumptions are correct, then genuine purposiveness would be restricted to cognitive agents or would require an external designer.
+These associations are understandable because such capacities contribute to familiar forms of human purposive activity.
 
-APS rejects both conclusions.
+They do not, however, establish the universal requirements of biological purposiveness.
 
-Purpose does not require internal symbolic representation, conscious foresight, explicit goal modelling, external design, or optimisation towards predetermined endpoints.
+Living systems may exhibit activities organised relative to viability without representing the conditions of their persistence or understanding the consequences of their actions.
 
-The reason is straightforward. Purpose does not originate in cognition but in the viability-oriented organisation of living systems. Organisms regulate activity relative to the conditions of their own persistence whether or not they possess nervous systems, symbolic thought, or conscious awareness.
+Plants modify growth and physiological activity under changing environmental conditions. Bacteria alter movement in relation to chemical gradients. Cells regulate metabolism and respond to damage.
 
-Plants grow towards light, roots proliferate where water and nutrients are available, bacteria modify their movement in response to chemical gradients, and single cells repair damage and regulate metabolism. These activities are purposive because they contribute to maintaining and re-establishing the conditions of organised persistence, not because the organism represents future states or consciously intends particular outcomes.
+Such phenomena provide legitimate subjects for investigating purposive organisation without presupposing cognitive or psychological capacities.
 
-Representation may become biologically important in organisms possessing sufficiently sophisticated cognitive capacities, but it is one possible organisational achievement of life rather than the source of biological purposiveness itself.
+Whether a particular activity warrants purposive description depends upon the material organisation and viability-relative relationships involved.
 
-APS therefore naturalises purpose by locating it in the present organisation of viability-oriented activity. Purpose is realised through the ongoing regulation of organised persistence, while representation—where it exists—extends rather than constitutes that purposive organisation.
+Whether it also warrants cognitive, representational, or intentional attribution is a further question.
 
-## Purpose, Evaluation, and Semiosis
+The distinction also clarifies the relationship between purpose and future outcomes.
 
-How do differences in the world become biologically significant?
+A biological activity may be organised in ways that contribute to a future condition without that future condition exerting causal influence upon the present.
 
-Living organisms continuously encounter changes in their internal and external environments. Most of these changes are biologically irrelevant, while others influence whether the organism can maintain and re-establish the conditions of its own persistence. The question is therefore not simply how organisms detect differences, but how some differences come to matter biologically.
+Current activity may depend upon regulatory organisation, developmental history, inherited capacities, environmental regularities, or retained consequences of previous interactions.
 
-APS answers this question through the organisational relationship between purpose, evaluation, and semiosis.
+These materially implemented dependencies may help explain why activity is organised in relation to outcomes that have not yet occurred.
 
-Purpose organises biological activity relative to viability-oriented persistence. Evaluation operationalises that organisation by differentiating among conditions according to their consequences for viability. Through evaluation, living systems distinguish favourable from unfavourable conditions, stabilising from destabilising relations, and continuity-supporting from continuity-threatening circumstances.
+Representational and intentional organisation may contribute to some such explanations, but neither is a definitional requirement of biological purpose.
 
-Semiosis follows because evaluated differences acquire biological significance.
+APS therefore locates biological purposiveness in the present organisation of activity while leaving the attribution of additional capacities open to investigation.
 
-Environmental cues, chemical gradients, mechanical interactions, ecological conditions, and signals become meaningful not because they intrinsically carry meaning, but because they influence the organism's capacity to maintain and re-establish the conditions of its own persistence.
+## Purpose, Significance, Evaluation, and Semiosis
 
-Purpose therefore explains why evaluation is possible, evaluation explains how biological significance is generated, and semiosis explains how biologically significant differences become organised within ongoing interactions between organism and environment.
+The relationship between purpose and biological significance requires particular care.
 
-Together, purpose, evaluation, and semiosis describe successive aspects of the viability-oriented organisation through which living systems generate biological significance.
+Conditions may differ in their consequences for living organisation. Some may support continued functioning, others may disrupt it, and still others may alter the possibilities available to the organism.
+
+Biological significance concerns these relationships relative to viability.
+
+Purpose concerns the organisation of activity relative to viability-oriented organised persistence.
+
+These are related but distinguishable explanatory questions.
+
+A condition may be significant for an organism without participating in an activity through which the organism responds to it.
+
+An undetected environmental disturbance may threaten physiological functioning. A pathogen may compromise cellular organisation before effective recognition occurs. A toxic compound may disrupt metabolism without eliciting an appropriate protective response.
+
+The significance of these conditions does not depend upon the organism evaluating or interpreting them.
+
+Within APS:
+
+**Biological evaluation is the modulation of biological activity according to viability-relevant differences.**
+
+Evaluation concerns how relevant differences participate in the organisation of activity.
+
+Evaluative organisation may contribute to purposive activity, and purposive activity may modify the conditions under which subsequent differences become significant.
+
+Neither relationship establishes that purpose or evaluation necessarily generates biological significance.
+
+Semiosis introduces a further explanatory question concerning the organisation through which differences function as signs.
+
+Meaning, in the APS sense, concerns the interpretive organisation of significance.
+
+The existence of a viability-relevant difference does not independently establish a sign relation. Nor does the modulation of activity according to such a difference independently establish interpretation.
+
+These relationships can be summarised through their respective explanatory responsibilities.
+
+- **Purpose:** How is activity organised relative to viability-oriented organised persistence?
+- **Significance:** What matters relative to the viability of a living system?
+- **Evaluation:** How is activity modulated according to viability-relevant differences?
+- **Semiosis:** Through what organisation does a difference function as a sign?
+- **Meaning:** How is significance interpretively organised?
+
+These questions may intersect within particular biological explanations.
+
+They do not constitute a compulsory causal, developmental, or evolutionary sequence.
+
+Their differentiation allows APS to investigate purposive activity without making evaluation, semiosis, meaning, or cognition necessary conditions of biological purposiveness.
+
+## Purpose and Biological Normativity
+
+Purposive organisation appears to introduce a normative dimension into biological explanation.
+
+Living systems depend upon conditions that can be maintained, disrupted, or transformed. Activities may contribute to the maintenance of those conditions or undermine them.
+
+Such differences are not merely verbal distinctions.
+
+They may be investigated through measurements of physiological functioning, metabolic integrity, regulatory stability, developmental continuity, or other viability-relevant consequences.
+
+The effects of particular activities upon living organisation may therefore be assessed empirically.
+
+Organisational autonomy theory has developed accounts in which the conditions of living organisation provide a basis for intrinsic biological normativity (Moreno and Mossio 2015; Mossio and Bich 2017).
+
+APS engages with these accounts while distinguishing the empirical and philosophical responsibilities involved.
+
+The empirical question concerns how particular conditions and activities affect viability-oriented organised persistence.
+
+The philosophical question concerns whether these relationships constitute intrinsic biological norms and what explanatory significance should be assigned to them.
+
+The possibility of organisational success and failure establishes consequential biological differences.
+
+It does not independently settle the philosophical interpretation of those differences.
+
+Nor does biological purposiveness independently establish moral value, conscious preference, or ethical judgement.
+
+A naturalistic account of purpose can therefore recognise the importance of viability-relative consequences while leaving broader normative claims open to philosophical and empirical investigation.
 
 ## Teleonomy Reconsidered
 
-Why has biology retained the concept of teleonomy after rejecting classical teleology?
+Teleonomy has occupied an important position in attempts to explain biological goal-directedness without invoking external design or irreducible final causation.
 
-For more than half a century, teleonomy has provided biologists with a way of describing the goal-directed organisation of living systems without invoking Aristotelian final causes or external design. Yet the concept has remained philosophically unsettled. It is often presented either as a convenient linguistic substitute for teleology or as a way of describing the appearance of goal-directedness without attributing genuine purposiveness to living systems.
+Mayr (1974, 1988) distinguished different uses of teleological and teleonomic language, while Monod (1971) incorporated teleonomy into an account of the distinctive organisation of living systems.
 
-APS argues that neither interpretation is sufficient.
+These discussions helped establish that purposive descriptions need not be incompatible with evolutionary and mechanistic explanation.
 
-Teleonomy is not merely a way of speaking about organisms, nor does it describe only an apparent orientation towards future goals. It identifies a real organisational feature of living systems grounded in viability-oriented organised persistence.
+Nevertheless, teleonomy has not acquired a single uncontested meaning.
 
-Living systems are organised such that their activities contribute to maintaining and re-establishing the conditions of their own persistence. Metabolic regulation preserves organisational integrity, adaptive responses restore viability under changing conditions, developmental processes maintain continuity through transformation, and organism–environment interactions continually reorganise the conditions under which persistence remains possible.
+Its interpretation has varied across biological and philosophical traditions, reflecting different concerns with evolutionary adaptation, developmental organisation, regulation, programme-directed activity, and goal-directed behaviour.
 
-Teleonomy therefore does not arise from represented future states or externally imposed purposes. It arises from the present organisation of biological activity relative to viability. The apparent goal-directedness of living systems reflects a genuine organisational orientation through which they actively maintain and re-establish the conditions of their own persistence.
+Contemporary reassessments continue to investigate the historical development and explanatory significance of the concept (Dresow and Love 2023).
 
-APS therefore retains the concept of teleonomy while naturalising it more fully. Teleonomy is neither an explanatory fiction nor a surrogate for classical teleology. It is the organisational expression of viability-oriented organised persistence.
+Organisational approaches have also developed accounts of teleology grounded in the relationships through which living systems maintain their own organisation (Mossio and Bich 2017).
 
-## What APS Does—and Does Not—Claim About Purpose
+APS belongs within this wider investigation.
 
-What follows from understanding purpose as the viability-oriented organisation of biological activity?
+Its account of purpose identifies the organisation of activity relative to viability-oriented organised persistence.
 
-APS's account differs from several familiar interpretations of purposiveness, but it should not be understood as rejecting either modern biology or mechanistic explanation. Rather, it provides an organisational account of why purposive language remains scientifically appropriate.
+This characterisation may help clarify some uses of teleonomic language, particularly where the explanatory concern is the present organisation of living activity.
 
-Purpose in APS is not conscious intention, explicit goal representation, externally assigned function, mystical final causation, optimisation towards predetermined endpoints, or evidence of intelligent design.
+It does not establish that every historical or contemporary use of teleonomy refers to precisely the same phenomenon.
 
-Nor does APS reject mechanistic biology, evolutionary explanation, or the importance of natural selection in explaining the historical emergence of biological organisation.
+Nor does it establish that APS has superseded existing naturalistic accounts of biological teleology.
 
-Instead, APS argues that purposiveness is an intrinsic feature of living organisation. It arises because living systems actively maintain and re-establish the conditions of their own persistence through viability-oriented organisation, continuity-preserving regulation, endogenous normativity, and biological agency.
+The relevant comparative question is whether distinguishing purpose, agency, function, significance, evaluation, and cognition helps clarify explanatory commitments that would otherwise remain conflated.
 
-Understanding purpose in this way allows purposive language to retain its explanatory role without invoking mentalistic or supernatural assumptions. Purpose is neither imposed upon living systems nor projected onto them by observers. It is a real organisational feature of viability-oriented organised persistence.
+Whether this differentiation improves particular biological explanations remains a matter for investigation.
 
-## Why Purpose Matters
+## What Warrants a Purposive Explanation?
 
-Why does clarifying purpose matter for biological explanation?
+The scientific legitimacy of purposive language cannot be established solely by demonstrating that an activity occurs in a living system or produces a beneficial outcome.
 
-Purpose is one of the oldest and most contested concepts in biology. For much of the history of science it has appeared to force a choice between two unsatisfactory alternatives: either purposiveness reflects external design or irreducible teleology, or it is merely a convenient way of describing processes that are fully explained by mechanistic or evolutionary accounts.
+A purposive attribution should identify the relevant organisation and establish its relationship to viability-oriented organised persistence.
 
-APS rejects this opposition.
+Several explanatory responsibilities follow.
 
-By understanding purpose as the viability-oriented organisation of biological activity, APS explains why purposive language has remained indispensable throughout biology without requiring conscious intention, represented future goals, external design, or mystical final causes.
+- **Specification of the system:** Identify the living organisation and the spatial and temporal context relevant to the explanation.
+- **Specification of the activity:** Establish the biological process, behaviour, or organisational change under investigation.
+- **Identification of relevant conditions:** Determine which conditions bear upon continued functioning or persistence.
+- **Identification of material organisation:** Establish the mechanisms, constraints, and relationships through which activity is organised.
+- **Assessment of consequences:** Investigate how the activity affects the relevant conditions of persistence, including circumstances in which it fails or becomes detrimental.
+- **Assessment of explanatory alternatives:** Determine whether existing mechanistic, evolutionary, regulatory, or organisational accounts already establish the relevant dependencies.
 
-This account has important explanatory consequences. It explains why living systems regulate activity relative to viability, why biological functions acquire significance through their contribution to organised persistence, why normativity arises naturally from the possibility of organisational success and failure, why evaluation generates biological significance, why semiosis becomes possible, and how adaptation contributes to maintaining and re-establishing organised persistence across changing conditions.
+These responsibilities are not a universal experimental protocol.
 
-More broadly, it clarifies why living systems differ fundamentally from artefacts and externally designed machines. Organisms are not organised around purposes imposed from outside but around the ongoing activity through which they maintain and re-establish the conditions of their own persistence.
+Their purpose is to make purposive attribution accountable to the particular biological phenomenon and explanatory question.
 
-APS therefore naturalises purposiveness without reducing it either to classical teleology or to mechanistic reductionism. Purpose becomes neither an explanatory anomaly nor a metaphor, but an intrinsic feature of viability-oriented organised persistence.
+A further distinction concerns the kind of claim being made.
+
+A purposive description may provide a concise summary of an established biological explanation. It may help coordinate explanatory relationships investigated through different biological approaches. It may also identify a consequential dependency that an existing explanation has not established.
+
+These are different achievements.
+
+Only the last would establish additional explanatory gain for the specified target relative to the relevant comparator.
+
+APS should therefore distinguish the legitimacy of purposive language from claims about its comparative explanatory contribution.
+
+## Purpose Across Agency, Process, and Scale
+
+Agency, Process, and Scale provide complementary analytic projections through which purposive organisation can be investigated.
+
+They are not independent components of living systems.
+
+Within the Agency projection, purpose concerns the organisation of viability-oriented activity.
+
+Within Process, purpose concerns the maintenance and transformation of organisational continuity through changing conditions.
+
+Within Scale, purpose concerns the spatial and temporal extents across which the relevant material and organisational dependencies are realised.
+
+A purposive explanation may require investigating relationships among molecular processes, cellular organisation, physiological regulation, behaviour, development, and environmental interaction.
+
+The relevance of these different extents must be established rather than inferred from their inclusion within a general organisational framework.
+
+Wider organisational relationships may constrain local activity, while local processes may contribute to maintaining or transforming wider organisation.
+
+Such relationships require material implementation.
+
+Purpose does not constitute a separate causal level operating above biological mechanisms.
+
+It identifies an aspect of the organisation through which those mechanisms participate in viability-oriented activity.
 
 ## Conclusion
 
-What, then, is biological purpose?
+Biological purpose need not be understood as conscious intention, represented future goals, external design, or causal influence exerted by future states.
 
-APS argues that purpose is neither an externally imposed design, a product of conscious intention, nor a convenient metaphor for mechanistic processes. It is the viability-oriented organisation of biological activity through which living systems actively maintain and re-establish the conditions of their own organised persistence.
+Within APS:
 
-Understanding purpose in this way clarifies why purposive language remains indispensable throughout biology. Functions become intelligible through their contribution to organised persistence, mechanistic processes realise rather than constitute purposive organisation, normativity arises because living organisation can succeed or fail, and evaluation and semiosis explain how biological significance emerges from viability-oriented activity.
+**Purpose is the organisation of activity relative to viability-oriented organised persistence.**
 
-Purpose is therefore not an isolated concept but one aspect of the organisational architecture of life itself. Together with agency, function, normativity, evaluation, and semiosis, it contributes to a unified account of how living systems organise and sustain themselves across continual change.
+This account belongs within an established tradition of investigating biological teleology through the organisation, functioning, and evolutionary history of living systems.
 
-APS consequently naturalises biological purposiveness without invoking external design, conscious intention, or irreducible teleology. Purpose is an intrinsic feature of viability-oriented organised persistence and an indispensable concept for understanding living organisation.
+It distinguishes purpose from the material mechanisms through which activity is realised, the historical processes through which relevant capacities arose, and the viability-relative consequences through which their biological significance may be assessed.
 
-# Key Point
+It also distinguishes purpose from evaluation, semiosis, meaning, cognition, and conscious intention.
 
-Purpose is the viability-oriented organisation of biological activity through which living systems actively maintain and re-establish the conditions of their own organised persistence.
+These phenomena may participate in particular forms of purposive activity without constituting universal requirements of biological purposiveness.
+
+The APS account does not establish that existing mechanistic, evolutionary, or organisational explanations are necessarily incomplete.
+
+Its contribution depends upon whether distinguishing these explanatory questions improves the identification, coordination, or investigation of consequential biological dependencies.
+
+The legitimacy of purposive language must therefore be assessed in relation to what the language claims and the evidence supporting those claims.
+
+**Living activity can be organised relative to persistence without persistence being represented as a goal.**
+
+---
+
+## Explanatory Architecture
+
+### Central Question
+
+What constitutes biological purposiveness, and how can the organisation of activity relative to viability-oriented organised persistence be explained without presupposing conscious intention, represented future goals, or external design?
+
+### Architectural Role
+
+This Core article develops the APS account of purpose through engagement with biological teleology, teleonomy, organisational autonomy, function, agency, and evolutionary explanation.
+
+Its distinctive explanatory responsibility is to clarify the organisation of biological activity relative to persistence while distinguishing that organisation from its mechanistic realisation, evolutionary history, viability-relative consequences, and possible cognitive organisation.
+
+### Preceding Explanatory Dependencies
+
+[Agency as the Defining Activity of Life](/articles/agency-as-the-defining-activity-of-life/) establishes the relationship between living organisation and viability-oriented activity.
+
+[What Is Life?](/articles/what-is-life-a-biological-question-revisited/) develops the foundational APS characterisation of living organisation.
+
+[APS and Autonomy Theory](/articles/aps-and-autonomy-theory/) situates the APS account within established investigations of biological autonomy, organisation, and persistence.
+
+[What Is Biological Significance?](/articles/what-is-biological-significance/) examines the viability-relative relevance of conditions independently of whether those conditions are detected, evaluated, or interpreted.
+
+These articles provide conceptual and explanatory resources for investigating purpose without establishing a compulsory hierarchy of biological concepts.
+
+### Subsequent and Related Explanatory Developments
+
+[Function as Operational Organisation](/articles/function-as-operational-organisation/) examines the contributions of particular structures, processes, and activities within living organisation.
+
+[Biological Goals Without Mentalism](/articles/biological-goals-without-mentalism/) investigates goal-directed descriptions without presupposing intention or representation.
+
+[What Is Biological Evaluation?](/articles/what-is-biological-evaluation/) examines the modulation of biological activity according to viability-relevant differences.
+
+[Normativity in Biology — Why Some Things Matter to Living Systems](/articles/normativity-in-biology-why-some-things-matter-to-living-systems/) investigates the relationship between viability-relative consequences and biological normativity.
+
+[Mentalistic Language in Biology — Why It Persists and How APS Clarifies It](/articles/mentalistic-language-in-biology-why-it-persists-and-how-aps-clarifies-it/) examines the explanatory commitments and evidential responsibilities associated with mentalistic terminology.
+
+### Related Explanatory Questions
+
+- What distinguishes purposive organisation from beneficial consequences alone?
+- How are purpose and biological agency related without being interchangeable?
+- What distinguishes organisational and evolutionary accounts of biological function?
+- How do mechanistic explanations establish the material dependencies of purposive activity?
+- Can biological purposiveness be established without cognitive or representational attribution?
+- What distinguishes purpose from biological significance and evaluation?
+- How do viability-relative consequences relate to claims of intrinsic biological normativity?
+- What does contemporary teleonomy contribute to the investigation of purposive organisation?
+- What evidence would demonstrate additional explanatory gain from the APS account of purpose?
+
+### Position Within APS
+
+Purpose identifies the organisation of activity relative to viability-oriented organised persistence.
+
+Agency, Process, and Scale provide complementary analytic projections through which the relevant material and organisational dependencies can be investigated.
+
+Purpose does not introduce an independent causal force, a privileged explanatory level, or a universal hierarchy of biological capacities.
+
+Its scientific contribution depends upon the explanatory relationships it helps identify and the evidence supporting them.
+
+### Integration Within the APS Corpus
+
+This article connects the foundational APS accounts of life, biological agency, and organised persistence with investigations of function, regulation, significance, evaluation, normativity, teleonomy, and cognition.
+
+It provides a conceptual foundation for distinguishing biological purposiveness from psychological and intentional attributions while acknowledging established naturalistic accounts of teleology.
+
+Its central architectural commitment is to distinguish the organisation of activity relative to persistence from the additional explanatory claims that may be made about its mechanisms, history, consequences, or cognitive organisation.
