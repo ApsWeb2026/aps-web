@@ -4,17 +4,19 @@ title: "APS Box — Agency, Cognition, and Sentience: What Must Not Be Confused"
 slug: aps-box-agency-cognition-and-sentience-what-must-not-be-confused
 type: box
 status: canonical
-revised: 2026-09-17
+revised: 2026-12-04
 ---
 
-Biological explanation becomes unstable when **Agency**, **Cognition**, and **Sentience** are treated as interchangeable. In APS, they refer to different biological or experiential attributions, and evidence for one does not by itself establish the others.
+Biological agency, cognition, sentience, and consciousness identify distinguishable explanatory concerns. Evidence supporting one attribution does not independently establish the others.
 
-**Agency** is viability-oriented activity through which living organisation sustains the conditions of its persistence. It is therefore fundamental to life, but Agency alone does not establish Cognition. Biological Evaluation, Significance, and Integration may organise activity in increasingly flexible ways without necessarily crossing the cognitive threshold.
+**Biological agency is viability-oriented organisational activity.** Its attribution does not require evidence of cognition or subjective experience.
 
-**Cognition** is a further attribution. Biological agency becomes cognitive when integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation. Cognition therefore cannot be inferred merely from responsiveness, regulation, evaluation, learning-like change, or other capacities that may also admit an adequate non-cognitive explanation.
+**Cognition is the organisation of biological significance across time.** Biological agency becomes cognitive when integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation. Cognition cannot therefore be inferred merely from responsiveness, regulation, evaluation, or learning-like change.
 
-**Sentience**, by contrast, concerns subjective experience. Neither Agency nor Cognition, as APS defines them, is sufficient evidence that a system experiences, feels, or is aware. Cognitive organisation may therefore be investigated without assuming Sentience, just as viability-oriented Agency may be investigated without assuming Cognition.
+**Sentience is the capacity for subjective experience.** Establishing biological agency or cognition does not independently establish that capacity.
 
-The distinctions are consequently both conceptual and evidential. Evidence for Agency does not automatically establish Cognition, and evidence for Cognition does not automatically establish Sentience. Keeping these claims separate allows biological organisation, cognitive activity, and subjective experience to be investigated without importing properties from one into another.
+**Consciousness is subjective experience.** It concerns experience itself rather than merely the capacity for experience.
 
-**Key Point.** Agency does not entail Cognition, and Cognition does not entail Sentience. Each attribution requires evidence appropriate to the phenomenon being explained.
+These distinctions do not establish a universal developmental sequence, a hierarchy of biological organisation, or separate mechanisms for each phenomenon. Their relationships require theoretical and empirical investigation. Explaining biological or cognitive activity without invoking subjective experience does not independently establish its absence.
+
+**Evidence for biological agency does not independently establish cognition, and evidence for cognition does not independently establish sentience or consciousness.**
