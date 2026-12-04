@@ -1,12 +1,12 @@
 ---
 date: 2026-07-07
-title: What APS Explains—and What It Does Not
+title: APS Box — What APS Explains and What It Does Not
 slug: what-aps-explains-and-what-it-does-not
 type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-07
-revised: 2026-07-07
+revised: 2026-12-04
 cluster: cognition-and-mind
 relatedConcepts:
   - agency
@@ -18,20 +18,19 @@ relatedConcepts:
   - reflective-agency
 ---
 
-APS explains the biological and organisational pathway through which awareness becomes progressively intelligible. It investigates how living systems become capable of agency, biological evaluation, significance, integration, cognition, mind, selfhood, and reflective agency.
+APS provides an explanatory grammar for investigating living organisation. It distinguishes biological questions, identifies potentially relevant organisational relationships, and clarifies the evidence required to establish explanatory claims.
 
-The framework therefore addresses questions such as:
+Within the study of cognition and mind, APS distinguishes questions concerning:
 
-- How do living systems distinguish what matters?
-- How does significance become organised into cognition?
-- How do coherent minds emerge from organised cognition?
-- How does selfhood arise from continuing patterns of biological and cognitive organisation?
-- How does reflective agency become possible?
+- **Agency:** how living systems enact viability-oriented organisational activity.
+- **Significance:** what matters relative to the viability of a living system.
+- **Cognition:** how biological significance becomes organised across time in ways not exhausted by immediate or fixed regulation.
+- **Consciousness:** whether and how activity is accompanied by subjective experience.
 
-APS does not claim a final solution to consciousness itself. In particular, it does not claim to fully explain subjective experience, phenomenal consciousness, or why there is something it is like to be a conscious organism.
+These questions are related, but their conceptual association does not establish a universal developmental sequence or explanatory hierarchy.
 
-Instead, APS contributes a biologically grounded account of the organisational developments that make increasingly sophisticated forms of awareness possible.
+APS does not independently establish the material realisation, evolutionary origin, or organisational requirements of subjective experience. Nor does its conceptual framework establish that particular systems possess cognition, mind, or consciousness without the relevant evidence.
 
-Its central claim is therefore modest but important:
+The explanatory usefulness of APS depends upon what its application establishes in particular investigations and whether those contributions improve upon available alternatives.
 
-APS explains the pathway toward awareness. It does not claim a final solution to subjective experience.
+**Distinguishing what requires explanation is not equivalent to providing the explanation itself.**

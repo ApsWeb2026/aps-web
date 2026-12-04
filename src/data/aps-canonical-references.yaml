@@ -9988,3 +9988,122 @@ references:
     status: verified
     authority: Zone Books / Smithsonian Libraries
     verifiedDate: '2026-12-04'
+- id: pio-lopez-jawanda-levin-2026-aging
+  type: preprint
+  authors: Pio-Lopez, L., Jawanda, N., & Levin, M.
+  year: 2026
+  title: 'Theories of Aging: From Damage and Programmed Theories to Goal-Directedness'
+  repository: Preprints.org
+  doi: 10.20944/preprints202608.1219.v2
+  verification:
+    status: verified
+    authority: Preprints.org
+    verifiedDate: '2026-12-04'
+- id: nagel-1974-what-is-it-like-to-be-a-bat
+  type: journal-article
+  authors: Nagel, T.
+  year: 1974
+  title: 'What Is It Like to Be a Bat?'
+  journal: The Philosophical Review
+  volume: '83'
+  issue: '4'
+  pages: '435–450'
+  doi: 10.2307/2183914
+  verification:
+    status: verified
+    authority: JSTOR / Duke University Press
+    verifiedDate: '2026-12-04'
+- id: tononi-2008-consciousness-integrated-information
+  type: journal-article
+  authors: Tononi, G.
+  year: 2008
+  title: 'Consciousness as Integrated Information: A Provisional Manifesto'
+  journal: The Biological Bulletin
+  volume: '215'
+  issue: '3'
+  pages: '216–242'
+  doi: 10.2307/25470707
+  verification:
+    status: verified
+    authority: University of Chicago Press / PubMed
+    verifiedDate: '2026-12-04'
+- id: dehaene-changeux-2011-conscious-processing
+  type: journal-article
+  authors: Dehaene, S., & Changeux, J.-P.
+  year: 2011
+  title: 'Experimental and Theoretical Approaches to Conscious Processing'
+  journal: Neuron
+  volume: '70'
+  issue: '2'
+  pages: '200–227'
+  doi: 10.1016/j.neuron.2011.03.018
+  verification:
+    status: verified
+    authority: PubMed
+    verifiedDate: '2026-12-04'
+- id: birch-schnell-clayton-2020-dimensions-animal-consciousness
+  type: journal-article
+  authors: Birch, J., Schnell, A. K., & Clayton, N. S.
+  year: 2020
+  title: 'Dimensions of Animal Consciousness'
+  journal: Trends in Cognitive Sciences
+  volume: '24'
+  issue: '10'
+  pages: '789–801'
+  doi: 10.1016/j.tics.2020.07.007
+  verification:
+    status: verified
+    authority: PubMed / University of Cambridge
+    verifiedDate: '2026-12-04'
+- id: seth-bayne-2022-theories-consciousness
+  type: journal-article
+  authors: Seth, A. K., & Bayne, T.
+  year: 2022
+  title: 'Theories of Consciousness'
+  journal: Nature Reviews Neuroscience
+  volume: '23'
+  issue: '7'
+  pages: '439–452'
+  doi: 10.1038/s41583-022-00587-4
+  verification:
+    status: verified
+    authority: PubMed
+    verifiedDate: '2026-12-04'
+- id: cogitate-consortium-et-al-2025-adversarial-testing-consciousness
+  type: journal-article
+  authors: Cogitate Consortium, Ferrante, O., Gorska-Klimowska, U., et al.
+  year: 2025
+  title: 'Adversarial Testing of Global Neuronal Workspace and Integrated Information Theories of Consciousness'
+  journal: Nature
+  volume: '642'
+  issue: '8066'
+  pages: '133–142'
+  doi: 10.1038/s41586-025-08888-1
+  verification:
+    status: verified
+    authority: Nature / PubMed
+    verifiedDate: '2026-12-04'
+- id: reber-baluska-miller-2023-sentient-cell
+  type: book
+  authors: Reber, A. S., Baluška, F., & Miller, W. B., Jr.
+  year: 2023
+  title: 'The Sentient Cell: The Cellular Foundations of Consciousness'
+  publisher: Oxford University Press
+  doi: 10.1093/oso/9780198873211.001.0001
+  verification:
+    status: verified
+    authority: Oxford University Press
+    verifiedDate: '2026-12-04'
+- id: robinson-et-al-2024-cell-consciousness
+  type: journal-article
+  authors: Robinson, D. G., Mallatt, J., Peer, W. A., Sourjik, V., & Taiz, L.
+  year: 2024
+  title: 'Cell Consciousness: A Dissenting Opinion'
+  journal: EMBO Reports
+  volume: '25'
+  pages: '2162–2167'
+  doi: 10.1038/s44319-024-00127-4
+  verification:
+    status: verified
+    authority: EMBO Reports / Springer Nature
+    verifiedDate: '2026-12-04'

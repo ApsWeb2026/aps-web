@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-07
-revised: 2026-10-16
+revised: 2026-12-04
 cluster: diagnostics-and-empirical-tractability
 role: core
 
@@ -56,36 +56,11 @@ relatedArticles:
   - description-explanation-and-definition-in-biology
 
 references:
-  - id: jonas1966
-    authors: "Jonas, H."
-    year: 1966
-    title: "The Phenomenon of Life"
-    publisher: "Harper & Row"
-
-  - id: morenomossio2015
-    authors: "Moreno, A.; Mossio, M."
-    year: 2015
-    title: "Biological Autonomy: A Philosophical and Theoretical Enquiry"
-    publisher: "Springer"
-
-  - id: thompson2007
-    authors: "Thompson, E."
-    year: 2007
-    title: "Mind in Life"
-    publisher: "Harvard University Press"
-
-  - id: nicholsondupre2018
-    authors: "Nicholson, D. J.; Dupré, J. (Eds.)"
-    year: 2018
-    title: "Everything Flows: Towards a Processual Philosophy of Biology"
-    publisher: "Oxford University Press"
-
-  - id: pio-lopez-jawanda-levin-2026-aging
-    authors: "Pio-Lopez, L.; Jawanda, N.; Levin, M."
-    year: 2026
-    title: "Theories of Aging: From Damage and Programmed Theories to Goal-Directedness"
-    publisher: "Preprints.org"
-    doi: "10.20944/preprints202608.1219.v1"
+  - jonas-1966-phenomenon-life
+  - moreno-mossio-2015-biological-autonomy
+  - thompson-2007-mind-in-life
+  - nicholson-dupre-2018-everything-flows
+  - pio-lopez-jawanda-levin-2026-aging
 ---
 
 ## Introduction
@@ -132,7 +107,9 @@ Breakdown is more extensive than malfunction. Whereas malfunction concerns impai
 
 This transition from local dysfunction toward systemic vulnerability occurs in many biological conditions, including chronic disease, progressive degeneration, ageing, and other forms of sustained deterioration. Such cases are especially informative because they show that biological failure need not consist in the instantaneous loss of a single indispensable component. It can instead arise through progressive alteration of relations that normally enable continuing regulation, compensation, and repair.
 
-A recent preprint proposes ageing as a loss of goal-directed alignment among cellular collectives after developmental morphogenetic goals have been achieved (Pio-Lopez, Jawanda, and Levin 2026). Although formulated in terms of multiscale collective intelligence and cybernetic goal-directedness rather than APS organisation, the proposal provides a useful comparative case: it treats ageing as progressive failure of coordinated biological organisation rather than simply accumulated component damage. Whether this account provides explanatory gain over damage-based and programmatic theories—and whether an APS analysis adds anything further—remains an empirical and comparative question.
+Pio-Lopez, Jawanda, and Levin (2026), in a revised preprint, propose an account of ageing centred on the progressive loss of coordinated goal-directed activity among cellular collectives following development. Their hypothesis places organisational deterioration within a cybernetic and cognitive interpretation of multicellular systems, offering an alternative to explanations centred primarily on accumulated damage or evolutionary programming.
+
+For APS, the proposal provides a useful comparative case because it directs attention towards the relationships through which coordinated biological activity is maintained or impaired. However, the identification of organisational deterioration does not independently establish that its underlying explanation requires cognitive or goal-directed organisation. Whether the proposed account explains phenomena not adequately captured by established theories of ageing, and whether APS contributes any further explanatory content, remain empirical and comparative questions.
 
 APS interprets breakdown more generally as erosion of the organisation through which continued persistence is maintained. Within the framework's account of life, this can include deterioration in relations contributing to constraint closure: the mutually sustaining organisation through which the system maintains and re-establishes conditions of its own persistence becomes increasingly unstable. This does not imply that every case of deterioration has the same mechanism or that organisational description can replace detailed biological explanation. It identifies the explanatory problem to be investigated: which materially realised dependencies are failing, how their failure propagates through the organisation, and what difference this makes to the system's capacity to continue.
 
@@ -170,19 +147,14 @@ Continuity, however, does not establish equivalence. Living systems are distingu
 
 Malfunction, breakdown, and death can therefore be understood as graded relations to organised persistence. Malfunction concerns failure within an organisation that continues to persist; breakdown concerns erosion of the capacity through which that persistence is maintained; death concerns collapse of the living organisation itself. These distinctions are explanatory rather than merely terminological because they identify different relations between local activity, systemic organisation, and continued viability.
 
-<figure class="aps-diagram aps-diagram--wide">
-
-  <img
-    src="/assets/diagrams/diagnosis-visual.png"
-    alt="APS failure dynamics across malfunction, breakdown, recovery, resilience, and death"
-    loading="lazy"
-  />
-
-  <figcaption>
-    <strong>Figure F5. Failure Dynamics in Viability-Oriented Systems.</strong>
-    Within APS, malfunction, breakdown, resilience, recovery, and death represent different organisational states within the continuity dynamics of living systems. Biological failure therefore reveals how viability-oriented organisation is sustained, destabilised, compensated, or lost across spatial and temporal extents.
+<figure class="aps-diagram">
+  <a href="/assets/diagrams/diagnosis-visual.png" target="_blank" rel="noopener">
+    <img src="/assets/diagrams/diagnosis-visual.png" alt="Investigative questions, methods, responses to perturbation, evidential considerations, and provisional interpretations relevant to organised persistence." loading="lazy" />
+  </a>
+  <figcaption class="aps-diagram-caption">
+    <strong>Figure F5. Investigating Organised Persistence Under Perturbation.</strong>
+    Responses to disruption can provide evidence concerning organisational dependencies, compensatory capacities, vulnerability, and breakdown. What these responses establish depends upon the system, the explanatory question, and the adequacy of the investigation.
   </figcaption>
-
 </figure>
 
 APS therefore approaches malfunction, deterioration, and death not as external interruptions imposed upon otherwise complete systems, but as intrinsic possibilities of viability-oriented organisation. Failure dynamics can reveal the conditions under which living systems sustain continuity, reorganise under perturbation, progressively lose compensatory capacity, or ultimately cease to maintain themselves as integrated biological organisations.

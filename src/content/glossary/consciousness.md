@@ -6,24 +6,24 @@ type: glossary
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-17
-revised: 2026-06-15
+revised: 2026-12-04
 cluster: cognition-and-mind
 
 definition: >
-  In APS, consciousness refers to highly integrated forms of cognition in
-  which evaluative activity becomes unified, temporally extended, and
-  experientially organised relative to the world and the system itself.
-  Consciousness is a specialised organisational development within life rather
-  than the defining basis of biological organisation.
+  Consciousness is subjective experience.
 
 inBrief: >
-  Consciousness is a specialised and highly integrated mode of cognition
-  emerging within some viability-oriented living systems.
+  Consciousness concerns whether and how conditions, events, or activities
+  are experienced by a system. Within APS, it is distinguished from the
+  biological and cognitive organisation through which it may be realised.
+  Its attribution requires evidence beyond the identification of agency,
+  evaluation, cognition, intelligence, or organisational integration alone.
 
 seeAlso:
   - cognition
   - intelligence
   - biological-agency
+  - significance
   - evaluation
   - semiosis
   - meaning
@@ -34,11 +34,9 @@ seeAlso:
   - viability-orientation
   - persistence
   - adaptation
-  - consciousness-an-aps-clarification
-  - can-ai-be-alive-an-aps-clarification
 
 relatedArticles:
-  - aps-architecture-map
+  - consciousness-an-aps-clarification
   - cognition-where-does-it-belong-in-biology
   - why-life-is-not-intelligence-an-aps-clarification
   - why-life-is-not-information-processing
@@ -47,337 +45,77 @@ relatedArticles:
   - semiosis-how-differences-come-to-matter-in-living-systems
   - meaning-in-biology-an-aps-clarification
   - representation-when-and-whether-it-arises-in-biological-systems
-  - consciousness-an-aps-clarification
   - can-ai-be-alive-an-aps-clarification
+  - explanatory-grammar
+  - is-all-life-sentient-an-aps-response
 
 references:
-  - id: nagel1974
-    authors: "Nagel, T."
-    year: 1974
-    title: "What Is It Like to Be a Bat?"
-    journal: "Philosophical Review"
-    volume: "83"
-    pages: "435–450"
-
-  - id: varela1991
-    authors: "Varela, F. J., Thompson, E., & Rosch, E."
-    year: 1991
-    title: "The Embodied Mind"
-    source: "MIT Press"
-
-  - id: thompson2007
-    authors: "Thompson, E."
-    year: 2007
-    title: "Mind in Life"
-    source: "Harvard University Press"
-
-  - id: tononi2008
-    authors: "Tononi, G."
-    year: 2008
-    title: "Consciousness as Integrated Information"
-    journal: "Biological Bulletin"
-    volume: "215"
-    pages: "216–242"
-
-  - id: dehaene2014
-    authors: "Dehaene, S."
-    year: 2014
-    title: "Consciousness and the Brain"
-    source: "Viking"
-
-  - id: seth2021
-    authors: "Seth, A."
-    year: 2021
-    title: "Being You"
-    source: "Dutton"
-
-  - id: thompson2015
-    authors: "Thompson, E."
-    year: 2015
-    title: "Waking, Dreaming, Being"
-    source: "Columbia University Press"
+  - nagel-1974-what-is-it-like-to-be-a-bat
+  - chalmers-1995-facing-consciousness
+  - birch-schnell-clayton-2020-dimensions-animal-consciousness
+  - seth-bayne-2022-theories-consciousness
+  - butlin-et-al-2026-consciousness-indicators
 ---
 
 ## Conventional Framing
 
-Consciousness is commonly associated with:
-- subjective experience;
-- awareness;
-- feeling;
-- self-awareness;
-- or phenomenal states.
+Consciousness is commonly associated with awareness, feeling, perception, and subjective experience. The term is also used in clinical and cognitive contexts to refer to wakefulness, responsiveness, or the accessibility of information for reasoning and action.
 
-Many philosophical and scientific discussions treat consciousness as one of the deepest explanatory problems in biology and cognition.
+Within APS, consciousness is used primarily in its phenomenal sense: the presence of subjective experience. This follows the distinction emphasised by Nagel (1974) between the objective characterisation of a system and the subjective character of its experience.
 
-In some approaches, consciousness is treated as:
-- the defining feature of mind;
-- the basis of cognition;
-- the distinguishing feature of higher organisms;
-- or even the foundation of life itself.
+APS distinguishes consciousness from sentience. **Sentience is the capacity for subjective experience, whereas consciousness is experience itself.** Although these terms are sometimes used interchangeably in the scholarly literature, APS adopts this distinction to separate the capacity for experience from its occurrence. See [Is All Life Sentient? An APS Response](/articles/is-all-life-sentient-an-aps-response/).
 
-APS rejects these explanatory conflations.
+## The APS Clarification
 
-## The APS Reframing
+APS distinguishes consciousness from the biological and cognitive organisation through which it may be realised.
 
-APS does not treat consciousness as the defining basis of life.
+Biological agency concerns viability-oriented organisational activity. Such activity can be investigated without presupposing subjective experience. Cognition concerns the organisation of biological significance across time, subject to the fuller APS criterion distinguishing cognitive organisation from immediate or fixed regulation.
 
-Living systems are fundamentally viability-oriented, self-maintaining organisations whose activity sustains the conditions of their own persistence.
-
-Most living systems exhibit:
-- agency;
-- evaluation;
-- semiosis;
-- adaptation;
-- and forms of cognition
-
-without exhibiting consciousness.
-
-APS therefore distinguishes:
-- agency;
-- cognition;
-- intelligence;
-- and consciousness
-
-rather than collapsing them into a single category.
-
-Within APS, consciousness occupies a downstream position within biological organisation:
-
-viability  
-↓  
-agency  
-↓  
-evaluation  
-↓  
-semiosis  
-↓  
-meaning  
-↓  
-information  
-↓  
-representation  
-↓  
-cognition  
-↓  
-intelligence  
-↓  
-consciousness
-
-Agency refers to persistence-maintaining activity.
-
-Evaluation modulates activity relative to viability conditions.
-
-Semiosis structures meaningful differentiation within that activity.
-
-Cognition emerges where evaluative organisation becomes increasingly integrated and temporally extended.
-
-Intelligence refers to specialised forms of flexible problem-solving, abstraction, and behavioural coordination.
-
-Consciousness refers to highly integrated forms of cognition in which evaluative organisation becomes unified, temporally extended, and experientially organised relative to the system and its world.
-
-> **Where this concept fits:** Consciousness is treated within APS as a specialised and highly integrated organisational development within some cognitive systems rather than as the defining basis of life itself. It emerges only within already existing viability-oriented systems grounded in agency, evaluation, semiosis, cognition, and persistence-maintaining organisation. For the broader structure of APS, see *APS Architecture Map — Navigating the Framework*.
-
-APS consequently treats consciousness not as the foundation of biology, but as one possible development within biological organisation.
-
-## Why the Distinction Matters
-
-APS distinguishes consciousness from life in order to avoid:
-- anthropomorphic interpretations of biology;
-- collapsing all cognition into conscious experience;
-- treating awareness as the basis of biological organisation;
-- or projecting human forms of subjectivity onto all living systems.
-
-This distinction is especially important in discussions of:
-- artificial intelligence;
-- animal cognition;
-- plant cognition;
-- minimal cognition;
-- adaptive behaviour;
-- and biological agency.
-
-Without these distinctions, biology risks becoming organised around psychologically inflated explanatory categories.
-
-APS instead grounds explanation in viability-oriented organisation.
-
-## Consciousness Presupposes Life
-
-Consciousness presupposes an already existing living system.
-
-A conscious organism must already:
-- maintain organisational integrity;
-- regulate internal conditions;
-- coordinate activity across time;
-- sustain behavioural organisation;
-- and persist as a viability-oriented system.
-
-These conditions are not generated by consciousness itself.
-
-They are prerequisites for it.
-
-APS therefore reverses a common explanatory assumption.
-
-Consciousness does not explain why living systems exist.
-
-Rather, consciousness becomes possible only within already existing systems capable of sustaining integrated evaluative organisation across time.
-
-## Consciousness and Evaluation
-
-APS grounds consciousness in evaluation rather than detached representation or computation alone.
-
-Living systems continuously modulate activity relative to conditions affecting viable persistence.
-
-Consciousness emerges only where this evaluative organisation becomes:
-- highly integrated;
-- temporally extended;
-- behaviourally coordinated;
-- and experientially unified.
-
-Consciousness therefore depends upon sophisticated forms of viability-oriented evaluation already organisationally established within the system.
-
-Evaluation is biologically prior to consciousness.
-
-## Consciousness and Semiosis
-
-Consciousness develops from increasingly integrated forms of semiosis.
-
-Semiosis structures how differences become biologically meaningful relative to viability constraints.
-
-Consciousness emerges only where such meaningful differentiation becomes:
-- globally integrated;
-- experientially coordinated;
-- temporally extended;
-- and behaviourally unified.
-
-Consciousness is therefore not separate from semiosis but a specialised and highly integrated development of it.
-
-APS consequently approaches consciousness as organisationally continuous with meaning, semiosis, and cognition rather than as an isolated metaphysical substance.
-
-## Consciousness and Cognition
-
-APS distinguishes cognition from consciousness.
-
-Many systems may exhibit:
-- evaluation;
-- semiosis;
-- adaptive coordination;
-- behavioural flexibility;
-- learning;
-- and temporally extended regulation
-
-without exhibiting consciousness.
-
-Cognition concerns the integrated organisation of evaluative activity relative to viability across time and context.
-
-Consciousness concerns a further level of integration in which such organisation becomes experientially unified relative to the system and its world.
-
-Consciousness is therefore one possible organisational development within cognition rather than cognition’s defining basis.
+Neither the identification of biological agency nor the identification of cognition independently establishes consciousness.
 
 [[box:what-aps-means-by-cognition]]
 
-## Consciousness and Intelligence
+This distinction does not imply that consciousness is unrelated to biological organisation. Rather, it requires that the relationships between experience and the processes, capacities, and organisational conditions associated with it be established through investigation.
 
-APS also distinguishes consciousness from intelligence.
+> ***Where This Concept Fits:*** Consciousness identifies a distinguishable explanatory concern within the APS explanatory grammar. It is neither a defining property of biological agency nor an established culmination of a universal sequence of cognitive developments. For the extended scholarly discussion, see [Consciousness — An APS Clarification](/articles/consciousness-an-aps-clarification/).
 
-Intelligence refers to specialised capacities such as:
-- abstraction;
-- symbolic manipulation;
-- strategic reasoning;
-- flexible problem-solving;
-- and behavioural optimisation.
+## Consciousness and Related Concepts
 
-A system may therefore:
-- exhibit intelligence without consciousness;
-- consciousness without sophisticated symbolic intelligence;
-- or cognition without either.
+- **Biological agency:** viability-oriented organisational activity.
+- **Biological significance:** the relevance of conditions, events, activities, or possibilities relative to viability.
+- **Evaluation:** the modulation of activity relative to viability.
+- **Semiosis:** the organisation through which differences function as signs.
+- **Meaning:** the interpretive organisation of significance.
+- **Cognition:** the organisation of biological significance across time, subject to the fuller APS cognitive criterion.
+- **Intelligence:** capacities associated with flexible and effective problem-solving.
+- **Consciousness:** subjective experience.
 
-These distinctions are essential because contemporary discourse frequently collapses:
-- intelligence;
-- consciousness;
-- cognition;
-- and life
+These concepts identify different explanatory concerns. Their relationships depend upon the phenomenon under investigation and must not be inferred from their conceptual association alone.
 
-into a single undifferentiated hierarchy.
+## Attribution and Explanation
 
-APS rejects this inflationary tendency.
+Establishing that a system exhibits behavioural flexibility, learning, information integration, representation, or coordinated activity does not independently establish that the system is conscious.
 
-## Consciousness and Representation
+Consciousness research investigates the evidential significance of such properties, the material and organisational conditions associated with experience, and the relationships between experience and biological or cognitive activity.
 
-Consciousness may involve representational organisation, but consciousness is not reducible to representation alone.
+Contemporary research distinguishes multiple dimensions of animal consciousness rather than assuming a single scale of experiential complexity (Birch et al. 2020). Competing theories also differ in their accounts of the processes and organisational properties relevant to experience (Seth and Bayne 2022).
 
-Representation concerns the stabilisation of evaluative organisation across absent, delayed, or non-immediate conditions.
-
-Consciousness concerns the highly integrated experiential organisation of such activity.
-
-APS therefore rejects the idea that consciousness can be explained solely through symbolic representation, informational encoding, or computational modelling detached from viability-oriented organisation.
-
-## Consciousness Is Not Universal
-
-APS does not treat consciousness as a universal property of life.
-
-Living systems exhibit radically different degrees of:
-- evaluative integration;
-- behavioural coordination;
-- temporal depth;
-- representational organisation;
-- and cognitive complexity.
-
-Many living systems are alive without any compelling reason to attribute consciousness to them.
-
-APS therefore rejects:
-- anthropomorphic inflation;
-- unrestricted panpsychism;
-- and the assumption that all biological responsiveness is conscious experience.
-
-Consciousness emerges only under specific organisational conditions within some forms of highly integrated cognition.
-
-## Consciousness and Artificial Systems
-
-Artificial systems may exhibit:
-- sophisticated optimisation;
-- adaptive coordination;
-- symbolic processing;
-- and intelligence-like behaviour.
-
-However, such capacities do not by themselves establish consciousness.
-
-APS argues that consciousness depends upon highly integrated forms of viability-oriented evaluative organisation embedded within living systems.
-
-Current artificial systems generally lack:
-- endogenous persistence;
-- viability-oriented self-maintenance;
-- biological normativity;
-- and the organisational continuity characteristic of living systems.
-
-APS therefore rejects the assumption that sufficiently advanced computation alone automatically generates consciousness.
-
-For related discussion, see *Why AI Is Not Biological Agency* and *Can AI Be Alive?*
+The identification of a potential indicator of consciousness must therefore be distinguished from the establishment of a necessary or sufficient condition for experience.
 
 [[box:aps-box-definition-diagnosis-and-evidence]]
 
+## Consciousness and Artificial Systems
+
+APS distinguishes the organisation of living systems from the functional and computational capacities of artificial systems.
+
+However, whether consciousness necessarily requires biological organisation remains an open question. Theory-derived indicators can inform assessments of artificial consciousness without independently resolving the conditions sufficient for subjective experience (Butlin et al. 2026).
+
+Neither sophisticated computational performance nor the absence of biological agency independently resolves whether an artificial system is conscious.
+
 ## The APS Perspective
 
-APS does not deny consciousness.
+APS does not treat consciousness as the defining basis of life, nor does it assume that subjective experience follows automatically from increasingly complex biological or cognitive organisation.
 
-It situates it within biology.
+The distinction between explaining cognitive and behavioural capacities and explaining subjective experience remains a substantive philosophical and scientific concern (Chalmers 1995).
 
-Consciousness is understood as:
-- a specialised organisational development within life;
-- emerging from highly integrated cognition;
-- grounded in evaluation and semiosis;
-- dependent upon viability-oriented persistence;
-- and continuous with broader biological organisation.
-
-Consciousness therefore belongs within the explanatory grammar governing biological systems more generally:
-- agency;
-- process;
-- scale;
-- viability;
-- evaluation;
-- semiosis;
-- meaning;
-- cognition;
-- intelligence;
-- and persistence.
-
-Life is not consciousness.
-
-Consciousness is one possible development within already existing viability-oriented life.
+**Consciousness concerns experience itself. Establishing the organisation through which experience is realised requires further explanation.**
