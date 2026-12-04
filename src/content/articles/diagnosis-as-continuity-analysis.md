@@ -6,27 +6,31 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-22
-revised: 2026-10-16
-cluster:  diagnostics-and-empirical-tractability
+revised: 2026-12-04
+cluster: diagnostics-and-empirical-tractability
 role: clarification
 
 abstract: >
-  This article develops an APS account of diagnosis as the analysis of
-  continuity, perturbation, compensation, resilience, and reorganisation
-  within viability-oriented systems. Diagnosis is not treated merely as the
-  identification of isolated defects or symptoms, but as the investigation of
-  how temporally organised persistence succeeds, destabilises, compensates,
-  recovers, or fails across interacting biological processes and scales. APS
-  therefore reconstructs diagnosis around continuity analysis within
-  dynamically organised living systems.
+  Identifying a biological malfunction is not necessarily equivalent to
+  explaining its consequences for living organisation. This article develops
+  diagnosis as the investigation of organised persistence under conditions
+  of impairment, perturbation, compensation, and transformation. Drawing on
+  physiological regulation, biological normativity, organisational accounts
+  of function, resilience, and mechanistic explanation, it distinguishes
+  functional impairment from organisational dependence, compensatory capacity,
+  and the maintenance or loss of biological continuity. APS provides an
+  explanatory grammar through which these diagnostic questions and their
+  evidential relationships can be articulated without presupposing a universal
+  diagnostic sequence or claiming superiority over established approaches.
 
 keyPoints:
-  - Diagnosis concerns continuity analysis within viability-oriented organised persistence.
-  - Biological dysfunction is disruption within persistence-maintaining organisation.
-  - Diagnosis must analyse perturbation, compensation, resilience, and recovery across interacting scales and timescales.
-  - Pathology cannot always be reduced to isolated local defects.
-  - Ecological, developmental, physiological, behavioural, and evolutionary continuity all contribute to diagnosis.
-  - APS reconstructs diagnosis as the analysis of continuity destabilisation and reorganisation within living systems.
+  - Identifying a malfunction and explaining its consequences for organised persistence are distinct explanatory responsibilities.
+  - Statistical abnormality does not independently establish biological dysfunction.
+  - Functional impairment need not entail the immediate disruption or loss of organised persistence.
+  - Perturbation can reveal organisational dependencies, but their explanatory significance requires investigation.
+  - Compensation, resilience, and recovery concern distinguishable relationships between biological continuity and change.
+  - Diagnostic evidence for an investigator need not function as a sign within the biological system being investigated.
+  - APS organises diagnostic questions without predetermining their empirical answers or establishing comparative explanatory gain.
 
 relatedGlossaryTerms:
   - diagnosis
@@ -60,459 +64,289 @@ relatedArticles:
   - what-is-aps
 
 references:
-  - id: cannon1932
-    authors: "Cannon, W. B."
-    year: 1932
-    title: "The Wisdom of the Body"
-    source: "W. W. Norton"
-
-  - id: canguilhem1991
-    authors: "Canguilhem, G."
-    year: 1991
-    title: "The Normal and the Pathological"
-    source: "Zone Books"
-
-  - id: engel1977
-    authors: "Engel, G. L."
-    year: 1977
-    title: "The Need for a New Medical Model"
-    journal: "Science"
-    volume: "196"
-    issue: "4286"
-    pages: "129–136"
-
-  - id: moreno2015
-    authors: "Moreno, A., & Mossio, M."
-    year: 2015
-    title: "Biological Autonomy"
-    source: "Springer"
-
-  - id: nicholson2019
-    authors: "Nicholson, D. J., & Dupré, J."
-    year: 2019
-    title: "Everything Flows"
-    source: "Oxford University Press"
-
-  - id: deacon2011
-    authors: "Deacon, T. W."
-    year: 2011
-    title: "Incomplete Nature"
-    source: "W. W. Norton"
+  - cannon-1929-physiological-homeostasis
+  - holling-1973-resilience-stability
+  - canguilhem-1991-normal-pathological
+  - machamer-darden-craver-2000-mechanisms
+  - woodward-2003-making-things-happen
+  - mossio-saborido-moreno-2009-functions
+  - moreno-mossio-2015-biological-autonomy
+  - montevil-mossio-2015-closure-constraints
+  - nicholson-dupre-2018-everything-flows
+  - bich-bechtel-2021-mechanism-autonomy-explanation
+  - barandiaran-2026-organizational-accounts-malfunction
+  - spencer-2026-agency-defining-activity-life
 ---
 
-# Diagnosis as Continuity Analysis
+> ***Where This Article Fits:*** This article develops the organisational interpretation of biological diagnosis. Whereas *APS Diagnostics* examines the scientific foundations and evidential responsibilities of diagnostic investigation, and *[How to Diagnose a Biological System](/articles/how-to-diagnose-a-biological-system/)* develops its practical methodology, the present article examines what diagnostic evidence can establish about the maintenance, disruption, transformation, recovery, or loss of living organisation. It connects diagnostic investigation with the accounts of biological continuity developed in *[Persistence — Organised Continuity Through Time](/articles/persistence-organised-continuity-through-time/)* and *[Temporal Organisation and Organised Persistence](/articles/temporal-organisation-and-organised-persistence/)*.
 
-> **Where this article fits:** This article develops the diagnostic implications of APS. Diagnosis is treated not as the isolated detection of defects within static systems, but as the analysis of continuity, perturbation, resilience, compensation, and reorganisation within temporally organised viability-oriented living systems. For the broader temporal architecture underlying APS, see *Temporal Organisation and Organised Persistence*, *Persistence — Organised Continuity Through Time*, and *Adaptation — How Living Systems Sustain Themselves Through Change*.
+## Introduction
 
-Diagnosis is often understood as the identification of:
-- malfunction;
-- pathology;
-- abnormality;
-- or defective components.
+A biological system may continue functioning despite the impairment of one of its components. Conversely, its individual components may remain capable of performing their characteristic activities while the coordination upon which the system depends becomes progressively compromised. Neither circumstance is unusual in biology, yet both illustrate an important distinction between identifying a malfunction and explaining its consequences for living organisation.
 
-Within many conventional frameworks:
-- symptoms are isolated;
-- mechanisms are localised;
-- and diagnosis becomes the classification of discrete abnormalities within otherwise stable systems.
+Consider a physiological disturbance that reduces the effectiveness of a regulatory mechanism. Other mechanisms may compensate sufficiently to preserve the conditions necessary for continued functioning. The initial impairment remains, but its organisational consequences have changed. Alternatively, compensation may conceal a developing vulnerability that becomes apparent only when environmental conditions change or further demands are placed upon the system.
 
-APS reconstructs diagnosis more fundamentally.
+Diagnosis can therefore involve several explanatory responsibilities. Establishing that an activity is impaired is one achievement; identifying its causes is another. Determining what depends upon that activity, whether other processes can compensate for its impairment, and what these relationships imply for the continued organisation of the system introduces further questions.
 
-Living systems are not static assemblies of parts.
+These distinctions are familiar within physiology, pathology, ecology, and systems biology. Cannon's (1929) account of physiological homeostasis, for example, already directs attention towards the coordinated regulation of conditions necessary for continued functioning. Organisational approaches to biological autonomy similarly investigate the dependencies through which living systems maintain themselves (Moreno & Mossio 2015).
 
-They are dynamically organised systems sustaining viable continuity across time.
+APS brings these concerns together through its distinction between biological agency, understood as viability-oriented organisational activity, and organised persistence, understood as the continuity of living organisation through change (Spencer 2026).
 
-Diagnosis therefore concerns:
+The contribution proposed here is not a replacement for established diagnostic science. It is an explanatory grammar through which the different questions involved in diagnosing living organisation can be distinguished and their relationships investigated.
 
-> the analysis of continuity, perturbation, compensation, resilience, destabilisation, and reorganisation within persistence-maintaining systems.
+**Identifying what has malfunctioned is not necessarily equivalent to explaining how that malfunction affects the continuity of living organisation.**
 
-This changes the meaning of biological dysfunction itself.
+## Diagnosis, Classification, and Explanation
 
-A failure matters biologically not merely because a component deviates from statistical normality, but because organised continuity becomes disrupted.
+Classification and diagnosis are closely related activities, but they need not have identical explanatory objectives. Classification may establish that a system exhibits the characteristics associated with a recognised condition. Diagnosis may identify that condition in a particular case, determine its causes, or establish the processes through which it develops. Where the explanatory question concerns organised persistence, diagnostic investigation may additionally examine the consequences of the condition for the maintenance of living organisation.
+
+A classification can be scientifically informative without providing a complete explanation of the phenomenon classified. Identifying a physiological disorder may establish its characteristic manifestations, relevant mechanisms, and expected course. Nevertheless, systems exhibiting the same disorder may differ substantially in their capacity to compensate for it, their susceptibility to additional disturbances, and their prospects for recovery.
+
+Such differences need not indicate that the original classification is inadequate. Rather, they may reflect differences between the explanatory questions being addressed. A classification concerned with the identification of a particular disorder need not independently explain every consequence of that disorder for the organisation of the affected system.
+
+Mechanistic explanation is central to many diagnostic investigations because it establishes how relevant activities and interactions produce particular phenomena (Machamer, Darden & Craver 2000). Where the explanatory target is the impairment of a mechanism, an adequate mechanistic account may be sufficient. Where the target concerns the continued organisation of the system in which that mechanism participates, further relationships may require investigation.
+
+The distinction is therefore not between mechanistic diagnosis and organisational diagnosis as competing approaches. It is between explanatory targets that may require different, although frequently complementary, forms of evidence.
+
+Continuity analysis designates the investigation of those diagnostic questions concerned with the maintenance, transformation, disruption, recovery, or loss of living organisation. Its relevance depends upon the phenomenon being investigated and the explanatory responsibilities of the diagnosis.
+
+## Dysfunction, Normality, and Viability
+
+The identification of dysfunction raises a problem that cannot be resolved by statistical description alone. An unusual biological characteristic is not necessarily pathological, just as a characteristic that occurs frequently within a population is not necessarily conducive to the continued functioning of every individual exhibiting it.
+
+Canguilhem's (1991) examination of the normal and the pathological provides an important philosophical background to this distinction. Biological normality cannot be understood adequately through statistical frequency without considering the relationship between an organism, its conditions of existence, and its capacities for living under those conditions.
+
+This does not diminish the importance of statistical evidence. Population distributions, reference intervals, and characteristic physiological ranges can provide indispensable diagnostic information. Their interpretation, however, requires an account of what the measured differences indicate about the system and the explanatory question under investigation.
+
+Organisational accounts of biological function offer a complementary perspective by examining the contributions that activities and structures make to the maintenance of the organisation in which they participate (Mossio, Saborido & Moreno 2009). Contemporary discussions of malfunction within organisational biology further establish the relevance of distinguishing functional attribution from the identification of impaired functioning (Barandiaran 2026).
+
+For APS, viability provides a context within which the biological significance of such impairments can be investigated. A disturbance may matter because it compromises a regulatory capacity, increases vulnerability to environmental change, restricts developmental possibilities, or alters the conditions under which other activities can continue. Its significance is not exhausted by the presence of an abnormality, nor does every abnormality necessarily threaten the persistence of the system.
+
+The relationship between dysfunction and viability must consequently be established rather than assumed. An impaired activity may have little immediate effect upon continued organisation because other activities compensate for it. Conversely, apparently minor disturbances may have substantial consequences where they affect relationships upon which several organisational processes depend.
+
+**Functional impairment, reduced viability, and the loss of organised persistence are distinguishable biological conditions. Evidence for one does not independently establish the others.**
 
 [[box:failure-reveals-organisation]]
 
-# Diagnosis and Organised Persistence
+## Organised Persistence as an Explanandum
 
-Living systems persist through ongoing coordination across:
-- metabolism;
-- regulation;
-- development;
-- ecological interaction;
-- behavioural organisation;
-- semiosis;
-- adaptation;
-- and continuity-producing organisation.
+Living systems maintain their organisation through continuing material and physiological activity. Their persistence does not consist simply in the preservation of an unchanged collection of components. Material turnover, regulation, development, and interactions with the environment may all contribute to continuity through change.
 
-Diagnosis therefore concerns the integrity of persistence-maintaining continuity.
+Process-oriented approaches to biology have emphasised the importance of understanding organisms as dynamically maintained organisations rather than as static material objects (Nicholson & Dupré 2018). Organisational theories of biological autonomy and constraint closure provide more specific accounts of the dependencies through which such organisation is maintained (Moreno & Mossio 2015; Montévil & Mossio 2015).
 
-APS consequently approaches diagnosis as:
+Within APS, organised persistence identifies an explanatory target that becomes particularly important when diagnosis concerns the consequences of biological disturbance. The investigator must establish what continuity is at issue, the conditions under which it is maintained, and the relationships through which its maintenance becomes vulnerable or resilient.
 
-> continuity analysis within viability-oriented organised persistence.
+Four complementary questions help distinguish the principal explanatory responsibilities involved:
 
-This means diagnosis investigates:
-- how continuity is maintained;
-- where continuity destabilises;
-- how systems compensate;
-- how resilience reorganises continuity;
-- and whether viable persistence can recover successfully under perturbation.
+- **Functional impairment:** What activity, capacity, structure, or relationship has been impaired, and what evidence establishes that impairment?
+- **Organisational dependence:** What other activities, constraints, or conditions depend upon the impaired activity or relationship?
+- **Compensatory capacity:** What alternative activities or organisational relationships can sustain functioning despite the impairment?
+- **Organised persistence:** What continuity is maintained, transformed, restored, or lost, and under what conditions?
 
-<div class="aps-diagram">
-  <a href="/assets/diagrams/diagnosis-visual.png" target="_blank" rel="noopener">
-    <img
-      src="/assets/diagrams/diagnosis-visual.png"
-      alt="Diagnosis as continuity analysis within organised persistence"
-      loading="lazy"
-    />
+These questions do not constitute successive stages through which every diagnostic investigation must proceed. A study may begin with an observed change in organisational continuity and investigate its underlying dependencies. Another may begin with a known impairment and examine its consequences. In either case, the relationships between the questions depend upon the system, the explanatory target, and the available evidence.
+
+<figure class="aps-diagram">
+  <a href="/assets/diagrams/diagnosis-continuity-visual.png" target="_blank" rel="noopener">
+    <img src="/assets/diagrams/diagnosis-continuity-visual.png" alt="Four complementary dimensions of diagnostic investigation concerning the maintenance, disruption, recovery, and organisational dependencies of biological continuity." loading="lazy" />
   </a>
+  <figcaption class="aps-diagram-caption">
+    <strong>Figure 1. Diagnosis as the Investigation of Biological Continuity.</strong>
+    Diagnostic investigation may distinguish the maintenance of living organisation, its disruption, its recovery, and the dependencies through which these conditions arise. Their relationships must be established through investigation rather than inferred from their conceptual association.
+  </figcaption>
+</figure>
 
-  <p class="aps-diagram-caption">
-    <strong>Primary Diagnosis Visual.</strong>
-    APS interprets diagnosis as the analysis of continuity, perturbation, resilience, malfunction, and reorganisation within viability-oriented systems. Biological dysfunction becomes intelligible through disruptions to persistence-maintaining organisation distributed across multiple interacting scales and processes.
-  </p>
-</div>
+Continuity analysis thus concerns more than whether a system remains present or alive at a particular moment. It may examine changes in the conditions supporting persistence, the capacities available for responding to further disturbances, and the extent to which organisational relationships have been maintained or transformed.
 
-Diagnosis therefore extends beyond:
-- isolated symptoms;
-- local defects;
-- or static pathological classification.
+These investigations require explicit criteria for the continuity under consideration. Continued metabolic activity, preservation of a particular physiological capacity, recovery of developmental organisation, and maintenance of an organism's viability are related but non-equivalent outcomes.
 
-It concerns the organisational dynamics through which living systems sustain, destabilise, compensate, recover, or fail to sustain viable continuity across time.
+## Perturbation and Organisational Dependence
 
-# Perturbation Reveals Organisation
+The relationships sustaining biological organisation are not always evident under conditions of relatively stable functioning. A regulatory process may appear dispensable because other activities compensate for its absence, while the importance of a particular organisational dependency may become apparent only under specific environmental or physiological conditions.
 
-Stable systems often conceal organisational dependency.
+Perturbation can therefore provide a means of investigating organisational dependence. Experimental interventions, naturally occurring disturbances, and comparisons between altered and relatively undisturbed conditions may reveal relationships that are difficult to identify through observation alone.
 
-Perturbation reveals it.
+Interventionist approaches to causal explanation emphasise the importance of establishing how changes in one variable make a difference to another under specified conditions (Woodward 2003). Mechanistic investigation similarly uses disturbances and interventions to examine the activities and interactions responsible for particular phenomena.
 
-Disruption may expose:
-- hidden regulatory dependencies;
-- ecological vulnerabilities;
-- developmental constraints;
-- adaptive limits;
-- continuity fragilities;
-- and resilience capacities.
+The organisational interpretation of perturbation requires attention to the explanatory target. Establishing that an intervention changes a physiological variable does not independently establish that the affected process is necessary for the persistence of the organism. Such a conclusion may require evidence concerning alternative regulatory mechanisms, environmental conditions, the duration of the disturbance, and its consequences for other organisational relationships.
 
-Diagnosis therefore becomes possible because organised persistence possesses structure.
+Consider a regulatory process that can be experimentally inhibited without producing an immediate change in the variable it normally helps regulate. One possible interpretation is that the process makes no important contribution under the conditions examined. Another is that alternative processes compensate for its inhibition. Distinguishing these interpretations requires further investigation rather than an inference from the absence of an observable disturbance alone.
 
-Systems fail in patterned ways precisely because persistence depends upon coordinated continuity across interacting organisational domains.
-
-APS consequently treats perturbation not as accidental noise, but as diagnostically revealing.
+Conversely, a substantial response to perturbation may reveal sensitivity to an intervention without establishing that the affected relationship normally contributes to the maintenance of the system. Experimental conditions, indirect effects, and the specificity of the intervention must also be considered.
 
 [[box:perturbation-reveals-organisation]]
 
-# Diagnosis and Viability
-
-Diagnosis is intrinsically viability-oriented.
-
-Biological disturbances matter because they influence:
-- persistence;
-- regulation;
-- adaptation;
-- development;
-- ecological coordination;
-- and continuity across time.
-
-A condition becomes biologically significant when it threatens the continuity of viable organisation.
-
-APS therefore rejects purely statistical definitions of pathology.
-
-Normality cannot be understood solely as population frequency.
-
-Instead:
-- dysfunction;
-- resilience;
-- compensation;
-- and recovery
-
-must all be interpreted relative to viable continuity.
-
-Diagnosis consequently concerns:
-
-> the continuity conditions required for organised biological persistence.
-
-# Malfunction as Continuity Destabilisation
-
-APS interprets malfunction organisationally rather than mechanically alone.
-
-A malfunction is not simply:
-- a broken part;
-- a defective mechanism;
-- or a local structural abnormality.
-
-It is a disruption within continuity-maintaining organisation.
-
-Malfunction may involve:
-- failed regulation;
-- disrupted ecological coupling;
-- impaired developmental coordination;
-- adaptive collapse;
-- semiosic breakdown;
-- resilience failure;
-- or continuity destabilisation across interacting scales.
-
-This means dysfunction may emerge:
-- systemically;
-- developmentally;
-- ecologically;
-- behaviourally;
-- cognitively;
-- or evolutionarily.
-
-Diagnosis therefore cannot always be reduced to local mechanistic failure.
-
-It must analyse how continuity structures destabilise across interacting organisational domains.
-
-<div class="aps-diagram">
-  <a href="/assets/diagrams/diagnosis-continuity-visual.png" target="_blank" rel="noopener">
-    <img
-      src="/assets/diagrams/diagnosis-continuity-visual.png"
-      alt="Diagnostic continuity within viability-oriented organisation"
-      loading="lazy"
-    />
+<figure class="aps-diagram">
+  <a href="/assets/diagrams/diagnosis-visual.png" target="_blank" rel="noopener">
+    <img src="/assets/diagrams/diagnosis-visual.png" alt="Investigative questions, methods, responses to perturbation, evidential considerations, and provisional interpretations relevant to organised persistence." loading="lazy" />
   </a>
+  <figcaption class="aps-diagram-caption">
+    <strong>Figure 2. Investigating Organised Persistence Under Perturbation.</strong>
+    Responses to disruption can provide evidence concerning organisational dependencies, compensatory capacities, vulnerability, and breakdown. What these responses establish depends upon the system, the explanatory question, and the adequacy of the investigation.
+  </figcaption>
+</figure>
 
-  <p class="aps-diagram-caption">
-    <strong>Diagnosis Continuity Visual.</strong>
-    APS explains diagnosis through the analysis of how viable continuity is preserved, destabilised, compensated, reorganised, or lost across interacting temporal and organisational scales.
-  </p>
-</div>
+Perturbation is therefore an important investigative resource, but it is neither a universally necessary diagnostic procedure nor a self-interpreting source of organisational evidence.
 
-Diagnosis therefore concerns not merely identifying abnormalities, but analysing whether organised continuity can remain viable under perturbation and transformation.
+**A response to perturbation establishes that something has changed. Explaining what that change reveals about biological organisation requires further evidential and explanatory work.**
 
-# Diagnosis Across Scale and Time
+## Compensation, Resilience, and Recovery
 
-Diagnostic organisation is multiscalar and temporal.
+The consequences of biological impairment depend partly upon the capacities that remain available to the affected system. A disturbance may compromise one activity while other processes continue to maintain the conditions necessary for functioning. Under different circumstances, the same disturbance may exceed the capacities available for compensation and lead to a progressive loss of organisation.
 
-Disruption at one scale may propagate across others.
+Physiological homeostasis provides a familiar context for examining these relationships. The maintenance of regulated conditions can depend upon several interacting processes, and changes in their relative contributions may allow functioning to continue despite disturbances (Cannon 1929). A regulated variable that remains within an established range does not necessarily indicate that the organisation supporting its regulation remains unchanged.
 
-For example:
-- molecular disruption may alter developmental continuity;
-- ecological instability may reorganise physiology;
-- behavioural dysregulation may affect metabolic coordination;
-- and developmental disruption may influence long-term evolutionary trajectories.
+Compensation may preserve an outcome while altering the processes through which that outcome is achieved. Such alterations may impose energetic costs, reduce capacities available for other activities, or increase dependence upon particular environmental conditions. Consequently, the continued maintenance of a physiological variable need not establish that the system has recovered its previous organisational condition.
 
-Diagnosis therefore cannot remain confined to isolated mechanisms at single moments.
+Resilience introduces a related but distinct question. Holling's (1973) influential ecological distinction between resilience and stability demonstrates why persistence under disturbance cannot always be identified with rapid return to a previous state. Although the concepts developed in ecological research cannot simply be transferred unchanged to every biological system, the distinction provides a useful caution against equating continuity with the restoration of an earlier configuration.
 
-Persistence is distributed across:
-- physiological organisation;
-- developmental trajectories;
-- behavioural systems;
-- ecological coupling;
-- and historical continuity.
+Recovery may involve the restoration of an impaired capacity, the re-establishment of a previous organisational relationship, or the development of an alternative organisation capable of sustaining continued functioning. These possibilities need not be equivalent. A system may recover a particular function without recovering its earlier organisation, or it may sustain its viability through changes that make restoration of the previous condition unnecessary.
 
-Diagnostic explanation must therefore analyse continuity across interacting temporal and organisational domains simultaneously.
+Diagnostic investigation should therefore distinguish:
 
-# Diagnosis and Ecology
+- **Impairment:** A specified activity or capacity is compromised.
+- **Compensation:** Other activities or relationships contribute to maintaining functioning despite the impairment.
+- **Resilience:** Relevant organisation or functioning persists through disturbance, according to an explicitly specified criterion.
+- **Recovery:** An impaired capacity or organisational condition is restored or re-established.
+- **Reorganisation:** Relationships supporting continued functioning change.
+- **Breakdown:** Specified organisational relationships or capacities cease to be maintained.
 
-Diagnosis is ecologically situated.
+These distinctions are not intended as new canonical definitions or mutually exclusive diagnostic categories. They identify different questions that may arise when the consequences of disturbance are investigated.
 
-Living systems persist only through ongoing organism–environment coupling.
+Their application requires attention to the system, the relevant conditions of viability, and the timescale over which continuity is assessed.
 
-Environmental disruption may therefore generate:
-- developmental instability;
-- metabolic stress;
-- behavioural dysregulation;
-- ecological collapse;
-- resilience failure;
-- or adaptive destabilisation.
+**Continued functioning may conceal impairment, while successful compensation may preserve continuity without restoring the organisation that existed before the disturbance.**
 
-APS consequently rejects strongly internalist diagnostic models detached from ecological continuity.
+## Scale, Environment, and Biological History
 
-Many dysfunctions emerge not from isolated internal defects alone, but from disrupted continuity across organism–environment systems.
+The consequences of biological disturbance are often conditioned by relationships extending beyond the immediate site of impairment. A molecular alteration may affect cellular activity, changes in cellular activity may influence tissue organisation, and physiological disturbances may alter the organism's interactions with its environment.
 
-Diagnosis therefore includes:
-- ecological context;
-- environmental perturbation;
-- resource instability;
-- social organisation;
-- and distributed persistence conditions.
+However, the possibility of such relationships does not establish that every diagnosis requires simultaneous investigation at every biological scale. The relevant scales depend upon the explanatory target and the dependencies through which the phenomenon arises.
 
-# Diagnosis and Resilience
+A local mechanistic account may adequately explain a specified impairment. If the investigation concerns the consequences of that impairment for wider physiological coordination or organismal viability, additional relationships may become relevant. The need for a broader explanation arises from the question being addressed rather than from a general requirement that biological explanation must always be multiscalar.
 
-Diagnosis also concerns resilience.
+Environmental conditions may likewise alter the consequences of impairment. A regulatory capacity that is sufficient under one set of circumstances may become inadequate when temperature, resource availability, or other environmental demands change. Conversely, alterations in environmental conditions may reduce the consequences of an existing impairment without repairing its underlying mechanism.
 
-Living systems continuously reorganise continuity under changing conditions.
+Such cases illustrate why organism–environment relationships can be diagnostically important. They also demonstrate the need to distinguish changes within a system from changes in the conditions under which its organisation can be maintained.
 
-They:
-- compensate;
-- redistribute constraints;
-- reorganise regulation;
-- and restore persistence-maintaining organisation under perturbation.
+Biological history introduces further explanatory possibilities. Developmental trajectories may influence present capacities for regulation, compensation, or recovery. Previous disturbances may alter the organisation through which later disturbances are encountered. Evolutionary history may help explain why particular structures, regulatory mechanisms, or vulnerabilities exist.
 
-Resilience therefore becomes diagnostically central.
+Nevertheless, these historical questions should not be conflated with explanations of present functioning. Establishing the developmental or evolutionary origin of a vulnerability does not independently establish the mechanisms through which it currently produces impairment. Similarly, explaining the present consequences of a malfunction does not necessarily require an account of its evolutionary origin.
 
-A system may remain viable despite disruption because continuity reorganises successfully.
+The distinction between current organisational dependence and historical explanation is therefore as important in diagnosis as it is elsewhere in biological inquiry.
 
-Diagnosis must therefore distinguish:
-- temporary perturbation;
-- adaptive compensation;
-- chronic instability;
-- resilience failure;
-- and irreversible continuity collapse.
+APS uses Agency, Process, and Scale as complementary perspectives through which these relationships can be examined. Agency directs attention towards activity organised relative to viability; Process towards the dynamics through which conditions and relationships change; and Scale towards the organisational and temporal contexts within which relevant dependencies occur.
 
-APS consequently treats resilience as:
-- continuity-preserving reorganisation within viability-oriented systems.
+These perspectives help specify investigative responsibilities without prescribing the scales, mechanisms, or historical explanations that every diagnosis must include.
 
-Diagnosis therefore concerns whether continuity can remain viable through perturbation, compensation, and adaptive transformation.
+## Biological Signs and Diagnostic Evidence
 
-# Diagnosis and Development
+Diagnosis frequently involves the interpretation of observable differences. Changes in physiological variables, behaviour, morphology, or molecular activity may provide evidence concerning conditions that are not directly observable.
 
-Developmental organisation shapes diagnostic possibility.
+The interpretation of such evidence by an investigator must, however, be distinguished from the organisation of signs within the biological system being investigated.
 
-Disruptions may emerge through:
-- developmental timing;
-- ecological interaction;
-- nutritional instability;
-- social organisation;
-- behavioural history;
-- or continuity disruption across developmental trajectories.
+A measured change in the concentration of a metabolite may provide an investigator with evidence of impaired regulation. Whether that change also functions as a sign within the organism is a different question. Establishing the latter requires evidence concerning the organisational relationships through which the difference acquires a sign function.
 
-Diagnosis therefore cannot always be reduced to fixed structural abnormality.
+The distinction follows from the different explanatory responsibilities of biological significance, evaluation, semiosis, and meaning within APS.
 
-Many dysfunctions involve altered developmental continuity distributed across time.
+Biological significance concerns the relevance of conditions, events, activities, or possibilities relative to the viability of a living system. Biological evaluation concerns the modulation of activity relative to viability. Semiosis concerns the organisation through which differences function as signs, while meaning concerns the interpretive organisation of significance.
 
-APS consequently approaches diagnosis historically as well as mechanistically.
+These distinctions allow diagnostic investigation to recognise the biological importance of a disturbance without assuming that the affected system detects, evaluates, or interprets it. A disturbance may compromise viability before any regulatory response occurs. Similarly, an observable change may provide valuable diagnostic evidence even when there is no evidence that it participates in semiosis within the system itself.
 
-Present dysfunction may reflect:
-- developmental continuity;
-- accumulated compensation;
-- ecological destabilisation;
-- historical perturbation;
-- or disrupted adaptive organisation.
+**Something can be diagnostically significant to an investigator without functioning as a sign within the biological system being investigated.**
 
-Diagnosis therefore frequently concerns the analysis of altered temporal trajectories rather than isolated present abnormalities alone.
+Where diagnosis concerns an impairment of biological semiosis or cognition, further explanatory responsibilities arise. The investigator must establish the relevant sign relations or cognitive organisation, rather than infer their presence from the biological significance of a disturbance or the existence of a regulatory response.
 
-# Diagnosis and Semiosis
+The distinction protects both the scientific interpretation of diagnostic evidence and the conceptual boundaries of the APS account of biological organisation.
 
-Living systems continuously evaluate meaningful environmental differences relative to viability.
+## What Does APS Contribute?
 
-Diagnosis therefore also possesses a semiosic dimension.
+Established biological sciences already investigate physiological regulation, functional impairment, compensatory mechanisms, resilience, environmental dependence, and the temporal development of dysfunction. Organisational approaches to biological autonomy provide substantial theoretical resources for understanding the dependencies through which living systems maintain themselves.
 
-Symptoms,
-signals,
-biomarkers,
-behavioural changes,
-and ecological indicators
+APS does not acquire a distinctive explanatory achievement merely by bringing these phenomena under the description of organised persistence.
 
-function as meaningful organisational differences within persistence-maintaining systems.
+Its proposed contribution lies in articulating the different explanatory responsibilities that arise when diagnosis concerns living organisation and in making explicit the relationships that may need to be established between them.
 
-APS consequently interprets diagnosis partly as:
+For example, an investigation may establish the mechanism responsible for an impairment without determining its consequences for continued organisation. Another may establish that functioning persists under disturbance without identifying the processes responsible for that persistence. Bringing these accounts together may require additional evidence concerning organisational dependence and compensation.
 
-> the interpretation of continuity-relevant biological signs.
+The relationship between mechanistic explanation and organisational accounts of autonomy is already an important subject within theoretical biology (Bich & Bechtel 2021). APS participates in this wider explanatory enterprise by distinguishing questions concerning mechanisms, viability-oriented activity, organisational dependence, and continuity through change.
 
-Diagnostic meaning emerges because living systems are organised around viability-oriented continuity.
+Its usefulness depends upon whether these distinctions help investigators formulate more precise questions, identify missing evidence, connect complementary explanations, or avoid unwarranted inferences.
 
-# Diagnosis and evolution
+These are potential contributions rather than established comparative results. Demonstrating that APS improves diagnostic investigation would require appropriate assessment against the strongest relevant established approaches, with the explanatory target and evidential standards held constant.
 
-Diagnostic organisation is historically shaped.
+Where an established account already identifies and adequately explains the relevant relationships, APS may provide an alternative organisation or presentation of that knowledge without adding explanatory content. Where further relationships remain unresolved, the explanatory grammar may help identify what requires investigation, but their explanation remains an empirical responsibility.
 
-evolution contributes to:
-- vulnerability structures;
-- adaptive capacities;
-- developmental constraints;
-- regulatory organisation;
-- ecological dependence;
-- and continuity trade-offs.
+**APS can distinguish the explanatory responsibilities of diagnosis without independently establishing the explanations that satisfy them.**
 
-Many dysfunctions therefore reflect compromises embedded within historical persistence strategies.
+## Conclusion
 
-Diagnosis consequently requires evolutionary context as well as immediate mechanistic analysis.
+Diagnosis as continuity analysis concerns the relationships between biological impairment and the maintenance, transformation, recovery, or loss of living organisation.
 
-APS therefore situates diagnosis within:
-- developmental continuity;
-- ecological continuity;
-- evolutionary continuity;
-- and temporally organised persistence simultaneously.
+Its central insight is that the identification of dysfunction does not necessarily establish its consequences for organised persistence. Those consequences may depend upon organisational relationships, compensatory capacities, environmental conditions, and the temporal development of the disturbance.
 
-# Diagnosis Within the APS Explanatory Grammar
+This perspective complements established diagnostic approaches rather than replacing them. Mechanistic explanation, physiological investigation, statistical evidence, and historical analysis remain indispensable wherever they address the relevant explanatory questions. Organisational interpretation becomes necessary when the target of investigation concerns how the affected relationships contribute to the continued organisation of the living system.
 
-APS situates diagnosis within the broader explanatory grammar organised through:
-- agency;
-- process;
-- and scale.
+APS provides a conceptual framework within which these responsibilities can be distinguished and their relationships examined. Its scientific value depends upon the precision of the questions formulated, the adequacy of the evidence obtained, and the explanatory usefulness of the resulting accounts.
 
-Diagnosis therefore cannot be reduced adequately to:
-- isolated mechanistic description;
-- statistical classification;
-- or purely local dysfunction analysis.
+**A diagnosis of living organisation concerns not only what has failed, but what remains capable of sustaining continuity, under what conditions, and through which organisational relationships.**
 
-Instead, diagnosis concerns:
-- continuity;
-- perturbation;
-- resilience;
-- adaptive reorganisation;
-- ecological coupling;
-- developmental trajectory;
-- viability;
-- and persistence-maintaining organisation
+## Explanatory Architecture
 
-distributed across scale and time.
+### Central Question
 
-Diagnosis therefore becomes:
-> the analysis of continuity destabilisation and reorganisation within organised living systems.
+What does diagnostic evidence establish about the maintenance, disruption, transformation, recovery, or loss of organised persistence within living systems?
 
-# Implications for Biological Explanation
+### Architectural Role
 
-Reframing diagnosis organisationally has several important consequences.
+This article develops the organisational interpretation of diagnosis within APS. It distinguishes the identification of functional impairment from the investigation of organisational dependence, compensatory capacity, and biological continuity.
 
-It:
-- integrates diagnosis with ecology, development, adaptation, and evolution;
-- situates pathology within continuity analysis;
-- explains resilience as continuity-preserving reorganisation;
-- strengthens multiscale biological explanation;
-- integrates diagnosis into temporally organised persistence;
-- and weakens purely reductionistic models of dysfunction.
+Its role is complementary to the scientific foundations and practical investigative procedures developed in the other APS diagnostic articles.
 
-APS therefore approaches diagnosis not as the identification of isolated defects within static systems, but as the analysis of continuity within dynamically organised viability-oriented persistence.
+### Preceding Explanatory Dependencies
 
-# Conclusion
+The argument draws upon the distinctions between biological agency, viability, biological organisation, and organised persistence, together with accounts of functional contribution, organisational dependence, and temporal continuity.
 
-APS reconstructs diagnosis around continuity analysis within viability-oriented organised persistence.
+These relationships are developed in:
 
-Living systems persist through dynamically organised continuity distributed across:
-- metabolism;
-- development;
-- ecological coupling;
-- behavioural organisation;
-- semiosis;
-- adaptation;
-- and resilience.
+- [Persistence — Organised Continuity Through Time](/articles/persistence-organised-continuity-through-time/)
+- [Viability — The Organising Principle of Biological Persistence](/articles/viability-the-organising-principle-of-biological-persistence/)
+- [Temporal Organisation and Organised Persistence](/articles/temporal-organisation-and-organised-persistence/)
+- [The Explanatory Geometry of Biology](/articles/explanatory-geometry-of-biology/)
 
-Diagnosis therefore concerns:
-- how continuity is sustained;
-- where it destabilises;
-- how systems compensate;
-- whether resilience can reorganise continuity;
-- and whether viable persistence can recover successfully under perturbation.
+These are conceptual and explanatory dependencies rather than a prescribed sequence of biological processes or required reading.
 
-Biological dysfunction is therefore not merely local mechanical failure.
+### Subsequent and Related Explanatory Developments
 
-It is disruption within continuity-maintaining organisation.
+The organisational interpretation of diagnostic evidence informs investigations of malfunction, adaptation, resilience, developmental transformation, ecological dependence, and the conditions under which biological continuity can be maintained or lost.
 
-Diagnosis consequently becomes:
-> the analysis of continuity destabilisation, compensation, resilience, and reorganisation within dynamically organised living systems.
+Related developments include:
 
-APS therefore transforms diagnosis from:
-- static defect identification
+- [How to Diagnose a Biological System](/articles/how-to-diagnose-a-biological-system/)
+- [Adaptation — How Living Systems Sustain Themselves Through Change](/articles/adaptation-how-living-systems-sustain-themselves-through-change/)
+- [Ecology as Organised Persistence Across Scales](/articles/ecology-as-organised-persistence-across-scales/)
+- [Physiology and Evolution in APS — Two Temporal Perspectives on the Same Biological Organisation](/articles/physiology-and-evolution-in-aps-two-temporal-perspectives-on-the-same-biological-organisation/)
 
-into:
+### Related Explanatory Questions
 
-- the analysis of continuity, perturbation, resilience, and organised persistence across time.
+- What distinguishes functional impairment from organisational breakdown?
+- Under what conditions does perturbation reveal organisational dependence?
+- How can compensation preserve functioning despite persistent impairment?
+- When does recovery involve restoration, and when does it involve reorganisation?
+- What distinguishes biological significance from the diagnostic interpretation of evidence?
+- Which organisational scales, environmental conditions, and historical relationships are relevant to a specified diagnosis?
 
----
+### Position Within APS
 
-# Related Pathways
+Diagnosis as continuity analysis connects the APS account of organised persistence with the empirical investigation of biological disturbance.
 
-- *[Persistence — Organised Continuity Through Time](/articles/persistence-organised-continuity-through-time/)*
-- *[Viability — The Organising Principle of Biological Persistence](/articles/viability-the-organising-principle-of-biological-persistence/)*
-- *[Temporal Organisation and Organised Persistence](/articles/temporal-organisation-and-organised-persistence/)*
-- *[Adaptation — How Living Systems Sustain Themselves Through Change](/articles/adaptation-how-living-systems-sustain-themselves-through-change/)*
-- *[Ecology as Organised Persistence Across Scales](/articles/ecology-as-organised-persistence-across-scales/)*
-- *[evolution as the Historical Transformation of Organised Persistence](/articles/evolution/)*
-- *[How to Diagnose a Biological System](/articles/how-to-diagnose-a-biological-system/)*
-- *[Malfunction](/glossary/malfunction/)*
+Agency, Process, and Scale provide complementary perspectives on the activities, dynamics, and organisational contexts relevant to diagnosis. They do not prescribe a universal investigative sequence or establish in advance which relationships explain a particular disturbance.
 
-# Key Terms
+The explanatory standing of a diagnosis depends upon the evidence supporting its claims, not upon its conformity to the conceptual organisation of APS.
 
-diagnosis · continuity · perturbation · resilience · malfunction · viability · persistence · adaptation · temporality · organisation · ecological coupling
+### Integration Within the APS Corpus
 
+This article complements the broader APS accounts of biological organisation, empirical tractability, and explanatory responsibility introduced in [What Is APS?](/orientation/what-is-aps/).
+
+Together with *APS Diagnostics* and *How to Diagnose a Biological System*, it distinguishes three responsibilities within diagnostic inquiry: establishing what can be scientifically assessed, specifying how it can be investigated, and interpreting what the resulting evidence establishes about living organisation.
+
+These responsibilities are complementary and may overlap in practice. Their distinction is intended to clarify biological investigation rather than impose a universal diagnostic architecture.
