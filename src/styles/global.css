@@ -1693,8 +1693,7 @@ main .content-wrapper .article-body h3 a {
   height: auto;
   display: block;
   margin: 0 auto;
-  transition: transform 160ms ease, box-shadow 160ms ease;
-}
+  transition: box-shadow 160ms ease;
 
 .diagram a,
 .figure a,
@@ -1708,13 +1707,11 @@ main .content-wrapper .article-body h3 a {
 .diagram a:hover svg,
 .figure a:hover img,
 .figure a:hover svg {
-  transform: scale(1.01);
   box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
 }
 
 .aps-diagram a:hover img,
 .aps-diagram a:hover svg {
-  transform: scale(1.01);
   box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
 }
 
@@ -1768,11 +1765,9 @@ main .content-wrapper .article-body h3 a {
   display: block;
   margin: 0 auto;
   border-radius: 18px;
-  transition: transform 160ms ease, box-shadow 160ms ease;
-}
+  transition: box-shadow 160ms ease;
 
 .diagram-link:hover .architecture-diagram {
-  transform: scale(1.01);
   box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
 }
 
