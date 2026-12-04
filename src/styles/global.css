@@ -1682,6 +1682,11 @@ main .content-wrapper .article-body h3 a {
   text-align: center;
 }
 
+.aps-diagram {
+  width: 100%;
+  max-width: 680px;
+}
+
 .diagram img,
 .diagram svg,
 .figure img,
