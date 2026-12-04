@@ -9978,3 +9978,13 @@ references:
     status: verified
     authority: Cambridge University Press
     verifiedDate: '2026-12-04'
+- id: canguilhem-1991-normal-pathological
+  type: book
+  authors: Canguilhem, G.
+  year: 1991
+  title: The Normal and the Pathological
+  publisher: Zone Books
+  verification:
+    status: verified
+    authority: Zone Books / Smithsonian Libraries
+    verifiedDate: '2026-12-04'

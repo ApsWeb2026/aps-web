@@ -1,27 +1,26 @@
 ---
 date: 2026-04-18
-title: APS Box — Viability as Gradient
+title: APS Box — Viability, Gradients, and Thresholds
 slug: viability-as-gradient
 type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-04-18
-revised: 2026-04-18
+revised: 2026-12-04
 ---
 
-Biological organisation is not an all-or-nothing condition. In APS, **viability is graded**: systems differ in the extent to which they can sustain the conditions required for their own persistence.
+Living systems differ in their capacity to maintain the conditions required for continued viable organisation. These differences may be investigated through measures of vulnerability, robustness, resilience, compensation, and recovery.
 
-A system’s position along a viability gradient is revealed by how it responds to perturbation. Systems may:
+Such properties need not vary together. A system may withstand one kind of disruption while remaining vulnerable to another, or maintain short-term functioning at the expense of longer-term viability.
 
-- robustly maintain organisation under disruption  
-- compensate through reorganisation  
-- degrade in function  
-- or collapse  
+Viability-related assessment therefore requires attention to the particular system, the conditions of investigation, and the spatial and temporal extent of the processes involved.
 
-These differences are not incidental. They reflect **degrees of integration within viability-oriented, constraint-closed organisation**.
+Graded measures and categorical thresholds are compatible. Physiological variables may vary continuously while particular ranges or thresholds distinguish conditions under which viable organisation can or cannot be maintained. Whether such thresholds can be established, and how they should be measured, depends upon the system and explanatory question.
 
-This graded structure is intrinsically normative. Differences along the viability gradient determine what matters to the system: which changes are negligible, which require compensation, and which threaten persistence. Normativity therefore does not introduce an additional dimension—it expresses how variations in viability are registered within the system’s own organisation.
+Responses to perturbation can provide evidence about organisational dependencies and capacities for recovery. They do not, by themselves, establish degrees of constraint closure or a system's position along a universal viability gradient.
 
-> **In APS, viability is not binary but graded, and normativity is the system’s internal registration of position along that gradient.**
+Biological significance concerns the relevance of conditions, events, activities, or possibilities to viability. Biological evaluation concerns the modulation of activity relative to viability. A condition may therefore be biologically significant without being detected or evaluated by the system.
 
-Understanding viability as a gradient prevents biological explanation from collapsing into simple classifications such as functional/non-functional or alive/non-alive. It allows systems to be evaluated in terms of their **capacity to sustain and recover organisation under changing conditions**, providing a continuous basis for analysis across domains, scales, and contexts.
+The term *viability gradient* may serve as a provisional investigative construct where relevant variables and criteria of comparison have been specified. It does not presently designate a validated, general-purpose APS diagnostic metric.
+
+**Key Point:** Viability-related properties may exhibit gradients, thresholds, and context-dependent variation. Their measurement requires explicit criteria rather than an assumed universal scale of biological organisation.

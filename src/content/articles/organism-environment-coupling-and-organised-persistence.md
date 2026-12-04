@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-28
-revised: 2026-09-09
+revised: 2026-12-04
 cluster: ecological-organisation
 role: core
 
@@ -198,17 +198,19 @@ APS therefore treats ecological contribution to development as an empirical and 
 
 ## Coupling, Semiosis, and Cognition
 
-Organism–environment coupling can also provide the material setting within which differences become significant and, in some systems, enter semiotic or cognitive organisation. A cue, gradient, chemical relation, structural feature, or behavioural indicator may matter because biological evaluation differentiates it relative to viability. In this qualified sense, organism–environment relations can contribute to the conditions under which semiosis occurs.
+Organism–environment coupling provides material conditions through which environmental differences can matter to living systems. A chemical gradient, physical disturbance, resource distribution, or structural feature may be biologically significant because of its consequences for the viability of the organism, irrespective of whether the organism detects or responds to it.
 
-The existence of coupling does not, however, establish semiosis. Physical interaction alone is insufficient, and a relation becomes semiotically relevant only where differences participate in organised significance-bearing activity. The same caution applies more strongly to cognition. Ecological embeddedness, responsiveness, behavioural flexibility, biological significance, or temporal persistence cannot individually or collectively be treated as sufficient evidence that a system is cognitive.
+Biological significance must therefore be distinguished from biological evaluation, which concerns the modulation of activity relative to viability. Where environmental differences function as signs, their organisation may additionally warrant semiotic explanation. Organism–environment coupling can contribute materially to such organisation without itself establishing semiosis.
 
-APS locates cognition within a more specific organisational pathway:
+The same distinction is important for cognition. Ecological embeddedness, responsiveness, behavioural flexibility, biological significance, and temporal persistence do not by themselves establish cognitive organisation.
 
-> **Agency → Biological Evaluation → Significance → Integration → Cognition**
+APS proposes that biological agency becomes cognitive when integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation.
 
-Biological Evaluation generates significance; cognition requires the further integration of that significance across time. Biological agency becomes cognitive when integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation. Organism–environment coupling may supply material conditions and differences that enter such organisation, but the relation itself does not constitute cognition.
+Organism–environment coupling may contribute to the material processes and constraints through which such organisation is realised. Whether it does so, and whether the resulting organisation warrants attribution of cognition, requires evidence concerning the particular biological system.
 
-This boundary is especially important because ecological responsiveness can be sophisticated without crossing the cognitive threshold. APS therefore recognises the importance of organism–environment relations to cognitive explananda while preserving a distinction between coupling, biological significance, semiosis, and cognition.
+The relationships among biological agency, significance, evaluation, semiosis, and cognition should therefore be investigated rather than inferred from a predetermined explanatory sequence.
+
+This distinction allows APS to recognise the importance of organism–environment relations to cognitive explanation without treating ecological responsiveness as sufficient evidence of cognition.
 
 [[box:what-aps-means-by-cognition]]
 

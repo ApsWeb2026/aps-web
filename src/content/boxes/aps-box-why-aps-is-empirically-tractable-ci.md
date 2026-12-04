@@ -1,29 +1,34 @@
 ---
 date: 2026-04-18
-title: APS Box — Why APS Is Empirically Tractable
+title: APS Box — How APS Claims Can Be Empirically Assessed
 slug: why-aps-is-empirically-tractable
 type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-04-18
-revised: 2026-04-18
+revised: 2026-12-04
 ---
 
-APS is sometimes mistaken for a purely conceptual or philosophical framework. This is a misunderstanding. APS is empirically tractable because its claims concern **organisational conditions that can be tested through intervention and response**.
+APS proposes an account of living organisation and an explanatory grammar through which biological questions and their relationships can be investigated.
 
-In APS, biological explanation is not limited to describing components or identifying correlations. It specifies how processes contribute to the maintenance of **viability-oriented, constraint-closed organisation**. These claims generate expectations about how systems will behave when their organisation is disrupted.
+Particular APS claims become empirically assessable when they specify relationships that observations or experimental results could support, challenge, or leave unresolved.
 
-This is where **perturbation** becomes central. By altering components, interactions, or environmental conditions, it becomes possible to observe whether and how a system:
+For example, a claim that a particular process contributes to maintaining viable organisation may be investigated by examining the consequences of altering that process under specified conditions.
 
-- compensates for disruption  
-- reorganises its internal dynamics  
-- degrades in function  
-- or collapses  
+Perturbation is one important investigative strategy. Other relevant approaches may include comparative observation, longitudinal measurement, mechanistic analysis, and experimental modelling.
 
-These responses are not incidental outcomes. They provide evidence about whether a given process or relation genuinely contributes to the maintenance of viability.
+Responses to intervention can provide evidence concerning organisational dependencies, compensation, recovery, vulnerability, and breakdown. Their explanatory significance depends upon the adequacy of the measurements, experimental design, controls, and consideration of alternative explanations.
 
-> **In APS, explanatory claims are testable because they predict how systems will sustain or fail to sustain their own organisation under perturbation.**
+APS distinguishes several scientific responsibilities:
 
-This makes APS empirically tractable without requiring new experimental techniques. It reframes existing methods—such as intervention, manipulation, and measurement—so that their results can be interpreted in terms of **organisational contribution**, rather than isolated component effects.
+- **Conceptual specification:** identifying the phenomenon or relationship requiring investigation.
+- **Empirical assessability:** identifying evidence that could support or challenge a claim.
+- **Operationalisation:** specifying variables, measurement procedures, and criteria of assessment.
+- **Empirical validation:** establishing the reliability and adequacy of the proposed procedures.
+- **Comparative explanatory assessment:** determining whether APS contributes something not adequately established by the strongest relevant alternative.
 
-APS therefore does not add an interpretive layer to biology. It clarifies how biological claims can be evaluated by linking explanation directly to observable changes in the system’s capacity to maintain its own viability.
+These responsibilities should not be conflated. A conceptually coherent account does not automatically provide an operational diagnostic procedure, and an operational procedure does not automatically establish its empirical validity.
+
+APS can draw upon established biological methods without claiming that their use constitutes a distinctive APS methodological advance.
+
+**Key Point:** The empirical tractability of an APS claim depends upon its formulation, operationalisation, and available evidence. Its comparative explanatory usefulness must be established rather than inferred from the framework itself.

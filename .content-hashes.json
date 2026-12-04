@@ -265,8 +265,8 @@
     "lockedSince": "2026-05-29"
   },
   "articles/aps-diagnostics-empirical-tractability": {
-    "hash": "71d1029c7273da06",
-    "revised": "2026-12-03",
+    "hash": "535ec3ed060cd406",
+    "revised": "2026-12-04",
     "lockedSince": "2026-04-18"
   },
   "articles/aps-glossary-as-constraint-closed-conceptual-system": {
@@ -580,8 +580,8 @@
     "lockedSince": "2026-04-16"
   },
   "articles/how-to-diagnose-a-biological-system": {
-    "hash": "178c487a4c80da5c",
-    "revised": "2026-10-16",
+    "hash": "7ed495d935cde2af",
+    "revised": "2026-12-04",
     "lockedSince": "2026-05-15"
   },
   "articles/information-in-biology-an-aps-clarification": {
@@ -630,8 +630,8 @@
     "lockedSince": "2026-05-26"
   },
   "articles/multiple-realization-and-biological-organisation": {
-    "hash": "8e68bb545be6076d",
-    "revised": "2026-11-24",
+    "hash": "876edeb089368576",
+    "revised": "2026-12-04",
     "lockedSince": "2026-05-27"
   },
   "articles/multiscale-evolution-and-organised-persistence": {
@@ -665,8 +665,8 @@
     "lockedSince": "2026-05-29"
   },
   "articles/organism-environment-coupling": {
-    "hash": "6312347becb55f3d",
-    "revised": "2026-09-09",
+    "hash": "c489b79af31ce010",
+    "revised": "2026-12-04",
     "lockedSince": "2026-05-28"
   },
   "articles/organism-individual-agent-distinction": {
