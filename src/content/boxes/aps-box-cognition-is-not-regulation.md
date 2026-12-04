@@ -6,7 +6,7 @@ type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-09-12
-revised: 2026-09-12
+revised: 2026-12-05
 associatedPages: []
 seeAlso:
   - cognition
@@ -22,10 +22,12 @@ Biological regulation is indispensable to life. Living systems continually coord
 
 None of these properties by itself establishes cognition.
 
-APS therefore does not identify cognition with regulation, adaptive success, or viability relevance. The proposed distinction is more demanding:
+APS defines cognition as **the organisation of biological significance across time**. This definition identifies the explanatory target but does not establish which living systems are cognitive.
+
+The provisional discriminator is more demanding:
 
 > **Biological agency becomes cognitive when integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation.**
 
-This is a proposed biological discriminator, not a consequence guaranteed by APS architecture. A cognitive interpretation must demonstrate explanatory work beyond an adequate non-cognitive regulatory account of the same phenomenon.
+This is a proposal for empirical investigation, not a consequence guaranteed by APS architecture. Cognitive attribution requires evidence of a materially implemented organisational dependency whose explanatory contribution is not exhausted by an adequate non-cognitive account of the same phenomenon.
 
-**The test is comparative:** cognition should be attributed only where the evidence warrants the additional organisational dependency.
+**The test is comparative: cognitive attribution requires independent explanatory and empirical warrant.**

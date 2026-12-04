@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-07
-revised: 2026-11-13
+revised: 2026-12-05
 cluster: cognition-and-mind
 role: anchor
 
@@ -123,11 +123,9 @@ A **developmental dependency** claims that one capacity arises during ontogeny t
 
 Causal dependency must likewise be specified independently: what are the relevant relata, what material relation connects them, and what evidence shows that changing one makes a difference to the other?
 
-This distinction matters throughout the matter-to-mind discussion. The sequence
+This distinction matters throughout the matter-to-mind discussion. Life, biological agency, evaluation, significance, integration, cognition, mind, selfhood, and reflective agency identify related but distinct explanatory questions.
 
-**Life → Agency → Biological Evaluation → Significance → Integration → Cognition → Mind → Selfhood → Reflective Agency**
-
-is therefore best read here as an **explanatory architecture**. Its arrows do not mean “evolved next” or “develops next” unless evidence independently warrants that interpretation.
+Their treatment within a common explanatory architecture does not establish a universal sequence of dependencies. Understanding how these forms of organisation are related, how they are materially realised, and how they arose during evolutionary history requires independent investigation.
 
 APS consequently makes itself answerable to biology rather than allowing its conceptual structure to predetermine biological history.
 
@@ -185,25 +183,25 @@ An agent exists amid innumerable conditions, only some of which make a differenc
 
 APS calls the process through which those differences become biologically consequential **Biological Evaluation**.
 
-**Biological Evaluation is the process through which agency generates significance.**
+**Biological evaluation is the modulation of biological activity according to viability-relevant differences.**
 
-Evaluation in this sense is not judgement, deliberation, preference, or conscious appraisal. It is the viability-relative differentiation of conditions through organised activity. A condition can support functioning, compromise it, alter future possibilities, or make little difference within the relevant biological context.
+The distinction between evaluation and significance is particularly important when investigating the biological foundations of subjective experience. Conditions may affect the continued functioning of a living system without being detected or eliciting any corresponding adjustment of activity. An undetected toxin, for example, may compromise cellular metabolism regardless of whether the cell possesses mechanisms capable of responding to it.
 
-The result is captured by the APS concept of Significance:
+APS characterises this relationship through the concept of biological significance:
 
-**Significance is a relationally real product of biological evaluation.**
+**Biological significance concerns the relevance of conditions, events, activities, or possibilities relative to the viability of a living system.**
 
-It is relational because significance is not an intrinsic property carried by an environmental object independently of an organism. A chemical gradient, temperature change, obstacle, resource, or physiological disturbance becomes significant through its relation to an organised agent and the conditions of that agent's viability.
+Significance is relational because it is not an intrinsic property of an environmental object considered independently of living organisation. A chemical gradient, temperature change, resource, or physiological disturbance matters biologically through its relationship to the conditions of an organism's continued functioning.
 
-This avoids two opposite mistakes: treating significance as merely subjective or mental, when biological significance can be real without being consciously experienced; and treating significance as a property simply present in information, when information can describe a difference without establishing why that difference matters to a particular living organisation.
+Evaluation addresses a different explanatory question: how living activity is modulated according to viability-relevant differences. Such modulation may alter the organism's physiological condition or its relationship with its surroundings, thereby changing the significance of subsequent circumstances. Significance and evaluation can therefore be dynamically related without the former being a necessary product of the latter.
 
-Biological Evaluation therefore provides the relation through which conditions become significant for agency. This claim is conceptual within APS, while particular claims about how evaluation is materially realised must be established in the biological systems concerned.
+This distinction avoids two opposite mistakes. Biological significance need not be understood as a subjective or mental phenomenon, but neither can it be identified simply with information. An informational description may establish that a difference exists without explaining why that difference matters to a particular living organisation.
 
-[[box:significance-is-not-conscious-meaning]]
+[[box:significance-is-not-consciousness]]
 
-Significance also remains distinct from cognition. A condition can matter to an organism without the organism possessing the temporal and counterfactual organisation required by the APS criterion for cognition.
+The importance of this distinction for understanding the emergence of subjective experience is that biological relevance can be investigated independently of whether an organism experiences, interprets, or cognitively organises the conditions of its existence. Establishing such explanatory independence does not, however, establish the evolutionary origins or material requirements of cognition and consciousness.
 
-The next explanatory question is therefore how multiple relations of significance become organised together.
+It also leaves open a further organisational question. Living systems encounter multiple conditions bearing upon their viability, often simultaneously and sometimes with competing consequences. Understanding how these relationships are coordinated requires an account of biological integration.
 
 ## Integration: Organising What Matters
 
@@ -245,9 +243,9 @@ The explanatory boundary therefore lies not at integration alone but at what int
 
 ## Cognition: Organisation Across Viability-Relevant Possibilities
 
-APS requires a stronger criterion for cognition than adaptive response, information processing, complexity, or integrated regulation alone.
+APS defines cognition as **the organisation of biological significance across time**. This definition identifies the explanatory target without establishing which biological systems are cognitive.
 
-The relevant distinction is between activity governed by what is immediately actual or fixed in advance and activity organised across a temporal field of viability-relevant possibilities.
+The provisional discriminator addresses the more demanding question of attribution. Adaptive response, information processing, complexity, and integrated regulation do not individually establish cognition. The question is whether activity exhibits an organisation across viability-relevant temporal possibilities whose explanatory contribution is not exhausted by an adequate non-cognitive account.
 
 The controlling APS formulation is:
 
@@ -315,7 +313,7 @@ Agency acts. Reflective agency concerns the capacity for organised agency to bec
 
 In APS, **Reflective Agency** refers to the capacity of a sufficiently organised self to evaluate, direct, and modify aspects of its own agency.
 
-The concept should not be confused with ordinary biological evaluation. Biological Evaluation already occurs within agency and precedes cognition conceptually within APS. Reflective agency therefore does not introduce evaluation for the first time. It introduces a different relation: evaluative organisation can now bear upon the agent's own patterns of activity, commitments, strategies, or organisation.
+The concept should not be confused with biological evaluation more generally. Living systems can modulate their activity according to viability-relevant differences without exhibiting cognition or reflective agency. What distinguishes reflective agency is the capacity for aspects of the agent's own activity, commitments, strategies, or organisation to become objects of organised evaluation and direction.
 
 Reflective agency is also not synonymous with consciousness, self-awareness, or metacognition, although particular forms of reflection may involve them.
 
@@ -395,9 +393,11 @@ APS therefore **decomposes the explanatory gap rather than claiming to close it*
 
 ## What the Matter-to-Mind Architecture Establishes
 
-The architecture developed in this article establishes a disciplined relationship among explanatory questions. Life identifies viability-oriented, constraint-closed organisation and the problem of organised persistence, while Agency identifies the activity through which that organisation is enacted. Biological Evaluation identifies the viability-relative process through which agency generates significance, and Significance identifies the relational reality of what matters for an agent. Integration then identifies the organisation of what matters into functional unity.
+The architecture developed in this article distinguishes several explanatory problems that can otherwise become conflated in accounts of the emergence of mind. Whereas life concerns viability-oriented, constraint-closed organisation, biological agency concerns the activity through which living organisation is maintained. Understanding this activity requires attention both to the conditions that matter to a living system and to the ways in which activity is modulated according to viability-relevant differences. Significance and evaluation distinguish these questions, while integration concerns the organisation of relevant relations into functional unity.
 
-Cognition identifies a stronger organisation in which integrated significance modulates activity across a temporal field of viability-relevant possibilities beyond immediate or fixed regulation. Mind identifies integrated evaluative cognitive organisation maintaining a coherent self–world relation, while Selfhood identifies continuity of such organised cognitive agency across change. Reflective Agency identifies the possibility that aspects of agency itself become subject to organised evaluation and direction. Awareness, used biologically, concerns the availability of significance within these forms of organisation; phenomenal consciousness remains a separate unresolved explanandum.
+The investigation of cognition introduces a further explanatory problem: how biological significance is organised across time. Whether such organisation warrants cognitive attribution remains a comparative empirical question. Mind, selfhood, and reflective agency extend the investigation to questions of coherent cognitive organisation, continuity across change, and the capacity for agency to become directed towards aspects of itself.
+
+These distinctions help clarify what an account of the emergence of subjective experience would need to explain. They do not, however, establish that consciousness necessarily arises from any particular form of biological or cognitive organisation. Phenomenal consciousness remains a distinct and unresolved explanandum.
 
 What this architecture establishes are **conceptual and explanatory relations within APS**. It specifies distinctions that biological explanation must respect if these concepts are to do different scientific work, identifies candidate organisational dependencies that can be investigated empirically, and prevents a single word such as *mind*, *awareness*, or *consciousness* from carrying several explanatory burdens at once.
 
@@ -481,7 +481,7 @@ The article also preserves a fundamental boundary: explaining the biological org
 
 This is an advanced synthesis article within the Cognition and Mind cluster. It integrates concepts established elsewhere in the APS corpus rather than independently redefining them.
 
-The article places the APS account of cognition within a wider set of questions concerning biological organisation and mind. Cognition requires integrated biological significance to modulate activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation. Mind, Selfhood, and Reflective Agency identify further explanatory questions concerning coherent cognitive organisation, continuity across change, and the capacity for agency to become directed towards aspects of itself.
+The article places the APS account of cognition within a wider set of questions concerning biological organisation and mind. Cognition is the organisation of biological significance across time. The provisional discriminator for cognitive attribution concerns whether integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation. Mind, selfhood, and reflective agency identify related explanatory questions concerning coherent cognitive organisation, continuity across change, and the capacity for agency to become directed towards aspects of itself.
 
 The relationships among these concepts constitute an explanatory architecture, not an established evolutionary chronology, developmental sequence, or hierarchy of biological levels. Agency, Process, and Scale remain complementary analytic projections of one living organisation rather than separate biological components or causes.
 

@@ -6,16 +6,20 @@ type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-04
-revised: 2026-07-04
+revised: 2026-12-05
 cluster: cognition-and-mind
 ---
 
-Living systems can distinguish what matters without being consciously aware of doing so.
+Biological significance concerns what matters relative to the viability of a living system. Consciousness concerns subjective experience.
 
-A bacterium moving toward nutrients, a plant responding to drought, or an immune system distinguishing threats from non-threats all exhibit biological evaluation. In each case, conditions are differentiated according to their significance for continued functioning and persistence.
+These are distinct explanatory questions.
 
-These processes do not require conscious experience, self-awareness, or reflective thought. They require only that the organism distinguish conditions according to their consequences for viability and adaptive persistence.
+An undetected toxin may threaten cellular viability without being detected, evaluated, interpreted, or experienced. Its biological significance depends on its consequences for living organisation, not on whether those consequences enter subjective experience.
 
-Consciousness is therefore not the origin of significance. Rather, consciousness represents one possible elaboration of evaluative processes already present within living systems.
+Living systems may also modulate their activity according to viability-relevant differences. Such biological evaluation does not by itself establish consciousness.
 
-From an APS perspective, significance precedes consciousness. Living systems can distinguish what matters long before they become aware that it matters.
+Where subjective experience is present, it may participate in how biologically significant conditions are encountered and how activity is organised. Establishing these relationships requires independent empirical and explanatory warrant.
+
+The distinction between significance and consciousness does not establish when consciousness evolved, which organisms possess it, or how subjective experience is materially realised.
+
+**What matters to a living system is not necessarily what the system detects, evaluates, interprets, or experiences.**
