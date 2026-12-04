@@ -127,23 +127,14 @@ APS approaches the biological implications of multiple realisation by distinguis
 - **Organisational contribution:** How, if at all, does the capacity contribute to maintaining the conditions of viability of a living system?
 - **Organisational equivalence:** Do the systems themselves instantiate comparable forms of living organisation?
 
-<figure class="aps-diagram aps-diagram--wide">
-
-  <a href="/assets/diagrams/multiple-realisation.png"
-     target="_blank"
-     rel="noopener">
-    <img
-      src="/assets/diagrams/multiple-realisation.png"
-      alt="Four complementary explanatory questions concerning capacity equivalence, material realisation, organisational contribution, and organisational equivalence."
-      loading="lazy"
-    />
+<<figure class="aps-diagram">
+  <a href="/assets/diagrams/multiple-realisation.png" target="_blank" rel="noopener">
+    <img src="/assets/diagrams/multiple-realisation.png" alt="Four complementary explanatory questions concerning capacity equivalence, material realisation, organisational contribution, and organisational equivalence." loading="lazy" />
   </a>
-
-  <figcaption>
+  <figcaption class="aps-diagram-caption">
     <strong>Figure 1. Multiple Realisation and Biological Organisation.</strong>
     Equivalence of selected capacities does not independently establish equivalence of biological organisation. The explanatory question determines which comparisons and evidential responsibilities are relevant.
   </figcaption>
-
 </figure>
 
 These distinctions do not constitute successive stages through which every explanation must proceed. Their relevance depends upon the explanandum. An investigation concerned with the mechanical properties of a tissue may require detailed knowledge of material realisation without requiring an extensive account of the organism's continued viability. Similarly, a comparison of regulatory mechanisms may establish functional equivalence within specified conditions without demonstrating equivalence of the systems as a whole. Where the explanatory target concerns organised persistence, however, the relationship between a capacity and the conditions that sustain living organisation becomes directly relevant.

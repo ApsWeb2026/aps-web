@@ -172,23 +172,14 @@ APS therefore distinguishes four complementary explanatory questions:
 - **Maintenance:** Under what conditions does it continue, and does it contribute to the viability of a living system?
 - **Historical origin:** Through what developmental or evolutionary processes did it arise?
 
-<figure class="aps-diagram aps-diagram--wide">
-
-  <a href="/assets/diagrams/emergence.png"
-     target="_blank"
-     rel="noopener">
-    <img
-      src="/assets/diagrams/emergence.png"
-      alt="Four complementary explanatory questions concerning biological novelty, material realisation, organisational maintenance, and historical origin."
-      loading="lazy"
-    />
+<figure class="aps-diagram">
+  <a href="/assets/diagrams/emergence.png" target="_blank" rel="noopener">
+    <img src="/assets/diagrams/emergence.png" alt="Four complementary explanatory questions concerning biological novelty, material realisation, organisational maintenance, and historical origin." loading="lazy" />
   </a>
-
-  <figcaption>
+  <figcaption class="aps-diagram-caption">
     <strong>Figure 1. Emergence and Biological Organisation.</strong>
     The appearance of biological novelty, its material realisation, its organisational maintenance, and its historical origin constitute distinguishable explanatory responsibilities. Their relationships must be established through investigation rather than assumed.
   </figcaption>
-
 </figure>
 
 The relationships among these questions depend upon the phenomenon under investigation. A particular biological study may establish that a novel capacity contributes to the maintenance of living organisation, while another may explain its developmental origin without addressing its viability-related contribution. A third may provide an adequate account of its material realisation without requiring an explanation of biological autonomy. The explanatory grammar distinguishes these possibilities rather than treating them as successive stages of a universal explanation.
