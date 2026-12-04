@@ -127,7 +127,7 @@ APS approaches the biological implications of multiple realisation by distinguis
 - **Organisational contribution:** How, if at all, does the capacity contribute to maintaining the conditions of viability of a living system?
 - **Organisational equivalence:** Do the systems themselves instantiate comparable forms of living organisation?
 
-<<figure class="aps-diagram">
+<figure class="aps-diagram">
   <a href="/assets/diagrams/multiple-realisation.png" target="_blank" rel="noopener">
     <img src="/assets/diagrams/multiple-realisation.png" alt="Four complementary explanatory questions concerning capacity equivalence, material realisation, organisational contribution, and organisational equivalence." loading="lazy" />
   </a>
