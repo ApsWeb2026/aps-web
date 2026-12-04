@@ -54,131 +54,63 @@ references:
   - spencer-2026-agency-defining-activity-life
 ---
 
-## Where This Article Fits
+**Where This Article Fits**
 
-This article develops the practical investigative dimension of APS diagnostics.
+*This article develops the practical investigative dimension of APS diagnostics. Its methodological foundations are established in [APS Diagnostics — How Viability-Oriented Organisation Becomes Empirically Testable](/articles/aps-diagnostics-empirical-tractability/), which distinguishes conceptual specification, empirical assessability, operationalisation, diagnostic validation, and comparative explanatory gain.*
 
-Its methodological foundations are established in [APS Diagnostics — How Viability-Oriented Organisation Becomes Empirically Testable](/articles/aps-diagnostics-empirical-tractability/), which distinguishes conceptual specification, empirical assessability, operationalisation, diagnostic validation, and comparative explanatory gain.
-
-The present article examines how these responsibilities may be addressed when investigating particular biological systems and claims.
-
-It also complements [Diagnosis as Continuity Analysis](/articles/diagnosis-as-continuity-analysis/), which examines the maintenance, transformation, disruption, recovery, and loss of living organisation through time.
-
-Together, these articles distinguish methodological justification, investigative practice, and the particular explanatory problem of biological continuity.
-
-## What This Article Establishes
-
-APS proposes an investigative structure for assessing claims concerning viability-oriented organisation.
-
-This structure identifies questions that investigators may need to address, the kinds of evidence relevant to those questions, and the distinctions required when interpreting their findings.
-
-It is not a universal diagnostic algorithm, a validated life-detection instrument, or a set of necessary and sufficient empirical criteria for identifying biological agency or cognition.
-
-Its purpose is to help formulate and assess particular biological claims without assuming that the proposed APS interpretation is correct.
-
-**A diagnostic method should specify how evidence bears upon a biological claim, not prescribe the conclusion that investigators must reach.**
+*The present article examines how these responsibilities may be addressed when investigating particular biological systems and claims. It complements [Diagnosis as Continuity Analysis](/articles/diagnosis-as-continuity-analysis/), which examines the maintenance, transformation, disruption, recovery, and loss of living organisation through time. Together, these articles distinguish methodological justification, investigative practice, and the particular explanatory problem of biological continuity.*
 
 ## Introduction
 
-Biologists diagnose systems and their conditions for many different purposes. They identify organisms, investigate physiological disturbances, assess functional impairment, examine developmental abnormalities, and determine how particular biological processes contribute to the maintenance of living organisation.
+Biologists diagnose systems and their conditions for many different purposes, ranging from the identification of organisms and the investigation of physiological disturbances to the assessment of functional impairment and developmental abnormalities. These investigations draw upon an extensive repertoire of established methods, including molecular markers, morphological characteristics, physiological measurements, behavioural observations, experimental interventions, and mechanistic explanations. What constitutes an appropriate diagnostic procedure depends upon the phenomenon being investigated and the scientific purpose of the investigation.
 
-These investigations may employ molecular markers, morphological characteristics, physiological measurements, behavioural observations, experimental interventions, and mechanistic explanations.
+APS does not seek to replace these methods but proposes an organisational perspective through which their findings may be related to questions concerning life, biological agency, viability, and organised persistence. Its characterisation of life as viability-oriented, constraint-closed organisation identifies a proposed organisational criterion, while its account of biological agency as viability-oriented organisational activity identifies a related but distinct explanatory commitment (Spencer 2026). Neither formulation, however, supplies an immediate empirical procedure for establishing whether the relevant organisation is present in a particular system.
 
-APS does not replace these established methods. It proposes an organisational perspective through which their findings may be related to questions concerning life, biological agency, viability, and organised persistence.
+The practical challenge is to translate these conceptual commitments into scientifically assessable questions without confusing the coherence of the underlying framework with the evidential standing of its claims. The eight complementary investigative responsibilities developed below address this challenge by distinguishing the specification of biological questions, the investigation of relevant relationships, and the interpretation and reporting of findings. Together, they constitute a proposed investigative approach rather than a universal diagnostic algorithm, a validated life-detection instrument, or a set of necessary and sufficient empirical criteria for identifying biological agency or cognition.
 
-The APS characterisation of life as viability-oriented, constraint-closed organisation identifies a proposed organisational criterion. Its account of biological agency as viability-oriented organisational activity identifies a related but distinct explanatory commitment (Spencer 2026).
+**A diagnostic method should specify how evidence bears upon a biological claim, not prescribe the conclusion that investigators must reach.**
 
-Neither formulation supplies an immediate empirical procedure for establishing whether the relevant organisation is present in a particular system.
+## Specify the System and Explanandum
 
-The investigative responsibility is to determine what evidence supports, challenges, or leaves unresolved the proposed interpretation.
+A diagnostic investigation requires a sufficiently precise account of what is being investigated. Although the relevant system may be a cell, an organism, a physiological subsystem, a developing structure, or a symbiotic association, its readily identifiable physical boundaries do not necessarily delimit all the organisational relationships relevant to the investigation. An account of organismal nutrition, for example, may require consideration of environmental resources, digestive processes, microbial associations, and metabolic activity, while an investigation of cellular regulation may require attention to intracellular processes and their dependence upon the surrounding tissue.
 
-This article develops eight complementary responsibilities through which such an investigation may be organised.
-
-## 1. Specify the System and Explanandum
-
-A diagnostic investigation requires a sufficiently precise account of what is being investigated.
-
-The relevant system may be a cell, an organism, a physiological subsystem, a developing structure, a symbiotic association, or another candidate unit of biological organisation.
-
-Its physical boundaries may be readily identifiable, but the organisational relationships relevant to the investigation may extend beyond those boundaries.
-
-For example, an investigation of organismal nutrition may require consideration of environmental resources, digestive processes, microbial associations, and metabolic activity. An investigation of cellular regulation may require attention to intracellular processes and their dependence upon the surrounding tissue.
-
-The boundaries appropriate to an investigation therefore depend partly upon its explanatory question. They should not be selected merely because they make a proposed interpretation appear plausible.
-
-The explanandum must also be specified.
-
-An investigator may seek to determine whether a system is living, whether a particular process contributes to viability, whether an activity warrants attribution of biological agency, or whether a regulatory capacity depends upon a particular organisational relationship.
-
-These questions are not interchangeable.
+The boundaries appropriate to an investigation therefore depend partly upon its explanatory question. They should not be selected merely because they make a proposed organisational interpretation appear plausible. Equally important is the specification of the explanandum: determining whether a system is living, establishing whether a particular process contributes to viability, assessing whether an activity warrants attribution of biological agency, and explaining the organisational dependencies of a regulatory capacity are different scientific undertakings. Although they may draw upon overlapping evidence, their explanatory and evidential requirements are not interchangeable.
 
 ### Distinguishing classification from explanation
 
-Classification identifies or assigns a system to a category. Explanation investigates the processes, relationships, or conditions responsible for a phenomenon.
+The distinction between classification and explanation is particularly important in diagnostic investigation. Whereas classification identifies or assigns a system to a category, explanation investigates the processes, relationships, or conditions responsible for a phenomenon. A molecular marker may consequently be sufficient for a particular classificatory purpose without explaining the organisation of the system in which it occurs. Conversely, an investigation of organisational dependencies may be scientifically informative without resolving every question concerning the classification of the system.
 
-Both are legitimate scientific activities.
-
-A molecular marker may be sufficient for a particular classificatory purpose without explaining the organisation of the system in which it occurs. Conversely, an investigation of organisational dependencies may be scientifically informative without resolving every question concerning the classification of the system.
-
-APS is particularly concerned with organisational explanation, but this does not diminish the importance of reliable classification.
+APS is particularly concerned with organisational explanation, but this emphasis does not diminish the importance of reliable classification. The appropriate relationship between these activities depends upon the purpose of the investigation.
 
 [[box:aps-box-definition-diagnosis-and-evidence]]
 
 The investigator should record the proposed system, the conditions of investigation, the explanatory question, and the particular claim to be assessed.
 
-## 2. Specify the Relevant Viability Conditions
+## Specify the Relevant Viability Conditions
 
-Where an investigation concerns living organisation, it is necessary to identify the conditions relevant to its continued viability.
+Where an investigation concerns living organisation, the conditions relevant to its continued viability must be identified. These may include resource availability, metabolic requirements, membrane integrity, physiological regulation, structural maintenance, environmental relationships, and the continued availability of processes upon which other activities depend. Their relevance cannot simply be inferred from a general commitment to viability but must be established in relation to the particular organisation under investigation.
 
-These may include resource availability, metabolic requirements, membrane integrity, physiological regulation, structural maintenance, environmental relationships, and the continued availability of processes upon which other activities depend.
+The physiological tradition associated with Cannon (1929) illustrates how the maintenance of internal conditions can be investigated through measurements of regulation and responses to disturbance. However, the successful regulation of a particular physiological variable should not be equated with the viability of the organism as a whole. A measurement of metabolic activity, for instance, may provide evidence that particular cellular processes remain active without establishing that the cell can maintain its organisation over the period relevant to the investigation.
 
-The relevant conditions must be specified rather than inferred from a general commitment to viability.
-
-The physiological tradition associated with Cannon (1929) illustrates how particular internal conditions can be investigated through measurements of regulation and responses to disturbance.
-
-However, maintaining a measured physiological variable within a specified range does not necessarily establish the viability of the entire organism.
-
-An investigation should distinguish the variable being measured from the biological condition it is proposed to indicate.
-
-For example, a measurement of metabolic activity may provide evidence that particular cellular processes remain active. It may not establish that the cell can maintain its organisation over the period relevant to the investigation.
-
-The appropriate temporal extent of assessment is therefore important. Short-term maintenance of functioning may coexist with longer-term deterioration.
-
-Similarly, the capacity to survive one environmental disturbance does not establish robustness under all relevant conditions.
+This distinction makes the temporal extent and circumstances of assessment especially important. Short-term maintenance of functioning may coexist with longer-term deterioration, just as the capacity to survive one environmental disturbance does not establish robustness under other conditions. The biological significance of a measured variable consequently depends upon the relationship between that variable, the organisation of the system, and the conditions under which continued functioning is being assessed.
 
 ### Viability Gradient (VG)
 
-APS has previously proposed the term *Viability Gradient* to characterise variation in persistence-maintaining capacities.
+APS has previously proposed the term *Viability Gradient* to characterise variation in persistence-maintaining capacities. Its potential investigative usefulness lies in drawing attention to differences in vulnerability, robustness, compensation, recovery, and resilience. These properties, however, need not vary together: a system may exhibit greater robustness under one condition while remaining comparatively vulnerable under another.
 
-The construct may be useful where an investigation specifies particular dimensions of vulnerability, robustness, compensation, recovery, or resilience.
-
-However, these properties need not vary together, and there is no established general procedure for combining them into a single APS viability score.
-
-A system may exhibit greater robustness under one condition and greater vulnerability under another. Comparisons therefore require explicit specification of the variables, circumstances, and criteria involved.
-
-Where justified by the evidence, viability-related assessment may employ continuous measurements, categorical thresholds, or combinations of both.
+Rather than assuming that such variation can be represented by a single quantitative scale, an investigation must specify the variables, circumstances, and comparison criteria relevant to its explanatory question. Depending upon the phenomenon and available evidence, viability-related assessment may employ continuous measurements, categorical thresholds, or combinations of both.
 
 [[box:viability-as-gradient]]
 
-VG should consequently be understood as a provisional investigative construct, not as a validated diagnostic instrument.
+VG should consequently be understood as a provisional investigative construct rather than a validated diagnostic instrument. Its operational usefulness depends upon the development and assessment of measures appropriate to particular biological phenomena.
 
-## 3. Identify Candidate Organisational Dependencies
+## Identify Candidate Organisational Dependencies
 
-The investigation should identify the processes, constraints, and relationships proposed to contribute to the phenomenon under consideration.
+Once the phenomenon requiring explanation has been specified, the investigator can examine the processes, constraints, and relationships proposed to contribute to it. Mechanistic explanation provides established resources for identifying the organised entities and activities responsible for biological phenomena (Machamer et al. 2000), while organisational approaches investigate how processes contribute to maintaining the conditions under which those processes and the wider system continue to operate (Moreno & Mossio 2015). These investigative perspectives may overlap substantially, particularly where the mechanisms responsible for a biological capacity also contribute to the maintenance of the organisation in which they participate.
 
-Mechanistic explanation provides established resources for identifying organised entities and activities responsible for biological phenomena (Machamer et al. 2000).
+APS adopts constraint closure as a foundational organisational commitment, drawing upon the theoretical account of mutually dependent constraints developed by Montévil and Mossio (2015). Establishing the presence of such organisation nevertheless requires more than demonstrating that processes interact, that components are coordinated, or that one activity contributes to another. A claim concerning closure requires evidence that the relevant constraints participate in a network of mutual dependence through which their continued existence or maintenance is enabled.
 
-Organisational approaches additionally investigate how processes contribute to the maintenance of the conditions under which those processes and the wider system continue to operate (Moreno & Mossio 2015).
-
-These investigative perspectives may overlap substantially.
-
-APS adopts constraint closure as a foundational organisational commitment. The account developed by Montévil and Mossio (2015) provides an important theoretical context for investigating the mutual dependence of constraints within living organisation.
-
-However, demonstrating that processes interact, that components are coordinated, or that one activity contributes to another does not by itself establish constraint closure.
-
-A claim concerning closure requires evidence that the relevant constraints participate in a network of mutual dependence through which their continued existence or maintenance is enabled.
-
-The investigator should distinguish several possible relationships:
+Several relationships must therefore be distinguished during diagnostic investigation:
 
 - **Causal contribution:** whether alteration of one process affects another process or phenomenon.
 - **Functional contribution:** whether a process performs a specified role within the organisation under investigation.
@@ -187,49 +119,25 @@ The investigator should distinguish several possible relationships:
 - **Substitutability:** whether alternative processes or arrangements can perform the relevant contribution.
 - **Constraint closure:** whether the relevant constraints participate in mutually dependent organisation.
 
-These distinctions prevent the attribution of stronger organisational relationships than the available evidence warrants.
+The importance of these distinctions lies in preventing stronger organisational conclusions from being inferred from evidence that establishes only more limited relationships. Demonstrating a causal contribution, for example, does not establish that the contributing process is indispensable under every condition, while identifying a functional contribution does not independently establish constraint closure.
 
 ### Environmental dependence and organisational autonomy
 
-Living systems depend upon environmental conditions and exchanges of matter and energy.
+The dependence of living systems upon environmental conditions and exchanges of matter and energy does not, by itself, undermine biological autonomy or demonstrate an absence of constraint closure. The relevant question concerns the organisation of the activities through which a system maintains the conditions of its existence.
 
-Such dependence does not, by itself, undermine biological autonomy or demonstrate an absence of constraint closure.
+An externally supplied nutrient may enable an organism's own metabolic activity, whereas an external apparatus may substitute for a regulatory activity that the organism can no longer perform. Although both cases involve environmental dependence, they differ in the organisational relationship between the external contribution and the activities of the system. Their diagnostic significance cannot therefore be established merely by measuring the amount of external support received; it requires investigation of what that support enables or replaces.
 
-The relevant question concerns the organisation of the activities through which the system maintains the conditions of its existence.
+## Select Appropriate Investigative Methods
 
-An externally supplied nutrient may enable an organism's own metabolic activity. An external apparatus may instead substitute for a regulatory activity that the organism can no longer perform.
+The selection of investigative methods should follow from the claim being assessed. Perturbation is particularly useful where the investigator seeks to establish whether a component, process, or relationship contributes causally to a biological phenomenon. Interventionist approaches to causal explanation provide established resources for examining how changes in one variable affect another under appropriately specified conditions (Woodward 2003).
 
-These are different forms of dependence.
+In biological investigation, perturbation may involve changes in environmental conditions, resource availability, physiological activity, structural organisation, or the operation of particular regulatory mechanisms. The explanatory significance of the resulting observations depends upon the relationship between the intervention and the question being investigated. A perturbation that alters several processes simultaneously may reveal the vulnerability of a system while providing insufficient evidence to identify the contribution of any particular component. Similarly, an intervention may produce an observable response without establishing the mechanism responsible for it.
 
-Their diagnostic significance cannot be established merely by measuring the amount of external support a system receives.
-
-## 4. Select Appropriate Investigative Methods
-
-The selection of investigative methods should follow from the claim being assessed.
-
-Perturbation is particularly useful where the investigator seeks to establish whether a component, process, or relationship contributes causally to a biological phenomenon.
-
-Interventionist approaches to causal explanation provide established resources for examining how changes in one variable affect another under appropriately specified conditions (Woodward 2003).
-
-Perturbation may involve changes in environmental conditions, resource availability, physiological activity, structural organisation, or the operation of particular regulatory mechanisms.
-
-Its value depends upon the relationship between the intervention and the explanatory question.
-
-A perturbation that alters several processes simultaneously may be informative about the vulnerability of a system while providing insufficient evidence to identify the contribution of a particular component.
-
-Similarly, an intervention may produce an observable response without establishing the mechanism responsible for that response.
-
-Investigators must therefore consider the specificity of the intervention, appropriate comparison conditions, possible unintended effects, and the adequacy of the measurements employed.
+Investigators must therefore consider the specificity of the intervention, the adequacy of the measurements, the appropriateness of comparison conditions, and the possibility of unintended effects. These considerations determine whether an observed response supports the proposed causal or organisational interpretation.
 
 [[box:perturbation-reveals-organisation]]
 
-Perturbation is not required for every diagnostic investigation.
-
-Observational comparisons, longitudinal studies, mechanistic reconstruction, experimental modelling, and naturally occurring variation may provide more appropriate evidence in particular circumstances.
-
-Some systems cannot be investigated through direct intervention without destroying the phenomenon of interest or introducing unacceptable ethical or practical difficulties.
-
-The investigative method must remain appropriate to the system and the question.
+Although perturbation is an important investigative strategy, it is not required for every diagnostic investigation. Observational comparisons, longitudinal studies, mechanistic reconstruction, experimental modelling, and naturally occurring variation may provide more appropriate evidence in particular circumstances. Indeed, direct intervention may sometimes destroy the phenomenon of interest or introduce unacceptable ethical or practical difficulties. The selection of methods must remain responsive to the nature of the system and the explanatory question rather than follow a predetermined diagnostic procedure.
 
 <figure class="aps-diagram aps-diagram--wide">
 
@@ -250,53 +158,25 @@ The investigative method must remain appropriate to the system and the question.
 
 </figure>
 
-Before undertaking an investigation, the investigator should specify what observations would support the proposed relationship, what findings would challenge it, and what outcomes would remain inconclusive.
+Whatever methods are employed, the investigator should specify, where possible, what observations would support the proposed relationship, what findings would challenge it, and what outcomes would remain inconclusive. Making these evidential expectations explicit helps prevent the interpretation of every possible result as confirmation of the proposed organisational account.
 
-This helps prevent the interpretation of every possible result as confirmation of the proposed organisational account.
+## Assess Organisational Responses
 
-## 5. Assess Organisational Responses
-
-Living systems may respond to changing conditions in many ways.
-
-They may maintain particular functions, compensate for disturbance, reorganise their activity, exhibit functional impairment, recover previously lost capacities, or undergo progressive breakdown.
-
-These outcomes may coexist or occur at different times.
-
-A system may compensate successfully for one disturbance while accumulating damage elsewhere. It may restore a physiological variable without recovering the organisation responsible for its earlier functioning.
-
-The investigator must distinguish what has been observed from what is inferred about the organisation responsible for that observation.
+Living systems respond to changing conditions through a variety of processes that may maintain particular functions, compensate for disturbance, reorganise activity, restore previously lost capacities, or accompany progressive impairment and breakdown. The interpretation of these responses is complicated by the possibility that maintenance, compensation, impairment, and recovery may coexist or occur over different timescales. A system may compensate successfully for one disturbance while accumulating damage elsewhere, or restore a physiological variable without recovering the organisation responsible for its earlier functioning. Diagnostic assessment must therefore distinguish the observed response from the organisational relationships inferred to explain it.
 
 ### Maintenance and compensation
 
-Continued functioning under changing conditions may indicate robustness, buffering, or active regulation.
-
-Determining which explanation is appropriate requires evidence concerning the processes responsible.
-
-Compensation may involve the increased activity of an existing mechanism, the recruitment of an alternative pathway, changes in resource allocation, or alterations in the wider organisation of the system.
-
-Successful compensation does not necessarily establish that the original organisation has been restored.
+Continued functioning under changing conditions may reflect robustness, passive buffering, or active regulation, and distinguishing these possibilities requires evidence concerning the processes responsible. Where compensation occurs, it may involve increased activity of an existing mechanism, recruitment of an alternative pathway, changes in resource allocation, or more extensive organisational reconfiguration. Successful compensation consequently establishes neither that the original organisation has remained unchanged nor that it has been restored following disruption.
 
 ### Impairment and breakdown
 
-Impairment concerns the loss or alteration of a specified function or capacity.
-
-Its consequences for organised persistence depend upon the relationships between that capacity and other activities within the system.
-
-A local impairment may be compensated without substantial consequences for organismal viability. Alternatively, a relatively local disruption may have extensive consequences where other processes depend upon the affected activity.
-
-The extent of those consequences is an empirical question.
+The loss or alteration of a specified function or capacity constitutes an impairment whose consequences for organised persistence depend upon its relationships with other activities within the system. A local impairment may be compensated without substantial consequences for organismal viability, whereas a disruption of similar physical extent may have widespread consequences where numerous other processes depend upon the affected activity. The significance of an impairment therefore cannot be determined solely from its magnitude or location; it requires investigation of the organisational dependencies through which its effects are mediated.
 
 ### Recovery and reorganisation
 
-Recovery may concern the restoration of a measured variable, a functional capacity, a structural relationship, or a more extensive organisation.
+Recovery may concern the restoration of a measured variable, a functional capacity, a structural relationship, or a more extensive organisation. These achievements must be distinguished because a return to a previous physiological state does not necessarily establish that the processes responsible for maintaining that state have also recovered. Alternatively, reorganisation may sustain viable activity through arrangements that differ from those previously present.
 
-These achievements should be distinguished.
-
-A return to a previous physiological state does not automatically establish that the processes responsible for maintaining that state have also recovered.
-
-Reorganisation may sustain viable activity through arrangements that differ from those previously present.
-
-Organised persistence therefore need not involve the preservation of every original component or relationship.
+The distinction is central to the investigation of organised persistence, which concerns the continuity of living organisation through change rather than the preservation of every original component or relationship. Whether a particular transformation constitutes recovery, compensation, or a more extensive reorganisation depends upon what has been maintained or restored and how that achievement relates to the continued viability of the system.
 
 <figure class="aps-diagram aps-diagram--wide">
 
@@ -319,107 +199,55 @@ Organised persistence therefore need not involve the preservation of every origi
 
 ### Biological agency and successful recovery
 
-APS defines biological agency as viability-oriented organisational activity (Spencer 2026).
+The APS definition of biological agency as viability-oriented organisational activity (Spencer 2026) does not require every instance of agency to succeed in maintaining viability. An organism may engage in regulatory, protective, or repair activity that proves insufficient to prevent deterioration or death. Its activity may nevertheless possess the organisation relevant to an attribution of biological agency.
 
-This definition does not require every instance of biological agency to succeed in maintaining viability.
-
-An organism may engage in regulatory, protective, or repair activity that proves insufficient to prevent deterioration or death.
-
-Conversely, successful restoration of a measured condition does not by itself establish biological agency. Restoration may result from passive physical processes, external intervention, or other mechanisms that do not satisfy the relevant organisational criterion.
-
-The attribution of biological agency requires evidence concerning the organisation of the activity, not simply its outcome.
+Conversely, successful restoration of a measured condition does not independently establish agency, since restoration may result from passive physical processes, external intervention, or other mechanisms that do not satisfy the relevant organisational criterion. An attribution of agency therefore requires evidence concerning the organisation of the activity rather than an assessment based exclusively upon its outcome.
 
 **Biological agency concerns the organisation of activity, not the guaranteed success of that activity.**
 
 ### Normativity Gradient (NG)
 
-APS has previously proposed the term *Normativity Gradient* to characterise variation in viability-relative organisation.
+APS has previously proposed the term *Normativity Gradient* to characterise variation in viability-relative organisation. Its potential investigative value depends upon distinguishing the biological consequences of particular conditions from the organisation through which living systems respond to them.
 
-Its investigative value depends upon distinguishing several phenomena that may otherwise be conflated.
+Biological significance concerns the relevance of conditions, events, activities, or possibilities relative to the viability of a living system, whereas biological evaluation concerns the modulation of activity relative to viability. Biological semiosis introduces a further explanatory commitment concerning the organisation through which differences function as signs. These distinctions matter because a condition may affect viability without being detected, evaluated, or interpreted by the system. Equally, the presence of regulation does not automatically establish semiosis, and successful regulation is not required for an activity to be viability-oriented.
 
-Biological significance concerns the relevance of conditions, events, activities, or possibilities relative to the viability of a living system.
+An investigation of viability-relative organisation must therefore distinguish the consequences of particular conditions for viability from the processes through which those conditions influence biological activity. Where regulatory modulation occurs, its organisation and contribution to the maintenance or transformation of living organisation require investigation. Additional capacities, such as semiosis, should be attributed only where the relevant evidence is available.
 
-Biological evaluation concerns the modulation of activity relative to viability.
+NG may accordingly be retained as a provisional designation for investigations of viability-relative organisation and evaluation. It does not presently identify a single measurable quantity or a validated general scale of biological normativity.
 
-Biological semiosis concerns the organisation through which differences function as signs.
+## Evaluate Alternative Explanations
 
-A condition may affect viability without being detected, evaluated, or interpreted by the system. The presence of regulation does not automatically establish semiosis, and successful regulation is not required for an activity to be viability-oriented.
+The assessment of organisational responses cannot be separated from the consideration of alternative explanations. Maintenance of a particular condition under perturbation may result from passive buffering, feedback regulation, compensatory physiological activity, external stabilisation, or more extensive organisational reconfiguration. Although these possibilities may be compatible with an observed outcome, they differ in the processes and relationships proposed to explain it.
 
-An investigation of viability-relative organisation should therefore distinguish:
-
-- the consequences of particular conditions for viability;
-- the processes through which those conditions influence biological activity;
-- the organisation of any resulting regulatory modulation;
-- the contribution of that activity to the maintenance or transformation of living organisation; and
-- the presence of additional capacities, such as semiosis, where relevant.
-
-These relationships require separate evidence.
-
-NG may be retained as a provisional designation for investigations of viability-relative organisation and evaluation. It does not presently identify a single measurable quantity or a validated general scale of biological normativity.
-
-## 6. Evaluate Alternative Explanations
-
-A diagnostic interpretation must be assessed against relevant alternative accounts.
-
-The observation that a system maintains a particular condition under perturbation may be compatible with several explanations.
-
-Maintenance may result from passive buffering, a feedback mechanism, compensatory physiological activity, external stabilisation, or more extensive organisational reconfiguration.
-
-The appropriate interpretation depends upon the evidence available.
-
-An APS formulation should not be preferred simply because it describes the observed phenomenon in terms of viability or organised persistence.
-
-The relationship between mechanistic and organisational explanation has been examined explicitly by Bich and Bechtel (2021). Their work illustrates why an organisational account should not assume that mechanistic explanation is intrinsically restricted to isolated components.
-
-The investigator should establish what existing accounts already explain and whether the proposed organisational interpretation identifies additional relationships relevant to the explanandum.
+An APS interpretation should not be preferred simply because it describes the phenomenon in terms of viability or organised persistence. The relationship between mechanistic and organisational explanation examined by Bich and Bechtel (2021) illustrates why organisational approaches should not assume that mechanistic explanation is intrinsically restricted to isolated components. A scientifically responsible assessment must establish what existing accounts already explain before determining whether the proposed organisational interpretation identifies additional relationships relevant to the explanandum.
 
 ### Spatial and temporal resolution
 
-Alternative explanations may differ in the spatial and temporal extents of the processes they investigate.
+Alternative explanations may differ in the spatial and temporal extents of the processes they investigate. A local mechanism may adequately explain a particular response, whereas a wider investigation may be required where the explanatory question concerns relationships among several processes or their consequences for organismal continuity. Noble's (2012) account of biological relativity provides a relevant context for questioning the assumption that one level of biological organisation must always possess explanatory priority.
 
-A local mechanism may explain a particular response adequately. A wider investigation may be required where the explanatory question concerns relationships among several processes or their consequences for organismal continuity.
-
-Noble's (2012) account of biological relativity provides a relevant context for questioning assumptions that one level of biological organisation must always possess explanatory priority.
-
-APS likewise does not prescribe a universally privileged spatial or temporal scale.
-
-Scale identifies the extents and resolutions relevant to investigating particular processes and relationships. It does not designate an independently acting biological cause.
-
-The investigator should extend the spatial or temporal scope of an explanation where doing so is warranted by the phenomenon and evidence.
+APS likewise does not prescribe a universally privileged spatial or temporal scale. Scale identifies the extents and resolutions relevant to investigating particular processes and relationships; it does not designate an independently acting biological cause. The investigator should therefore extend the spatial or temporal scope of an explanation where the phenomenon and evidence warrant such an extension, rather than assume that a broader account is necessarily a better one.
 
 ### Comparative explanatory assessment
 
-The assessment of alternative explanations also establishes the context for evaluating the contribution of APS.
+The assessment of alternative explanations also establishes the context for evaluating the contribution of APS. Since a biological claim may be well supported without being distinctively explained by APS, comparative assessment must distinguish the evidential standing of that claim from the contribution of the framework through which it has been formulated.
 
-A biological claim may be well supported without being distinctively explained by APS.
-
-Comparative assessment should therefore identify the strongest relevant alternative and determine whether APS:
+The strongest relevant alternative should be identified and the comparison should determine whether APS:
 
 - establishes an additional explanatory relationship;
 - supplies a useful distinction or investigative formulation transferable to an existing account; or
 - establishes no additional explanatory gain.
 
-These outcomes should be reported independently of the empirical support available for the underlying biological claim.
+These outcomes should be reported independently of the empirical support available for the underlying biological claim. A null comparative result does not invalidate a well-supported biological explanation; it establishes a limitation on the additional contribution demonstrated by APS in that particular comparison.
 
-A null comparative result does not invalidate a well-supported biological explanation.
+## Investigate Additional Biological Capacities Where Relevant
 
-## 7. Investigate Additional Biological Capacities Where Relevant
+A diagnostic investigation need not address every concept within the APS explanatory grammar. An investigation of metabolic dependence may not require an account of semiosis, just as an investigation of physiological regulation may not require an attribution of cognition. Where cognition is the phenomenon requiring explanation, however, the evidence needed may extend beyond that sufficient to establish biological agency.
 
-A diagnostic investigation need not address every concept within the APS explanatory grammar.
-
-Whether additional capacities require investigation depends upon the explanatory question.
-
-An investigation of metabolic dependence may not require an account of semiosis. An investigation of physiological regulation may not require an attribution of cognition. An investigation of cognition may require evidence beyond that sufficient to establish biological agency.
-
-The investigator should introduce additional explanatory commitments only where they are relevant to the phenomenon being investigated.
+The explanatory commitments introduced into an investigation should therefore be determined by the phenomenon under consideration rather than by an expectation that every biological system must be described through the complete APS conceptual vocabulary.
 
 ### Cognitive Integration (CI)
 
-APS distinguishes biological agency from cognition.
-
-The biological continuity of life and cognition does not establish their explanatory equivalence.
-
-Accounts of embodied cognition and biological autonomy provide important theoretical contexts for investigating the organisation of cognitive activity (Thompson 2007; Moreno & Mossio 2015).
+Although accounts of embodied cognition and biological autonomy provide important theoretical contexts for investigating the relationships between living organisation and cognitive activity (Thompson 2007; Moreno & Mossio 2015), the biological continuity of life and cognition does not establish their explanatory equivalence. APS distinguishes the organisation of viability-oriented activity from the additional organisation proposed to warrant its characterisation as cognitive.
 
 Within APS, the proposed cognitive threshold is:
 
@@ -427,48 +255,30 @@ Within APS, the proposed cognitive threshold is:
 
 [[box:what-aps-means-by-cognition]]
 
-The construct of *Cognitive Integration* identifies candidate dimensions through which this proposed threshold may be investigated.
-
-These include:
+The construct of *Cognitive Integration* identifies candidate dimensions through which this proposed threshold may be investigated:
 
 - **Integrated evaluation:** whether multiple viability-relevant conditions contribute jointly to the modulation of activity.
 - **Context sensitivity:** whether activity varies with the organisation and circumstances of the system.
 - **Temporal depth:** whether activity is organised in relation to prior conditions or viability-relevant possibilities beyond the immediate stimulus.
 - **Cross-scale coordination:** whether spatially distributed and temporally extended processes contribute to the proposed cognitive organisation.
 
-Each dimension may be informative, but none independently establishes cognition.
+The difficulty in interpreting these dimensions arises partly because each may also characterise biological activities whose cognitive status has not been established. Physiological regulation may involve extensive integration, historical dependence, and context-sensitive modulation, while developmental organisation may produce flexible responses through processes that do not independently warrant cognitive attribution. Neither the individual sufficiency of these dimensions nor their collective sufficiency has been established as a general diagnostic criterion.
 
-Nor has their collective sufficiency been established as a general diagnostic criterion.
+An investigation must consequently consider whether the observed activity is adequately explained through established non-cognitive regulatory mechanisms, physiological history, developmental processes, or other forms of biological organisation. Evidence of behavioural flexibility or adaptive success may contribute to such an investigation without resolving the question of cognition.
 
-An investigator should consider whether the observed activity can be adequately explained through established non-cognitive regulatory mechanisms, physiological history, developmental processes, or other forms of biological organisation.
-
-Evidence of historical dependence, behavioural flexibility, integration, or adaptive success does not automatically resolve this question.
-
-CI therefore remains a provisional investigative construct. It is not an established cognitive diagnostic test or quantitative index.
+CI therefore remains a provisional investigative construct rather than an established cognitive diagnostic test or quantitative index.
 
 ### Distinguishing diagnostic constructs from instruments
 
-VG, NG, and CI identify different investigative concerns.
+The three proposed diagnostic constructs address different investigative concerns: VG concerns variation in viability-related capacities, NG concerns viability-relative organisation and evaluation, and CI concerns the organisation proposed to distinguish cognition from biological agency more generally. Their relationships arise from the biological questions they address rather than from their membership of a predetermined diagnostic sequence.
 
-VG concerns variation in viability-related capacities. NG concerns viability-relative organisation and evaluation. CI concerns the organisation proposed to distinguish cognition from biological agency more generally.
-
-They do not constitute successive stages of biological organisation, components of a unified numerical score, or jointly sufficient criteria for identifying life.
-
-Their operational usefulness must be established through investigations appropriate to the phenomena concerned.
+They should not be understood as successive stages of biological organisation, components of a unified numerical score, or jointly sufficient criteria for identifying life. Their operational usefulness must instead be established through investigations appropriate to the phenomena concerned.
 
 **Naming a diagnostic dimension does not operationalise it.**
 
-## 8. Report the Diagnostic Verdict
+## Report the Diagnostic Verdict
 
-A diagnostic investigation should conclude with an explicit account of what has been established and what remains uncertain.
-
-The conclusion should be expressed at the level warranted by the evidence.
-
-An investigation may establish that a physiological process contributes to a specified regulatory outcome without establishing that it participates in constraint closure.
-
-It may establish that a system compensates for disruption without establishing the restoration of all relevant organisation.
-
-It may establish context-sensitive and temporally extended regulation without resolving whether the organisation warrants attribution of cognition.
+A diagnostic investigation should conclude with an explicit account of what has been established and what remains uncertain. Since different organisational claims carry different evidential responsibilities, conclusions must be expressed at the level warranted by the evidence. An investigation may establish that a physiological process contributes to a specified regulatory outcome without establishing that it participates in constraint closure, or demonstrate compensation for disruption without establishing the restoration of all relevant organisation. Similarly, evidence of context-sensitive and temporally extended regulation may leave unresolved whether the organisation warrants attribution of cognition.
 
 The report should distinguish three possible evidential outcomes:
 
@@ -476,9 +286,7 @@ The report should distinguish three possible evidential outcomes:
 - **Challenged:** the available evidence provides reasons to reject, restrict, or revise the specified claim.
 - **Unresolved:** the available evidence does not adequately discriminate the claim from relevant alternatives.
 
-These verdicts concern particular claims rather than the overall standing of the APS framework.
-
-An unresolved claim should not be treated as established merely because it is compatible with APS. Equally, evidence challenging one claim need not undermine every other commitment of the framework.
+These verdicts concern particular claims rather than the overall standing of the APS framework. An unresolved claim should not be treated as established merely because it is compatible with APS, while evidence challenging one claim need not undermine every other commitment of the framework.
 
 ### Diagnostic reporting structure
 
@@ -495,144 +303,99 @@ A practical diagnostic report should record:
 - **Comparative verdict:** whether APS establishes an additional explanatory contribution, provides a transferable investigative distinction, or establishes no additional gain.
 - **Outstanding responsibilities:** the observations, measurements, or comparisons that could alter the verdict.
 
-This reporting structure is intended to make investigative reasoning explicit and open to assessment.
+The purpose of this reporting structure is to make investigative reasoning explicit and open to assessment. Its practical value lies in distinguishing the evidence obtained from the interpretations proposed and the conclusions warranted, rather than in providing a validated diagnostic protocol.
 
-It is not itself a validated diagnostic protocol.
+## Worked Application — Mammalian Glucose Homeostasis
 
-## 9. Worked Application — Mammalian Glucose Homeostasis
+The methodological foundations of APS diagnostics are illustrated through mammalian glucose homeostasis in [APS Diagnostics — How Viability-Oriented Organisation Becomes Empirically Testable](/articles/aps-diagnostics-empirical-tractability/). The same example can demonstrate how a practical diagnostic investigation might be formulated and reported, allowing the distinction between methodological justification and investigative application to be examined within a common biological context.
 
-The methodological foundations of APS diagnostics are illustrated through mammalian glucose homeostasis in [APS Diagnostics — How Viability-Oriented Organisation Becomes Empirically Testable](/articles/aps-diagnostics-empirical-tractability/).
-
-The same example can be used here to demonstrate how a practical diagnostic investigation might be formulated and reported.
-
-Established physiological and organisational accounts already investigate the mechanisms and relationships involved in glucose regulation. The account developed by Bich et al. (2020) provides a particularly relevant organisational comparator.
-
-The following is an illustrative investigative design rather than a report of a newly conducted experiment.
+Established physiological and organisational accounts already investigate the mechanisms and relationships involved in glucose regulation, with the account developed by Bich et al. (2020) providing a particularly relevant organisational comparator. The following discussion illustrates the design and interpretation of a possible investigation rather than reporting a newly conducted experiment.
 
 ### Specify the claim
 
-Consider the proposal that insulin-mediated regulation contributes to maintaining glucose availability within conditions compatible with continued physiological functioning.
-
-This claim is narrower than the claim that insulin-mediated regulation establishes constraint closure or explains organismal viability as a whole.
+Consider the proposal that insulin-mediated regulation contributes to maintaining glucose availability within conditions compatible with continued physiological functioning. The investigation of this claim requires evidence concerning the contribution of particular regulatory processes, but its explanatory scope is narrower than that of a claim concerning constraint closure or organismal viability as a whole. Distinguishing these explanatory targets prevents evidence supporting the more limited physiological claim from being treated as sufficient for the broader organisational interpretation.
 
 ### Specify the system and measurements
 
-The relevant system is mammalian glucose regulation under specified nutritional and physiological conditions.
+The relevant system is mammalian glucose regulation under specified nutritional and physiological conditions. Depending upon the relationship being investigated, appropriate measurements might include circulating glucose and insulin concentrations, hepatic glucose production, glucose uptake by peripheral tissues, and the temporal characteristics of the regulatory response.
 
-Potential measurements include circulating glucose and insulin concentrations, hepatic glucose production, glucose uptake by peripheral tissues, and the temporal characteristics of the regulatory response.
-
-The selection of measurements would depend upon the precise relationship being investigated.
-
-A return of circulating glucose towards a specified range may provide evidence of regulatory recovery. It does not independently establish recovery of every physiological process relevant to organismal viability.
+The interpretation of these measurements requires particular attention to the distinction between the variable being measured and the wider organisation it is proposed to indicate. A return of circulating glucose towards a specified range may provide evidence of regulatory recovery without establishing the recovery of every physiological process relevant to organismal viability.
 
 ### Investigate the proposed dependency
 
-An appropriate investigation might compare regulatory responses under conditions that differ in insulin secretion or responsiveness.
-
-The investigator would need to distinguish the contribution of insulin-mediated processes from other mechanisms affecting glucose availability, including changes in hepatic glucose production and other hormonal influences.
-
-The adequacy of the comparison would depend upon the investigative design, measurement procedures, and consideration of relevant confounding factors.
+An appropriate investigation might compare regulatory responses under conditions that differ in insulin secretion or responsiveness. Since glucose availability also depends upon other mechanisms, including hepatic glucose production and other hormonal influences, the contribution of insulin-mediated processes must be distinguished from the effects of these interacting regulatory activities. The adequacy of the resulting explanation would depend upon the investigative design, measurement procedures, and consideration of relevant confounding factors.
 
 ### Interpret possible outcomes
 
 Different observations could warrant different provisional interpretations.
 
-| Possible observation | Provisional interpretation | Additional evidential responsibility |
-|---|---|---|
-| Altered insulin responsiveness is associated with impaired glucose regulation | Insulin responsiveness may contribute to the regulatory outcome | Establish the causal relationship and assess alternative explanations |
-| Glucose regulation is maintained despite impairment of one process | Other processes may compensate for the impairment | Identify the compensatory mechanisms and their limitations |
-| Glucose concentrations return towards their earlier range | The measured variable has undergone recovery | Determine whether wider physiological functioning has also recovered |
-| Regulatory impairment persists | The relevant compensatory capacity may be insufficient under the conditions investigated | Establish the consequences for functioning and viability |
+<figure class="aps-diagram aps-diagram--wide">
+
+  <a href="/assets/diagrams/glucose-diagnostic-evidence.png"
+     target="_blank"
+     rel="noopener">
+    <img
+      src="/assets/diagrams/glucose-diagnostic-evidence.png"
+      alt="Four illustrative examples distinguishing observations of glucose regulation, provisional interpretations, and additional evidential responsibilities."
+      loading="lazy"
+    />
+  </a>
+
+  <figcaption>
+    <strong>From Biological Observation to Warranted Explanation.</strong>
+    Mammalian glucose homeostasis illustrates the distinction between observed physiological responses, provisional interpretations, and the additional evidence required to establish organisational relationships. These examples are illustrative rather than reports of new experimental findings.
+  </figcaption>
+
+</figure>
+
+<details>
+  <summary>Accessible textual equivalent of the figure</summary>
+
+  <p><strong>Altered insulin responsiveness.</strong> An association with impaired glucose regulation suggests a possible causal contribution. Establishing that contribution requires causal investigation and assessment of alternative explanations.</p>
+
+  <p><strong>Maintained glucose regulation.</strong> Continued regulation despite impairment of one process may indicate compensation. The compensatory mechanisms and their limitations must be established.</p>
+
+  <p><strong>Recovery of glucose concentrations.</strong> A return towards an earlier range indicates recovery towards that range in the measured variable. Further evidence is required to establish whether wider physiological functioning has recovered.</p>
+
+  <p><strong>Persistent regulatory impairment.</strong> Compensatory capacity may be insufficient under the conditions investigated. The consequences for functioning and viability require further assessment.</p>
+
+</details>
 
 The observations in this table are hypothetical investigative outcomes. They are not newly reported experimental findings.
 
 ### Distinguish the diagnostic and comparative verdicts
 
-Evidence may establish that particular insulin-mediated processes contribute causally to glucose regulation.
+Evidence establishing that particular insulin-mediated processes contribute causally to glucose regulation may provide a basis for further investigation of the importance of that regulation to particular viability conditions. Neither achievement, however, would independently establish that APS provides an additional explanation beyond established physiological and organisational accounts.
 
-Further evidence may establish the importance of that regulation for particular viability conditions.
+The previous APS comparative assessment of mammalian glucose homeostasis did not establish additional explanatory gain over the strongest relevant organisational comparator. The present example therefore illustrates how a diagnostic investigation might be formulated, interpreted, and reported without presupposing a positive comparative outcome. Its methodological value lies in making explicit the relationships that require investigation and the evidential responsibilities associated with their interpretation.
 
-These conclusions would not independently establish that APS provides an additional explanation beyond established physiological and organisational accounts.
+## Investigating Borderline Biological Systems
 
-The previous APS comparative assessment of mammalian glucose homeostasis did not establish additional explanatory gain over the strongest relevant organisational comparator.
+Questions concerning viruses, dormant organisms, protocells, synthetic biological constructs, and artificial systems provide particularly demanding contexts for diagnostic investigation because these systems may possess selected properties associated with life without the available evidence establishing equivalent biological organisation. Replication, regulation, adaptive performance, and structural maintenance may all be diagnostically informative, but their evidential significance depends upon the organisation through which they are realised and the particular claim being assessed.
 
-The present example therefore demonstrates how an investigation might be formulated, interpreted, and reported without presupposing a positive comparative outcome.
+The difficulties are not identical across these cases. A dormant organism may exhibit little readily observable metabolic activity while retaining organisation and capacities relevant to the resumption of functioning, whereas the dependence of a virus upon cellular processes for replication raises questions concerning the appropriate biological unit and the organisational relationships under investigation. Synthetic systems present further difficulties because the successful realisation of particular biological functions does not independently establish viability-oriented, constraint-closed organisation.
 
-Its value lies in making the evidential responsibilities explicit.
+Artificial origin does not itself resolve whether a system is living, just as functional similarity to a living system does not establish equivalent biological organisation. These cases consequently require careful specification of the system, relevant conditions, organisational dependencies, and evidential criteria rather than an assessment based upon the presence or absence of a single observable property.
 
-## 10. Investigating Borderline Biological Systems
+Although graded measurements may be informative in such investigations, their usefulness does not establish that life itself must be understood as a single continuous quantity. Categorical diagnostic conclusions may also be warranted where appropriate criteria and sufficient evidence are available. The relationship between biosignatures and living organisation is examined further in [Life Detection in APS — Biosignatures, Organisation, and Evidence](/articles/life-detection-in-aps-biosignatures-organisation-and-evidence/), while the operational specification and validation of candidate APS biosignatures remain outstanding scientific responsibilities.
 
-Questions concerning viruses, dormant organisms, protocells, synthetic biological constructs, and artificial systems provide particularly demanding contexts for diagnostic investigation.
+## The Scope and Status of the APS Method
 
-Such systems may possess selected properties associated with life without the available evidence establishing equivalent biological organisation.
+The investigative responsibilities developed in this article draw upon established methods of biological observation, measurement, intervention, mechanistic investigation, and organisational analysis. Their purpose is to make explicit the relationships among explanatory questions, investigative methods, observed outcomes, proposed interpretations, and warranted conclusions. They provide a way of organising scientific inquiry without imposing a mandatory sequence upon its conduct.
 
-For example, a system may exhibit replication, regulation, adaptive performance, or structural maintenance.
+An investigation may begin with an unexpected observation, a proposed mechanism, a case of functional impairment, or an unresolved question concerning biological organisation. As evidence becomes available, the specification of the system and explanandum may change, while unexpected findings may require reconsideration of the concepts or dependencies initially proposed. The method is therefore open to reciprocal conceptual and empirical refinement.
 
-The presence of these properties may be diagnostically informative. Their evidential significance depends upon the organisation through which they are realised and the particular claim being assessed.
-
-A dormant organism may exhibit little readily observable metabolic activity while retaining organisation and capacities relevant to the resumption of functioning.
-
-A virus may depend upon cellular processes for replication, raising questions concerning the appropriate biological unit and the organisational relationships under investigation.
-
-A synthetic system may realise particular biological functions without the available evidence establishing viability-oriented, constraint-closed organisation.
-
-Artificial origin does not independently resolve the question of whether a system is living. Nor does functional similarity to a living system establish equivalent biological organisation.
-
-These cases require careful specification of the system, relevant conditions, organisational dependencies, and evidential criteria.
-
-Graded measurements may be informative without establishing that life itself must be understood as a single continuous quantity.
-
-Categorical diagnostic conclusions may also be warranted where appropriate criteria and sufficient evidence are available.
-
-The relationship between biosignatures and living organisation is examined further in [Life Detection in APS — Biosignatures, Organisation, and Evidence](/articles/life-detection-in-aps-biosignatures-organisation-and-evidence/).
-
-The operational specification and validation of candidate APS biosignatures remain outstanding scientific responsibilities.
-
-## 11. The Scope and Status of the APS Method
-
-The investigative responsibilities developed in this article provide a practical way of organising questions concerning living systems.
-
-They draw upon established methods of biological observation, measurement, intervention, mechanistic investigation, and organisational analysis.
-
-Their purpose is to make explicit the relationships among the explanatory question, the evidence obtained, the interpretation proposed, and the conclusions warranted.
-
-They should not be understood as a mandatory sequence.
-
-An investigation may begin with an unexpected observation, a proposed mechanism, a case of functional impairment, or an unresolved question concerning biological organisation.
-
-The specification of the system and explanandum may change as evidence becomes available. Investigative findings may require reconsideration of the concepts or dependencies initially proposed.
-
-The method is therefore open to reciprocal conceptual and empirical refinement.
-
-Its scientific standing must also be distinguished from its practical presentation.
-
-The investigative responsibilities can be formulated coherently without their reliability or comparative usefulness having been established across biological domains.
-
-The proposed constructs of Viability Gradient, Normativity Gradient, and Cognitive Integration require further operational development where they are to be used as empirical diagnostic resources.
-
-The usefulness of the reporting structure likewise remains open to assessment.
-
-APS may assist investigators in distinguishing explanatory questions, identifying evidential gaps, or organising findings. Whether it does so more effectively than established investigative approaches is a separate comparative question.
+Its scientific standing must nevertheless be distinguished from the coherence of its presentation. The proposed constructs of Viability Gradient, Normativity Gradient, and Cognitive Integration require further operational development where they are to serve as empirical diagnostic resources, while the practical usefulness of the reporting structure itself remains open to assessment. APS may assist investigators in distinguishing explanatory questions, identifying evidential gaps, or organising findings, but whether it does so more effectively than established investigative approaches is a separate comparative question.
 
 [[box:why-aps-is-empirically-tractable]]
 
 ## Conclusion
 
-To investigate a biological system through APS is to examine particular claims concerning the organisation of living activity and the conditions of its continued existence.
+To investigate a biological system through APS is to examine particular claims concerning the organisation of living activity and the conditions of its continued existence. Depending upon the explanatory question, this may involve identifying causal mechanisms, investigating organisational dependencies, examining responses to changing conditions, assessing functional impairment, or determining the evidential standing of additional biological capacities. The method does not require every investigation to address constraint closure, evaluation, semiosis, cognition, and organised persistence simultaneously; the relevant explanatory commitments depend upon the phenomenon under investigation.
 
-This may involve identifying causal mechanisms, investigating organisational dependencies, examining responses to changing conditions, assessing functional impairment, or determining the evidential standing of additional biological capacities.
+The investigative responsibilities developed here distinguish the specification of biological questions from the selection of methods, the interpretation of observations, and the reporting of conclusions. They also distinguish the empirical standing of a biological claim from the comparative explanatory contribution of APS. These distinctions are particularly important because the successful investigation of biological organisation need not establish that APS provides an additional explanation beyond established scientific approaches.
 
-The investigative responsibilities developed here distinguish the specification of a biological question from the selection of methods, the interpretation of observations, and the reporting of conclusions.
-
-They also distinguish the empirical standing of a biological claim from the comparative explanatory contribution of APS.
-
-The method does not require every investigation to address constraint closure, evaluation, semiosis, cognition, and organised persistence simultaneously.
-
-The relevant explanatory commitments depend upon the phenomenon under investigation.
-
-APS diagnostics is therefore best understood as a proposed investigative architecture rather than an established universal diagnostic instrument.
-
-Its value will depend upon whether it helps investigators formulate biologically informative questions, establish relevant relationships, distinguish alternative explanations, and report their conclusions with appropriate precision.
+APS diagnostics is therefore best understood as a proposed investigative architecture rather than an established universal diagnostic instrument. Its value will depend upon whether it helps investigators formulate biologically informative questions, establish relevant relationships, distinguish alternative explanations, and report their conclusions with appropriate precision.
 
 **The purpose of APS diagnosis is not to make biological systems conform to the framework, but to determine what the available evidence warrants us in saying about their organisation.**
 
@@ -644,11 +407,7 @@ How might an investigator formulate, investigate, and assess a particular claim 
 
 ### Architectural Role
 
-This article provides the practical investigative anchor of the APS diagnostic architecture.
-
-It translates the methodological responsibilities developed in APS Diagnostics into a proposed structure for investigating biological systems and reporting diagnostic conclusions.
-
-It does not establish a universally applicable diagnostic sequence or a validated set of diagnostic instruments.
+This article provides the practical investigative anchor of the APS diagnostic architecture, translating the methodological responsibilities developed in APS Diagnostics into a proposed structure for investigating biological systems and reporting diagnostic conclusions. It does not establish a universally applicable diagnostic sequence or a validated set of diagnostic instruments.
 
 ### Preceding Explanatory Dependencies
 
@@ -686,18 +445,10 @@ Further development requires operational specification and empirical assessment 
 
 ### Position Within APS
 
-This article connects the conceptual commitments of APS with the practical responsibilities of empirical investigation.
-
-It identifies a proposed structure through which particular claims may be assessed while leaving their evidential standing open to investigation.
-
-Its practical usefulness and diagnostic reliability remain subject to empirical and comparative assessment.
+This article connects the conceptual commitments of APS with the practical responsibilities of empirical investigation by identifying a proposed structure through which particular claims may be assessed while leaving their evidential standing open to investigation. Its practical usefulness and diagnostic reliability remain subject to empirical and comparative assessment.
 
 ### Integration Within the APS Corpus
 
-This article is the practical investigative anchor of the Diagnostics and Empirical Tractability cluster.
-
-It complements the methodological foundations established in APS Diagnostics and the investigation of biological continuity developed in Diagnosis as Continuity Analysis.
-
-It also provides a conceptual foundation for the further operational development of candidate biosignatures and diagnostic constructs.
+As the practical investigative anchor of the Diagnostics and Empirical Tractability cluster, this article complements the methodological foundations established in APS Diagnostics and the investigation of biological continuity developed in Diagnosis as Continuity Analysis. It also provides a conceptual foundation for the further operational development of candidate biosignatures and diagnostic constructs.
 
 The investigative architecture is intended to support the assessment and refinement of APS claims rather than confer empirical authority upon them in advance.

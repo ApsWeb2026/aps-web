@@ -94,340 +94,216 @@ references:
 
 **Where This Article Fits**
 
-*This article belongs to the philosophical clarification strand of APS, which examines the conceptual commitments, explanatory responsibilities, and limits of the framework in relation to established approaches in biology and philosophy of biology.*
+*This article belongs to the philosophical clarification strand of APS, which examines the conceptual commitments, explanatory responsibilities, and limits of the framework in relation to established approaches in biology and philosophy of biology. It complements the APS accounts of reductionism, organisational realism, multiple realisation, and the relationship between mechanistic and organisational explanation.*
 
-*It complements the APS accounts of reductionism, organisational realism, multiple realisation, and the relationship between mechanistic and organisational explanation.*
-
-*Within the wider APS explanatory architecture, its particular responsibility is to distinguish the emergence of biological novelty from the maintenance of living organisation through change. This distinction helps clarify when organised persistence is a relevant explanatory target and when other forms of biological explanation are required.*
-
-*The article also illustrates how the APS explanatory grammar can distinguish related explanatory questions without presupposing their answers or claiming comparative explanatory superiority.*
-
-## What This Article Establishes
-
-Emergence is neither an inherently defective scientific concept nor a sufficient explanation of biological novelty. It identifies a family of questions concerning the appearance, realisation, maintenance, and transformation of properties and capacities associated with organised systems.
-
-APS distinguishes these explanatory responsibilities without assuming that they must be addressed through a single explanatory approach.
-
-The article establishes a conceptual distinction between emergence and organised persistence, illustrates its biological relevance through the evolution of multicellularity, and identifies the conditions under which an APS interpretation might make an additional explanatory contribution.
-
-It does not establish that APS provides a general theory of emergence or that its explanatory grammar improves upon established accounts in every biological context.
+*Within the wider APS explanatory architecture, its particular responsibility is to distinguish the emergence of biological novelty from the maintenance of living organisation through change. By examining the relationship between these explanatory concerns, the article clarifies when organised persistence becomes a relevant explanatory target and when other forms of biological explanation are required. It also illustrates how the APS explanatory grammar can distinguish related explanatory questions without presupposing their answers or claiming comparative explanatory superiority.*
 
 ## Introduction
 
-A developing embryo acquires spatial organisation that is not apparent in its earliest cellular configurations. A population of interacting cells may acquire collective capacities unavailable to its members in isolation. A nervous system can support forms of activity that cannot be attributed to individual neurons. Ecological communities exhibit patterns that depend upon interactions among organisms and their environments.
+A developing embryo acquires spatial organisation that is not apparent in its earliest cellular configurations, while a population of interacting cells may acquire collective capacities unavailable to its members in isolation. Similarly, nervous systems support forms of activity that cannot be attributed to individual neurons, and ecological communities exhibit patterns that depend upon interactions among organisms and their environments. Despite the considerable differences among these phenomena, each may be described as an instance of emergence.
 
-Such phenomena are frequently described as emergent.
+The concept draws attention to an important feature of biological reality: the properties of organised systems cannot always be inferred simply by enumerating the properties of their components considered independently. The arrangement and interaction of those components, the history of their association, and the conditions under which they operate may all make a difference to what the resulting system can do. Recognising the explanatory importance of organisation has consequently been central to many scientific and philosophical investigations of emergence.
 
-The term draws attention to an important feature of biological reality: the properties of organised systems cannot always be inferred simply by enumerating the properties of their components considered independently. Organisation, interaction, history, and the conditions under which components operate may all make a difference to what a system can do.
+Yet identifying a property as emergent leaves open several questions. What is novel about the property, through what processes is it realised, under what conditions does it persist, and how did the organisation responsible for it originate? Although these questions concern related aspects of the same phenomenon, they need not have the same answers. An explanation of the processes responsible for a collective capacity may leave its evolutionary origin unresolved, just as an account of its historical appearance may not explain how it contributes to the maintenance of living organisation.
 
-Yet identifying a property as emergent leaves open several explanatory questions. What is novel about the property? Through what processes is it realised? Under what conditions does it persist? How did the organisation responsible for it originate?
+APS approaches emergence through the distinction and investigation of these explanatory responsibilities. Its concern is not to replace the established scientific vocabulary of emergence with the language of organised persistence, but to clarify what particular explanations must establish and how their achievements may be related.
 
-These questions need not have the same answers, and an explanation that addresses one may leave another unresolved.
+## What Does Emergence Mean?
 
-APS approaches emergence by distinguishing these explanatory responsibilities. Its concern is not to replace the established scientific vocabulary of emergence with the language of organised persistence, but to clarify what particular explanations must establish.
+Emergence has acquired several meanings in philosophy and science, reflecting different concerns about the relationship between the properties of organised systems and those of their constituents. In some contexts, the term identifies a property that is absent from the components considered separately, whereas in others it concerns the difficulty of predicting collective behaviour from knowledge of component properties. More demanding philosophical interpretations address the causal significance of organisation and the relationship between higher-order properties and their material realisation.
 
-## 1. What Does Emergence Mean?
+The historical development of emergentism illustrates the diversity of these concerns. Broad (1925), for example, examined whether the characteristic properties of organised wholes could be derived from knowledge of their constituents and the principles governing their combination. Questions of derivability were consequently connected to wider philosophical concerns about the relationship between different kinds of natural phenomena and the adequacy of explanations formulated in terms of their underlying constituents.
 
-Emergence has acquired several meanings in philosophy and science. These meanings overlap, but they should not be treated as interchangeable.
+Contemporary biological investigations need not inherit all the metaphysical commitments associated with historical emergentism. A biologist investigating collective cell migration may employ the language of emergence to identify a property requiring explanation without adopting a general position concerning the reducibility of biological properties. The scientific usefulness of the concept therefore depends partly upon distinguishing the explanatory questions it is being used to address.
 
-In some contexts, emergence identifies a property of an organised system that is absent from its components considered separately. In others, it concerns the difficulty of predicting system-level behaviour from knowledge of component properties. It may also concern the causal significance of organisation or the relationship between higher-order properties and their material realisation.
-
-Stronger philosophical interpretations raise questions about whether emergent properties possess causal powers or forms of dependence that cannot be adequately characterised through explanations of their underlying constituents.
-
-The historical development of emergentism illustrates the diversity of these concerns. Broad (1925), for example, examined whether the characteristic properties of organised wholes could be derived from knowledge of their constituents and the principles governing their combination.
-
-Contemporary investigations need not inherit all the metaphysical commitments associated with historical emergentism. A biologist investigating collective cell migration may use the language of emergence without adopting a general position concerning the reducibility of biological properties.
-
-It is therefore useful to distinguish four questions:
+Four such questions are particularly important:
 
 - **Descriptive:** What property, pattern, or capacity is exhibited by the organised system?
 - **Epistemic:** Under what conditions can that property be predicted or derived from knowledge of its constituents and their interactions?
 - **Causal and organisational:** What processes and relations account for the property's occurrence?
 - **Ontological:** What is the relationship between the property and the material organisation through which it is realised?
 
-These distinctions identify different philosophical and scientific responsibilities. They do not establish that every investigation of emergence must address all four.
+These distinctions identify different philosophical and scientific responsibilities rather than successive stages of a universal explanation. A description of collective behaviour may establish the phenomenon requiring investigation, while a causal explanation may identify the processes responsible for it without resolving every metaphysical question concerning the relationship between the collective and its constituents.
 
 The explanatory problem arises when identifying a phenomenon as emergent is mistaken for explaining why it occurs.
 
 [[box:description-is-not-explanation]]
 
-## 2. Weak and Strong Emergence
+## Weak and Strong Emergence
 
-The distinction between weak and strong emergence provides one influential way of organising philosophical discussions of novelty.
+The distinction between weak and strong emergence provides one influential way of organising philosophical discussions of novelty. Its importance lies partly in distinguishing difficulties associated with deriving collective behaviour from stronger claims concerning the nature and causal significance of higher-order properties.
 
-Bedau's (1997) account of weak emergence connects system-level phenomena with the local interactions through which they are generated. In the formulation he develops, the relevant macro-level behaviour is derivable from underlying dynamics and external conditions, but only through simulation.
+Bedau's (1997) account of weak emergence connects system-level phenomena with the local interactions through which they are generated. In the formulation he develops, the relevant macro-level behaviour is derivable from underlying dynamics and external conditions, but only through simulation. Weak emergence therefore concerns more than the observation that organised systems exhibit properties absent from their isolated components. It identifies a particular relationship between underlying dynamics and the means through which collective behaviour can be derived.
 
-This is more specific than the general observation that organised systems exhibit properties absent from isolated components. It concerns the relationship between underlying dynamics and the means through which collective behaviour can be derived.
+Knowing the rules governing individual components does not necessarily provide a convenient analytical route to understanding the behaviour of the system they constitute. Research on self-organisation, nonlinear dynamics, and complex systems has developed mathematical, computational, and experimental approaches to investigating such difficulties. Kauffman's (1993) exploration of the origins of order, for example, illustrates how organised patterns and capacities may arise through the dynamics of complex interacting systems. Such investigations demonstrate that the difficulty of predicting collective behaviour need not place that behaviour beyond scientific explanation.
 
-Weak emergence can therefore identify a substantive explanatory problem. Knowing the rules governing individual components does not necessarily provide a convenient analytical route to understanding the behaviour of the system they constitute.
+Strong emergence raises more demanding philosophical questions concerning the reducibility, dependence, and causal significance of higher-order properties. Different formulations make different commitments about what cannot be derived or explained from lower-level descriptions, and it would therefore be misleading to identify every form of strong emergence with a mysterious interruption of material or causal continuity. The philosophical significance of a particular formulation depends upon the nature of the irreducibility or explanatory limitation being proposed.
 
-Research on self-organisation, nonlinear dynamics, and complex systems has developed mathematical, computational, and experimental approaches to such problems. Kauffman (1993), for example, explored how organised patterns and capacities can arise through the dynamics of complex interacting systems.
+APS does not require a general resolution of the dispute between weak and strong emergence. Its biological commitment is to investigate the materially implemented processes and organisational relations relevant to the phenomenon under consideration. Where established mechanistic, dynamical, or organisational accounts adequately explain an emergent property, no additional explanatory contribution follows merely from redescribing that property in APS terminology. Where explanatory difficulties remain, their nature must be established through examination of the phenomenon and the available explanations rather than inferred from the use of the term emergence.
 
-Strong emergence raises more demanding philosophical questions concerning the reducibility, dependence, and causal significance of higher-order properties. Different formulations make different commitments about what cannot be derived or explained from lower-level descriptions.
+## Organisation, Aggregation, and Biological Novelty
 
-It would therefore be misleading to identify every form of strong emergence with a mysterious interruption of material or causal continuity.
+An important development in the philosophy of emergence concerns the distinction between aggregation and organisation. Whereas some properties of a system can be characterised through relatively straightforward combinations of component properties, others depend upon the arrangement, interaction, or coordination of those components. The explanatory significance of this distinction becomes apparent when changing the organisation of a system alters its properties despite the continued presence of substantially the same constituents.
 
-APS does not require a general resolution of the philosophical dispute between weak and strong emergence. Its biological commitment is to investigate the materially implemented processes and organisational relations relevant to the phenomenon under consideration.
+Wimsatt's (1997) account of aggregativity provides a systematic approach to investigating these relationships. By examining the conditions under which properties can be treated as aggregative, his analysis helps identify circumstances in which failures of aggregativity direct attention towards organisation-dependent properties. The significance of this approach is that non-aggregativity need not imply the impossibility of reductive investigation. Rather, it can reveal which relationships among components must be taken into account if their collective properties are to be explained adequately.
 
-Where established mechanistic, dynamical, or organisational accounts adequately explain an emergent property, no additional explanatory contribution follows merely from redescribing that property in APS terminology.
+Consider a tissue whose mechanical properties depend upon cellular arrangement, extracellular material, adhesion, and the distribution of forces. An inventory of its constituent cells is unlikely to explain those properties because the relevant mechanical behaviour depends upon relationships that are not captured by considering each cell independently. An investigation of the material interactions and structural arrangements involved may nevertheless establish why the tissue behaves as it does. Identifying organisation-dependent properties can therefore form part of a successful mechanistic or reductive investigation rather than constitute an alternative to it (Wimsatt 2007).
 
-Where explanatory difficulties remain, their nature must be identified rather than inferred from the use of the term emergence.
+The explanatory importance of organisation does not require the introduction of an additional force operating independently of the material processes involved, nor does it establish that the tissue as a whole possesses universal explanatory priority over its components. The appropriate direction and resolution of investigation depend upon the property requiring explanation and the relationships responsible for it.
 
-## 3. Organisation, Aggregation, and Biological Novelty
-
-An important distinction in the philosophy of emergence concerns the relationship between aggregation and organisation.
-
-Some properties of a system can be characterised through relatively straightforward combinations of component properties. Others depend upon the arrangement, interaction, or coordination of those components.
-
-Wimsatt's (1997) account of aggregativity provides a systematic approach to this distinction. His analysis considers conditions under which properties can be treated as aggregative and how failures of those conditions can direct attention towards organisation-dependent properties.
-
-The significance of this approach is that non-aggregativity need not imply the impossibility of reductive investigation. Instead, it can help identify the kinds of relations that an adequate investigation must take into account.
-
-A system's organisation may matter because changing the arrangement or interaction of its components changes the property being explained. Identifying those dependencies can be part of a successful mechanistic or reductive investigation rather than an alternative to it (Wimsatt 2007).
-
-Consider a tissue whose mechanical properties depend upon cellular arrangement, extracellular material, adhesion, and the distribution of forces. An inventory of its constituent cells is unlikely to explain those properties. Yet an explanation of the relevant interactions may establish why the tissue behaves as it does.
-
-The explanatory importance of organisation does not require the introduction of an additional force operating independently of the material processes involved.
-
-Nor does it follow that the tissue as a whole possesses universal explanatory priority over its components.
-
-APS approaches such cases by asking which processes, relations, and spatial or temporal extents are relevant to the particular explanandum. Whether the resulting account also requires investigation of viability, agency, or constraint closure depends upon the phenomenon being explained.
+APS approaches such cases by asking which processes, relations, and spatial or temporal extents are relevant to the particular explanandum. Whether the resulting account also requires investigation of viability, agency, or constraint closure depends upon the phenomenon being explained. An adequate explanation of a tissue's mechanical behaviour, for instance, need not establish every relationship through which that tissue contributes to organismal viability.
 
 [[box:realization-is-organisational-not-merely-functional]]
 
-The recognition that biological properties depend upon organisation is not distinctive to APS. It is already central to substantial traditions of mechanistic, systems, developmental, and organisational biology.
+The recognition that biological properties depend upon organisation is not distinctive to APS. It is already central to substantial traditions of mechanistic, systems, developmental, and organisational biology. The proposed contribution of APS lies in distinguishing the explanatory questions that arise when such properties are investigated in living systems, particularly where their relationship to the maintenance of living organisation becomes relevant.
 
-The proposed contribution of APS lies in distinguishing the explanatory questions that arise when such properties are investigated in living systems.
+## Emergence and Organised Persistence
 
-## 4. Emergence and Organised Persistence
+APS understands living systems as viability-oriented, constraint-closed organisations and biological agency as viability-oriented organisational activity (Spencer 2026). These commitments direct attention towards the processes through which living systems maintain and re-establish the conditions required for their continued functioning. They are closely related to accounts of biological autonomy and organisational closure developed by Moreno and Mossio (2015), Montévil and Mossio (2015), and Mossio et al. (2016), which investigate the interdependence of processes and constraints involved in the maintenance of living organisation. Processual approaches likewise emphasise that the relative stability of biological entities must be understood in relation to ongoing activity and change (Nicholson and Dupré 2018).
 
-APS understands living systems as viability-oriented, constraint-closed organisations and biological agency as viability-oriented organisational activity (Spencer 2026).
+Although these perspectives are particularly relevant to explaining the continuity of living organisation, their relationship to emergence requires careful formulation. A novel biological property may arise through interactions that do not themselves constitute an autonomous living system. It may be transient, persist under externally maintained conditions, or become integrated into the activities through which a living system sustains itself. Consequently, the emergence of a property does not establish its contribution to viability, just as a process that contributes to organised persistence need not constitute an evolutionary or developmental novelty.
 
-These commitments direct attention towards the processes through which living systems maintain and re-establish conditions required for their continued functioning.
+This distinction also reveals why organised persistence may itself be an emergent phenomenon requiring explanation. The formation of a new organisation capable of maintaining conditions of its own continuation raises questions about the processes and constraints through which that capacity becomes possible. Describing the resulting system in terms of organised persistence identifies an important feature of its organisation, but it does not establish how that organisation arose or how its constituent relationships are maintained.
 
-They are closely related to accounts of biological autonomy and organisational closure developed by Moreno and Mossio (2015), Montévil and Mossio (2015), and Mossio, Montévil, and Longo (2016). Such accounts investigate the interdependence of processes and constraints involved in the maintenance of living organisation.
-
-Processual approaches likewise emphasise that the relative stability of biological entities must be understood in relation to ongoing activity and change (Nicholson and Dupré 2018).
-
-These perspectives are particularly relevant when the explanatory target concerns the continuity of living organisation.
-
-However, the relationship between emergence and organised persistence requires careful formulation.
-
-A novel biological property may arise through interactions that do not themselves constitute an autonomous living system. It may be transient, persist under externally maintained conditions, or become integrated into the activities through which a living system sustains itself.
-
-The emergence of a property does not therefore establish its contribution to viability. Conversely, a process that contributes to organised persistence need not constitute an evolutionary or developmental novelty.
-
-Organised persistence may itself be a phenomenon requiring explanation. The formation of a new organisation capable of maintaining conditions of its own continuation raises questions about the processes and constraints through which that capacity becomes possible.
-
-Naming organised persistence does not answer those questions.
-
-APS therefore distinguishes:
+APS therefore distinguishes four complementary explanatory questions:
 
 - **Novelty:** What property, capacity, or organisational configuration has arisen?
 - **Realisation:** Through what material processes and relations is it produced?
 - **Maintenance:** Under what conditions does it continue, and does it contribute to the viability of a living system?
 - **Historical origin:** Through what developmental or evolutionary processes did it arise?
 
-These questions are related, but their relationships cannot be determined in advance.
+<figure class="aps-diagram aps-diagram--wide">
 
-A particular biological investigation may establish that a novel capacity contributes to the maintenance of living organisation. Another may establish its developmental origin without addressing its viability-related contribution. A third may explain its material realisation without requiring an account of biological autonomy.
+  <a href="/assets/diagrams/emergence.png"
+     target="_blank"
+     rel="noopener">
+    <img
+      src="/assets/diagrams/emergence.png"
+      alt="Four complementary explanatory questions concerning biological novelty, material realisation, organisational maintenance, and historical origin."
+      loading="lazy"
+    />
+  </a>
 
-The explanatory grammar distinguishes these possibilities rather than treating them as successive stages of a universal explanation.
+  <figcaption>
+    <strong>Figure 1. Emergence and Biological Organisation.</strong>
+    The appearance of biological novelty, its material realisation, its organisational maintenance, and its historical origin constitute distinguishable explanatory responsibilities. Their relationships must be established through investigation rather than assumed.
+  </figcaption>
+
+</figure>
+
+The relationships among these questions depend upon the phenomenon under investigation. A particular biological study may establish that a novel capacity contributes to the maintenance of living organisation, while another may explain its developmental origin without addressing its viability-related contribution. A third may provide an adequate account of its material realisation without requiring an explanation of biological autonomy. The explanatory grammar distinguishes these possibilities rather than treating them as successive stages of a universal explanation.
 
 [[box:why-aps-replaces-placeholder-concepts]]
 
-The same distinction applies to cognition, semiosis, and biological evaluation. These concepts may be relevant to particular emergent capacities, but their involvement must be established rather than inferred from the existence of organised biological activity.
+Similar considerations apply to the emergence of capacities associated with biological evaluation, semiosis, and cognition. Although these concepts may become relevant to the explanation of particular biological phenomena, their involvement must be established through investigation rather than inferred from the presence of organised activity. The appearance of a coordinated biological response, for example, may raise questions concerning the integration of biological activity without independently establishing cognitive or semiotic organisation.
 
-The appearance of a coordinated biological response, for example, does not by itself establish cognitive or semiotic organisation.
+The distinction between emergence and organised persistence therefore preserves the explanatory significance of biological novelty while identifying the circumstances in which the maintenance of living organisation becomes a further matter requiring explanation.
 
-## 5. A Biological Example — The Evolution of Multicellularity
+## A Biological Example — The Evolution of Multicellularity
 
-The evolution of multicellularity provides a particularly instructive illustration of the relationship between biological novelty and organised persistence.
+The evolution of multicellularity provides a particularly instructive illustration of the relationship between biological novelty and organised persistence. Multicellular organisation has arisen independently in several evolutionary lineages, involving diverse combinations of cell adhesion, developmental coordination, reproduction, differentiation, ecological interaction, and the regulation of relationships among cells (Grosberg and Strathmann 2007). These transitions demonstrate that the emergence of multicellular organisation encompasses a range of biological phenomena rather than a single transformation with a universal explanation.
 
-Multicellular organisation has arisen independently in several evolutionary lineages. These transitions have involved diverse combinations of cell adhesion, developmental coordination, reproduction, differentiation, ecological interaction, and the regulation of relationships among cells (Grosberg and Strathmann 2007).
-
-Describing multicellularity as emergent identifies an important transformation in biological organisation. It does not, however, specify which properties of multicellular systems require explanation or how those properties arose.
-
-Several distinct explanatory questions can be investigated.
+Describing multicellularity as emergent identifies an important change in biological organisation, but it does not specify which properties of multicellular systems require explanation or how those properties arose. Distinguishing collective formation, the appearance of novel capacities, the maintenance of collective organisation, and the evolution of biological individuality helps clarify the explanatory responsibilities involved.
 
 ### The formation of collective organisation
 
-How do cells become physically associated, and what processes determine the resulting collective structure?
+One question concerns how cells become physically associated and what processes determine the structure of the resulting collective. Ratcliff et al. (2012) demonstrated experimentally that selection for rapid settling in yeast populations could favour the evolution of multicellular clusters. In their experiments, clusters formed through cells remaining attached following division rather than through the aggregation of independently separated cells.
 
-Ratcliff et al. (2012) demonstrated experimentally that selection for rapid settling in yeast populations could favour the evolution of multicellular clusters.
-
-The clusters formed through cells remaining attached following division rather than through the aggregation of independently separated cells.
-
-This distinction matters because different routes to collective formation can have different consequences for relatedness, development, reproduction, and subsequent evolutionary change.
-
-The appearance of a multicellular cluster is therefore not explained simply by identifying it as an emergent collective. Its formation requires an account of the cellular processes and selective conditions involved.
+This distinction is biologically important because different routes to collective formation can have different consequences for relatedness, development, reproduction, and subsequent evolutionary change. An explanation of the emergence of a multicellular cluster must therefore investigate the particular cellular processes and selective conditions responsible for its formation. Identifying the resulting collective as an emergent structure characterises the transformation requiring explanation, but it is the investigation of these processes that establishes how the transformation occurred.
 
 ### The emergence of collective capacities
 
-Once cells form a collective, additional properties may become possible through their association.
+The association of cells into a collective creates opportunities for the emergence of novel properties, including altered mechanical behaviour, differences in resource acquisition, protection from environmental conditions, and new reproductive arrangements. However, the appearance of such properties does not establish their contribution to the maintenance of an autonomous multicellular organisation. Establishing that contribution requires investigation of the relationships between collective capacities and the conditions through which collective organisation is sustained.
 
-These may include altered mechanical behaviour, differences in resource acquisition, protection from environmental conditions, or new reproductive arrangements.
-
-The existence of such properties does not establish that they contribute to the maintenance of an autonomous multicellular organisation.
-
-That contribution must be investigated separately.
-
-A collective property may arise as a consequence of cellular arrangement without having a demonstrated viability-related role. Conversely, a property that contributes to collective persistence may have originated under selective conditions different from those in which its present contribution is observed.
+A collective property may arise as a consequence of cellular arrangement without having a demonstrated viability-related role. Conversely, a property that contributes to collective persistence may have originated under selective conditions different from those in which its present contribution is observed. The explanation of collective novelty must therefore be distinguished both from the investigation of its present organisational significance and from the reconstruction of its evolutionary history.
 
 ### The maintenance of collective organisation
 
-A further question concerns how collective organisation is maintained and reproduced.
+The appearance of a multicellular structure raises a further question concerning the conditions through which collective organisation is maintained and reproduced. Cellular association alone does not establish the emergence of a new biological individual, since the relationships among cells may differ substantially in their contribution to collective maintenance, reproduction, and evolutionary change.
 
-Cellular association alone does not establish the emergence of a new biological individual. Investigations of evolutionary individuality examine how relationships among cells, cooperation, conflict, and the distribution of fitness change during transitions to multicellular life (Michod 2007).
+Michod's (2007) account of evolutionary individuality examines the transformation of relationships among cells, including cooperation, conflict, and the distribution of fitness, during transitions to multicellular life. Experimental work by Hammerschmidt et al. (2014) further investigates how collective life cycles and fitness decoupling can contribute to evolutionary transitions in microbial collectives. Together, these approaches illustrate why the formation of a collective structure and the establishment of a reproducible collective organisation constitute distinguishable explanatory achievements.
 
-Hammerschmidt et al. (2014) investigated experimentally how collective life cycles and fitness decoupling can contribute to evolutionary transitions in microbial collectives.
-
-Such research illustrates why the appearance of a collective structure and the establishment of a reproducible collective organisation are distinguishable explanatory achievements.
-
-It also demonstrates that established evolutionary biology already investigates relationships among collective formation, maintenance, reproduction, and individuality.
+The importance of these investigations for APS is that established evolutionary biology already addresses relationships among collective formation, maintenance, reproduction, and individuality. An APS account must therefore engage with these explanations rather than assume that identifying organised persistence as an explanatory target introduces a previously neglected biological problem.
 
 ### Agency and organisational transformation
 
-From an APS perspective, a further question concerns whether and how the activities of cells and collectives contribute to the maintenance of conditions required for their continued functioning.
+From an APS perspective, the evolution of multicellularity also raises questions about the organisation of activity through which cells and collectives maintain the conditions required for their continued functioning. Establishing that cells are associated, or that selection operates on collective properties, does not independently establish the organisation through which collective viability is maintained. Such an account requires evidence concerning the activities, constraints, and organisational dependencies operating within the collective and its constituent cells.
 
-This question cannot be answered merely by establishing that cells are associated or that selection operates on collective properties.
+Contemporary research already examines agency in relation to evolutionary transitions to multicellularity. Newman et al. (2025) provide an extensive treatment of this relationship, making their work an important interlocutor for an APS investigation. The scientific responsibility of APS is consequently to establish how its account of viability-oriented organisational activity relates to the substantive explanations already available within developmental, evolutionary, and organisational biology.
 
-It requires evidence concerning the activities, constraints, and organisational relations through which viability is maintained at the relevant level of organisation.
-
-Contemporary research already examines agency in relation to evolutionary transitions to multicellularity. Newman et al. (2025) provide an extensive treatment of this relationship, making their work an important interlocutor for any APS account.
-
-APS must therefore distinguish its proposed explanatory organisation of these questions from the substantive explanations already supplied by developmental, evolutionary, and organisational biology.
+Where the explanatory target concerns the emergence of a new form of living organisation, APS may help distinguish questions concerning the activities of constituent cells from those concerning the maintenance of the collective. Whether these distinctions identify additional organisational relationships or provide an alternative formulation of established explanations remains a matter for investigation.
 
 ### What does the example establish?
 
-The multicellularity example distinguishes four related but non-equivalent achievements:
+The evolution of multicellularity illustrates how several explanatory achievements can concern the same biological transformation without being equivalent. Establishing the processes through which a collective forms does not necessarily explain every novel property of that collective, while explaining a novel property does not independently establish its contribution to the maintenance of collective organisation. The developmental and evolutionary histories of these relationships introduce further explanatory responsibilities.
 
-- Establishing how a collective structure forms.
-- Explaining the novel properties of that structure.
-- Establishing the conditions through which collective organisation is maintained.
-- Explaining the developmental and evolutionary history of those conditions.
+An APS investigation might additionally examine whether the collective exhibits viability-oriented, constraint-closed organisation and how its activities contribute to its continuation. However, neither the existence of multicellularity nor the usefulness of these distinctions establishes a distinctive APS explanation. The example illustrates how the explanatory grammar may organise biological investigation; it is not a completed comparative test of its explanatory power.
 
-An APS investigation might additionally examine whether the collective exhibits viability-oriented, constraint-closed organisation and how its activities contribute to its continuation.
-
-However, neither the existence of multicellularity nor the usefulness of these distinctions establishes a distinctive APS explanation.
-
-The example illustrates the explanatory grammar. It is not a completed comparative test of its explanatory power.
-
-## 6. Mechanism, Scale, and Perturbation
+## Mechanism, Scale, and Perturbation
 
 ### Mechanistic explanation
 
-Mechanistic accounts investigate the entities, activities, and organisation responsible for biological phenomena. Contemporary mechanistic philosophy recognises that the organisation of components can be indispensable to explaining what a mechanism does (Craver 2007; Bechtel 2008).
+Mechanistic accounts investigate the entities, activities, and organisation responsible for biological phenomena. Contemporary mechanistic philosophy recognises that the organisation of components can be indispensable to explaining what a mechanism does (Craver 2007; Bechtel 2008). It would therefore be misleading to contrast mechanistic explanation with organisational explanation as though mechanisms necessarily involved isolated components and organisational accounts alone addressed their relationships.
 
-It would therefore be misleading to contrast mechanistic explanation with organisational explanation as though mechanisms necessarily involved isolated components and organisational accounts alone addressed their relationships.
+Mechanistic investigations can identify dependencies among components, explain the production of collective properties, and establish how organised activities change under different conditions. Where the explanatory target concerns the maintenance of living organisation, additional questions may arise about the conditions under which mechanisms continue to operate and the ways their activities contribute to maintaining those conditions. The relationship between mechanistic explanation and biological autonomy has itself been examined in contemporary philosophy of biology, notably by Bich and Bechtel (2021).
 
-Mechanistic investigations can identify dependencies among components, explain the production of collective properties, and establish how organised activities change under different conditions.
-
-Where the explanatory target concerns the maintenance of living organisation, further questions may arise about the conditions under which mechanisms continue to operate and the ways their activities contribute to the maintenance of those conditions.
-
-The relationship between mechanistic explanation and biological autonomy has itself been examined in contemporary philosophy of biology (Bich and Bechtel 2021).
-
-APS can draw attention to these relationships without assuming that mechanistic accounts are necessarily incomplete.
-
-Whether an additional organisational explanation is required depends upon what the existing account establishes and what remains to be explained.
+APS can draw attention to these relationships without assuming that mechanistic accounts are necessarily incomplete. Whether an additional organisational explanation is warranted depends upon what the existing account establishes and what remains to be explained. In some cases, a mechanistic account may already identify the organisational dependencies relevant to the explanandum; in others, the maintenance of the conditions required for mechanistic activity may constitute a further problem requiring investigation.
 
 [[box:mechanism-within-organised-persistence]]
 
 ### Spatial and temporal relations
 
-Emergence frequently involves phenomena investigated at different spatial and temporal resolutions.
+The investigation of emergence frequently involves phenomena occurring at different spatial and temporal extents. A collective property may depend upon interactions among cells, while the maintenance of that property may depend upon tissue-level conditions or developmental processes extending over longer periods. The appropriate resolution of investigation therefore depends upon the relationships through which the phenomenon is produced and sustained.
 
-A collective property may depend upon interactions among cells, while the maintenance of that property may depend upon tissue-level conditions or developmental processes extending over longer periods.
+APS uses Scale as an analytical perspective for investigating these spatial and temporal relations. Its explanatory significance lies in identifying the extents and resolutions relevant to the processes under investigation, rather than attributing causal powers to scales themselves. The relevant causal relationships are materially implemented through processes, structures, activities, and constraints, and an adequate explanation must establish how those relationships make a difference to the phenomenon concerned.
 
-APS uses Scale as an analytical perspective for investigating the spatial and temporal extents relevant to such explanations.
-
-However, scales do not themselves interact or exercise causal powers. The relevant causal relations are implemented through material processes, structures, activities, and constraints.
-
-An explanation must therefore identify how processes occurring at particular spatial or temporal extents make a difference to the phenomenon under investigation.
-
-A description of a property as higher-level, large-scale, or collective does not establish either its causal significance or its explanatory priority.
+Describing a property as higher-level, large-scale, or collective does not independently establish its causal significance or explanatory priority. Such descriptions may help specify the phenomenon and the appropriate scope of investigation, but the explanatory relationships between processes occurring at different spatial or temporal extents remain matters for empirical assessment.
 
 [[box:scale-is-not-hierarchy]]
 
 ### Perturbation and explanatory evidence
 
-Experimental perturbation can help distinguish the relations responsible for an emergent property from those that merely accompany it.
+Experimental perturbation can help distinguish the relationships responsible for an emergent property from those that merely accompany it. Alterations to cellular adhesion, signalling, mechanical conditions, or developmental processes may reveal which relationships are required for the formation or maintenance of a collective property. Comparisons among intact, disrupted, compensated, and recovered configurations can also help establish whether particular contributions are necessary under specified circumstances, whether alternative processes can substitute for them, or whether their involvement is contingent upon particular conditions.
 
-Alterations to cellular adhesion, signalling, mechanical conditions, or developmental processes may reveal which relations are required for the formation or maintenance of a collective property.
+The disappearance of a property following perturbation does not, however, automatically establish a particular organisational explanation. An intervention may disrupt several processes simultaneously, and the observed consequences may arise indirectly through relationships not initially considered by the investigator. The explanatory interpretation consequently depends upon experimental design, the assessment of alternative hypotheses, and the evidence linking the intervention to the observed outcome.
 
-Comparisons among intact, disrupted, compensated, and recovered configurations can also help distinguish conditions that are necessary under specified circumstances from those that are replaceable or only contingently involved.
-
-However, the disappearance of a property following perturbation does not automatically establish a particular organisational explanation. Disruption may affect several processes simultaneously, and the observed consequences may reflect indirect effects.
-
-The explanatory interpretation depends upon experimental design, alternative hypotheses, and the evidence linking the intervention to the outcome.
-
-Where the target concerns organised persistence, perturbation may reveal how changes to particular activities affect the conditions required for continued functioning.
-
-Where the target concerns a different emergent property, other experimental contrasts may be more informative.
+Where the explanatory target concerns organised persistence, perturbation may provide evidence concerning the contribution of particular activities to the maintenance of conditions required for continued functioning. Where the target concerns a different emergent property, other experimental contrasts may be more informative. The investigative significance of perturbation must therefore be established in relation to the biological question rather than inferred from a general commitment to organisational explanation.
 
 [[box:perturbation-reveals-organisation]]
 
-## 7. Emergence and Evolutionary History
+## Emergence and Evolutionary History
 
-The appearance of evolutionary novelty raises explanatory questions that cannot be answered solely by examining the present organisation of living systems.
+The appearance of evolutionary novelty raises explanatory questions that cannot be answered solely by examining the present organisation of living systems. A biological capacity may currently contribute to viability without having originated because of that contribution, while its present operation may depend upon developmental processes whose evolutionary histories differ from those of other processes involved. Similarly, the conditions that initially enabled a novel collective property to arise need not be identical to those that subsequently maintain it.
 
-A biological capacity may currently contribute to viability without having originated because of that contribution. Its present organisation may depend upon developmental processes whose evolutionary histories differ from those of other processes involved in its operation.
+These possibilities illustrate the distinction between evolutionary and organisational explanation. Evolutionary investigations examine historical changes involving variation, inheritance, selection, drift, developmental processes, ecological relationships, and other relevant factors. Organisational investigations examine the material and relational conditions through which particular biological phenomena are realised and maintained. Although their findings may inform one another, neither explanatory approach can be assumed to establish the conclusions of the other.
 
-Similarly, the conditions that initially enabled a novel collective property to arise need not be identical to those that subsequently maintain it.
+The evolution of multicellularity provides a particularly clear example. An explanation of how cellular adhesion originated does not necessarily establish how a multicellular organisation currently maintains its integrity. Conversely, an explanation of present collective regulation does not necessarily establish the evolutionary history through which that regulation arose. Investigating the relationship between these explanations requires evidence connecting the historical transformation of biological organisation with the processes responsible for its present properties.
 
-Evolutionary explanations investigate historical changes involving variation, inheritance, selection, drift, developmental processes, ecological relationships, and other relevant factors.
+APS can help formulate questions concerning these relationships, particularly where evolutionary transformations involve changes in the organisation through which living systems maintain their conditions of existence. It does not follow, however, that evolutionary novelty is adequately explained by describing it as a transformation of organised persistence. Such a description may identify an important feature of the historical change, but the processes responsible for that change remain to be established.
 
-Organisational explanations investigate the material and relational conditions through which particular biological phenomena are realised and maintained.
+The explanatory significance of organised persistence therefore depends upon the biological question being addressed. Where the concern is the continuity of living organisation, it identifies a directly relevant explanatory target. Where the concern is the evolutionary origin of a novel capacity, it may identify one aspect of the transformation requiring investigation without providing a sufficient historical explanation.
 
-These approaches can inform one another, but they address distinguishable questions.
+## What Does APS Contribute?
 
-The evolution of multicellularity illustrates this distinction. An explanation of how cellular adhesion originated does not necessarily explain how a multicellular organisation currently maintains its integrity. An explanation of present collective regulation does not necessarily establish the evolutionary history through which that regulation arose.
+The APS contribution to the investigation of emergence involves three distinguishable commitments. Its substantive biological account of living organisation, agency, and viability can direct attention towards particular organisational questions. Its explanatory grammar distinguishes questions concerning the appearance of novel properties, their material realisation, their viability-related contribution, and their historical origin. Its dependency architecture provides resources for investigating whether particular explanatory relationships are necessary, conditional, substitutable, historically established, or unsupported.
 
-APS can help formulate questions about the relationship between these explanatory targets.
+The scientific standing of these commitments must be assessed through different forms of inquiry. Whereas the coherence of the explanatory grammar can be examined through conceptual analysis, the biological relationships it identifies require appropriate empirical evidence. Establishing the comparative explanatory usefulness of APS introduces a further responsibility: determining what its proposed distinctions and relationships contribute beyond those already established by relevant existing approaches.
 
-It does not follow that evolutionary novelty is adequately explained by describing it as a transformation of organised persistence.
+Consider an investigation in which a novel collective capacity is adequately explained through cellular interactions, developmental processes, and evolutionary history. APS might help distinguish and communicate the explanatory responsibilities addressed by that investigation, thereby providing a useful conceptual or communicative contribution. Such an achievement would not, however, independently constitute an additional biological explanation.
 
-Such a description may identify an important feature of the historical change, but the processes responsible for that change remain to be established.
+A stronger APS contribution would require the identification of a relevant organisational dependency or explanatory consequence that the strongest existing account overlooks, leaves inadequately specified, or cannot establish. The proposed contribution would need to be supported by evidence and assessed relative to the same explanatory target. This requirement prevents differences in terminology or changes in the scope of an investigation from being mistaken for demonstrated explanatory advance.
 
-## 8. What Does APS Contribute?
-
-The APS contribution to the investigation of emergence should be distinguished at three levels.
-
-First, APS proposes substantive biological commitments concerning living organisation, biological agency, and viability. These commitments can direct attention towards particular organisational questions when investigating living systems.
-
-Second, its explanatory grammar distinguishes questions concerning the appearance of novel properties, their material realisation, their viability-related contribution, and their historical origin.
-
-Third, its dependency architecture provides a means of investigating whether particular explanatory relationships are necessary, conditional, substitutable, historically established, or unsupported.
-
-These contributions have different evidential requirements.
-
-The coherence of the explanatory grammar can be assessed through conceptual analysis. The biological relationships it identifies require appropriate empirical evidence. Its comparative explanatory usefulness must be established against relevant existing approaches.
-
-Consider an investigation in which a novel collective capacity is already adequately explained through cellular interactions, developmental processes, and evolutionary history.
-
-APS might help distinguish and communicate the explanatory responsibilities addressed by that investigation. This could constitute a useful conceptual or communicative contribution.
-
-It would not, by itself, constitute an additional biological explanation.
-
-A stronger APS contribution would require the identification of a relevant organisational dependency or explanatory consequence that the strongest existing account overlooks, leaves inadequately specified, or cannot establish.
-
-That contribution would need to be supported by evidence and assessed relative to the same explanatory target.
-
-The multicellularity discussion in this article does not establish such a result. It illustrates how the APS explanatory grammar can organise an investigation while leaving its comparative usefulness open.
+The discussion of multicellularity in this article does not establish such a result. Its purpose is to illustrate how the APS explanatory grammar can distinguish and relate biological questions while leaving their answers, and the comparative usefulness of the framework, open to investigation.
 
 ## Conclusion
 
-Emergence remains an important concept in biology because living systems exhibit properties and capacities whose occurrence depends upon organisation, interaction, and historical transformation.
+Emergence remains an important concept in biology because living systems exhibit properties and capacities whose occurrence depends upon organisation, interaction, and historical transformation. Its explanatory significance cannot be determined merely from the observation that a property is absent from isolated components, nor should the concept be dismissed simply because identifying a phenomenon as emergent does not independently explain its occurrence. Its scientific usefulness depends upon the particular explanatory work it performs.
 
-The term does not become explanatorily defective merely because it identifies a property that is not apparent in isolated components. Its explanatory adequacy depends upon the work it performs within a particular investigation.
+Mechanistic, dynamical, developmental, evolutionary, and organisational approaches already provide substantial resources for investigating emergent biological phenomena. APS seeks to clarify the relationships among their explanatory responsibilities by distinguishing the appearance of novelty from its material realisation, its contribution to viability, its maintenance through time, and its historical origin. These distinctions become scientifically valuable insofar as they improve the formulation, investigation, communication, or assessment of biological explanations.
 
-Mechanistic, dynamical, developmental, evolutionary, and organisational approaches already provide substantial resources for investigating emergent biological phenomena.
+Organised persistence is particularly relevant where the explanatory target concerns the continuity of living organisation. It may also become a phenomenon requiring explanation when novel forms of organisation acquire the capacity to maintain conditions of their own continuation. Recognising these possibilities does not make organised persistence a universal explanation of emergence, but it helps establish when the relationship between novelty and continuity constitutes a substantive biological problem.
 
-APS seeks to clarify the explanatory responsibilities involved when such phenomena are examined in living systems. It distinguishes the appearance of novelty from its material realisation, its contribution to viability, its maintenance through time, and its historical origin.
-
-These distinctions are valuable only insofar as they improve the formulation, investigation, communication, or assessment of biological explanations.
-
-Organised persistence is particularly relevant when the question concerns the continuity of living organisation. It is not, merely by being named, an explanation of every property that arises within that organisation.
+The contribution of APS lies in formulating these explanatory questions and investigating their relationships without presupposing that established biological accounts are inadequate or that the framework necessarily supplies an additional explanation.
 
 **Emergence identifies a problem of biological novelty. Organised persistence identifies a problem of biological continuity. Explaining their relationship requires evidence about the processes and organisation through which novelty and continuity are realised.**
 
@@ -439,23 +315,17 @@ How should biological explanations distinguish the appearance of novel propertie
 
 ### Architectural Role
 
-This article clarifies the relationship between emergence and the APS explanatory grammar. It distinguishes emergence as a legitimate scientific and philosophical problem from the explanatory processes and relationships through which particular emergent phenomena are investigated.
-
-It also establishes limits on the explanatory use of organised persistence.
+This article clarifies the relationship between emergence and the APS explanatory grammar by distinguishing emergence as a legitimate scientific and philosophical problem from the explanatory processes and relationships through which particular emergent phenomena are investigated. In doing so, it establishes limits on the explanatory use of organised persistence.
 
 ### Preceding Explanatory Dependencies
 
-The article draws upon the APS accounts of living organisation, biological agency, organised persistence, viability, mechanism, and Scale.
-
-These provide conceptual resources for investigating emergence in living systems without establishing that every emergent property depends upon all of them.
+The article draws upon the APS accounts of living organisation, biological agency, organised persistence, viability, mechanism, and Scale. These provide conceptual resources for investigating emergence in living systems without establishing that every emergent property depends upon all of them.
 
 Its philosophical foundations include the distinction between explanatory and ontological priority and the complementary roles of analysis and synthesis.
 
 ### Subsequent and Related Explanatory Developments
 
-The distinctions developed here inform investigations of developmental organisation, multicellularity, evolutionary individuality, multiple realisation, biological cognition, and the emergence of novel organisational capacities.
-
-They also inform the assessment of relationships among mechanistic, organisational, developmental, and evolutionary explanations.
+The distinctions developed here inform investigations of developmental organisation, multicellularity, evolutionary individuality, multiple realisation, biological cognition, and the emergence of novel organisational capacities. They also inform the assessment of relationships among mechanistic, organisational, developmental, and evolutionary explanations.
 
 ### Related Explanatory Questions
 
@@ -468,16 +338,12 @@ They also inform the assessment of relationships among mechanistic, organisation
 
 ### Position Within APS
 
-Emergence is not treated as a foundational explanatory primitive or as a phenomenon that can be explained through a universal APS mechanism.
-
-It identifies a family of explanatory problems whose relationships to Agency, Process, Scale, and other APS concepts must be established in particular investigations.
+Emergence is not treated as a foundational explanatory primitive or as a phenomenon that can be explained through a universal APS mechanism. It identifies a family of explanatory problems whose relationships to Agency, Process, Scale, and other APS concepts must be established in particular investigations.
 
 The article therefore contributes to the conceptual clarification and empirical accountability of the framework.
 
 ### Integration Within the APS Corpus
 
-This article complements the APS accounts of reductionism, organisational realism, mechanistic explanation, multiple realisation, biological autonomy, and explanatory priority.
-
-Its relationship to the wider framework is developed through the articles on the explanatory grammar and the explanatory geometry of biology, and through the orientation account of how APS concepts and explanatory responsibilities fit together.
+This article complements the APS accounts of reductionism, organisational realism, mechanistic explanation, multiple realisation, biological autonomy, and explanatory priority. Its relationship to the wider framework is developed in the articles on the explanatory grammar and the explanatory geometry of biology, and in the orientation account of the core structure of APS.
 
 The article also supports the comparative assessment of APS by distinguishing the conceptual organisation of an explanation from the establishment of additional biological explanatory content.
