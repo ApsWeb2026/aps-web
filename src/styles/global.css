@@ -1708,6 +1708,10 @@ main .content-wrapper .article-body h3 a {
   text-decoration: none;
 }
 
+.aps-diagram a img {
+  cursor: zoom-in;
+}
+
 .diagram a:hover img,
 .diagram a:hover svg,
 .figure a:hover img,
