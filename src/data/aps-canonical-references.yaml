@@ -10200,3 +10200,25 @@ references:
     status: verified
     authority: Wiley and PubMed
     verifiedDate: '2026-12-06'
+- id: torabi-semsarha-2026-plant-consciousness
+  type: journal-article
+  authors: Torabi, S., & Semsarha, F.
+  year: 2026
+  title: 'Exploring Plant Consciousness: A Critical Review of Cellular Basis, Local, and Non-Local Theories'
+  journal: Biosemiotics
+  doi: 10.1007/s12304-026-09670-0
+  verification:
+    status: verified
+    authority: Springer Nature
+    verifiedDate: '2026-12-06'
+- id: corris-2026-creating-novel-affordances
+  type: journal-article
+  authors: Corris, A.
+  year: 2026
+  title: 'Creating Novel Affordances'
+  journal: Adaptive Behavior
+  doi: 10.1177/10597123261493044
+  verification:
+    status: verified
+    authority: SAGE Journals
+    verifiedDate: '2026-12-06'

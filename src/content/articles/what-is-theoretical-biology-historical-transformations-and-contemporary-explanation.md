@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-08-17
-revised: 2026-12-04
+revised: 2026-12-06
 cluster: methodology-and-explanation
 role: synthesis
 
@@ -420,20 +420,18 @@ This is especially important where related biological phenomena are described th
 
 For example, biological agency, significance, evaluation, semiosis, meaning, and cognition are frequently investigated in relation to living organisation. Yet the attribution of one does not automatically establish the presence of the others.
 
-The following table illustrates how APS distinguishes several such explanatory responsibilities.
+The following distinctions illustrate how APS assigns different explanatory responsibilities to related biological concepts.
 
-| Concept | Explanatory question |
-|---|---|
-| Life | What constitutes living organisation? |
-| Biological Agency | What do living systems do? |
-| Organised Persistence | How is continuity maintained through change? |
-| Affordance | What possibilities for action or interaction exist? |
-| Significance | What matters and why? |
-| Biological Evaluation | How is activity modulated relative to what matters? |
-| Semiosis | When and how does a difference function as a sign? |
-| Meaning | How is what matters interpreted? |
-| Cognition | What additional capacities support flexible, integrated activity? |
-| Value | What is important, desirable, or normatively warranted? |
+- **Life:** What constitutes living organisation?
+- **Biological Agency:** What do living systems do?
+- **Organised Persistence:** How is continuity maintained through change?
+- **Affordance:** What possibilities for action or interaction exist?
+- **Significance:** What matters and why?
+- **Biological Evaluation:** How is activity modulated relative to what matters?
+- **Semiosis:** When and how does a difference function as a sign?
+- **Meaning:** How is what matters interpreted?
+- **Cognition:** What additional capacities support flexible, integrated activity?
+- **Value:** What is important, desirable, or normatively warranted?
 
 *These questions identify complementary explanatory responsibilities. Their ordering does not imply a universal developmental, evolutionary, or organisational sequence.*
 
@@ -477,7 +475,7 @@ Formal representation can establish relationships among variables, assumptions, 
 
 Empirical investigation can establish the existence, organisation, or causal consequences of particular processes.
 
-The relationship between theoretical development and empirical practice is reciprocal. Empirical investigation not only tests theoretical claims but can also expose inadequacies in existing concepts and generate new explanatory questions. Recent work in empirical philosophy of science has emphasised the emergence and refinement of philosophical concepts through sustained engagement with scientific practice (Peeters and Simons 2026).
+**The relationship between theoretical development and empirical practice is reciprocal.** Theoretical resources help formulate biological questions, organise evidence, and identify relationships requiring explanation. Empirical investigation, in turn, can reveal previously unrecognised relationships, expose inadequacies in established concepts, and generate alternative theoretical formulations. Recent work in empirical philosophy of science has emphasised the emergence and transformation of philosophical concepts through sustained engagement with scientific practice (Peeters and Simons 2026). Biological investigation is therefore not merely a means of testing theoretical proposals; it is also a continuing source of theoretical development.
 
 Explanatory integration can establish relationships among findings previously investigated within separate domains.
 
@@ -513,7 +511,7 @@ APS shares with organisational autonomy theory and biosemiotics a concern with l
 
 This distinction identifies a difference in theoretical commitments. It does not, by itself, demonstrate additional explanatory gain.
 
-The value of APS as an explanatory grammar must therefore be assessed through the clarity of its distinctions, the adequacy of its organisational accounts, the usefulness of its integration, and, where claimed, its comparative explanatory contribution.
+The value of APS as an explanatory grammar must therefore be assessed through the clarity of its distinctions, the adequacy of its organisational accounts, the usefulness of its integration, and, where claimed, its comparative explanatory contribution. Participation in theoretical biology also requires APS to remain open to conceptual transformation through biological investigation. Its explanatory grammar is not simply a resource for interpreting biological findings but is itself subject to development, correction, and revision in response to those findings. This reciprocal methodological commitment is developed in [Explanatory Grammar](/articles/explanatory-grammar/) and informs the conduct of [APS Research](/research/).
 
 APS is consequently one participant in the continuing historical reorganisation of biological explanation, not the culmination of that history.
 

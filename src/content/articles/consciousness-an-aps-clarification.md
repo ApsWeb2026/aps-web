@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-15
-revised: 2026-12-04
+revised: 2026-12-06
 cluster: cognition-and-mind
 role: clarification
 
@@ -67,6 +67,7 @@ references:
   - seth-bayne-2022-theories-consciousness
   - cogitate-consortium-et-al-2025-adversarial-testing-consciousness
   - butlin-et-al-2026-consciousness-indicators
+  - torabi-semsarha-2026-plant-consciousness
 ---
 
 > ***Where This Article Fits:*** This article examines the relationship between consciousness and the biological organisation investigated throughout APS. It extends the distinctions developed in [Biological Agency Without Intentions](/articles/biological-agency-without-intentions/) and [Cognition — Where Does It Belong in Biology?](/articles/cognition-where-does-it-belong-in-biology/) by distinguishing subjective experience from viability-oriented activity and cognitive organisation. Its purpose is to clarify the explanatory responsibilities of consciousness research, rather than to propose a new theory of consciousness or establish a universal pathway through which experience emerges.
@@ -215,6 +216,8 @@ Integrated information theory associates consciousness with the intrinsic causal
 Other approaches emphasise recurrent processing, higher-order relations between mental states, predictive organisation, or the embodied and enactive character of experience. These approaches differ in their theoretical commitments, empirical predictions, and accounts of what an explanation of consciousness must establish.
 
 Seth and Bayne (2022) review several major contemporary theories, identifying differences in their explanatory aims and the challenges involved in distinguishing their predictions empirically.
+
+The debate over plant consciousness illustrates how differing foundational commitments can influence the interpretation of biological evidence. Torabi and Semsarha (2026) distinguish cellular, brain-dependent, and non-local theories of consciousness, drawing attention to their contrasting assumptions about the relationship between life and subjective experience. Within APS, evidence of adaptive behaviour, learning, memory, or coordinated physiological activity must be distinguished from evidence warranting the attribution of subjective experience. This distinction does not prejudge whether plants are conscious but identifies an explanatory responsibility shared by competing accounts of plant consciousness.
 
 The APS explanatory grammar can assist in clarifying the questions addressed by such approaches. A theory may primarily investigate the conditions under which information becomes consciously accessible, the material organisation associated with experience, the differentiation of experiential contents, or the functional consequences of consciousness. Whether these explanatory targets coincide must be established rather than assumed.
 

@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: '2026-05-29'
-revised: 2026-12-04
+revised: 2026-12-06
 cluster: methodology-and-explanation
 role: core
 
@@ -17,10 +17,12 @@ abstract: >
   explanations. Biologists already connect specialist inquiries through shared
   concepts, methods, and models. APS contributes a technical vocabulary
   centred on viability-oriented, constraint-closed organisation, with Agency,
-  Process, and Scale as analytic projections of that organisation. The article
-  considers how this vocabulary can help formulate questions across fields,
-  what evidence supports the proposed connections, and how to distinguish
-  clearer communication from additional explanatory gain.
+  Process, and Scale as analytic projections of that organisation.   The article considers how this vocabulary can help formulate questions
+  across fields, what evidence supports the proposed connections, and how
+  to distinguish clearer communication from additional explanatory gain.
+  It establishes a reciprocal relationship between explanatory grammar
+  and empirical investigation, recognising biological inquiry as a
+  continuing source of conceptual development and revision.
 
 keyPoints:
   - An explanatory grammar makes explicit which concepts and relationships guide an inquiry and what its explanations aim to establish.
@@ -29,6 +31,7 @@ keyPoints:
   - Agency, Process, and Scale are analytic projections of one viability-oriented, constraint-closed organisation. Organised persistence is the explanatory problem that brings them together.
   - APS has potential foundational generality because it asks how living organisation is maintained through change across the biological domain.
   - Gains in communication and gains in explanatory content require different kinds of assessment. Explanatory gain is judged against the strongest established account of the same question.
+  - The relationship between explanatory grammar and empirical investigation is reciprocal. Biological findings can generate conceptual developments as well as warrant the revision or abandonment of existing APS formulations.
   - The APS explanatory grammar specifies the framework’s own conceptual commitments. Explanatory architecture provides a more general basis for describing and comparing research programmes.
 
 relatedGlossaryTerms:
@@ -158,7 +161,7 @@ The APS grammar has potential foundational generality because it addresses the o
 
 Making the grammar explicit has value in its own right. Readers can assess its starting point, trace what follows from its definitions, and identify where a biological claim requires independent evidence. For example, the APS definition of cognition includes integrated biological significance. Whether a particular cognitive capacity depends on a specific form of integration is an empirical question about the organism.
 
-The relationship between an explanatory grammar and empirical investigation is reciprocal. Concepts help researchers formulate questions and identify relevant evidence, while scientific practice can expose limitations in those concepts and motivate their refinement (Peeters and Simons 2026). The APS explanatory grammar must therefore remain open to revision where biological evidence reveals inadequacies in its definitions, distinctions, or proposed explanatory relationships.
+**The relationship between explanatory grammar and empirical investigation is reciprocal.** Concepts help researchers formulate questions, identify relevant evidence, and connect explanations. Biological investigation, in turn, can reveal previously unrecognised relationships, expose limitations in established concepts, and generate alternative ways of understanding living organisation (Peeters and Simons 2026). Empirical inquiry is therefore not merely a means of assessing existing APS formulations; it is a continuing source of conceptual development, correction, and revision. APS must remain open to the refinement, replacement, or abandonment of its formulations where biological evidence warrants such changes.
 
 A shared vocabulary can also make explanations easier to communicate. That benefit can be tested by asking readers from different specialisms to assess the same evidence using comparably detailed accounts. Greater accuracy in identifying the claims and their evidential limits, or less time to reach an equally accurate judgement, would count as a communicative improvement.
 

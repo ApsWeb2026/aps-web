@@ -6,7 +6,7 @@ type: orientation
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-26
-revised: 2026-12-03
+revised: 2026-12-06
 cluster: conceptual-foundations
 abstract: >
   APS is an integrative analytic framework and research programme in
@@ -17,7 +17,8 @@ abstract: >
   APS helps formulate explanatory questions, relate concepts, and identify
   claims for comparative testing. Any claim of additional explanatory gain
   requires assessment against the strongest relevant account of the same
-  biological question.
+  biological question.   Biological investigation is also a continuing source of conceptual
+  development, correction, and revision within APS.
 
 relatedArticles:
   - how-to-read-this-aps-framework-website
@@ -75,7 +76,7 @@ APS provides a common explanatory language that helps connect different areas of
 
 ### Does APS replace existing biological explanations?
 
-No. APS builds upon established biological knowledge. Whether it provides additional explanatory insight is a question to be investigated, not assumed.
+No. APS builds upon established biological knowledge. Whether it provides additional explanatory insight is a question to be investigated, not assumed. APS itself remains open to revision as biological understanding develops.
 
 **In one sentence:** APS helps us understand how living organisation works and investigate what explaining that organisation adds to biology.
 
@@ -126,6 +127,8 @@ These definitions have a conceptual economy. Both use viability to connect a for
 APS investigates this organisation through the complementary analytic projections of **Agency, Process, and Scale**. These are not components of life, stages in a sequence, or hierarchical levels. They distinguish questions about what living systems do, how continuity is maintained despite change, and across what spatial and temporal extents and relations persistence is organised.
 
 **APS proposes an explanatory grammar for biology that makes biological questions, explanatory dependencies, organisational commitments, and evidential responsibilities explicit.** Its purpose is not simply to provide a vocabulary for describing living organisation, but to clarify what needs to be explained, how biological phenomena are related, and what evidence their explanation requires. Its usefulness and comparative explanatory contribution remain open to investigation.
+
+**APS is a revisable explanatory framework.** Its concepts are intended to clarify biological investigation while remaining open to correction and transformation through the findings of that investigation. Biological inquiry is therefore not merely a means of assessing APS but a continuing source of its conceptual development. This reciprocal relationship is developed in [Explanatory Grammar](/articles/explanatory-grammar/) and informs the conduct of [APS Research](/research/).
 
 This provides the starting point for the wider APS research programme. It does not require development, ecology, evolution, cognition, repair, resilience, or other biological domains to be redescribed as forms of organised persistence. Instead, APS asks how their findings bear upon living organisation where that relationship is explanatorily relevant, and whether doing so provides explanatory gain beyond the strongest relevant alternatives.
 
