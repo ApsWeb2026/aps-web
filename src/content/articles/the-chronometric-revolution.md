@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-10-24
-revised: 2026-10-24
+revised: 2026-12-06
 cluster: history-of-ideas
 role: extension
 abstract: |

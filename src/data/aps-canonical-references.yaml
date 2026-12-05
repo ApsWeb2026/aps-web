@@ -10147,3 +10147,56 @@ references:
     status: verified
     authority: MDPI
     verifiedDate: '2026-12-05'
+- id: israeli-2026-arber-spinoza
+  type: journal-article
+  authors: Israeli, A.
+  year: 2026
+  title: 'Agnes Arber and Spinoza: Toward an Organismal Philosophy of Biology'
+  journal: Journal of the History of Biology
+  doi: 10.1007/s10739-026-09878-3
+  verification:
+    status: verified
+    authority: Springer Nature
+    verifiedDate: '2026-12-06'
+- id: nicholson-gawne-2015-organicism
+  type: journal-article
+  authors: Nicholson, D. J., & Gawne, R.
+  year: 2015
+  title: 'Neither Logical Empiricism nor Vitalism, but Organicism: What the Philosophy of Biology Was'
+  journal: History and Philosophy of the Life Sciences
+  volume: '37'
+  issue: '4'
+  pages: 345–381
+  doi: 10.1007/s40656-015-0085-7
+  verification:
+    status: verified
+    authority: PubMed
+    verifiedDate: '2026-12-06'
+- id: nicholson-2013-organisms-machines
+  type: journal-article
+  authors: Nicholson, D. J.
+  year: 2013
+  title: Organisms ≠ Machines
+  journal: 'Studies in History and Philosophy of Science Part C: Studies in History and Philosophy of Biological and Biomedical Sciences'
+  volume: '44'
+  issue: '4, Part B'
+  pages: 669–678
+  doi: 10.1016/j.shpsc.2013.05.014
+  verification:
+    status: verified
+    authority: Elsevier / ScienceDirect and PubMed
+    verifiedDate: '2026-12-06'
+- id: gilbert-sarkar-2000-embracing-complexity
+  type: journal-article
+  authors: Gilbert, S. F., & Sarkar, S.
+  year: 2000
+  title: 'Embracing Complexity: Organicism for the 21st Century'
+  journal: Developmental Dynamics
+  volume: '219'
+  issue: '1'
+  pages: 1–9
+  doi: '10.1002/1097-0177(2000)9999:9999<::AID-DVDY1036>3.0.CO;2-A'
+  verification:
+    status: verified
+    authority: Wiley and PubMed
+    verifiedDate: '2026-12-06'
