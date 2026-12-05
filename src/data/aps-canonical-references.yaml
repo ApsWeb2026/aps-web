@@ -10119,3 +10119,31 @@ references:
     status: verified
     authority: Qeios
     verifiedDate: '2026-12-05'
+- id: marder-garagalza-2026-vegetality-symbol
+  type: journal-article
+  authors: Marder, M., & Garagalza, L.
+  year: 2026
+  title: 'The Vegetality of the Symbol'
+  journal: Religions
+  volume: '17'
+  issue: '10'
+  article-number: '1163'
+  doi: 10.3390/rel17101163
+  verification:
+    status: verified
+    authority: MDPI
+    verifiedDate: '2026-12-05'
+- id: kalatzis-2025-hegel-souls
+  type: journal-article
+  authors: Kalatzis, A.
+  year: 2025
+  title: 'Hegel’s Souls: Aristotle, Kant, and the Climax of Life'
+  journal: Philosophies
+  volume: '10'
+  issue: '4'
+  article-number: '92'
+  doi: 10.3390/philosophies10040092
+  verification:
+    status: verified
+    authority: MDPI
+    verifiedDate: '2026-12-05'

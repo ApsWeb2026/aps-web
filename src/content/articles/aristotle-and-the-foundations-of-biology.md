@@ -7,7 +7,7 @@ abstract: "This article examines Aristotle’s foundational role in biological t
 status: "canonical"
 cluster: "history-of-ideas"
 role: core
-revised: "2026-10-25"
+revised: "2026-12-05"
 keyPoints:
   - Aristotle established a systematic approach to investigating living beings through observation, comparison and causal explanation.
   - His biological writings connected anatomical structure with the characteristic activities and development of organisms.
@@ -46,6 +46,7 @@ references:
   - pellegrin-1986-aristotle-classification
   - barnes-1982-aristotle
   - falcon-2005-aristotle-science-nature
+  - kalatzis-2025-hegel-souls
 ---
 
 **Where This Article Fits**
@@ -151,6 +152,8 @@ Aristotle's biology must be understood within its intellectual and material cond
 The familiar claim that Aristotle believed species were simply 'fixed' needs qualification. His biological explanations commonly appeal to the reproduction and persistence of characteristic forms, and he did not advance a Darwinian account of evolutionary descent. But the complexity of his discussions of variation, generation and kinds of animals should not be reduced to a single modern slogan about species fixity.
 
 His subsequent reception was equally complex. Aristotelian writings were transmitted, translated, commented upon and adapted in different intellectual traditions. Medieval and early-modern scholars did not all interpret them in the same way. Teleological explanations could be incorporated into theological accounts, but Aristotle's own natural ends should not be confused with every later doctrine that drew upon his language. Equally, the rise of mechanical philosophy did not simply eliminate questions about function from the study of organisms.
+
+A particularly important reinterpretation occurred in nineteenth-century German philosophy. Kalatzis (2025) examines how Hegel combined Aristotle's conception of the soul with Kant's account of internal purposiveness, treating living beings as characterised by intrinsically organised, purposive activity. Hegel developed these ideas into a conceptual hierarchy of vegetative, animal and human life, understood not as an evolutionary sequence but as different realisations of a common principle. This reconstruction illustrates how Aristotle's questions concerning the relationship between organisation, activity and natural purpose were transformed within modern philosophy rather than simply displaced by mechanistic accounts of nature.
 
 Modern biology changed the terms of explanation through microscopy, cell theory, evolutionary theory, experimental physiology, genetics and molecular biology. Natural selection supplied a historical explanation for many adaptations; embryology revealed cellular processes unavailable to ancient investigators; and comparative biology acquired methods for reconstructing evolutionary relationships. These were not merely refinements of Aristotle's programme. They transformed what counted as evidence, how biological causes were identified and what could be inferred from similarities among organisms.
 

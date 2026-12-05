@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-08-07
-revised: 2026-12-01
+revised: 2026-12-05
 cluster: philosophy-of-biology
 role: synthesis
 
@@ -78,6 +78,7 @@ references:
   - rosslenbroich-kuemmell-bembe-2024-agency-inherent-property-living-organisms
   - markos-2024-biosemiosis-agency
   - anderson-et-al-2027-leiden-declaration
+  - marder-garagalza-2026-vegetality-symbol
 ---
 
 **Where This Article Fits**
@@ -123,6 +124,8 @@ Biosemiotic research encompasses molecular recognition, cellular signalling, dev
 Maran (2017), for example, examines mimicry through the relations between organisms, signs, and their interpreters. Pattee and Rączaszek-Leonardi (2012) investigate relationships between physical dynamics, symbolic constraints, and biological organisation. Deacon (2011) explores the explanatory significance of constraints and absent conditions in understanding purposive and meaningful phenomena.
 
 Markoš (2024) explicitly examines biosemiosis as a life-specific form of agency, bringing interpretation, memory, and living activity into a common explanatory perspective.
+
+A more explicitly hermeneutic approach to biological meaning is developed by Marder and Garagalza (2026), who characterise vegetal life as inherently symbolic and extend interpretation to living existence more generally. Their account illustrates the philosophical reach of meaning-centred approaches to life. APS shares their recognition of the dynamic, relational, and environmentally situated character of vegetal life but distinguishes these organisational properties from the attribution of symbolic meaning. Developmental plasticity, environmental responsiveness, and viability-oriented activity do not, in themselves, establish that a living system interprets or symbolises its circumstances. Whether such concepts contribute to biological explanation remains a distinct question requiring independent justification.
 
 These contributions illustrate the breadth of biosemiotics. They also demonstrate why it should not be treated as a single, homogeneous theory. Different biosemiotic approaches assign different explanatory roles to codes, signs, interpretation, agency, organisation, and cognition.
 
