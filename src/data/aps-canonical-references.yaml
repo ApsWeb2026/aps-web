@@ -10107,3 +10107,15 @@ references:
     status: verified
     authority: EMBO Reports / Springer Nature
     verifiedDate: '2026-12-04'
+- id: bettendorff-2026-what-is-life
+  type: journal-article
+  authors: Bettendorff, L.
+  year: 2026
+  title: 'What is Life: A Biochemist’s View'
+  journal: Qeios
+  volume: '8'
+  doi: 10.32388/X3MKOE.3
+  verification:
+    status: verified
+    authority: Qeios
+    verifiedDate: '2026-12-05'

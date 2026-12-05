@@ -141,7 +141,7 @@
   },
   "glossary/adaptation": {
     "hash": "6cf94556615c98f5",
-    "revised": "2026-12-03",
+    "revised": "2026-12-05",
     "lockedSince": "2026-05-16"
   },
   "glossary/biological-organisation": {
@@ -790,7 +790,7 @@
     "lockedSince": "2026-05-22"
   },
   "articles/the-cognitive-organisation-of-life": {
-    "hash": "11bb977f776f2552",
+    "hash": "84fa9207491ded44",
     "revised": "2026-12-05",
     "lockedSince": "2026-09-11"
   },
@@ -946,7 +946,7 @@
   },
   "glossary/autonomy": {
     "hash": "d4ba25ccd682a9f2",
-    "revised": "2026-06-15",
+    "revised": "2026-12-05",
     "lockedSince": "2026-06-11"
   },
   "glossary/biological-individual": {
@@ -1495,8 +1495,8 @@
     "lockedSince": "2026-06-26"
   },
   "articles/what-is-life-a-biological-question-revisited": {
-    "hash": "7c039bea7e0aa69b",
-    "revised": "2026-11-24",
+    "hash": "e8ed8de232b7d1ce",
+    "revised": "2026-12-05",
     "lockedSince": "2026-06-28"
   },
   "articles/what-is-it-about-life": {

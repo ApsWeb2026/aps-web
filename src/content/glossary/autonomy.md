@@ -6,7 +6,7 @@ type: glossary
 status: canonical
 canonical: true
 canonicalLockDate: 2026-06-11
-revised: 2026-06-15
+revised: 2026-12-05
 cluster: conceptual-foundations
 definition: >
   In APS, autonomy is the capacity of a system to generate, regulate,
@@ -19,7 +19,7 @@ inBrief: >
   organisational conditions required for its own continued persistence.
   It does not imply independence from the environment, but active
   self-maintenance through viability-oriented organisation.
-relatedTerms:
+seeAlso:
   - biological-agency
   - viability
   - organised-persistence
@@ -27,6 +27,8 @@ relatedTerms:
   - constraint-closure
   - normativity
   - organism
+
+relatedTerms:
   - individuality
 ---
 

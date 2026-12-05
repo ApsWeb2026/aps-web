@@ -6,7 +6,7 @@ type: glossary
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-16
-revised: 2026-12-03
+revised: 2026-12-05
 cluster: evolutionary-dynamics
 
 definition: >
@@ -21,7 +21,7 @@ inBrief: >
   Adaptation is the ongoing reorganisation of living organisation that
   sustains viability through change.
 
-relatedGlossaryTerms:
+seeAlso:
   - viability
   - viability-orientation
   - persistence
@@ -37,17 +37,7 @@ relatedGlossaryTerms:
   - semiosis
 
 relatedArticles:
-  - aps-architecture-map
-  - what-is-aps
-  - the-core-structure-of-aps-how-the-framework-fits-together
-  - explanatory-geometry-of-biology
-  - aps-as-philosophy-biological-intelligibility
-  - evolution
-  - adaptation-how-living-systems-sustain-themselves-through-change
-  - physiology-and-evolution-in-aps-two-temporal-perspectives-on-the-same-biological-organisation
-  - scale-time-persistence
   - perturbation-reveals-organisation
-  - how-to-diagnose-a-biological-system
 
 references:
   - id: darwin1859

@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-06-28
-revised: 2026-11-24
+revised: 2026-12-05
 cluster: conceptual-foundations
 role: anchor
 abstract: >
@@ -68,6 +68,7 @@ references:
   - koons-2025-definition-life
   - zimmer-2021-lifes-edge
   - colon-santos-et-al-2024-what-is-life
+  - bettendorff-2026-what-is-life
 ---
 
 **Where this article fits:** 
@@ -121,13 +122,15 @@ Evolutionary approaches relocate emphasis from individual organisms to populatio
 
 Evolutionary criteria become more difficult when transferred without qualification from populations and lineages to the present living status of individual systems. A sterile animal or a non-reproducing individual plant does not cease to be alive because it makes no direct reproductive contribution. Conversely, a population-level capacity for Darwinian evolution does not, by itself, specify the ongoing organisation of each individual. Accounts of the origin of life may also investigate transitional systems before the emergence of fully developed Darwinian evolution. These are distinct explanatory targets, not objections to the established explanatory achievements of evolutionary theory.
 
+Biochemical approaches foreground the material and energetic processes through which living systems persist. Bettendorff (2026), for example, emphasises metabolic continuity under far-from-equilibrium conditions in characterising Life. This perspective raises an important comparative question: whether metabolic continuity is sufficient to characterise living organisation or whether an account must also specify the organisational dependencies through which metabolic activity contributes to maintaining the conditions of its own continuation. APS addresses the latter question through its emphasis on viability orientation and constraint closure.
+
 A different family of approaches investigates biological organisation itself. Maturana and Varela (1980) characterise autopoietic systems through networks of production that regenerate the components and boundaries constituting their unity. Ruiz-Mirazo and Moreno (2004), and Ruiz-Mirazo, Peretó and Moreno (2004), develop basic autonomy and its relationship to the origins and evolution of life. Moreno and Mossio (2015) elaborate biological autonomy, while Montévil and Mossio (2015) analyse closure of constraints: the mutual dependence of constraints that contribute to maintaining the organisation in which they operate. These accounts are not interchangeable. They differ in their explanatory roles for production, regulation, autonomy, normativity and evolution.
 
 These organisational approaches have significantly deepened theoretical biology by moving beyond lists of characteristics toward accounts of self-maintenance, autonomy, individuality, and organisational continuity. Differences nevertheless remain concerning organisational closure, metabolism, autonomy, evolutionary history, normativity, and the explanatory significance assigned to organisational concepts. Organisational biology therefore comprises a sophisticated family of related perspectives rather than a single universally accepted account of Life.
 
 A more fundamental objection concerns whether a general definition should yet be attempted. Cleland and Chyba (2002) and Cleland (2019) argue that, without a sufficiently developed general theory of life, familiar examples and proposed criteria may be inadequate guides to unfamiliar forms. This is a substantive challenge to APS as well as to other definitions: an internally coherent organisational account is not thereby established as universally applicable. It remains possible that new discoveries will require the definition itself to be revised.
 
-Taken together, these approaches show that contemporary biology possesses multiple explanatory traditions addressing different aspects of living systems. Property-based approaches identify characteristic features. Evolutionary theory explains historical transformation. Organisational theories investigate self-maintaining biological organisation. Each can contribute to biological understanding while addressing a different explanatory target.
+Taken together, these approaches show that contemporary biology possesses multiple explanatory traditions addressing different aspects of living systems. Property-based approaches identify characteristic features. Evolutionary theory explains historical transformation. Biochemical approaches investigate the material and energetic conditions of living continuity. Organisational theories investigate self-maintaining biological organisation. Each can contribute to biological understanding while addressing a different explanatory target.
 
 The continuing diversity of these approaches therefore raises a comparative question: how should their explanatory achievements and targets be related?
 
