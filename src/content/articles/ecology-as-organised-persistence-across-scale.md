@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-28
-revised: 2026-09-09
+revised: 2026-12-06
 cluster: ecological-organisation
 role: anchor
 
@@ -57,6 +57,7 @@ relatedGlossaryTerms:
   - constraint
   - constraint-closure
   - development
+  - affordance
 
 relatedArticles:
   - the-ecological-organisation-of-life
@@ -74,6 +75,7 @@ relatedArticles:
   - explanatory-geometry-of-biology
   - diagnosis-as-continuity-analysis
   - what-is-evolution-in-aps
+  - what-is-an-affordance
 
 references:
   - id: levins1968
@@ -250,7 +252,7 @@ But **processes and systems may be coupled; scales are not**.
 
 Where organism–environment coupling extends beyond a local boundary or over a longer temporal interval, Scale identifies the extent required to explain that coupling. It does not perform the coupling or propagate continuity between extents.
 
-Ecological affordances provide one example of why the relation matters. A resource for one organism may be irrelevant to another; a condition compatible with persistence for one form of life may threaten another. The ecological significance of such conditions depends upon the relation between environmental difference and viability-oriented organisation.
+[Ecological affordances](/articles/what-is-an-affordance/) illustrate the relational character of biological possibility. An environmental structure may afford an activity for one organism but not another because their capacities differ. Whether that possibility matters to viability is a further question concerning ecological significance. Explaining the availability of an affordance and explaining its consequences for organised persistence may therefore require different material relations and explanatory extents.
 
 APS consequently treats organism–environment coupling as materially real where the relevant interactions and dependencies are materially implemented. The explanatory task is to identify those relations and determine whether they require a bounded or broader ecological account.
 

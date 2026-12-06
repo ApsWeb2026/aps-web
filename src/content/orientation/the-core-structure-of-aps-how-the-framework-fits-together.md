@@ -6,7 +6,7 @@ type: orientation
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-10
-revised: 2026-12-03
+revised: 2026-12-06
 cluster: conceptual-foundations
 
 abstract: >
@@ -67,6 +67,7 @@ relatedGlossaryTerms:
   - selfhood
   - reflective-agency
   - reflective-evaluation
+  - affordance
 
 relatedArticles:
   - what-is-aps
@@ -91,6 +92,7 @@ relatedArticles:
   - what-is-selfhood
   - what-is-reflective-agency
   - how-did-matter-become-aware-of-itself
+  - what-is-an-affordance
 
 references:
   - moreno-mossio-2015-biological-autonomy
@@ -313,7 +315,7 @@ Ten principal concepts illustrate the structure of this grammar:
 - **Life:** What constitutes living organisation?
 - **Agency:** What do living systems do to maintain viable organisation?
 - **Organised Persistence:** How is organisational continuity maintained through change?
-- **Affordance:** What possibilities for activity are available to a living system?
+- **[Affordance](/articles/what-is-an-affordance/):** What possibilities for activity are available to a living system?
 - **Significance:** What matters to a living system relative to its viability?
 - **Evaluation:** How is activity modulated relative to viability?
 - **Semiosis:** Through what organisation do differences function as signs?

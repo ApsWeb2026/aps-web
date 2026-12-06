@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-09-12
-revised: 2026-09-12
+revised: 2026-12-06
 cluster: cognition-and-mind
 role: synthesis
 
@@ -36,6 +36,7 @@ relatedGlossaryTerms:
   - viability
   - temporality
   - counterfactual-depth
+  - affordance
 
 relatedArticles:
   - cognition-where-does-it-belong-in-biology
@@ -45,6 +46,7 @@ relatedArticles:
   - what-is-integration
   - what-is-mind
   - what-is-biological-regulation
+  - what-is-an-affordance
 
 references:
   - knuuttila-sihvola-2014-history-philosophy-mind
@@ -167,7 +169,7 @@ The distinction becomes important once cognition is investigated beyond familiar
 
 Several twentieth-century approaches challenged the assumption that cognition should be explained primarily as internal representation and computation.
 
-Gibson's ecological psychology emphasised structured organism–environment relations and affordances rather than treating perception solely as reconstruction of an external world inside the organism (Gibson 1979). Dynamical approaches emphasised temporally evolving organism–environment systems and challenged explanations built exclusively from internal symbolic structures (Thelen and Smith 1994). Distributed cognition extended analysis beyond the isolated individual to organised systems of people, artefacts, practices, and environments (Hutchins 1995).
+Gibson's ecological psychology emphasised structured organism–environment relations and [affordances](/articles/what-is-an-affordance/) rather than treating perception solely as reconstruction of an external world inside the organism (Gibson 1979). Dynamical approaches emphasised temporally evolving organism–environment systems and challenged explanations built exclusively from internal symbolic structures (Thelen and Smith 1994). Distributed cognition extended analysis beyond the isolated individual to organised systems of people, artefacts, practices, and environments (Hutchins 1995).
 
 These approaches are not interchangeable and should not be collapsed into a single alternative theory. Their explanatory targets, commitments, and methods differ.
 

@@ -7,7 +7,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-06-01
-revised: 2026-10-02
+revised: 2026-12-06
 cluster: ecological-organisation
 role: anchor
 
@@ -41,6 +41,7 @@ relatedGlossaryTerms:
   - ecosystem
   - scale
   - resilience
+  - affordance
 
 relatedArticles:
   - ecology-as-organised-persistence-across-scales
@@ -55,6 +56,7 @@ relatedArticles:
   - the-social-organisation-of-life
   - what-is-evolution-in-aps
   - the-core-structure-of-aps-how-the-framework-fits-together
+  - what-is-an-affordance
 
 references:
 
@@ -145,7 +147,7 @@ For APS, ecology provides a large part of the answer.
 
 Ecology is often described as the study of interactions between organisms and environments. While valuable, this description captures only part of its significance. APS approaches ecology from the perspective of organised persistence. The central question is not simply how organisms interact with their surroundings, but how those interactions contribute to the maintenance of viability through time. Organisms remain viable because they participate in larger ecological organisations that continually contribute to the conditions required for continuity.
 
-This perspective gives ecology a distinctive place within the APS framework. Development explains continuity through transformation across the life history of organisms. Evolution explains continuity through historical transformation across generations and lineages. Ecology explains continuity through organism–environment coupling. Together these domains address different dimensions of the same underlying problem: how viability-oriented organised persistence remains possible despite continual change. Each domain addresses a different dimension of the same underlying problem: how viability-oriented organised persistence remains possible despite continual change.
+This perspective gives ecology a distinctive place within the APS framework. Development explains continuity through transformation across the life history of organisms. Evolution explains continuity through historical transformation across generations and lineages. Ecology explains continuity through organism–environment coupling. Together these domains address different dimensions of the same underlying problem: how viability-oriented organised persistence remains possible despite continual change. 
 
 This changes the role of ecology within biological explanation. The environment is no longer treated as a backdrop against which life unfolds, nor is ecology merely an external influence acting upon otherwise self-contained organisms. Ecological organisation becomes part of the explanation of life itself. To understand persistence therefore requires understanding ecology—not because ecology surrounds living systems, but because continuity emerges through ecological organisation from the very beginning.
 
@@ -249,11 +251,11 @@ The ecological world is therefore structured by viability. Food matters because 
 
 Because organisms must continually act in ways that preserve viability, ecological significance is inseparable from agency. Opportunities, threats, resources, and constraints matter not simply because they exist, but because they shape the activities through which living systems maintain continuity. Ecological organisation therefore helps define the conditions within which biological agency becomes possible and effective.
 
-This observation creates an important bridge to other areas of APS. The significance of ecological conditions provides the foundation for evaluation, meaning, information, and cognition. Organisms respond selectively to ecological circumstances because some features contribute differently to viability than others. The ecological world therefore becomes a world of biological relevance rather than merely physical existence.
+This observation creates an important bridge to other areas of APS. Ecological significance concerns the relevance of environmental conditions to viability. Whether those conditions are detected, evaluated, interpreted, or incorporated into cognitive activity constitutes a set of further explanatory questions.
 
-Affordances provide one way in which ecological significance becomes operational. They identify possibilities for action that emerge within organism–environment relations. In APS, affordances are not merely environmental features but viability-relevant opportunities whose significance depends upon the organisation of the living system encountering them. What counts as an opportunity for one organism may be irrelevant, inaccessible, or threatening for another.
+[Affordances](/articles/what-is-an-affordance/) identify possibilities for action or interaction arising through relationships between organismal capacities and environmental circumstances. Their availability does not establish their biological significance, actualisation, or contribution to organisational maintenance. A possibility available to one organism may be unavailable to another, while an available possibility may have beneficial, detrimental, or negligible consequences for viability.
 
-Ecology thus occupies a pivotal position within the APS framework because it explains how significance first emerges within the organisation of life. The environment is not merely where persistence occurs; it helps define what persistence requires.
+Ecology thus occupies an important position within the APS framework because organism–environment relations help establish both the possibilities available to living systems and the conditions relevant to their persistence. These are related but distinguishable dimensions of ecological organisation.
 
 ## Niches and the Organisation of Ecological Opportunity
 

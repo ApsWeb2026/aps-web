@@ -56,6 +56,7 @@ relatedGlossaryTerms:
   - significance
   - semiosis
   - meaning
+  - affordance
 
 relatedArticles:
   - why-aps-reframes-biology
@@ -75,6 +76,7 @@ relatedArticles:
   - what-is-biological-significance
   - semiosis-how-differences-come-to-matter-in-living-systems
   - meaning
+  - what-is-an-affordance
 
 references:
   - peterson-2016-life-organic
@@ -425,7 +427,7 @@ The following distinctions illustrate how APS assigns different explanatory resp
 - **Life:** What constitutes living organisation?
 - **Biological Agency:** What do living systems do?
 - **Organised Persistence:** How is continuity maintained through change?
-- **Affordance:** What possibilities for action or interaction exist?
+- **[Affordance](/articles/what-is-an-affordance/):** What possibilities for action or interaction exist?
 - **Significance:** What matters and why?
 - **Biological Evaluation:** How is activity modulated relative to what matters?
 - **Semiosis:** When and how does a difference function as a sign?

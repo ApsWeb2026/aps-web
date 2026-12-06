@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-20
-revised: 2026-06-25
+revised: 2026-12-06
 cluster: ecological-organisation
 role: core
 
@@ -40,6 +40,7 @@ relatedGlossaryTerms:
   - semiosis
   - continuity
   - temporality
+  - affordance
 
 relatedArticles:
   - the-ecological-organisation-of-life
@@ -51,6 +52,7 @@ relatedArticles:
   - adaptation-how-living-systems-sustain-themselves-through-change
   - scale-time-persistence
   - explanatory-geometry-of-biology
+  - what-is-an-affordance
 
 references:
   - id: holling1973
@@ -286,19 +288,21 @@ Perturbation may generate selective pressures that drive adaptive transformation
 
 APS consequently approaches resilience and adaptation as complementary dimensions of ecological continuity. Resilience preserves continuity through reorganisation, while adaptation transforms the organisation through which continuity can be preserved.
 
-## Resilience and Semiosis
+### Resilience, Affordance, and Semiosis
 
-Resilience also possesses an important semiosic dimension.
+Resilience may involve changes in the possibilities available to living systems as well as changes in the activities through which continuity is maintained.
 
-Living systems do not respond passively to perturbation. They continually evaluate ecological conditions relative to viability. Environmental cues, behavioural signals, gradients, affordances, and ecological indicators contribute to how organisms and persistence systems respond to changing circumstances.
+Perturbation can remove existing [affordances](/articles/what-is-an-affordance/), establish new ones, or alter their consequences for viability. Living systems may also transform the possibilities available to them through physiological, developmental, behavioural, and ecological reorganisation.
 
-For this reason resilience depends partly upon meaningful environmental differentiation.
+The availability of a possibility does not establish that it is detected or actualised. Similarly, the biological significance of a perturbation does not establish that it is interpreted by the affected system.
 
-Ecological continuity can be preserved only when relevant differences become available for persistence-oriented regulation. Organisms must distinguish opportunities from threats, resources from hazards, and favourable conditions from adverse ones. Resilience therefore depends not only upon material organisation but also upon the capacity to detect and respond to viability-relevant differences.
+In some cases, resilience involves the detection of viability-relevant differences and the modulation of activity in response to changing circumstances. Where differences function as signs, semiosic organisation may contribute to continuity-preserving responses.
 
-Semiosis contributes directly to resilience because continuity-preserving reorganisation requires information about changing conditions. Behavioural modification, ecological adjustment, developmental flexibility, and adaptive response all depend upon the interpretation of ecological significance.
+Other forms of resilience may depend upon material redundancy, compensatory processes, structural reorganisation, or regulatory mechanisms without requiring semiosis or meaning.
 
-APS consequently approaches resilience not merely materially but semiosically. Persistence survives perturbation partly because ecological systems remain capable of responding meaningfully to changing conditions.
+APS therefore distinguishes the material, regulatory, and potentially semiosic contributions to resilience. Their respective roles must be established for the particular system and perturbation under investigation.
+
+**The preservation of continuity does not, by itself, establish the interpretation of ecological significance.**
 
 ## Resilience and Diagnosis
 

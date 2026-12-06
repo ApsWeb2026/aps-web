@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-18
-revised: 2026-06-24
+revised: 2026-12-06
 cluster: ecological-organisation
 role: core
 
@@ -37,6 +37,7 @@ relatedGlossaryTerms:
   - constraint
   - constraint-closure
   - continuity
+  - affordance
 
 relatedArticles:
   - the-ecological-organisation-of-life
@@ -48,6 +49,7 @@ relatedArticles:
   - adaptation-how-living-systems-sustain-themselves-through-change
   - why-cognition-cannot-be-separated-from-organised-persistence
   - explanatory-geometry-of-biology
+  - what-is-an-affordance
 
 references:
   - id: uexkull1926
@@ -237,13 +239,15 @@ APS consequently approaches adaptation as an ecological process embedded within 
 
 Cognition provides another reason why organisms cannot be understood independently of their environments.
 
-Living systems do not generate cognition within isolated internal worlds before applying it to external reality. Perception, evaluation, semiosis, and behavioural regulation emerge through ongoing engagement with ecological conditions relevant to viability.
+Where cognition occurs, its organisation may depend upon ongoing engagement with ecological circumstances. Perception, learning, memory, and flexible activity can involve relationships extending beyond the physical boundaries of an organism.
 
-Organisms therefore become cognitively organised through continuous interaction with their environments. Environmental opportunities, constraints, signals, gradients, and affordances acquire biological significance because they contribute to the maintenance of persistence. Cognition is consequently organised around ecological continuity rather than detached internal representation.
+However, organism–environment coupling does not by itself establish cognition. Living systems may respond selectively to ecological conditions through forms of regulation that do not warrant a cognitive explanation.
 
-APS rejects strongly internalist accounts of cognition for this reason. Cognitive organisation develops through organism–environment coupling, meaningful environmental differentiation, and viability-oriented behavioural engagement. The environment is therefore not simply the object of cognition but an indispensable participant in the continuity relations through which cognition itself becomes possible.
+[Affordances](/articles/what-is-an-affordance/) identify possibilities for action or interaction relative to organismal capacities and environmental circumstances. Biological significance concerns the relevance of those circumstances and possibilities to viability. Whether they are detected, evaluated, interpreted, or incorporated into cognitive activity requires further investigation.
 
-Ecological continuity thus contributes directly to cognitive continuity. Understanding cognition therefore requires understanding the ecological organisation within which cognition emerges and functions.
+APS therefore distinguishes the ecological conditions supporting cognition from the organisational capacities that warrant its attribution. The environment may participate in the constitution, development, and functioning of cognitive organisation without every ecological relationship thereby becoming cognitive.
+
+Understanding cognition consequently requires investigation of both the organisational capacities of living systems and the ecological relationships through which those capacities are developed, maintained, and exercised.
 
 ## Why APS Reframes Ecology
 
