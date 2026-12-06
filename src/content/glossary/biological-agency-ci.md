@@ -6,7 +6,7 @@ type: glossary
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-29
-revised: 2026-09-03
+revised: 2026-12-07
 cluster: conceptual-foundations
 
 definition: >
@@ -27,110 +27,103 @@ seeAlso:
   - function
   - evaluation
   - cognition
+
+references:
+  - kant-2000-critique-power-judgment
+  - maturana-varela-1980-autopoiesis-cognition
+  - weber-varela-2002-life-after-kant
+  - ruiz-mirazo-moreno-2004-basic-autonomy
+  - barandiaran-di-paolo-rohde-2009-defining-agency
+  - moreno-mossio-2015-biological-autonomy
+  - walsh-2015-organism-agency
+  - mossio-2023-organization-biology
+  - walsh-rupik-2023-agential-perspective
+  - virenque-mossio-2024-what-is-agency
+  - moreno-pereto-2026-evolutionary-story-agency
+  - spencer-2026-agency-defining-activity-life
 ---
 
-## Conventional framing
+## Scholarly Origins and APS Usage
 
-Agency is often associated with intention, choice, consciousness, planning, or intelligent decision-making.
+The concept of biological agency has developed through several intersecting traditions concerned with the active, self-maintaining, and purposive character of living systems. Its philosophical antecedents include Kant's treatment of organisms as organised beings whose parts participate reciprocally in the production and maintenance of the whole (Kant 2000 [1790]).
 
-In ordinary language, agents are usually understood as beings that deliberate, decide, and act for reasons. Applied without qualification to biology, this can make agency appear to require capacities such as intention, representation, cognition, or conscious awareness.
+The theory of autopoiesis provided a foundation for understanding living systems as self-producing organisations (Maturana and Varela 1980). Subsequent investigations developed the relationships between biological individuality, natural purposiveness, and autonomy (Weber and Varela 2002; Ruiz-Mirazo and Moreno 2004).
 
-APS uses **biological agency** in a more minimal and explicitly non-mentalistic sense.
+Barandiaran et al. (2009) developed an explicit characterisation of agency centred on individuality, interactional asymmetry, and normativity. Organisational approaches have further investigated the material dependencies through which autonomous living systems maintain themselves and regulate their activity (Moreno and Mossio 2015; Mossio 2023).
 
-## The APS perspective
+Agential perspectives have also been developed within evolutionary biology, where organisms are understood as active participants in the processes through which evolutionary change occurs (Walsh 2015; Walsh and Rupik 2023). The evolutionary emergence and diversification of agency constitute a further explanatory concern (Moreno and Peretó 2026).
 
-**Biological agency is viability-oriented organisational activity.**
+Particularly relevant to APS is the account developed by Virenque and Mossio (2024), which situates agency within biological autonomy theory and examines the organisational capacities through which living systems act in ways that contribute to their continued existence.
 
-Agency is the present-tense activity through which viability-oriented living organisation is enacted and sustained. Living systems regulate, repair, reorganise, acquire resources, respond to perturbation, modify relations with their environments, and otherwise contribute actively to maintaining and re-establishing the conditions of their own viability.
+APS draws upon these traditions while defining biological agency as viability-oriented organisational activity (Spencer 2026).
 
-These activities are expressions of biological agency rather than its definition. Regulation, adaptation, repair, behaviour, and self-maintenance are therefore ways in which agency may be realised, not interchangeable definitions of agency itself.
+Whereas several established accounts characterise agency in terms of the organisational capacities of autonomous systems, APS places its definitional emphasis upon viability-oriented organisational activity. This difference in emphasis does not, by itself, establish a substantive theoretical disagreement or comparative explanatory advantage.
 
-Biological agency does not require intention, consciousness, intelligence, symbolic representation, deliberation, or reflective choice.
+APS does not claim to have introduced biological agency or its non-mentalistic interpretation. Its proposed contribution concerns the explicit differentiation and coordination of explanatory questions relating agency to viability, organisation, function, normativity, biological evaluation, cognition, and organised persistence.
 
-Within APS, agency is not treated as a specialised capacity added to living organisation after life has already been established. Living organisation is understood as enacted through agency: agency identifies what living systems do as they continually maintain and re-establish the conditions of their own persistence. This is a current APS framework commitment rather than a comparator-validated claim that this account is uniquely constitutive of life.
+Whether this differentiation produces identifiable explanatory gains remains a matter for comparative investigation.
 
-## Agency and organised persistence
+## Explanatory Significance
 
-Biological agency is closely related to organised persistence, but the two concepts should not be conflated.
+Biological agency identifies the active character of living organisation.
 
-**Organised persistence** identifies the continuity of living organisation despite continual material, physiological, developmental, and environmental change.
+Living systems regulate internal conditions, acquire resources, repair damage, respond to perturbation, reorganise activity, and modify relationships with their environments. Such activities can contribute to maintaining or re-establishing the conditions under which continued functioning remains possible.
 
-**Agency** identifies the viability-oriented organisational activity through which that continuity is actively maintained and re-established.
+Regulation, adaptation, repair, behaviour, development, and self-maintenance are ways in which biological agency may be realised rather than interchangeable definitions of agency itself.
 
-Living systems do not persist merely because material processes continue to occur. Within APS, their persistence is understood in terms of organised activity that contributes to maintaining the conditions under which their viability can continue.
+APS distinguishes biological agency from organised persistence. Organised persistence concerns the continuity of living organisation through change, while agency concerns the viability-oriented organisational activity through which that continuity is maintained or re-established.
 
-Agency therefore identifies the active dimension of organised persistence within the APS account.
+Within APS, agency is not treated as a specialised capacity added to living organisation after life has already been established. Living organisation is understood as continually enacted through agency. This is a current APS framework commitment rather than a demonstrated comparative advantage over alternative accounts of life.
 
-## Agency within the APS analytic architecture
+Within the APS analytic architecture, Agency is the analytic projection concerned with what living systems do. Process concerns how continuity is maintained despite change, while Scale concerns the spatial and temporal extents and relationships across which persistence is organised.
 
-Within the APS analytic architecture, Agency is the analytic projection concerned with **what living systems do**.
-
-Agency is one of three complementary analytic projections:
-
-- **Agency** concerns what living systems do;
-
-- **Process** concerns how continuity is maintained despite change;
-
-- **Scale** concerns where persistence is organised across spatial and temporal extents.
-
-Agency, Process, and Scale are complementary, target-sensitive analytic projections of one viability-oriented, constraint-closed organisation. They are not independent components, causes, entities, domains, or hierarchical levels of biological reality, nor are all three assumed to be equally required for every explanatory target.
-
-Calling Agency an analytic projection does not mean that biological agency is merely an analytical construction. The distinction is introduced for purposes of investigation and explanation, but the viability-oriented organisational activity it identifies is biologically real within the APS account.
+These are complementary, target-sensitive analytic projections of one viability-oriented, constraint-closed organisation. They are not independent components, causes, entities, or hierarchical levels of biological reality.
 
 The distinction is analytic; the organisation and activity it identifies are treated by APS as biologically real.
 
-## What biological agency is not
+Agency is materially realised across spatial and temporal extents. Its explanation may involve cellular, physiological, organismal, developmental, ecological, or collective processes without presupposing a universally privileged biological level.
 
-In APS, biological agency is not equivalent to:
+## Conceptual Boundaries
 
-- conscious intention;
+Biological agency does not require conscious intention, intelligence, symbolic representation, deliberation, psychological choice, or externally imposed purpose.
 
-- intelligent planning;
+Nor should agency be identified with any single expression of viability-oriented activity. Homeostatic regulation, adaptive reorganisation, repair, and behaviour may express agency without individually defining it.
 
-- psychological choice;
+APS distinguishes biological agency from cognition. Within its biological account, life does not require cognition, while cognition presupposes living organisation.
 
-- symbolic representation;
+Living systems may exhibit viability-oriented organisational activity without possessing the integrated temporal and counterfactual organisation required for cognition. Cognition is therefore treated as a more specialised organisational capacity rather than as a condition for biological agency itself.
 
-- cognition;
+The attribution of cognition cannot be justified merely by demonstrating regulation, adaptation, or other expressions of biological agency.
 
-- externally imposed purpose;
+Similarly, the participation of living agents in a larger system does not by itself establish that the larger system constitutes a biological agent.
 
-- goal pursuit in a mental or deliberative sense.
+## Conceptual Relationships
 
-Some organisms may exhibit these additional capacities, but none is required for biological agency within the APS account.
+- **Biological Agency:** What viability-oriented organisational activity occurs?
+- **[Biological Organisation](/glossary/biological-organisation/):** What materially realised organisational relations constitute and sustain the living system?
+- **[Viability](/glossary/viability/):** Under what conditions can continued functioning be maintained or re-established?
+- **[Organised Persistence](/glossary/organised-persistence/):** How does living organisation continue through change?
+- **[Function](/glossary/function/):** What viability-relative organisational contribution does a structure, process, or activity make?
+- **[Normativity](/glossary/normativity/):** How do conditions and activities differ in their consequences for living organisation relative to viability?
+- **[Biological Evaluation](/glossary/evaluation/):** How is activity modulated relative to viability?
+- **[Cognition](/glossary/cognition/):** How are significant relationships flexibly integrated and used?
+- **[Process](/glossary/process/):** How is organisational continuity maintained despite change?
+- **[Scale](/glossary/scale/):** Across what spatial and temporal extents and relationships is organisation realised?
 
-Likewise, agency should not be identified with any single expression of viability-oriented activity. Homeostatic regulation, adaptive reorganisation, repair, behaviour, development, and environmental modification may all express agency without individually defining it.
+These questions identify complementary explanatory responsibilities rather than a universal causal, developmental, or evolutionary sequence.
 
-## Agency and cognition
+## Evidential Responsibility
 
-APS distinguishes biological agency from cognition.
+Claims of biological agency require identification of the organisation whose viability is at issue, the materially realised activity under investigation, and the relationship of that activity to the maintenance or re-establishment of conditions of viability.
 
-Life does not require cognition; cognition presupposes life.
+Evidence that a process occurs within a living system does not, by itself, establish its contribution to agential organisation. Nor does the observation of regulation, adaptation, or apparently goal-directed behaviour independently establish the organisational relationships responsible for that activity.
 
-Within APS, biological systems can exhibit viability-oriented organisational activity without possessing the integrated temporal and counterfactual organisation required for cognition. Cognition is therefore treated as a more specialised organisational capacity arising within already agential living systems rather than as a condition for biological agency itself.
+Attributions of agency across spatial and temporal extents require evidence appropriate to the organisation under investigation. The presence of biological agents within a collective or ecological system is not sufficient to establish agency at the scale of that larger system.
 
-Agency must consequently not be inferred from intelligence-like behaviour, nor should cognition be attributed merely because a system regulates or adapts.
+The identification of biological agency, the explanation of its material realisation, and the demonstration of additional capacities such as cognition are distinguishable evidential responsibilities.
 
-## Agency across scale
-
-Agency is materially realised across spatial and temporal extents.
-
-The relevant question is not whether agency resides at a privileged biological level, but where the viability-oriented organisation constituting the relevant agent is materially organised.
-
-Cellular, physiological, organismal, developmental, ecological, or collective processes may contribute to agential organisation, but agency should not be attributed indiscriminately to every larger system in which living agents participate.
-
-Claims of agency require identification of the organisation whose viability is at issue and the materially implemented activity through which that organisation maintains or re-establishes the conditions of its persistence.
-
-## Why biological agency matters
-
-Biological agency is central to APS because it identifies the active character of living organisation.
-
-APS does not treat living systems as passive structures that merely undergo causal events. Within the framework, living organisation is understood as continually enacted through activity that maintains, modifies, repairs, and re-establishes conditions relevant to viability.
-
-Agency therefore provides an important organisational connection within APS among viability, function, normativity, adaptation, organised persistence, biological evaluation, and later organisational capacities such as cognition. These conceptual relations do not by themselves establish the comparative explanatory superiority or independent empirical validation of the associated APS propositions.
-
-Its role within APS does not make Agency a mandatory category for every biological explanation. Rather, it is a central analytic projection within APS's account of living organisation.
+The centrality of Agency within APS does not make it a mandatory explanatory category for every biological investigation.
 
 ## Key Point
 
-**Biological agency is viability-oriented organisational activity. Within the APS analytic architecture, Agency is the analytic projection concerned with what living systems do. It is not intention, cognition, or a separate component of living systems. APS treats it as the activity through which viability-oriented organisation is enacted and sustained; this remains a current APS framework commitment rather than a comparator-validated stronger constitutive claim.**
+**Biological agency concerns what living systems do to maintain or re-establish the conditions of their viability. It does not require that they understand, represent, or consciously intend what they are doing.**
