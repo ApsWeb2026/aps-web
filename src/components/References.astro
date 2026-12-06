@@ -121,6 +121,14 @@ const sortedReferences = [...resolvedReferences].sort((a, b) => {
           const volume = asString(ref.volume);
           const issue = asString(ref.issue);
           const pages = asString(ref.pages);
+          const bookTitle = asString(ref['book-title']);
+          const articleNumber = asString(ref['article-number']);
+          const publisher = asString(ref.publisher ?? ref.source);
+          const isBookChapter = type === 'book-chapter';
+          const chapterEditorSuffix =
+            contributorCount(ref.editors) > 1
+              ? ' (eds.)'
+              : ' (ed.)';
           const doi = asString(ref.doi);
           const url = asString(ref.url);
           const note = asString(ref.note);
@@ -139,13 +147,26 @@ const sortedReferences = [...resolvedReferences].sort((a, b) => {
 
               ({year}).{' '}
 
-              {isJournal ? (
+              {isBookChapter ? (
+                <>
+                  <span class="ref-title">{title}</span>.{' '}
+                  {(editors || bookTitle) && <>In{' '}</>}
+                  {editors && (
+                    <>{editors}{chapterEditorSuffix}{bookTitle ? ', ' : ''}</>
+                  )}
+                  {bookTitle && <em>{bookTitle}</em>}
+                  {pages && <>{(editors || bookTitle) ? ', ' : ''}pp. {pages}</>}
+                  {(editors || bookTitle || pages) && <>.</>}
+                  {publisher && <> {publisher}.</>}
+                </>
+              ) : isJournal ? (
                 <>
                   <span class="ref-title">{title}</span>.{' '}
                   <em>{journal}</em>
                   {volume && <>, {volume}</>}
                   {issue && <>({issue})</>}
                   {pages && <>, {pages}</>}
+                  {articleNumber && <>, Article {articleNumber}</>}
                   .
                 </>
               ) : (
