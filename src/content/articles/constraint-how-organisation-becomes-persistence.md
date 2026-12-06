@@ -10,17 +10,16 @@ revised: 2026-12-06
 cluster: conceptual-foundations
 role: core
 abstract: >
-  Constraints are central to biological organisation because they alter the possibilities available to ongoing activity. Within APS, a constraint is a materially realised organisational relation that selectively alters these possibilities without fully determining outcomes. This article distinguishes the existence of constraints from their biological significance, functional contributions, participation in constraint closure, and consequences for organised persistence. It examines how constraint relations are established, maintained, modified, and reconstructed through biological activity, development, and organism–environment interaction across spatial and temporal extents. Drawing on organisational biology, autonomy theory, and processual approaches, it situates Constraint within the APS explanatory grammar while distinguishing conceptual clarification from demonstrated comparative explanatory gain.
+  Constraints are central to biological organisation because they selectively alter the possibilities available to ongoing activity. Drawing on organisational biology, autonomy theory, and processual approaches, this article examines how materially realised constraints structure biological activity, participate in reciprocal organisational dependencies, and undergo transformation through regulation, development, and organism–environment interaction. It argues that identifying a constraint is distinct from establishing its biological significance, functional contribution, participation in constraint closure, or consequences for organised persistence. The APS explanatory grammar distinguishes these responsibilities without imposing a universal hierarchy or sequence upon biological explanation. Whether this clarification provides additional explanatory or methodological value beyond established organisational approaches remains a question for comparative investigation.
 keyPoints:
-  - Constraints selectively alter the possibilities available to ongoing activity without fully determining outcomes.
-  - Constraints may enable, restrict, redirect, stabilise, or otherwise modify activity.
-  - Constraints need not contribute to viability or persistence in order to qualify as constraints.
-  - Biological significance and function concern the consequences and contributions of constraints relative to living organisation.
-  - Constraint closure concerns reciprocal dependencies among materially realised constraints.
-  - Biological agency can establish, maintain, modify, and reconstruct constraint relations.
-  - Constraints operate through developmental, ecological, and temporal relationships across spatial and temporal extents.
-  - Constraint, Affordance, Significance, Function, Agency, and Constraint Closure address distinguishable explanatory questions.
-  - The contribution of particular constraints to organised persistence requires biological evidence, and any comparative explanatory gain attributed to APS requires target-matched investigation.
+  - Constraints are materially realised organisational relations that selectively alter possibilities for ongoing activity without fully determining outcomes.
+  - Constraints can enable, restrict, redirect, or stabilise activity without necessarily contributing to viability.
+  - The identification of a constraint is distinct from establishing its biological significance or functional contribution.
+  - Constraint closure concerns reciprocal dependencies through which constraints participate in maintaining their conditions of operation.
+  - Viability-oriented organisational activity can establish, maintain, modify, and reconstruct constraint relations.
+  - Constraints are temporally extended and operate through organism–environment relationships across spatial and temporal extents.
+  - Constraint, Affordance, Significance, Evaluation, Function, Agency, and Constraint Closure identify complementary explanatory responsibilities.
+  - Contributions to organised persistence require biological evidence, while claims of additional APS explanatory gain require target-matched comparison.
 relatedGlossaryTerms:
   - constraint
   - constraint-closure
@@ -74,183 +73,85 @@ references:
 
 **Where This Article Fits**
 
-*This article provides the principal APS treatment of Constraint. It examines how materially realised organisational relations alter the possibilities available to ongoing activity and how some of these relations contribute to the maintenance, reorganisation, and continuity of living systems.*
-
-*It distinguishes Constraint from the related explanatory concerns of Affordance, Biological Significance, Function, Biological Agency, and Constraint Closure. These distinctions clarify what must be established before a constraint can be credited with a contribution to viability or organised persistence.*
-
-*The article complements the treatments of [Biological Organisation](/articles/biological-organisation/), [Constraint Closure](/articles/constraint-closure-what-it-does-and-does-not-do/), and [Persistence](/articles/persistence-organised-continuity-through-time/), while situating the APS account within contemporary organisational biology and autonomy theory.*
+***This article provides the principal APS treatment of Constraint, examining the organisational relationships through which possibilities for biological activity are selectively altered and the circumstances under which these relationships contribute to organised persistence. It complements the treatments of [Biological Organisation](/articles/biological-organisation/), [Constraint Closure](/articles/constraint-closure-what-it-does-and-does-not-do/), and [Persistence](/articles/persistence-organised-continuity-through-time/), situating their explanatory relationships within contemporary organisational biology and autonomy theory.***
 
 ## Introduction
 
-Living systems are continually changing. Molecules are synthesised and degraded, membranes are renewed, tissues develop, physiological activities fluctuate, and organisms encounter changing environmental conditions. Yet these transformations do not necessarily dissolve the organisation of which they are part. Living systems can maintain, repair, and reorganise the conditions required for their continued functioning.
+One of the most striking characteristics of living systems is their capacity to sustain organisation despite continual material transformation. The molecules constituting a cell are synthesised and degraded, membranes undergo renewal, physiological activities fluctuate, and developing organisms acquire structures and capacities that did not previously exist. Biological continuity is therefore not simply the preservation of an existing material arrangement. It depends upon activities through which the conditions of continued functioning are maintained, modified, and sometimes reconstructed.
 
-Understanding how such continuity is possible is a central concern of organisational biology.
+The concept of Constraint has become increasingly important in theoretical attempts to explain this continuity. Enzymes influence chemical transformations, membranes regulate the movement of substances, tissue arrangements channel mechanical forces, and developmental interactions shape the trajectories available to differentiating cells. In each case, ongoing activity depends upon material relationships that selectively alter its possibilities. Organisational autonomy theory develops this observation into a more comprehensive account of living systems by investigating how the conditions of biological activity can themselves be maintained through the activities they constrain (Moreno and Mossio 2015; Montévil and Mossio 2015; Mossio et al. 2016).
 
-Biological explanation commonly invokes structures, mechanisms, regulatory networks, physical boundaries, and environmental conditions that influence the activities available to a system. Enzymes alter the rates of chemical reactions, membranes influence molecular movement, vascular arrangements channel transport, and developmental interactions influence the trajectories available to differentiating tissues.
+Yet the explanatory importance of constraints in living organisation raises a question that cannot be answered merely by identifying their presence. A membrane may constrain molecular exchange, but the existence of this relationship does not establish whether its consequences support cellular functioning. An environmental obstruction may restrict an organism's activity without contributing to its maintenance, while a pathological alteration of tissue organisation may establish constraints that actively undermine viability. Constraints are ubiquitous in biological systems, but their contributions to living organisation vary.
 
-These examples involve constraints.
+The central argument of this article is that the identification of a constraint must be distinguished from the explanation of its biological consequences and organisational dependencies. This distinction provides a basis for understanding how some constraints participate in the continuity of living organisation without defining constraints in terms of the very contributions that biological investigation must establish.
 
-The concept of Constraint is particularly important within organisational approaches to biology because it helps explain how ongoing processes acquire structured relationships without requiring an external organiser or a complete specification of their outcomes. Organisational autonomy theory has developed this insight into an account of living organisation grounded in mutually dependent constraints (Moreno and Mossio 2015; Montévil and Mossio 2015; Mossio et al. 2016).
-
-APS adopts these organisational concerns while distinguishing several explanatory questions that can arise when constraints are identified in living systems.
-
-What materially realises a constraint? How does it alter the possibilities available to activity? What consequences does it have for the system concerned? Does it participate in the reciprocal dependencies characteristic of living organisation? How is it maintained or modified? Does it contribute to the continuity of that organisation through change?
-
-These questions are related, but they are not interchangeable.
-
-The central argument of this article is that constraints become biologically explanatory not simply because they structure activity, but because their particular relationships, consequences, and organisational dependencies can be investigated.
-
-## What Is a Constraint?
+## The Concept of Constraint
 
 Within APS:
 
 **A constraint is a materially realised organisational relation that selectively alters the possibilities available to ongoing activity without fully determining outcomes.**
 
-This definition identifies three important characteristics.
+The relational character of this definition is important. A membrane is a material structure, but its constraining role cannot be understood independently of the substances whose movement it influences, the concentration gradients across it, the transport mechanisms with which it interacts, and the physiological circumstances under which these relationships occur. Similarly, an enzyme alters the kinetics of chemical reactions through relationships involving its molecular organisation, available substrates, and surrounding conditions. Neither structure is adequately characterised as a constraint simply by identifying its physical presence. What matters is the relationship through which it modifies the possibilities available to activity.
 
-- **Material realisation:** constraints depend upon physical, chemical, biological, or environmental arrangements through which their effects are realised.
-- **Selective alteration of possibilities:** constraints change which activities are possible, probable, accessible, or sustainable under particular conditions.
-- **Incomplete determination:** constraints influence activity without necessarily specifying every feature of the resulting trajectory.
+This understanding also extends the ordinary association of constraint with restriction. A membrane limits unrestricted molecular movement, but in doing so can help establish the conditions under which selective transport and electrochemical gradients become possible. Tissue arrangements may restrict movement in some directions while enabling coordinated mechanical activity. Constraints can therefore be productive as well as restrictive: by selectively altering possibilities, they can make particular forms of organised activity accessible.
 
-A constraint is therefore not necessarily an independently identifiable object. It is a relation between a materially realised arrangement and the activity whose possibilities that arrangement alters.
+The distinction between constraint and determination is equally important. A constraint can alter the range, probability, or accessibility of possible trajectories without specifying which trajectory will actually occur. The outcome depends upon the wider organisation of the system, the other constraints operating within it, and the circumstances under which activity takes place. An enzyme, for example, alters reaction kinetics without independently determining the subsequent course of cellular metabolism. Constraint-based explanation therefore identifies relationships that shape the possibilities for activity rather than necessarily providing a complete account of the resulting outcome.
 
-A membrane, for example, is a material structure. Its permeability characteristics constrain molecular movement relative to particular substances, concentration gradients, transport mechanisms, and physiological conditions. The constraint is identified through these relationships rather than through the mere presence of the membrane.
+Deacon (2011) develops the theoretical importance of constraints through an account in which the organisation of processes depends not only upon the physical interactions that occur but also upon the alternatives excluded or made less accessible by those interactions. From this perspective, understanding an organised process involves investigating the conditions that shape its possible trajectories. Organisational approaches to biology pursue a more specific explanatory problem: how materially realised constraints participate in the constitution and maintenance of living systems (Moreno and Mossio 2015; Mossio 2023).
 
-Similarly, an enzyme influences the possibilities available to chemical activity by altering reaction kinetics. Its constraining role depends upon its molecular organisation, the substrates available, and the conditions under which it operates.
+The distinction between these explanatory concerns helps clarify the scope of the APS definition. Montévil and Mossio (2015), for example, characterise constraints partly through their relative conservation over the timescale of the processes upon which they act. This temporal relationship is especially important when investigating the organisational dependencies involved in constraint closure. The broader APS formulation does not displace such criteria. Rather, it permits the general identification of constraining relationships to be distinguished from the more specific conditions under which they participate in particular forms of biological organisation.
 
-Constraint attribution is consequently relational and context-dependent. The same material arrangement may constrain different activities in different ways, and its explanatory relevance may change as the surrounding organisation changes.
-
-The APS formulation is deliberately broad. More specialised organisational accounts identify constraints partly through their relative conservation over the timescale of the processes upon which they act (Montévil and Mossio 2015). Such temporal criteria are especially important when investigating the dependencies involved in constraint closure.
-
-The broader APS definition does not replace these more specific criteria. It distinguishes the general identification of a constraint from the additional commitments required when explaining particular forms of biological organisation.
-
-## Constraint Beyond Restriction
-
-In ordinary language, a constraint is often understood as a restriction: something that prevents an activity or limits the alternatives available to an agent.
-
-Biologically, this interpretation is incomplete.
-
-A constraint may restrict some possibilities while enabling others. A membrane limits the unrestricted movement of substances while helping establish the conditions under which selective transport and electrochemical gradients become possible. The arrangement of tissues may restrict movement in certain directions while enabling coordinated mechanical activity. The organisation of a metabolic pathway may channel chemical transformations into trajectories that would otherwise be less accessible.
-
-Constraints can therefore enable activity through the selective organisation of possibilities.
-
-Deacon (2011) develops a broad account of the importance of constraints in understanding organised processes, while organisational approaches to biology investigate how particular constraints participate in the maintenance of living systems (Moreno and Mossio 2015; Mossio 2023).
-
-The enabling character of constraints should not, however, be confused with a necessary contribution to biological viability.
-
-A constraint may facilitate an activity that supports continued functioning, an activity that undermines it, or an activity whose consequences are negligible under the conditions concerned. A physical obstruction, pathological tissue arrangement, or environmentally imposed limitation may constrain biological activity without contributing to the maintenance of living organisation.
+A constraint may facilitate activity that supports continued functioning, activity that undermines it, or activity whose consequences for viability are negligible under the conditions concerned. Pathological tissue arrangements, physical obstructions, and adverse environmental conditions can alter the possibilities available to biological activity without contributing to its maintenance. The enabling or restricting character of a constraint is therefore not equivalent to its biological value.
 
 **Constraints need not sustain persistence in order to qualify as constraints. Whether they do so is a further biological question.**
 
-This distinction is essential. Without it, the concept of Constraint would incorporate the very organisational contribution that biological explanation is required to establish.
+## From Constraint to Biological Organisation
 
-## Constraint and Biological Organisation
+The explanatory importance of constraints in living systems lies not simply in their effects upon individual processes but in the dependencies through which those effects are sustained. A cellular membrane, for example, influences molecular exchange while depending for its own integrity upon metabolic activities that its permeability characteristics help make possible. The membrane is thus both a condition of cellular activity and, through its production and maintenance, a product of that activity. Its relevance to an organisational explanation of the cell derives from these dependencies rather than from the mere existence of a physical boundary.
 
-Within living systems, constraints frequently operate through relationships among structures, processes, and activities.
+Organisational autonomy theory generalises this relationship through the concept of constraint closure (Moreno and Mossio 2015; Montévil and Mossio 2015). Its central insight is that the processes upon which constraints act can contribute, directly or indirectly, to maintaining the conditions required for other constraints to continue operating. Enzymatic activity depends upon molecular structures that are themselves produced through cellular processes, while those processes depend upon compartmentalisation, transport, and other organisational relationships. The explanatory problem is not exhausted by describing these individual contributions; it also concerns the reciprocal dependencies through which they are maintained.
 
-A membrane constrains molecular exchange, but its continued operation depends upon the synthesis, transport, and organisation of its constituent materials. Enzymatic activity depends upon molecular structures that are themselves produced and maintained through metabolic and cellular processes. The organisation of these processes may depend upon compartmentalisation, transport, and regulatory activities that other constraints help sustain.
+Constraint closure does not imply material or energetic isolation. Organisms remain dependent upon exchanges with their environments, and their internal activities are continually influenced by external conditions. What is closed is a network of organisational dependencies, not the movement of matter and energy. Nor does the identification of several interacting constraints establish closure. The relevant dependencies must be shown to contribute to maintaining or re-establishing the conditions under which the constraints operate.
 
-Biological organisation is therefore not adequately characterised by listing its components or identifying isolated constraining effects. Explanation also requires investigation of the relationships through which these effects are coordinated and maintained.
+The organisational account developed by Moreno and Mossio (2015), Mossio et al. (2016), and contributors to Mossio (2023) provides a theoretical basis for explaining how living systems can maintain conditions of their own existence without requiring an external organiser. APS retains this achievement within its characterisation of Life as **viability-oriented, constraint-closed organisation**. Its broader explanatory concern with organised persistence, however, also directs attention to the circumstances under which these dependencies are maintained, modified, or reconstructed through change.
 
-Organisational approaches have developed this insight by examining how the activities of living systems contribute to maintaining the conditions under which those activities remain possible (Moreno and Mossio 2015; Mossio et al. 2016).
+Constraint and Constraint Closure consequently identify different explanatory commitments. The former concerns the selective organisation of possibilities for activity; the latter concerns reciprocal dependencies among materially realised constraints. Establishing closure requires more than identifying constraining relationships, just as establishing Life or Biological Agency requires more than identifying closure considered in isolation. The viability orientation of the organisation and the character of its activity remain substantive concerns.
 
-Within APS, [Biological Organisation](/articles/biological-organisation/) concerns the materially realised relationships among activities, structures, processes, and constraints through which living systems maintain and re-establish conditions compatible with continued functioning.
-
-Constraints participate in these relationships, but they are not synonymous with biological organisation. A constraint identifies a particular organisation of possibilities; biological organisation concerns the wider relationships through which living systems sustain their functioning.
-
-The distinction allows biological investigation to ask which constraints are present, how they interact, which dependencies they establish, and whether their combined effects contribute to the organisation under investigation.
-
-## Constraint, Viability, and Biological Normativity
-
-The identification of a constraint does not establish whether its effects matter to a living system.
-
-Within APS, [Viability](/articles/viability-the-organising-principle-of-biological-persistence/) concerns the system-relative conditions under which continued functioning can be maintained or re-established.
-
-These conditions provide a biological context within which the consequences of constraints can be investigated.
-
-Consider a change in membrane permeability. Identifying the altered permeability establishes that the possibilities for molecular movement have changed. Establishing whether this change supports or undermines cellular functioning requires further investigation of the substances involved, their concentrations, the physiological state of the cell, and the consequences of the altered exchange.
-
-The constraint and its biological significance are distinguishable explanatory concerns.
-
-[Biological Significance](/articles/what-is-biological-significance/) concerns the relevance of conditions, events, activities, or possibilities relative to the viability of a living system. A constraint can therefore be biologically significant because its effects support, undermine, or help restore conditions required for continued functioning.
-
-Biological normativity concerns the viability-relative asymmetry through which such conditions and transformations differentially contribute to organised persistence.
-
-This asymmetry does not require conscious assessment, externally imposed goals, or a system's representation of its own viability. Organisational accounts of biological function and normativity have developed related arguments by grounding functional contributions in the organisation of living systems themselves (Mossio et al. 2009; Moreno and Mossio 2015).
-
-Within APS, Function identifies the viability-relative organisational contribution a structure, process, or activity makes within living organisation.
-
-A constraint can therefore be identified without yet establishing that it performs a biological function. Establishing such a function requires evidence concerning the contribution made by the materially realised arrangement or activity through which the constraint operates.
-
-Constraint, Significance, Normativity, and Function consequently address related but distinguishable aspects of biological explanation.
-
-## Constraint Closure and Organised Persistence
-
-One of the most important developments in contemporary organisational biology is the account of biological organisation as closure of constraints (Montévil and Mossio 2015; Mossio et al. 2016).
-
-The central insight is that constraints within living systems may participate in relations of mutual dependence. The processes upon which particular constraints act can contribute, directly or indirectly, to maintaining the conditions required for other constraints to continue operating.
-
-Within APS, Constraint Closure refers to relations of mutual dependence through which materially realised constraints, operating through ongoing processes, contribute to maintaining or re-establishing the conditions required for their continued operation.
-
-Closure in this sense is not material or energetic isolation. Living systems remain dependent upon exchanges with their environments. The closure concerns organisational dependencies rather than the exclusion of external influences.
-
-Nor does the existence of several interacting constraints establish constraint closure. The relevant reciprocal dependencies must be identified and their organisational consequences investigated.
-
-Constraint closure helps explain how the conditions supporting biological activity can be maintained through the activities of the organisation itself. This is a central achievement of organisational autonomy theory (Moreno and Mossio 2015; Mossio 2023).
-
-APS characterises Life as **viability-oriented, constraint-closed organisation**.
-
-Constraint closure is therefore an important constitutive commitment within the APS characterisation of living organisation. Nevertheless, identifying closure does not, considered alone, establish Life or Biological Agency. The viability orientation of the organisation and the character of its activity remain further explanatory concerns.
-
-The distinction between Constraint and Constraint Closure is particularly important here. The former identifies relations that selectively alter possibilities for activity; the latter concerns the reciprocal dependencies through which particular constraints participate in the maintenance of their conditions of operation.
-
-Whether these dependencies contribute to organised persistence, and how they do so under changing conditions, requires biological explanation.
+This differentiation is particularly important when investigating damaged, developing, or reorganising systems. A constraint may cease to operate, be replaced by an alternative arrangement, or acquire a different organisational role. Understanding the consequences of such transformations requires attention both to the particular dependencies involved and to the continuity of the wider organisation. Constraint closure identifies an important form of organisation, while organised persistence concerns how living organisation maintains or re-establishes continuity through changing circumstances.
 
 [[box:organisational-biology-and-persistence]]
 
-## Constraint Modulation and Biological Agency
+## Constraint, Function, and Viability
 
-Constraints within living systems are not necessarily fixed arrangements.
+The organisational relationships discussed above help explain why the biological significance of a constraint cannot be inferred solely from its physical effects. Consider a change in membrane permeability. Establishing that the membrane has become more permeable to a particular substance identifies a change in the possibilities for molecular movement. Whether that change supports or undermines cellular functioning depends upon the substance concerned, its concentration, the physiological state of the cell, and the consequences of the altered exchange. An identical change in permeability may have different biological consequences under different circumstances.
 
-They may be established, maintained, modified, replaced, or reconstructed through ongoing biological activity. Membrane composition can change, metabolic pathways can be regulated, transport capacities can be adjusted, and tissues can undergo structural reorganisation.
+Within APS, [Viability](/articles/viability-the-organising-principle-of-biological-persistence/) concerns the system-relative conditions under which continued functioning can be maintained or re-established. [Biological Significance](/articles/what-is-biological-significance/) concerns the relevance of conditions, events, activities, or possibilities relative to those conditions. A constraint may therefore be biologically significant because its effects support, undermine, or help restore viability. Its significance cannot be inferred from the mere fact that it influences activity.
 
-These changes can alter the possibilities available to subsequent activity.
+This system-relative character of biological significance is closely connected to the problem of biological normativity. Within APS, normativity is the viability-relative asymmetry through which conditions, processes, and transformations differentially contribute to organised persistence. Conditions and transformations are not equivalent in their consequences for living systems: some contribute to continued functioning, others compromise it, and their effects may change with the organisation and circumstances concerned. Organisational accounts of biological function and normativity seek to ground such distinctions in the organisation of living systems rather than in externally imposed purposes or conscious assessments (Mossio et al. 2009; Moreno and Mossio 2015).
 
-Research on biological regulation has examined how living systems control aspects of their own organisation through regulatory mechanisms that respond to changes in physiological conditions (Bich et al. 2016). Work on integrated control has further emphasised the organisational relationships through which regulatory activities are coordinated within living systems (Bich and Bechtel 2022).
+The organisational account of function developed by Mossio et al. (2009) is especially relevant because it relates functional attribution to the contribution a component makes within an organisation that participates in maintaining the conditions of its own existence. The APS treatment of [Function](/articles/function-as-operational-organisation/) likewise directs attention to the viability-relative organisational contribution of a structure, process, or activity. In neither case is the identification of a causal effect sufficient to establish a functional contribution.
 
-Theories of autonomy and adaptivity have likewise investigated how living systems modify their activity relative to conditions affecting their continued existence (Di Paolo 2005).
+These distinctions permit a more discriminating account of the membrane example. A change in permeability may establish a constraining relationship with demonstrable consequences for molecular movement. Its effects may be significant for cellular viability without constituting a functional contribution: pathological changes can matter profoundly to a living system precisely because they undermine its functioning. Conversely, a permeability characteristic that contributes to maintaining physiological conditions may have an identifiable functional role. Establishing whether the arrangement also participates in constraint closure requires investigation of the reciprocal dependencies through which its operation is maintained.
 
-Within APS:
+Constraint, Significance, Normativity, Function, and Constraint Closure thus illuminate different aspects of the same biological organisation. They need not correspond to separate mechanisms, nor do they prescribe a sequence through which every biological investigation must proceed. Their explanatory importance lies in distinguishing the questions being asked and the evidence required to answer them.
 
-**Biological agency is viability-oriented organisational activity** (Spencer 2026).
+## The Dynamics of Biological Constraints
 
-Constraint modulation can be an important expression of such activity when living systems establish, maintain, adjust, or reconstruct constraints in ways organised relative to their viability.
+Although constraints are sometimes described in terms of their relative stability, living systems continually modify the arrangements through which their activities are organised. Membrane composition changes, metabolic pathways are regulated, transport capacities are adjusted, and tissues undergo structural reorganisation. The possibilities available to biological activity are therefore partly shaped by the history of the activity itself.
 
-This does not mean that every change in a constraint constitutes biological agency. Constraints can also change through passive physical deformation, externally imposed disturbance, pathological processes, or environmental transformations.
+Research on biological regulation has examined how living systems control aspects of their own organisation rather than merely undergoing changes imposed by their surroundings. Bich et al. (2016) develop an organisational account of regulation that distinguishes regulatory activity from the constitutive processes upon which it operates. Bich and Bechtel (2022) extend this concern through an examination of integrated control, emphasising the organisation required to coordinate regulatory activities within living systems. These approaches demonstrate why the identification of individual constraining effects must be supplemented by an understanding of the organisation through which those effects are controlled.
 
-Nor does viability-oriented activity guarantee a successful outcome. Regulatory or adaptive activity may be insufficient, mistimed, or otherwise unable to maintain the conditions required for continued functioning.
+Theories of autonomy and adaptivity address a related problem. Di Paolo (2005) examines how living systems can regulate their relationships with conditions affecting their continued existence, distinguishing adaptivity from the mere maintenance of an autopoietic organisation. Such accounts are important for understanding the ways in which biological activity can modify the circumstances of its own continuation.
 
-The explanatory task is to establish how a change in constraint relations is brought about, whether it forms part of viability-oriented organisational activity, and what consequences it has for the system concerned.
+APS characterises biological agency as **viability-oriented organisational activity** (Spencer 2026). Constraint modulation can be an expression of such activity when living systems establish, maintain, modify, or reconstruct constraints in ways organised relative to their viability. A change in constraint relations is not, however, necessarily an expression of biological agency. Passive deformation, externally imposed disturbance, pathological transformation, and environmental change may all modify the possibilities available to biological activity. Moreover, activity organised relative to viability need not successfully maintain it. Regulatory responses may be insufficient, mistimed, or overwhelmed by the conditions under which they occur.
 
-This preserves the distinction between identifying an activity as biologically agential and explaining its actual contribution to organised persistence.
+The explanatory distinction is therefore between the alteration of a constraint, the organisational character of the activity through which that alteration occurs, and its actual consequences for continued functioning. These concerns may converge in a successful regulatory response, but they remain distinguishable even when the same biological processes are involved.
 
-## Constraint, Development, and Temporal Organisation
+Development extends this problem across longer temporal intervals. Patterns of gene expression, cellular interactions, tissue mechanics, and environmental influences shape the possibilities available to subsequent differentiation and organisation. Earlier developmental arrangements can establish conditions that influence later trajectories, while later transformations may modify or replace those arrangements. Constraints are not simply features of a system considered at a particular moment; their establishment, duration, transformation, and disappearance can themselves become objects of biological explanation.
 
-Living organisation is temporally extended. Its components, activities, and relationships undergo continual transformation, and the constraints relevant to its functioning may change throughout its history.
+The relative conservation of a constraint over the timescale of a particular process, emphasised by Montévil and Mossio (2015), is compatible with its transformation over a longer developmental or physiological interval. What appears stable in one investigation may become the subject of a processual explanation in another. This temporal relativity is consistent with the broader processual understanding of living entities as organisations sustained through activity and transformation rather than through the unchanging persistence of their material constituents (Nicholson and Dupré 2018).
 
-Development provides particularly clear examples.
-
-During development, patterns of gene expression, cellular interactions, tissue mechanics, and environmental influences alter the possibilities available to subsequent differentiation and organisation. Earlier developmental arrangements can establish conditions that influence later trajectories, while subsequent transformations may modify or replace those arrangements.
-
-Constraints are therefore not merely features of an organisation considered at a particular moment. Their establishment, duration, modification, and disappearance can themselves form part of the biological processes requiring explanation.
-
-The relative stability of some constraints over particular timescales can be important for understanding their organisational roles (Montévil and Mossio 2015). However, stability over one interval does not imply permanence across the developmental or physiological history of a living system.
-
-Processual approaches to biology have emphasised that living entities are sustained through ongoing activity and transformation rather than through the unchanging persistence of their material constituents (Nicholson and Dupré 2018).
-
-APS develops a complementary explanatory emphasis through its account of organised persistence as the continuity of living organisation through change.
-
-Understanding this continuity requires investigation of how constraint relations are maintained, reorganised, or reconstructed across time, together with the consequences of these transformations for continued functioning.
+Within APS, organised persistence concerns the continuity of living organisation through change. Such continuity need not involve the preservation of every existing constraint. It may instead depend upon their modification, replacement, or reconstruction, provided that the resulting organisation maintains or re-establishes conditions compatible with continued functioning. Understanding persistence therefore requires investigation not only of the constraints present within a system but also of the activities and dependencies through which their organisational roles change.
 
 <div class="aps-diagram aps-diagram-large">
   <a href="/assets/diagrams/temporal-organisation-visual.png" target="_blank" rel="noopener">
@@ -259,174 +160,55 @@ Understanding this continuity requires investigation of how constraint relations
   <p class="aps-diagram-caption">Temporal organisation and organised persistence. The diagram illustrates one possible trajectory through which living organisation maintains or re-establishes continuity despite perturbation and change. Constraint relations can be maintained, modified, replaced, or reconstructed during this activity. Whether particular constraints contribute to viability and persistence requires independent biological explanation. The illustrated sequence is not universal, and successful recovery is not guaranteed.</p>
 </div>
 
-## Environmental Constraints and Affordances
+## Constraints in Organism–Environment Relations
 
-Constraints are not necessarily generated within the living systems whose activities they influence.
+The constraints relevant to living systems are not confined to their internal organisation. Temperature, water availability, substrate properties, resource distributions, and interactions with other organisms can all alter the possibilities available to biological activity. Living systems may also modify their surroundings, thereby transforming conditions that constrain their own activities and those of other systems. The organisation of biological possibilities is consequently distributed across relationships that cannot always be understood by examining an organism independently of its environment.
 
-Temperature, water availability, substrate properties, resource distributions, physical obstacles, and interactions with other organisms can all alter the possibilities available to biological activity.
+The distinction between Constraint and Affordance becomes particularly useful in this context. Within APS, **an affordance is a possibility for action or interaction relative to a system's capacities and circumstances**. Whereas Constraint concerns the materially realised relationships that selectively alter possibilities for activity, Affordance concerns the possibilities available relative to a particular system. The concepts are complementary rather than opposed: the same organisational relationship may be investigated in terms of its constraining effects or the possibilities for action that it helps establish.
 
-Living systems may also modify their environments, thereby changing the conditions that constrain their own activities and those of other systems.
+Stomatal regulation provides an illustration. The organisation of guard cells and surrounding tissues constrains the movement of gases and water vapour through the leaf, while the physiological state of the plant and prevailing environmental conditions influence the possibilities available for changes in stomatal aperture. Identifying these possibilities is distinct from explaining how changes in aperture are brought about or establishing their consequences for plant functioning.
 
-The investigation of constraints therefore extends beyond the internal organisation of organisms to include organism–environment relationships.
+An available possibility need not be realised, and its realisation need not contribute positively to viability. A reduction in stomatal aperture may limit water loss while also restricting carbon dioxide uptake; the significance of these effects depends upon the physiological and environmental circumstances concerned. Nor does the biological significance of an available possibility establish that it has been detected, evaluated, or interpreted by the organism. These are further questions concerning the organisation of biological activity.
 
-This is particularly important when distinguishing Constraint from Affordance.
+[Biological Evaluation](/articles/what-is-biological-evaluation/) concerns the modulation of biological activity according to viability-relevant differences. In the stomatal example, explaining such modulation would require investigation of the physiological relationships through which changing conditions influence guard-cell activity. Establishing the contribution of that activity to plant viability would require further evidence concerning its consequences. The availability of an affordance, its significance, its actualisation through biological activity, and the transformation of the conditions under which subsequent activity occurs should therefore not be treated as interchangeable explanatory achievements.
 
-Within APS, **an affordance is a possibility for action or interaction relative to a system's capacities and circumstances**.
+The example also illustrates why constraint analysis cannot be restricted to a single spatial or temporal extent. Guard-cell activity, stomatal aperture, leaf organisation, hydraulic conditions, and atmospheric circumstances participate in relationships whose explanatory relevance varies with the phenomenon being investigated. An account of aperture regulation need not address all the conditions required to explain plant persistence under prolonged environmental stress. Conversely, an explanation of persistence may depend upon relationships that cannot be established by examining guard-cell mechanisms alone.
 
-Constraint concerns the materially realised relations that selectively alter possibilities for activity. Affordance concerns possibilities for action or interaction available relative to a particular system.
+Within APS, Scale directs attention to the materially realised spatial and temporal extents across which persistence is organised and the relationships among them. These relationships need not conform to a universal hierarchy of explanatory levels. Their relevance depends upon the biological question and the dependencies through which the phenomenon occurs. The identification of cross-scale interactions is not itself evidence that those interactions constitute a coordinated contribution to viability.
 
-The two concepts can address complementary aspects of the same biological relationship.
+Constraint analysis thus connects the organisation of biological possibilities with the wider circumstances of organismal activity. Its explanatory contribution depends upon establishing the particular relationships involved, rather than assuming that every organism–environment interaction participates in the maintenance of living organisation.
 
-A plant's stomatal apparatus constrains the movement of gases and water vapour. The organisation of guard cells, their physiological state, and the surrounding environmental conditions influence the possibilities available for changes in stomatal aperture.
+## Explanatory Responsibilities and the APS Contribution
 
-The available possibilities for activity, their biological significance, the mechanisms through which changes are brought about, and their consequences for plant functioning nevertheless remain distinguishable explanatory concerns.
+The preceding discussion identifies several responsibilities that arise when constraints are invoked in biological explanation. These responsibilities differ according to the phenomenon being investigated. An explanation of a constraining effect may be entirely adequate for its intended purpose without establishing the wider organisational contribution of the constraint. Problems arise when a more extensive explanatory claim is made without evidence sufficient to support it.
 
-An available possibility need not be realised. Its realisation need not contribute positively to viability. Its biological significance need not be detected, evaluated, or interpreted by the organism.
+The initial responsibility is to establish what materially realises the constraint and how the possibilities available to activity are altered. This may involve identifying a physical structure, a chemical relationship, a regulatory process, or an environmental arrangement and investigating its effects through experimental manipulation, comparative observation, mechanistic analysis, or modelling. The appropriate evidence depends upon the relationship concerned. A general assertion that a process is constrained contributes little explanatory understanding if neither the constraining arrangement nor its effects are specified.
 
-These distinctions are developed further in [What Is an Affordance?](/articles/what-is-an-affordance/) and [What Is Biological Significance?](/articles/what-is-biological-significance/).
+Where a contribution to viability is claimed, the investigation must also establish the conditions of continued functioning relevant to the system and examine how the constraint affects them. Evidence that a membrane characteristic alters molecular transport, for example, is not necessarily evidence that the alteration contributes to cellular viability. Similarly, where constraint closure is invoked, the reciprocal dependencies through which the constraint participates in maintaining conditions of operation must be investigated. An effect upon one process does not by itself establish membership in a closed organisation of dependencies.
 
-They help prevent the organisation of biological possibilities from being conflated with the activities through which living systems respond to their circumstances or with the consequences of those activities.
+Investigations of organised persistence introduce further temporal responsibilities. Perturbation and recovery studies may help establish whether disruption of a constraint compromises continued functioning, whether alternative arrangements can compensate for its loss, and under what circumstances recovery becomes impossible. Such studies can distinguish the contribution of a particular constraint from the capacity of the wider organisation to maintain continuity despite changes in its material realisation. They also provide a means of investigating the limits of organisational resilience without presuming that successful recovery necessarily occurs.
 
-## Constraints Across Spatial and Temporal Extents
+These responsibilities are not a universal experimental protocol. They identify different kinds of explanatory commitment and the evidence appropriate to them. A particular investigation may address several simultaneously, while another may legitimately concentrate upon a single relationship.
 
-Constraints operate across different spatial and temporal extents.
+[[box:evidential-responsibilities-in-constraint-based-explanation]]
 
-Molecular structures influence chemical activity, cellular arrangements influence transport and signalling, tissue organisation influences physiological and developmental processes, and environmental relationships influence the activities available to organisms.
+These distinctions among explanatory responsibilities are particularly important when considering the relationship between APS and established constraint theory. The concept of Constraint is not distinctive to APS, and organisational autonomy theory already provides substantive accounts of the relationships through which constraints participate in self-maintaining organisation. APS does not seek to replace these explanations.
 
-These relationships are not necessarily arranged into a single hierarchy of explanatory levels. Their relevance depends upon the biological phenomenon being investigated and the materially realised dependencies through which it occurs.
+The proposed APS contribution lies in making explicit the relationships among the organisation of possibilities, their significance relative to viability, the activities through which constraints are maintained or transformed, their participation in reciprocal dependencies, and their consequences for continuity through change. Agency, Process, and Scale provide complementary analytic projections through which these relationships can be investigated: the viability-oriented activity of living systems, the maintenance and transformation of organisation through time, and the spatial and temporal extents across which persistence is organised.
 
-A local constraint may have consequences extending across an organism. Conversely, wider physiological or environmental conditions may alter the possibilities available to local processes.
+The value of this explanatory grammar would lie in its capacity to clarify relationships among biological investigations, identify unsupported transitions between explanatory claims, or disclose questions and dependencies that would otherwise remain insufficiently examined. Whether it actually provides such benefits beyond established organisational approaches cannot be inferred from the coherence or scope of the grammar itself.
 
-The regulation of water exchange in plants, for example, involves relationships among guard-cell activity, stomatal aperture, leaf organisation, hydraulic conditions, and atmospheric circumstances. Which of these relationships is explanatory depends upon whether the investigation concerns aperture regulation, water loss, physiological functioning, or continuity under environmental stress.
+Where APS and autonomy theory address the same explanatory target, their respective contributions must be assessed against the strongest available formulations of each approach and the evidence relevant to that target. Illustrative examples can clarify conceptual distinctions, but they cannot independently demonstrate additional predictive, causal, integrative, or methodological gain. The comparative question therefore remains open to positive, transfer, or null outcomes. Neither additional terminology nor a more comprehensive conceptual architecture is, by itself, evidence of comparative explanatory gain.
 
-Within APS, Scale is the analytic projection that asks across what materially realised spatial and temporal extents, and through what relations among them, persistence is organised.
-
-Constraint analysis contributes to this investigation by identifying the relationships through which activity at different extents is enabled, restricted, coordinated, or modified.
-
-However, the mere identification of relationships across extents does not establish that they form a coordinated contribution to viability. Such coordination must be demonstrated in relation to the biological organisation and explanatory target concerned.
-
-## Constraint Within the APS Explanatory Grammar
-
-The explanatory importance of Constraint becomes clearer when it is considered alongside related APS concepts.
-
-Each concept identifies a distinguishable question that may arise in the investigation of living organisation.
-
-- **Constraint:** What materially realised organisational relations selectively alter the possibilities available to ongoing activity?
-- **Affordance:** What possibilities for action or interaction are available relative to a system's capacities and circumstances?
-- **Biological Significance:** What matters relative to the viability of the living system?
-- **Biological Evaluation:** How does the system modulate activity relative to viability-relevant differences?
-- **Function:** What viability-relative organisational contribution does a structure, process, or activity make?
-- **Constraint Closure:** What reciprocal dependencies contribute to maintaining or re-establishing the conditions required for constraints to continue operating?
-- **Biological Agency:** What activity is organised relative to the viability of living organisation?
-- **Organised Persistence:** How does living organisation maintain or re-establish continuity through change?
-
-These questions do not constitute a universal sequence of biological events or a hierarchy through which all biological explanations must proceed.
-
-They distinguish explanatory responsibilities.
-
-A single biological investigation may address several of these questions simultaneously. Other investigations may legitimately concentrate upon one question without resolving the others.
-
-Identifying a constraint does not establish its biological significance. Establishing its significance does not demonstrate that the system detects or evaluates it. Demonstrating a functional contribution does not establish constraint closure. Identifying closure does not, considered alone, establish Life or Biological Agency.
-
-The explanatory relationships among these concerns depend upon the biological case.
-
-Agency, Process, and Scale provide complementary analytic projections through which such relationships can be investigated:
-
-- **Agency:** what living systems do through viability-oriented organisational activity.
-- **Process:** how continuity is maintained, reorganised, and transformed despite change.
-- **Scale:** across what materially realised spatial and temporal extents, and through what relations among them, persistence is organised.
-
-Constraint is relevant to all three projections without being reducible to any one of them.
-
-## Explanatory and Evidential Responsibilities
-
-The concept of Constraint becomes scientifically useful when its application is connected to identifiable biological relationships and evidence.
-
-A constraint-based explanation should specify what is being constrained, how the constraining relation is materially realised, and what explanatory contribution its identification makes.
-
-Where the investigation concerns organised persistence, several further questions arise.
-
-### What materially realises the constraint?
-
-The investigation should identify the structures, processes, activities, or environmental arrangements through which the constraint operates.
-
-A general assertion that activity is constrained is insufficient if the relevant material relationships remain unspecified.
-
-### How are the possibilities for activity altered?
-
-The explanation should identify which activities or trajectories become more accessible, less accessible, more probable, less probable, or otherwise modified under the conditions concerned.
-
-Experimental manipulation, comparative observation, mechanistic investigation, or appropriate modelling may help establish these relationships.
-
-The relevant evidence depends upon the biological phenomenon and the kind of constraint being investigated.
-
-### What are the consequences for viability?
-
-The identification of a constraint should be distinguished from evidence concerning its biological significance or functional contribution.
-
-Where a contribution to viability is claimed, the investigation should specify the conditions of continued functioning involved and examine how the constraint affects those conditions.
-
-A constraining effect may be demonstrable even where its contribution to viability remains uncertain.
-
-### Does the constraint participate in organisational dependencies?
-
-Where constraint closure is invoked, the relevant reciprocal dependencies should be identified.
-
-Evidence that a constraint influences a biological process does not by itself establish that the process contributes to maintaining other constraints or that these relationships form part of a closed organisation of dependencies.
-
-The explanatory claim should be proportionate to the relationships actually established.
-
-### How is the constraint maintained or transformed through time?
-
-Where continuity through change is the explanatory target, investigation should examine the establishment, duration, maintenance, modification, and possible loss of the relevant constraints.
-
-Perturbation and recovery studies may help distinguish constraints whose disruption compromises continued functioning from those whose effects can be compensated for through alternative organisational arrangements.
-
-Such investigations may also reveal conditions under which recovery fails.
-
-These questions do not prescribe a universal experimental protocol. They identify evidential responsibilities that can guide the selection and interpretation of appropriate biological investigations.
-
-## What Does APS Add to Established Constraint Theory?
-
-The concept of Constraint is not distinctive to APS.
-
-Its importance has been extensively developed within theoretical biology, organisational autonomy theory, accounts of biological function, and research on regulation and control (Deacon 2011; Moreno and Mossio 2015; Montévil and Mossio 2015; Mossio et al. 2016; Bich et al. 2016; Bich and Bechtel 2022).
-
-These approaches provide substantive explanations of how materially realised constraints structure biological activity and participate in self-maintaining organisation.
-
-APS does not claim to replace these explanations.
-
-Its proposed contribution is to situate Constraint within an explicit explanatory grammar that distinguishes the organisation of possibilities, their relevance to viability, the activities through which constraints are maintained or transformed, their participation in reciprocal dependencies, and their consequences for organised persistence.
-
-This formulation may help identify where different biological explanations address complementary questions and where an explanatory claim requires evidence that has not yet been supplied.
-
-For example, identifying a constraint that influences physiological activity may establish an important mechanistic relationship. Further investigation may establish its functional contribution, its participation in regulatory organisation, or its role in maintaining continuity under perturbation.
-
-The APS grammar makes these distinguishable explanatory commitments explicit without requiring that the original mechanistic explanation address all of them.
-
-Whether this clarification produces additional explanatory, integrative, or methodological value beyond established organisational approaches remains an open comparative question.
-
-Where autonomy theory and APS address the same explanatory target, comparison must examine their strongest available formulations and the evidence supporting their respective contributions.
-
-The identification of additional terminology, a wider conceptual architecture, or a more explicit statement of explanatory relationships does not by itself demonstrate comparative explanatory gain.
-
-This distinction is developed further in [APS and Autonomy Theory](/articles/aps-and-autonomy-theory/) and [The Explanatory Geometry of Biology](/articles/explanatory-geometry-of-biology/).
+This relationship between conceptual clarification and comparative explanatory accountability is examined further in [APS and Autonomy Theory](/articles/aps-and-autonomy-theory/) and [The Explanatory Geometry of Biology](/articles/explanatory-geometry-of-biology/).
 
 ## Conclusion
 
-Constraints are materially realised organisational relations that selectively alter the possibilities available to ongoing activity without fully determining outcomes.
+Constraints are central to understanding biological organisation because they selectively alter the possibilities available to ongoing activity. Their importance extends beyond the restriction of processes to the enabling, coordination, and transformation of activity through materially realised organisational relationships. Within living systems, some constraints participate in reciprocal dependencies that help maintain their conditions of operation, while others are modified or reconstructed through regulation, development, and organism–environment interaction.
 
-They are central to many biological explanations because living systems depend upon structured relationships through which activities are enabled, restricted, coordinated, maintained, and transformed.
+The explanatory significance of these relationships cannot, however, be inferred from the identification of constraints alone. A constraint may matter to a living system without contributing positively to its functioning; it may influence activity without participating in constraint closure; and it may be transformed without that transformation constituting viability-oriented organisational activity. The biological consequences and organisational dependencies of constraints must therefore be established through investigation.
 
-Within living organisation, some constraints participate in reciprocal dependencies that contribute to maintaining the conditions required for continued functioning. Others may be modified through viability-oriented organisational activity, reconstructed during development, or altered through interactions with changing environments.
-
-Nevertheless, the identification of a constraint does not establish its biological significance, functional contribution, participation in constraint closure, or consequences for organised persistence.
-
-These are further explanatory questions whose answers depend upon the biological organisation and evidence concerned.
-
-APS situates Constraint within an explanatory grammar that preserves these distinctions while investigating their relationships through Agency, Process, and Scale.
-
-The resulting account identifies how constraint analysis can contribute to understanding living organisation without presuming that every constraint supports viability or that every organisational explanation must take the same form.
+APS situates these concerns within an explanatory grammar that distinguishes the organisation of possibilities from the activities, dependencies, and viability-relative consequences through which living organisation persists. This distinction preserves the achievements of established organisational biology while making explicit the explanatory responsibilities involved in extending constraint analysis to the problem of continuity through change.
 
 **Constraints need not sustain persistence in order to qualify as constraints. Whether they do so is a further biological question.**
 
@@ -438,71 +220,68 @@ How do materially realised organisational relations alter the possibilities avai
 
 ### Architectural Role
 
-Constraint is a foundational organisational concept within APS.
+Constraint identifies organisational relations that selectively alter possibilities for ongoing activity without fully determining outcomes.
 
-It identifies relations that selectively alter possibilities for activity and provides a basis for investigating how particular arrangements contribute to biological organisation, regulation, development, and continuity through change.
-
-Its explanatory role is distinct from the additional commitments involved in Biological Significance, Function, Constraint Closure, and Biological Agency.
+It provides a basis for investigating biological organisation, regulation, development, and organism–environment interaction without presupposing that every constraining relationship contributes to viability.
 
 ### Preceding Explanatory Dependencies
 
-Understanding Constraint draws upon several more general explanatory concerns:
+The investigation of constraints draws upon:
 
-- [Process](/glossary/process/) — ongoing activity and transformation through which constraint relations are realised.
+- [Process](/glossary/process/) — the ongoing activity and transformation whose possibilities are selectively altered.
 - [Biological Organisation](/glossary/biological-organisation/) — the wider organisational relationships within which biological constraints operate.
-- [Scale](/glossary/scale/) — the spatial and temporal extents and relationships relevant to constraining effects.
+- [Scale](/glossary/scale/) — the spatial and temporal extents relevant to constraining relationships.
 
-Where a constraint is claimed to contribute to continued biological functioning, its assessment also depends upon the conditions identified through [Viability](/glossary/viability/).
+Assessment of a constraint's contribution to continued biological functioning also requires reference to [Viability](/glossary/viability/).
 
-These are explanatory relationships rather than a universal temporal or causal sequence.
+These dependencies concern explanatory understanding rather than a universal causal or temporal sequence.
 
 ### Subsequent and Related Explanatory Developments
 
-The concept of Constraint supports further investigation of:
-
-- [Constraint Closure](/articles/constraint-closure-what-it-does-and-does-not-do/) — reciprocal dependencies among materially realised constraints.
-- [Biological Agency](/articles/biological-agency-as-the-activity-of-self-maintenance/) — viability-oriented organisational activity, including activity that maintains or modifies constraints.
-- [Function](/articles/function-as-operational-organisation/) — the viability-relative organisational contributions of structures, processes, and activities.
-- [Temporal Organisation](/articles/temporal-organisation-and-organised-persistence/) — the coordination, maintenance, and reconstruction of organisational relationships across time.
+- [Constraint Closure](/articles/constraint-closure-what-it-does-and-does-not-do/) — reciprocal dependencies through which constraints participate in maintaining their conditions of operation.
+- [Function](/articles/function-as-operational-organisation/) — viability-relative organisational contribution.
+- [Biological Agency](/articles/biological-agency-as-the-activity-of-self-maintenance/) — viability-oriented organisational activity, including the maintenance and modulation of constraints.
+- [Temporal Organisation](/articles/temporal-organisation-and-organised-persistence/) — the coordination and transformation of organisational relationships through time.
 - [Organised Persistence](/articles/persistence-organised-continuity-through-time/) — the continuity of living organisation through change.
 
-Each development introduces further explanatory commitments that are not established merely by identifying a constraint.
+Each introduces explanatory commitments not established merely by identifying a constraint.
 
 ### Related Explanatory Questions
 
-Constraint also bears upon several complementary explanatory concerns:
+Constraint participates in a network of complementary explanatory concerns:
 
-- [Affordance](/articles/what-is-an-affordance/) — what possibilities for action or interaction are available?
-- [Biological Significance](/articles/what-is-biological-significance/) — what matters relative to the viability of living organisation?
-- [Biological Evaluation](/articles/what-is-biological-evaluation/) — how is activity modulated relative to viability-relevant differences?
-- [Adaptation](/articles/adaptation-how-living-systems-sustain-themselves-through-change/) — how is living organisation reorganised under changing conditions?
-- [Development](/articles/development-as-organised-persistence/) — how does biological organisation undergo coordinated transformation across its developmental history?
+- **[Constraint](/glossary/constraint/):** What materially realised organisational relations selectively alter the possibilities available to ongoing activity?
+- **[Affordance](/glossary/affordance/):** What possibilities for action or interaction are available relative to a system's capacities and circumstances?
+- **[Biological Significance](/glossary/significance/):** What matters relative to the viability of the living system?
+- **[Biological Evaluation](/articles/what-is-biological-evaluation/):** How does the system modulate activity according to viability-relevant differences?
+- **[Function](/glossary/function/):** What viability-relative organisational contribution does a structure, process, or activity make?
+- **[Constraint Closure](/glossary/constraint-closure/):** What reciprocal dependencies contribute to maintaining or re-establishing the conditions required for constraints to continue operating?
+- **[Biological Agency](/glossary/biological-agency/):** What activity is organised relative to the viability of living organisation?
+- **[Organised Persistence](/glossary/organised-persistence/):** How does living organisation maintain or re-establish continuity through change?
+- **[Adaptation](/articles/adaptation-how-living-systems-sustain-themselves-through-change/):** How is living organisation reorganised under changing conditions?
+- **[Development](/articles/development-as-organised-persistence/):** How does biological organisation undergo transformation across its developmental history?
 
-These questions may intersect within particular biological investigations without becoming interchangeable.
+These distinctions do not imply that each explanatory concern requires a separate biological mechanism, nor do they prescribe a universal order of investigation. Their purpose is to prevent evidence supporting one explanatory claim from being treated as sufficient evidence for another.
 
 ### Position Within APS
 
-Constraint contributes to all three complementary analytic projections of APS:
+Constraint is relevant to all three complementary analytic projections:
 
-- **Agency:** how viability-oriented organisational activity establishes, maintains, or modifies constraints.
-- **Process:** how constraint relations participate in continuity, reorganisation, and transformation through time.
-- **Scale:** across what spatial and temporal extents constraining relationships operate and interact.
+- **Agency:** the viability-oriented organisational activity through which constraints may be established, maintained, or modified.
+- **Process:** the maintenance, reorganisation, and transformation of constraint relations through time.
+- **Scale:** the spatial and temporal extents across which constraining relationships operate and interact.
 
-Constraint does not constitute a fourth analytic projection. It identifies an organisational relation that can be investigated through each of the three projections.
-
-Its contribution to the explanation of organised persistence depends upon the particular relationships and consequences established in the biological case concerned.
+Constraint does not constitute a fourth analytic projection. Its contribution to organised persistence depends upon the biological relationships and consequences established in the particular case.
 
 ### Integration Within the APS Corpus
 
-This article provides the principal treatment of [Constraint](/glossary/constraint/) within the APS corpus.
+This article provides the principal treatment of [Constraint](/glossary/constraint/).
 
-It should be read in conjunction with:
+Complementary principal treatments include:
 
 - [Constraint Closure — What It Does and What It Does Not Do](/articles/constraint-closure-what-it-does-and-does-not-do/)
 - [Biological Organisation — How Living Systems Sustain Themselves](/articles/biological-organisation/)
 - [Persistence — Organised Continuity Through Time](/articles/persistence-organised-continuity-through-time/)
 - [What Is an Affordance? — Biological Possibility and Organism–Environment Relations](/articles/what-is-an-affordance/)
 
-Together, these treatments distinguish the organisation of possibilities for activity, the reciprocal dependencies characteristic of constraint closure, the wider organisation of living systems, and the explanatory problem of continuity through change.
-
-The comparative relationship between the APS account and established organisational approaches is examined in [APS and Autonomy Theory](/articles/aps-and-autonomy-theory/).
+The comparative relationship between APS and established organisational approaches is examined in [APS and Autonomy Theory](/articles/aps-and-autonomy-theory/).
