@@ -6,11 +6,11 @@ type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-06
-revised: 2026-12-01
+revised: 2026-12-06
 cluster: cognition-and-mind
 ---
 
-Several concepts within the Cognition & Mind domain concern what matters to living systems, but they address different explanatory questions.
+Several concepts within the Cognition & Mind domain concern the possibilities available to living systems, what matters to them, and how they engage with their circumstances. These concepts address distinct but potentially related explanatory questions.
 
 ### Related Concepts
 
@@ -36,8 +36,10 @@ Biological agency concerns what living systems do. Affordances concern what is p
 
 Cognition may involve additional capacities for detection, integration, learning, memory, anticipation, and flexible activity. Values may establish relatively enduring concerns, commitments, and priorities across changing circumstances.
 
+An affordance can exist without being biologically significant, detected, or actualised. Its availability does not establish that it contributes to organisational maintenance.
+
 A condition can be biologically significant without being detected, evaluated, or interpreted. Biological agency does not necessarily require semiosis, meaning, or cognition. Human values introduce further psychological, social, cultural, and normative considerations that cannot be derived directly from biological viability.
 
 These concepts identify complementary explanatory responsibilities. Their relationships must be established through investigation rather than assumed to constitute a universal developmental or evolutionary progression.
 
-> **What matters, how living systems respond to what matters, and how what matters is interpreted are distinct explanatory questions.**
+> **What is possible, what matters, how living systems respond, and how what matters is interpreted are distinct explanatory questions.**

@@ -10222,3 +10222,186 @@ references:
     status: verified
     authority: SAGE Journals
     verifiedDate: '2026-12-06'
+- id: gibson-1977-theory-affordances
+  type: book-chapter
+  authors: Gibson, J. J.
+  year: 1977
+  title: The Theory of Affordances
+  book-title: 'Perceiving, Acting, and Knowing: Toward an Ecological Psychology'
+  editors: Shaw, R., & Bransford, J.
+  publisher: Lawrence Erlbaum Associates
+  pages: 67–82
+  verification:
+    status: verified
+    authority: Original publication / bibliographic records
+    verifiedDate: '2026-12-06'
+- id: turvey-1992-affordances-prospective-control
+  type: journal-article
+  authors: Turvey, M. T.
+  year: 1992
+  title: 'Affordances and Prospective Control: An Outline of the Ontology'
+  journal: Ecological Psychology
+  volume: '4'
+  issue: '3'
+  pages: 173–187
+  doi: 10.1207/s15326969eco0403_3
+  verification:
+    status: verified
+    authority: Taylor & Francis
+    verifiedDate: '2026-12-06'
+- id: reed-1996-encountering-world
+  type: book
+  authors: Reed, E. S.
+  year: 1996
+  title: 'Encountering the World: Toward an Ecological Psychology'
+  publisher: Oxford University Press
+  doi: 10.1093/acprof:oso/9780195073010.001.0001
+  verification:
+    status: verified
+    authority: Original title page / CiNii / Oxford Academic
+    verifiedDate: '2026-12-06'
+- id: chemero-2003-theory-affordances
+  type: journal-article
+  authors: Chemero, A.
+  year: 2003
+  title: An Outline of a Theory of Affordances
+  journal: Ecological Psychology
+  volume: '15'
+  issue: '2'
+  pages: 181–195
+  doi: 10.1207/S15326969ECO1502_5
+  verification:
+    status: verified
+    authority: Taylor & Francis
+    verifiedDate: '2026-12-06'
+- id: stoffregen-2003-affordances-animal-environment-system
+  type: journal-article
+  authors: Stoffregen, T. A.
+  year: 2003
+  title: Affordances as Properties of the Animal-Environment System
+  journal: Ecological Psychology
+  volume: '15'
+  issue: '2'
+  pages: 115–134
+  doi: 10.1207/S15326969ECO1502_2
+  verification:
+    status: verified
+    authority: Taylor & Francis
+    verifiedDate: '2026-12-06'
+- id: scarantino-2003-affordances-explained
+  type: journal-article
+  authors: Scarantino, A.
+  year: 2003
+  title: Affordances Explained
+  journal: Philosophy of Science
+  volume: '70'
+  issue: '5'
+  pages: 949–961
+  doi: 10.1086/377380
+  verification:
+    status: verified
+    authority: Publisher bibliographic record
+    verifiedDate: '2026-12-06'
+- id: chemero-2009-radical-embodied-cognitive-science
+  type: book
+  authors: Chemero, A.
+  year: 2009
+  title: Radical Embodied Cognitive Science
+  publisher: MIT Press
+  doi: 10.7551/mitpress/8367.001.0001
+  verification:
+    status: verified
+    authority: MIT Press
+    verifiedDate: '2026-12-06'
+- id: withagen-chemero-2009-naturalizing-perception
+  type: journal-article
+  authors: Withagen, R., & Chemero, A.
+  year: 2009
+  title: 'Naturalizing Perception: Developing the Gibsonian Approach to Perception along Evolutionary Lines'
+  journal: Theory & Psychology
+  volume: '19'
+  issue: '3'
+  pages: 363–389
+  doi: 10.1177/0959354309104159
+  verification:
+    status: verified
+    authority: SAGE Journals / University of Groningen
+    verifiedDate: '2026-12-06'
+- id: withagen-van-wermeskerken-2010-affordances-evolution
+  type: journal-article
+  authors: Withagen, R., & van Wermeskerken, M.
+  year: 2010
+  title: 'The Role of Affordances in the Evolutionary Process Reconsidered: A Niche Construction Perspective'
+  journal: Theory & Psychology
+  volume: '20'
+  issue: '4'
+  pages: 489–510
+  doi: 10.1177/0959354310361405
+  verification:
+    status: verified
+    authority: SAGE Journals / University of Groningen
+    verifiedDate: '2026-12-06'
+- id: rietveld-kiverstein-2014-rich-landscape-affordances
+  type: journal-article
+  authors: Rietveld, E., & Kiverstein, J.
+  year: 2014
+  title: A Rich Landscape of Affordances
+  journal: Ecological Psychology
+  volume: '26'
+  issue: '4'
+  pages: 325–352
+  doi: 10.1080/10407413.2014.958035
+  verification:
+    status: verified
+    authority: Taylor & Francis
+    verifiedDate: '2026-12-06'
+- id: heras-escribano-de-pinedo-garcia-2018-affordances-landscapes
+  type: journal-article
+  authors: Heras-Escribano, M., & De Pinedo-García, M.
+  year: 2018
+  title: 'Affordances and Landscapes: Overcoming the Nature–Culture Dichotomy through Niche Construction Theory'
+  journal: Frontiers in Psychology
+  volume: '8'
+  article-number: '2294'
+  doi: 10.3389/fpsyg.2017.02294
+  verification:
+    status: verified
+    authority: Frontiers
+    verifiedDate: '2026-12-06'
+- id: heras-escribano-2019-philosophy-affordances
+  type: book
+  authors: Heras-Escribano, M.
+  year: 2019
+  title: The Philosophy of Affordances
+  publisher: Palgrave Macmillan
+  doi: 10.1007/978-3-319-98830-6
+  verification:
+    status: verified
+    authority: Springer Nature / Palgrave Macmillan
+    verifiedDate: '2026-12-06'
+- id: heras-escribano-2020-evolutionary-role-affordances
+  type: journal-article
+  authors: Heras-Escribano, M.
+  year: 2020
+  title: 'The Evolutionary Role of Affordances: Ecological Psychology, Niche Construction, and Natural Selection'
+  journal: Biology & Philosophy
+  volume: '35'
+  article-number: '30'
+  doi: 10.1007/s10539-020-09747-1
+  verification:
+    status: verified
+    authority: Springer Nature
+    verifiedDate: '2026-12-06'
+- id: saborido-heras-escribano-2023-affordances-organizational-functions
+  type: journal-article
+  authors: Saborido, C., & Heras-Escribano, M.
+  year: 2023
+  title: Affordances and Organizational Functions
+  journal: Biology & Philosophy
+  volume: '38'
+  article-number: '6'
+  doi: 10.1007/s10539-023-09891-4
+  verification:
+    status: verified
+    authority: Springer Nature / publisher version of record
+    verifiedDate: '2026-12-06'

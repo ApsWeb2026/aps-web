@@ -3,39 +3,77 @@ date: 2026-04-08
 title: Affordance
 slug: affordance
 type: glossary
-definition: "In APS, an affordance is a viability-relevant possibility for action arising through the coupling of an organism and its environment."
-inBrief: "An affordance is a viability-relevant possibility for action."
 status: canonical
 cluster: cognition-and-mind
-revised: 2026-04-08
+revised: 2026-12-06
+definition: >
+  An affordance is a possibility for action or interaction relative
+  to a system's capacities and circumstances.
+
+inBrief: >
+  Affordance concerns what is possible for a system given its
+  capacities and circumstances.
+
 seeAlso:
+  - significance
+  - biological-agency
+  - evaluation
+  - cognition
   - environment
+  - organism-environment-coupling
   - coupling
   - constraint
+  - constraint-closure
   - function
-  - biological-agency
+  - viability
+  - niche
 ---
 
-## Conventional framing
+**Principal treatment:** [What Is an Affordance? — Biological Possibility and Organism–Environment Relations](/articles/what-is-an-affordance/)
 
-The concept of affordance originates in ecological psychology, where it refers to the actionable possibilities that the environment offers to an organism. These possibilities are not reducible to objective physical properties alone, nor to subjective perception, but are defined in relation to the organism’s capabilities. For example, a surface may afford walking for one organism but not for another, depending on its morphology and behaviour.
+## Conventional Framing
 
-## APS reframing
+The concept of affordance originates in the ecological psychology of James J. Gibson. It identifies possibilities for activity arising through relationships between organisms and their environments.
 
-APS retains the relational insight of the original concept but situates affordances within viability-oriented, constraint-closed organisation. An affordance is not simply an available action possibility, but a viability-relevant relation that can be incorporated into the system’s ongoing regulation of its own persistence.
+A surface may afford walking for one organism but not another. A branch may afford climbing for an organism possessing the relevant capacities. Such possibilities depend upon the relationship between environmental circumstances and organismal characteristics.
 
-This reframing emphasises that affordances are:
+An affordance need not be perceived or actualised in order to exist.
 
-- Relational rather than intrinsic properties of objects  
-- Dependent on the organisation and current state of the system  
-- Defined by their contribution to sustaining or undermining viability  
-- Realised through incorporation into constraint-closed processes  
+## APS Reframing
 
-In this sense, affordances are the bridge between environmental structure and biological function. They specify what aspects of the environment are usable within the system’s organisation and how those aspects can be taken up into ongoing activity.
+APS retains the relational insight of affordance theory while distinguishing biological possibility from other explanatory concerns associated with living organisation.
 
-Affordances therefore mediate the transition from physical constraint to biological significance. Through coupling, environmental features become available as affordances; through their integration into organisation, they become functionally effective.
+The capacities through which affordances arise may depend upon the organisation, development, and evolutionary history of living systems. Their actualisation may contribute to, undermine, or have negligible consequences for viability.
+
+The existence of an affordance does not, by itself, establish its biological significance, detection, actualisation, or contribution to organisational maintenance.
+
+APS also recognises that living systems can create, destroy, and transform affordances through their activities. Biological possibilities may therefore change as organismal capacities and environmental circumstances change.
+
+## Why It Matters
+
+Affordance identifies a dimension of biological explanation that concerns what living systems can do, rather than only what they actually do.
+
+Distinguishing available possibilities from their actualisation and consequences helps coordinate ecological, developmental, physiological, cognitive, and evolutionary explanations.
+
+## What It Is Not
+
+An affordance is not simply an environmental property considered independently of the capacities of a system.
+
+Nor is every physical possibility or environmental enabling condition necessarily an affordance.
+
+An affordance need not be beneficial, detected, interpreted, or actualised. Its existence does not establish cognition, biological evaluation, organisational function, or participation in constraint closure.
+
+## Relationship to Other APS Concepts
+
+- **Affordance:** What possibilities for action or interaction are available?
+- **Biological Significance:** What matters relative to viability?
+- **Biological Evaluation:** How is activity modulated relative to viability?
+- **Biological Agency:** What viability-oriented organisational activity occurs?
+- **Organisational Function:** How does an activity or component contribute to organisational maintenance?
+- **Cognition:** How are significant relationships flexibly integrated and used?
+
+These questions identify complementary explanatory responsibilities rather than a universal causal, developmental, or evolutionary sequence.
 
 ## Key Point
 
-Affordances define what is biologically usable—the relational possibilities through which viability-oriented systems sustain their organisation.
-
+**What is possible for a living system, what matters to it, and what it actually does are distinguishable explanatory concerns.**
