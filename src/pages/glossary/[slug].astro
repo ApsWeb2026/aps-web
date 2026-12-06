@@ -1,5 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
+import { load } from 'js-yaml';
+import principalTreatmentsRaw from '@/data/aps-principal-treatments.yaml?raw';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumb from '@/components/Breadcrumb.astro';
 import PageMeta from '@/components/PageMeta.astro';
@@ -37,7 +39,93 @@ const articles = await getCollection('articles');
 const allStreams = await getCollection('streams');
 const orientationPages = await getCollection('orientation');
 
-const backlinks: { title: string; href: string; status: string; type: string }[] = [];
+type NavigationDestination = {
+  collection: 'articles' | 'orientation';
+  slug: string;
+};
+
+type NavigationLink = {
+  title: string;
+  href: string;
+  status: string;
+  type: string;
+};
+
+type PrincipalTreatmentIndex = {
+  principalTreatments: {
+    concept: string;
+    principal: NavigationDestination;
+    relatedReading?: NavigationDestination[];
+  }[];
+};
+
+const navigationIndex = load(
+  principalTreatmentsRaw
+) as PrincipalTreatmentIndex;
+
+const treatment = navigationIndex.principalTreatments.find(
+  (item) => item.concept === slug
+);
+
+function resolveDestination(
+  destination: NavigationDestination
+): NavigationLink {
+  const collection =
+    destination.collection === 'articles'
+      ? articles
+      : destination.collection === 'orientation'
+        ? orientationPages
+        : null;
+
+  if (!collection) {
+    throw new Error(`Invalid navigation collection for "${slug}".`);
+  }
+
+  const target = collection.find(
+    (item) => item.data.slug === destination.slug
+  );
+
+  if (!target || target.data.status === 'draft') {
+    throw new Error(
+      `Invalid navigation destination for "${slug}": ` +
+      `${destination.collection}/${destination.slug}`
+    );
+  }
+
+  return {
+    title: target.data.title,
+    href: `/${destination.collection}/${target.data.slug}/`,
+    status: target.data.status,
+    type: destination.collection === 'articles'
+      ? 'article'
+      : 'orientation',
+  };
+}
+
+const principalTreatment = treatment
+  ? resolveDestination(treatment.principal)
+  : null;
+
+const curatedDestinations = new Set<string>();
+
+if (principalTreatment) {
+  curatedDestinations.add(principalTreatment.href);
+}
+
+const relatedReading: NavigationLink[] = [];
+
+for (const destination of treatment?.relatedReading ?? []) {
+  const link = resolveDestination(destination);
+
+  if (!curatedDestinations.has(link.href)) {
+    relatedReading.push(link);
+    curatedDestinations.add(link.href);
+  }
+}
+
+const searchHref = `/search/?q=${encodeURIComponent(title)}`;
+
+const backlinks: NavigationLink[] = [];
 
 for (const article of articles) {
   if (
@@ -83,7 +171,11 @@ for (const stream of allStreams) {
 
 // Deduplicate backlinks by href
 const uniqueBacklinks = Array.from(
-  new Map(backlinks.map((backlink) => [backlink.href, backlink])).values(),
+  new Map(
+    backlinks
+      .filter((bl) => !curatedDestinations.has(bl.href))
+      .map((bl) => [bl.href, bl])
+  ).values(),
 );
 
 // Promote core APS references, then sort by status, type, and title
@@ -118,9 +210,7 @@ uniqueBacklinks.sort((a, b) => {
   );
 });
 
-// Progressive disclosure
-const visibleBacklinks = uniqueBacklinks.slice(0, 5);
-const hiddenBacklinks = uniqueBacklinks.slice(5);
+
 
 // See also
 const glossaryEntries = await getCollection('glossary');
@@ -165,9 +255,41 @@ const seeAlsoEntries = seeAlso
       <p>{inBrief}</p>
     </div>
 
+    {
+      principalTreatment && (
+        <section class="principal-treatment" data-pagefind-ignore>
+          <h2>Principal Treatment</h2>
+          <p class="principal-treatment-title">
+            <a href={principalTreatment.href}>
+              {principalTreatment.title}
+            </a>
+          </p>
+          <p class="principal-treatment-description">
+            The principal scholarly treatment of this concept
+            within the APS Framework.
+          </p>
+        </section>
+      )
+    }
+
     <div class="article-body">
       <Content />
     </div>
+
+    {
+      relatedReading.length > 0 && (
+        <section class="related-reading" data-pagefind-ignore>
+          <h2>Related Reading</h2>
+          <ul class="backlink-list">
+            {relatedReading.map((link) => (
+              <li class="backlink-item">
+                <a href={link.href}>{link.title}</a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
 
     {
       seeAlsoEntries.length > 0 && (
@@ -186,48 +308,92 @@ const seeAlsoEntries = seeAlso
 
     {
       uniqueBacklinks.length > 0 && (
-        <section class="referenced-by">
-          <h2>Referenced By</h2>
-
-          <ul class="backlink-list">
-            {visibleBacklinks.map((bl) => (
-              <li class="backlink-item">
-                <a href={bl.href}>{bl.title}</a>
-                <span class={`badge badge-type badge-${bl.type}`}>
-                  {bl.type.charAt(0).toUpperCase() + bl.type.slice(1)}
-                </span>
-                <span class={`badge badge-${bl.status}`}>
-                  {bl.status.charAt(0).toUpperCase() + bl.status.slice(1)}
-                </span>
-              </li>
-            ))}
-          </ul>
-
-          {
-            hiddenBacklinks.length > 0 && (
-              <details class="backlink-more">
-                <summary>Show all references ({uniqueBacklinks.length})</summary>
-
-                <ul class="backlink-list">
-                  {hiddenBacklinks.map((bl) => (
-                    <li class="backlink-item">
-                      <a href={bl.href}>{bl.title}</a>
-                      <span class={`badge badge-type badge-${bl.type}`}>
-                        {bl.type.charAt(0).toUpperCase() + bl.type.slice(1)}
-                      </span>
-                      <span class={`badge badge-${bl.status}`}>
-                        {bl.status.charAt(0).toUpperCase() + bl.status.slice(1)}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              </details>
-            )
-          }
+        <section class="referenced-by" data-pagefind-ignore>
+          <details class="backlink-more">
+            <summary>
+              Referenced By ({uniqueBacklinks.length})
+            </summary>
+            <ul class="backlink-list">
+              {uniqueBacklinks.map((bl) => (
+                <li class="backlink-item">
+                  <a href={bl.href}>{bl.title}</a>
+                  <span class={`badge badge-type badge-${bl.type}`}>
+                    {bl.type.charAt(0).toUpperCase() + bl.type.slice(1)}
+                  </span>
+                  <span class={`badge badge-${bl.status}`}>
+                    {bl.status.charAt(0).toUpperCase() + bl.status.slice(1)}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </details>
         </section>
       )
     }
 
+    <section class="glossary-search" data-pagefind-ignore>
+      <a href={searchHref}>Search APS for {title}</a>
+      <p>Explore wider uses of this concept across the APS website.</p>
+    </section>
+
     <References references={references} />
   </div>
 </BaseLayout>
+
+<style>
+  .principal-treatment {
+    margin: 1.5rem 0 2rem;
+    padding: 1.25rem 1.5rem;
+    border: 1px solid currentColor;
+    border-radius: 0.4rem;
+  }
+
+  .principal-treatment h2 {
+    margin: 0 0 0.65rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  .principal-treatment-title {
+    margin: 0 0 0.5rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+
+  .principal-treatment-description {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    opacity: 0.85;
+  }
+
+  .related-reading {
+    margin: 2rem 0;
+  }
+
+  .referenced-by {
+    margin: 1.5rem 0;
+  }
+
+  .referenced-by summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  .glossary-search {
+    margin: 1.5rem 0 2rem;
+  }
+
+  .glossary-search a {
+    font-weight: 600;
+  }
+
+  .glossary-search p {
+    margin: 0.35rem 0 0;
+    font-size: 0.9rem;
+    opacity: 0.85;
+  }
+</style>

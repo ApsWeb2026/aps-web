@@ -1,0 +1,48 @@
+# APS Principal Treatments and Curated Related Reading
+#
+# Central editorial index for glossary navigation.
+# Principal treatments are assigned through scholarly assessment.
+# Titles and URLs are resolved from content collection metadata.
+# Absence from this index does not imply inadequate conceptual coverage.
+# Related reading is curated rather than automatically generated.
+
+principalTreatments:
+  - concept: constraint
+    principal:
+      collection: articles
+      slug: constraint-how-organisation-becomes-persistence
+    relatedReading:
+      - collection: articles
+        slug: constraint-closure-what-it-does-and-does-not-do
+      - collection: articles
+        slug: biological-organisation
+      - collection: articles
+        slug: persistence-organised-continuity-through-time
+      - collection: articles
+        slug: what-is-an-affordance
+
+  - concept: affordance
+    principal:
+      collection: articles
+      slug: what-is-an-affordance
+    relatedReading:
+      - collection: articles
+        slug: what-is-biological-significance
+      - collection: articles
+        slug: the-ecological-organisation-of-life
+      - collection: articles
+        slug: why-organisms-cannot-be-understood-apart-from-their-environments
+
+  - concept: biological-agency
+    principal:
+      collection: articles
+      slug: biological-agency-as-the-activity-of-self-maintenance
+    relatedReading:
+      - collection: articles
+        slug: what-is-life-a-biological-question-revisited
+      - collection: articles
+        slug: viability-the-organising-principle-of-biological-persistence
+      - collection: articles
+        slug: constraint-closure-what-it-does-and-does-not-do
+      - collection: articles
+        slug: persistence-organised-continuity-through-time
