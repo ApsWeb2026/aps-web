@@ -10405,3 +10405,13 @@ references:
     status: verified
     authority: Springer Nature / publisher version of record
     verifiedDate: '2026-12-06'
+- id: gibson-1966-senses-perceptual-systems
+  type: book
+  authors: Gibson, J. J.
+  year: 1966
+  title: The Senses Considered as Perceptual Systems
+  publisher: Houghton Mifflin
+  verification:
+    status: verified
+    authority: Stanford University / bibliographic records
+    verifiedDate: '2026-12-07'
