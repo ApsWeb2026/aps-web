@@ -46,3 +46,19 @@ principalTreatments:
         slug: constraint-closure-what-it-does-and-does-not-do
       - collection: articles
         slug: persistence-organised-continuity-through-time
+
+  - concept: life
+    principal:
+      collection: articles
+      slug: what-is-life-a-biological-question-revisited
+    relatedReading:
+      - collection: articles
+        slug: agency-as-the-defining-activity-of-life
+      - collection: articles
+        slug: biological-organisation
+      - collection: articles
+        slug: viability-the-organising-principle-of-biological-persistence
+      - collection: articles
+        slug: persistence-organised-continuity-through-time
+      - collection: articles
+        slug: aps-and-autonomy-theory
