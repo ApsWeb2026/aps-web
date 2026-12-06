@@ -6,7 +6,7 @@ type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-11
-revised: 2026-08-22
+revised: 2026-12-06
 cluster: conceptual-foundations
 relatedGlossaryTerms:
   - biological-organisation
@@ -45,6 +45,8 @@ Contemporary organisational approaches in biology argue that living systems are 
 APS substantially converges with these organisational concerns while formulating them within its own explanatory architecture.
 
 Within APS, **life is viability-oriented, constraint-closed organisation**, and **biological agency is viability-oriented organisational activity**. Functions, regulation, adaptation, repair, and malfunction can therefore be investigated in relation to the viability of living organisation.
+
+Constraints need not contribute to viability in order to qualify as constraints. Their participation in the reciprocal dependencies characteristic of constraint closure, and their contribution to organised persistence, require further biological explanation.
 
 APS also treats organised persistence as the explanatory problem of how living organisation maintains and re-establishes continuity through change. Agency, Process, and Scale provide complementary analytic projections of this same organisation: what living systems do, how continuity is maintained despite change, and where persistence is organised across spatial and temporal extents.
 
