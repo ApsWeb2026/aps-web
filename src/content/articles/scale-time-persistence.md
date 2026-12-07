@@ -6,28 +6,32 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-22
-revised: 2026-09-08
+revised: 2026-12-07
 cluster: conceptual-foundations
 role: synthesis
 abstract: >
-  This article explains how temporal continuity and Scale contribute to the APS
-  account of organised persistence. Living systems persist through materially
-  realised organisation that is continually maintained and re-established
-  through change. That organisation extends across spatial and temporal extents
-  appropriate to the biological processes being explained. Time makes the
-  continuity of living organisation explicit; Scale identifies where that
-  persistence is organised across spatial and temporal extents. Neither is an
-  independently acting cause or component of life. Together they provide
-  complementary explanatory perspectives on the organised continuity through
-  which living systems persist.
+  Living systems persist through the continuity of materially realised
+  organisation despite ongoing material, functional, and environmental change.
+  Explaining this continuity requires distinguishing what persists, how
+  persistence is accomplished, how biological activity is temporally organised,
+  and across what spatial and temporal extents the relevant organisation is
+  realised. Drawing on processual biology, organisational biology, and
+  contemporary scholarship on spatial structure and biological levels, this
+  article examines the complementary explanatory responsibilities of temporal
+  organisation, Process, and Scale within APS. Neither time nor Scale performs
+  the causal work of persistence. That work belongs to materially realised
+  biological organisation. The explanatory extent required in a particular
+  investigation must therefore be established from its biological target and
+  relevant organisational dependencies rather than presumed in advance.
 keyPoints:
-  - Living systems persist through organised continuity rather than material constancy.
-  - Persistence is an ongoing organisational achievement enacted through time.
-  - Materially realised biological organisation can extend across different spatial and temporal extents.
-  - Scale is the analytic projection concerned with where persistence is organised across spatial and temporal extents.
-  - Scale does not coordinate, integrate, or cause biological persistence; living organisation performs the relevant causal and coordinative work.
-  - Temporal continuity and Scale provide complementary explanatory perspectives on one living organisation rather than co-constitutive components of persistence.
-  - The spatial and temporal extent relevant to an explanation must be established from the biological explanandum rather than assumed in advance.
+  - Organised persistence identifies the continuity of living organisation through change, not the mechanisms that explain that continuity.
+  - Temporal organisation concerns the materially realised timing, duration, ordering, and coordination of biological activity.
+  - Process investigates how continuity is maintained, reorganised, and transformed despite change.
+  - Scale investigates across what materially realised spatial and temporal extents, and through what relations among them, persistence is organised.
+  - Neither time nor Scale performs the causal, regulatory, or coordinative work of living organisation.
+  - Viability identifies the conditions of continued functioning rather than guaranteeing organisational continuity.
+  - The extent required for biological explanation must be established from the explanandum and its materially realised dependencies.
+  - Distinguishing complementary explanatory responsibilities does not by itself demonstrate additional biological explanatory gain.
 relatedGlossaryTerms:
   - scale
   - time
@@ -39,114 +43,215 @@ relatedGlossaryTerms:
   - viability
   - constraint-closure
   - homeorhesis
+  - temporal-organisation
+  - levels-of-organisation
+  - resolution
+  - biological-explanation
 relatedArticles:
   - scale-how-life-is-coordinated-across-space-and-time
   - persistence-organised-continuity-through-time
   - temporal-organisation-and-organised-persistence
   - explanatory-geometry-of-biology
+  - process-the-dynamics-of-living-biological-organisation
+  - viability-the-organising-principle-of-biological-persistence
+  - biological-organisation
+  - levels-vs-scale-why-biological-organisation-is-not-hierarchical
+  - what-does-aps-mean-by-an-analytic-projection
 researchStreams: []
 references:
-  - id: nicholson-dupre-2018
-    authors: "Nicholson, D. J.; Dupré, J."
-    year: 2018
-    title: "Everything Flows: Towards a Processual Philosophy of Biology"
-    publisher: "Oxford University Press"
-  - id: moreno-mossio-2015
-    authors: "Moreno, A.; Mossio, M."
-    year: 2015
-    title: "Biological Autonomy: A Philosophical and Theoretical Enquiry"
-    publisher: "Springer"
-  - id: mossio-2023
-    authors: "Mossio, M."
-    year: 2023
-    title: "Organization in Biology"
-    publisher: "Springer"
-  - id: hermida-ladyman-2026-spatial-structure-biology
-    authors: "Hermida, M.; Ladyman, J. A. C."
-    year: 2026
-    title: "The Importance of Spatial Structure in Biology"
-    journal: "European Journal for Philosophy of Science"
-    volume: "16"
-    issue: "3"
-    articleNumber: "59"
-    doi: "10.1007/s13194-026-00760-x"
+  - moreno-mossio-2015-biological-autonomy
+  - nicholson-dupre-2018-everything-flows
+  - difrisco-2018-biological-processes-identity-persistence
+  - nicholson-2018-reconceptualizing-organism
+  - brooks-difrisco-wimsatt-2021-levels-of-organization
+  - mossio-2023-organization-biology
+  - hermida-ladyman-2026-spatial-structure-biology
+  - spencer-2026-agency-defining-activity-life
 ---
 
-# Scale, Time, and Persistence — Why Life Exists Only Through Organised Continuity
+**Where This Article Fits**
 
-> **Where this article fits:** This Synthesis article brings together organised persistence, temporal continuity, and the APS analytic projection of Scale. It does not redefine Scale or treat time and Scale as additional components of living organisation. The Core Scale article establishes Scale as the analytic projection concerned with where persistence is organised across spatial and temporal extents. The present article asks how that explanatory perspective contributes to understanding living systems whose organisation continues through material and temporal change.
+*This Synthesis article brings together the explanatory responsibilities established in the principal APS treatments of Organised Persistence, Process, Scale, and Viability. Its distinctive concern is the relationship between the continuity of living organisation, the temporal organisation of biological activity, and the spatial and temporal extent required to explain that continuity.*
+
+**Organised persistence identifies what continues through change; temporal organisation identifies the materially realised ordering of biological activity; Process asks how continuity is accomplished; and Scale asks across what extents and through what relations that continuity is organised.**
+
+## Introduction
+
+A central problem of biological explanation is that living systems continue to exist while undergoing extensive change. Molecular constituents are replaced, cellular structures are remodelled, physiological conditions fluctuate, and organisms develop through transformations that can substantially alter their material composition, morphology, and activities. Continuity is therefore not adequately characterised as the conservation of an invariant material state.
+
+This problem has received sustained attention within processual philosophy of biology. Nicholson and Dupré (2018) challenge accounts that give explanatory priority to relatively stable entities while treating the processes through which they persist as secondary. DiFrisco (2018) examines the relationship between biological processes, identity, and persistence, while Nicholson (2018) develops an account of organisms in which their apparent stability depends upon ongoing activity and transformation.
+
+Organisational approaches address a closely related problem by investigating how biological activities and constraints contribute to maintaining the conditions of their continued operation (Moreno & Mossio 2015; Mossio 2023). These approaches provide important explanatory resources for understanding why living continuity differs from the endurance of an inert material structure.
+
+APS inherits these concerns without requiring acceptance of a particular process ontology or claiming that existing organisational and mechanistic explanations are insufficient merely because they employ different conceptual frameworks.
+
+Its contribution in the present context is to distinguish several explanatory responsibilities that arise when investigating biological continuity. What continues through change? How is that continuity accomplished? How are the activities involved temporally organised? Across what spatial and temporal extents must the relevant organisation be investigated?
+
+These questions concern one materially realised biological organisation, but answering one does not necessarily answer the others.
 
 ## Persistence as Organised Continuity
 
-Living systems exist through continuity, but biological continuity does not mean remaining materially unchanged. Cells replace components, molecules are synthesised and degraded, structures are repaired and remodelled, and physiological conditions fluctuate as organisms develop, act, and respond to changing environments. The material composition of a living system can therefore change substantially while its organisation continues.
+Living systems exhibit continuity despite substantial changes in their material constituents and functional states. The maintenance of a cell, for example, does not require the indefinite preservation of every molecule that participates in its organisation. Nor does the continuity of a developing organism require the preservation of its initial morphology or physiological condition.
 
-APS describes the explanatory problem posed by this continuity as **organised persistence**. Persistence is neither simply the continued presence of matter nor passive resistance to change. It is the continuing maintenance and re-establishment of the organisation through which a living system remains viable despite ongoing material transformation. The central explanatory question is therefore not merely what remains unchanged, but **how living organisation is maintained and re-established through change**. This places continuity itself among the principal targets of biological explanation.
+What continues is not necessarily a fixed arrangement of material components but an organisation whose continuity can be maintained through their replacement, modification, and reorganisation.
 
-## Time as Organised Continuity
+APS identifies this phenomenon as **organised persistence**: the continuity of living organisation through change.
 
-Living organisation is necessarily enacted through time. A static description can identify structures, components, concentrations, boundaries, or relations at a particular moment, and such descriptions may be indispensable, but living organisation cannot be exhausted by a succession of static states. Metabolic activity continues, constraints are maintained or regenerated, damage is repaired, and regulatory relations modify activity as conditions change. Development likewise transforms organisation while preserving sufficient continuity for the developing system to remain viable.
+This formulation identifies an explanatory target rather than supplying its explanation. To establish that an organisation persists is not yet to establish the processes, constraints, regulatory activities, or environmental relations through which that persistence is accomplished.
 
-Time matters, then, because persistence is temporally extended activity, not because time acts as an independent biological cause. It is the organism's materially realised activity that maintains and re-establishes its organisation through time. Temporal analysis makes this continuity and transformation explicit without turning time itself into the source of biological organisation.
+The distinction is important because descriptions of persistence can otherwise become circular. If an organisation is said to persist because it maintains itself, and self-maintenance is identified solely from its continued existence, the relevant biological mechanisms and dependencies remain unspecified.
 
-## Scale and the Extent of Organised Persistence
+An explanation must identify what remains continuous, what changes, and the materially realised relations through which continuity is maintained or re-established. It must also establish the conditions under which those relations cease to sustain continuity.
 
-Temporal continuity alone does not determine where the organisation relevant to persistence is realised. Depending upon the explanandum, biological explanation may require molecular interactions within a local cellular region, relations distributed across tissues and organs, organism-wide regulation, organism–environment coupling, or processes extending over developmental or evolutionary durations. APS addresses this question of explanatory extent through **Scale**.
+Organised persistence does not therefore imply that all biological changes are compatible with continued functioning, that all perturbations can be accommodated, or that living organisation necessarily succeeds in maintaining itself.
 
-**Scale is the analytic projection concerned with where persistence is organised across spatial and temporal extents.**
+**Organised persistence identifies the continuity to be explained, not the mechanism that explains it.**
 
-Scale does not coordinate the processes through which persistence is maintained, nor does it integrate molecular, cellular, physiological, developmental, ecological, or evolutionary processes into a biological whole. Living organisation performs the relevant causal and coordinative work. Where integration occurs, it must be materially realised through actual biological relations—interactions, constraints, structures, boundaries, regulatory processes, environmental conditions, or other dependencies established in the biological case. Scale identifies the spatial and temporal extent over which those relations must be followed when they matter to the explanandum. In this way, an explanatory perspective is kept distinct from the biological mechanisms and relations being explained.
+The extended scholarly treatment of this distinction is developed in [Organised Persistence](/articles/persistence-organised-continuity-through-time/).
 
-## Spatial Organisation and Explanatory Scale
+## Temporal Continuity and Biological Organisation
 
-Spatial organisation can itself contribute materially to biological organisation. Hermida and Ladyman (2026) emphasise that position, configuration, shape, orientation, directionality, boundaries, and physical relations among biological parts can be constitutively important to biological phenomena. APS accepts the importance of such spatial organisation without identifying it with Scale.
+Living organisation is temporally realised. Metabolic reactions occur over particular durations, regulatory responses depend upon timing, constraints are maintained or regenerated through ongoing activity, and developmental transformations involve ordered changes in biological organisation.
 
-A membrane boundary can materially constrain interaction, the location of a signalling component can affect what it does, tissue geometry can alter physiological possibilities, and the spatial arrangement of cells can contribute directly to development or function. These are properties and relations of the materially realised organisation itself. Scale asks a different question: across what spatial and temporal extents must that organisation be identified in order to explain the persistence-relevant phenomenon under investigation?
+A static description can identify structures, concentrations, boundaries, or relationships at a particular moment. Such descriptions may be indispensable to biological explanation, but they do not necessarily establish how the organisation represented at that moment arose, how long it can continue, or how it contributes to subsequent biological activity.
 
-Material spatial organisation and explanatory Scale are therefore related but distinct. Spatial organisation belongs to the biological organisation being explained; Scale identifies the analytic perspective from which the relevant extent of that organisation becomes explicit.
+Temporal organisation concerns more than the observation that biological processes occur through time. It concerns the materially realised relationships among their timing, duration, ordering, recurrence, and coordination.
 
-## Persistence Across Differing Extents
+The sequence in which developmental activities occur can affect the structures subsequently produced. The duration of a physiological disturbance can influence whether compensatory activity remains effective. The timing of environmental change relative to a biological response can alter the consequences of that response for continued functioning.
 
-Living systems depend upon activities whose characteristic spatial and temporal extents differ substantially. Molecular interactions may occur rapidly and locally, cellular organisation may be maintained across longer durations and larger spatial regions, and physiological regulation may depend upon relations distributed throughout an organism. Development extends organised transformation across substantial portions of a lifetime, while organism–environment relations may persist or recur over still different durations and spatial extents.
+In each case, the explanatory significance belongs to the organisation of biological activities and conditions rather than to time considered independently of them.
 
-These differences imply neither a hierarchy of increasingly important biological levels nor processes belonging to independently acting scales. They show instead that the organisation relevant to a biological explanation may have to be traced across different extents. A local account can be sufficient when the explanandum is local and the relevant dependencies are adequately captured within that boundary. A more extended account becomes necessary only when the explanandum depends upon organisation that the local description does not adequately represent.
+Temporal organisation can therefore be causally or constitutively important to biological phenomena. Time itself, however, is not an additional biological mechanism that maintains living organisation.
 
-Scale is therefore target-sensitive. **The widest explanation is not automatically the best explanation.** The relevant extent is determined by the organisation required to explain the biological target.
+This distinction also prevents the conflation of temporal continuity with temporal organisation. Continuity concerns whether and in what respect an organisation persists. Temporal organisation concerns the ordering and relationships of the activities through which biological phenomena are realised.
 
-## Viability Through Time
+The two are closely connected, but they identify different explanatory concerns.
 
-Organised persistence is viability-relative. A living system does not merely undergo change; its organisation maintains and re-establishes conditions under which continued functioning remains possible. Biological continuity therefore differs from the persistence of an inert structure. A rock can remain physically present without actively maintaining the conditions of its own existence, whereas a living system continually participates in maintaining the organisation upon which its continued activity depends.
+## Process, Time, and Scale
+
+The relationship between temporal organisation and organised persistence becomes clearer when distinguished from the explanatory responsibilities of Process and Scale.
+
+| Concept | Explanatory responsibility |
+| --- | --- |
+| Time | The temporal dimension within which biological activities and transformations occur. |
+| Temporal organisation | The materially realised timing, duration, ordering, and coordination of biological activity. |
+| Organised persistence | The continuity of living organisation through change. |
+| Process | How continuity is maintained, reorganised, and transformed despite change. |
+| Scale | Across what materially realised spatial and temporal extents, and through what relations among them, persistence is organised. |
+
+These distinctions do not identify five independently constituted components of living organisation. Nor do they establish a universal sequence through which biological explanation must proceed.
+
+Process and Scale are analytic projections through which particular questions about materially realised organisation can be investigated. Temporal organisation, by contrast, concerns relationships belonging to the organisation itself. Organised persistence identifies the continuity whose explanation may require investigation of those relationships.
+
+Process is not equivalent to time or temporal scale. A description of how long an activity lasts does not necessarily explain how that activity contributes to the maintenance or transformation of living organisation.
+
+Similarly, Scale is not equivalent to physical size, temporal duration, spatial structure, or observational resolution.
+
+**In APS, Scale is the analytic projection that asks across what materially realised spatial and temporal extents, and through what relations among them, persistence is organised.**
+
+A biological explanation may therefore require investigation of temporal organisation without requiring a multiscale account. Conversely, an explanation may require relations extending across different spatial extents without the temporal ordering of those relations being its principal explanatory concern.
+
+The explanatory responsibilities of Process and Scale are complementary, but their relative importance depends upon the biological question being investigated.
+
+Their extended treatments are provided in [Process](/articles/process-the-dynamics-of-living-biological-organisation/) and [Scale](/articles/scale-how-life-is-coordinated-across-space-and-time/).
+
+## Material Dependencies and Explanatory Extent
+
+Biological organisation is materially realised through structures, activities, constraints, boundaries, and interactions. The spatial and temporal extent required to explain a particular phenomenon depends upon which of these relations are relevant to its occurrence, maintenance, transformation, or failure.
+
+Hermida and Ladyman (2026) emphasise that spatial structure can be constitutively important to biological organisation. Position, configuration, shape, orientation, boundaries, and physical relations among biological parts can affect what those parts do and how they participate in wider organisation.
+
+A membrane boundary can constrain interaction, the location of a signalling component can affect its activity, and the geometry of a tissue can alter physiological or developmental possibilities. Such relations belong to the material organisation being explained.
+
+APS Scale does not substitute for these relations. Its explanatory responsibility is to establish the extent across which the organisation relevant to a biological target must be identified.
+
+The same distinction applies to temporal organisation. The ordering of developmental activities, the duration of regulatory responses, and the recurrence of metabolic processes can make a material difference to biological outcomes. Scale asks across what temporal extents those activities and their dependencies must be followed to explain the target.
+
+An account of a short-duration molecular interaction may be sufficient for one explanatory purpose. An investigation of the contribution of that interaction to sustained cellular functioning may require a longer temporal extent or additional organisational relations. Neither account is intrinsically superior merely because it is more local or more extensive.
+
+Contemporary scholarship on biological levels further demonstrates the diversity of ways in which biological organisation can be represented and investigated (Brooks, DiFrisco & Wimsatt 2021). Conventional distinctions among molecular, cellular, physiological, organismal, and ecological organisation can provide legitimate resources for biological explanation.
+
+APS does not require their replacement by an ontology of interacting scales. Nor does it deny that materially realised hierarchical or compositional relationships can occur. It asks whether the organisational relations represented by such distinctions are relevant to the particular explanatory target.
+
+Where wider organisation affects local activity, the explanation must identify the materially realised interactions, constraints, or conditions through which that influence occurs. Where local activity contributes to wider organisation, its contribution must likewise be established rather than inferred from its position within a hierarchy.
+
+**The explanatory extent required by a biological investigation is determined by its target and materially realised dependencies, not by a presumption that wider, finer-grained, or more integrative explanations are intrinsically superior.**
+
+## Viability, Perturbation, and Continuity
+
+The continuity of living organisation is closely related to the conditions under which its functioning can be maintained or re-established. APS distinguishes these conditions through the concept of viability.
+
+Viability is not identical to persistence. It identifies the system-relative conditions under which continued functioning remains possible, whereas organised persistence concerns the continuity of living organisation through change.
 
 Within APS:
 
 **Life is viability-oriented, constraint-closed organisation.**
 
-This organisation consists in the ongoing modulation of constraints through which a system actively maintains and re-establishes the conditions of its own persistence. Persistence concerns the continuation of this organisation through time, while Scale asks where that persistence-relevant organisation is realised. Neither viability nor persistence is thereby distributed automatically across every domain connected to a living system. Claims about viability, agency, normativity, or persistence must remain indexed to the organisation for which the relevant relations are established.
+Biological agency identifies the viability-oriented organisational activity through which living systems participate in maintaining or re-establishing the conditions of their continued functioning (Spencer 2026).
 
-## Persistence as Organisational Achievement
+These formulations distinguish the characteristic organisation of living systems, its activity, the conditions of its continued functioning, and its continuity through change. They do not identify separate biological components or imply that viability-oriented activity necessarily succeeds.
 
-The persistence of a living system is an achievement of organisation rather than the conservation of a fixed material state, a point that becomes particularly clear under perturbation. A living system can be displaced from an existing condition and nevertheless continue because its organisation modifies activity, repairs damage, restores constraints, reorganises relations, or establishes a new viable trajectory. Continuity can therefore be maintained through substantial transformation rather than through the preservation of an invariant state.
+Perturbation makes these distinctions particularly important. A living system can undergo a disturbance that alters its existing physiological or organisational condition. Continued functioning may depend upon compensatory regulation, repair, the regeneration of constraints, or more extensive organisational transformation.
 
-Homeorhesis captures an important aspect of this phenomenon by describing persistence in terms of an organised trajectory rather than repeated return to a fixed condition. APS places this insight within the broader problem of organised persistence. The explanatory target is not an abstract trajectory by itself but the materially realised organisation through which viable continuity is maintained despite transformation. Temporal analysis makes continuity through change explicit; Scale identifies the spatial and temporal extent across which the relevant organisation must be followed.
+In some circumstances, the previous condition can be restored. In others, continuity depends upon the establishment of a different viable condition. In still others, the organisation cannot recover.
 
-## Scale, Time, and Biological Significance
+Homeorhesis provides a useful conceptual resource for understanding continuity along a changing trajectory rather than exclusively in terms of return to a fixed state. Its relevance is especially apparent in development, where continued organisation can depend upon transformation rather than the conservation of an earlier condition.
 
-The relationship between Scale and time also matters when biological activity acquires significance for the living system. A change matters biologically because of its relation to viability, and the same environmental event can therefore have different consequences depending upon the organisation of the system, its current condition, its history, and the temporal possibilities opened or closed by that event. Biological significance need not, for this reason, be confined to an instantaneous local interaction.
+However, identifying a trajectory does not by itself explain its maintenance. The relevant biological explanation must establish the activities, constraints, and conditions through which the trajectory is sustained, modified, or disrupted.
 
-In organisms capable of integrating biological significance across time, present activity can be modulated in relation to temporally extended viability-relevant possibilities. This does not mean that Scale produces significance or cognition, nor does temporal extension by itself establish cognition. Scale instead helps delimit where the materially realised organisation relevant to the explanandum must be located. The explanatory requirements for agency, biological evaluation, cognition, and other organisational capacities must then be established independently rather than inferred merely from spatial or temporal extension.
+Process directs investigation towards how those activities contribute to continuity through change. Scale directs investigation towards the spatial and temporal extent across which the relevant relations must be followed.
+
+Neither establishes in advance that a particular activity contributes to persistence, that a perturbation will be accommodated, or that an organisation will remain viable.
+
+Evidence that an activity occurs must be distinguished from evidence that it contributes to maintaining or re-establishing living organisation.
+
+## Temporal Organisation and Biological Significance
+
+Temporal organisation also matters to the biological significance of events, conditions, and activities.
+
+Within APS, biological significance concerns their relevance relative to the viability of a living system. The same environmental event may therefore have different biological consequences depending upon the organisation of the system, its current condition, its history, and the possibilities for continued functioning that the event opens or closes.
+
+A consequence need not be immediate in order to be biologically significant. An environmental change may alter conditions that become consequential only after a delay, while a present biological activity may affect the possibilities available to an organism at a later stage of its development.
+
+This does not require the organism to detect, evaluate, interpret, or experience every condition that matters to its viability.
+
+Biological significance must therefore be distinguished from the organisation through which viability-relevant differences modulate activity and from the further organisational commitments associated with cognition.
+
+In systems capable of integrating biological significance across time, present activity may be organised relative to temporally extended viability-relevant possibilities. But temporal extension alone does not establish such integration, and the occurrence of a delayed response does not by itself establish cognition.
+
+Scale helps determine the spatial and temporal extent required to investigate these phenomena. It does not produce biological significance, evaluation, or cognition.
+
+The evidential requirements associated with each concept remain distinct. Claims about biological significance must establish viability-relevant consequences; claims about evaluation must establish the relevant modulation of biological activity; and claims about cognition require further evidence concerning the organisation of biological significance across time.
+
+The explanatory extent of an investigation cannot substitute for these evidential responsibilities.
 
 ## Developmental, Ecological, and Evolutionary Continuity
 
-Developmental, ecological, and evolutionary phenomena introduce explanatory targets extending beyond many immediate physiological processes. Development concerns organised transformation through an individual lifetime, ecological explanation can require organism–environment relations extending beyond organismal boundaries, and evolution concerns historical transformation across generations. These phenomena should not be collapsed into a single multiscale causal process, because their explananda and characteristic temporal extents differ and the biological organisation relevant to each must be established independently.
+Developmental, ecological, and evolutionary investigations illustrate why continuity through time cannot be treated as a single biological phenomenon operating at progressively wider scales.
 
-APS therefore does not infer that an ecological system or evolutionary lineage possesses the same viability-oriented organisation as an organism merely because organismal persistence depends upon environmental or historical relations. Nor does the existence of long-duration processes establish a wider agent encompassing the organisms involved. Scale instead asks:
+Development concerns organised transformation through an individual's lifetime. Its explanation may require the identification of relationships among activities occurring at different times and across different spatial extents. Developmental continuity does not require morphological or physiological invariance, but its explanation must establish the organisational relations through which transformation remains compatible with the continuity of the developing system.
 
-**Where is the organisation relevant to this particular explanandum realised, and across what spatial and temporal extents must it be followed?**
+Ecological explanation can require relations extending beyond organismal boundaries. Resource availability, environmental conditions, interactions with other organisms, and the modification of local environments can contribute materially to the continued functioning of living systems.
 
-This question allows developmental, ecological, and evolutionary relations to enter explanation where they are materially relevant without transferring organismal properties to wider domains without evidence.
+The explanatory relevance of these relations does not automatically establish that the wider ecological organisation constitutes a single biological agent or possesses the same viability-oriented organisation as the organisms participating in it.
 
-## Multiscale Temporality
+Evolutionary explanation concerns historical transformation across generations. Inheritance, variation, selection, and other evolutionary processes can help explain the origins and distribution of biological characteristics. Such historical explanations are distinguishable from explanations of how a particular organism currently maintains its organisation.
 
-Biological processes occur over markedly different temporal durations and spatial extents, and representing those differences can be useful when it clarifies the organisation relevant to an explanandum. Such representations should not, however, be interpreted as depicting independently acting biological scales, nor should arrows among domains be taken to mean that Scale itself mediates causal influence. The causal relations remain materially realised biological relations; Scale identifies their relevant explanatory extent.
+The historical conditions under which a biological activity evolved must not be conflated with the present organisational relations through which it contributes to continued functioning.
+
+Likewise, the continuity of an evolutionary lineage does not by itself establish that the lineage possesses the constraint-closed, viability-oriented organisation characteristic of an individual living system.
+
+These distinctions allow developmental, ecological, and evolutionary scholarship to contribute to explanations of biological persistence without transferring organisational properties indiscriminately among explanatory domains.
+
+The relevant question is not whether a phenomenon belongs to a higher or lower scale, but which materially realised relationships must be established to explain the particular continuity, transformation, or biological outcome under investigation.
+
+## Complementary Perspectives on Living Continuity
+
+The relationship among temporal organisation, Process, Scale, and organised persistence can be represented schematically, provided that the representation does not imply that analytic projections are themselves biological mechanisms.
+
+Biological activities occur over different durations and spatial extents. Their materially realised relations may contribute to the continuity of living organisation, but neither their duration nor their extent establishes that contribution.
+
+Where coordination occurs, it belongs to the biological organisation. Where continuity occurs, it is the continuity of that organisation. Process and Scale provide complementary explanatory perspectives through which the relevant activities and dependencies can be investigated.
 
 <div class="aps-diagram">
 
@@ -164,73 +269,118 @@ Biological processes occur over markedly different temporal durations and spatia
 
 <strong>Temporal Organisation, Scale, and Organised Persistence.</strong>
 
-Living systems maintain and re-establish their organisation through change. Temporal analysis makes this continuity explicit, while Scale identifies where persistence is organised across spatial and temporal extents. Agency, Process, and Scale provide complementary analytic perspectives on one viability-oriented, constraint-closed organisation rather than independently acting causes or levels.
+Living systems exhibit organisational continuity through material and functional change. Temporal analysis investigates the ordering, duration, and coordination of biological activity; Process investigates how continuity is maintained, reorganised, and transformed; and Scale investigates the spatial and temporal extents, and the relations among them, relevant to explaining that continuity. Agency, Process, and Scale are complementary analytic projections of living organisation rather than independently acting causes or levels.
 
 </p>
 
 </div>
 
-## Scale, Time, and the APS Triad
+Within APS, Agency, Process, and Scale distinguish three complementary explanatory responsibilities:
 
-The relation between Scale, time, and persistence becomes clearest within the APS explanatory architecture. APS distinguishes three analytic projections:
+- **Agency:** the viability-oriented organisational activity of living systems.
+- **Process:** how continuity is maintained, reorganised, and transformed despite change.
+- **Scale:** across what materially realised spatial and temporal extents, and through what relations among them, persistence is organised.
 
-- **Agency** concerns what living systems do.
-- **Process** concerns how continuity is maintained despite change.
-- **Scale** concerns where persistence is organised across spatial and temporal extents.
+These projections concern one viability-oriented, constraint-closed organisation. They do not constitute three components whose interaction produces persistence.
 
-These projections concern **one viability-oriented, constraint-closed organisation**. They are not three components whose interaction produces persistence, nor does Scale integrate Agency and Process across biological domains. Rather, the projections give different explanatory priority to different questions about the same materially realised living organisation. Agency foregrounds viability-oriented organisational activity, Process foregrounds continuity through change, and Scale foregrounds the spatial and temporal extent across which that persistence is organised.
+Organised persistence is therefore not an emergent product of an interaction among Agency, Process, and Scale. It identifies the continuity of the living organisation that these projections help investigators explain.
 
-Organised persistence is therefore not an emergent product of an Agency–Process–Scale interaction. It is the continuity of the living organisation that these analytic projections allow biology to investigate from complementary explanatory perspectives.
+## Explanatory and Evidential Responsibilities
 
-## Implications for Biological Explanation
+Distinguishing temporal organisation, Process, Scale, viability, and organised persistence provides a means of clarifying what a biological explanation must establish.
 
-Bringing Scale and temporal continuity together has several consequences for biological explanation. Biological persistence cannot be understood simply as material endurance because the relevant organisation is continually enacted and re-established, and the spatial and temporal boundaries of an explanation cannot always be assumed in advance. Those boundaries must instead be established from the explanandum and from the materially realised dependencies relevant to it.
+An explanation of continuity through change must identify what continues, what changes, and the organisational relations through which continuity is accomplished. Where temporal organisation matters, the relevant timing, ordering, duration, or coordination must be specified. Where explanatory extent matters, the material dependencies requiring investigation across particular spatial or temporal extents must be established.
 
-Extending an explanation across more domains likewise does not automatically increase explanatory adequacy. A local explanation may be sufficient, while a more extended explanation is warranted only where additional relations make an explanatory difference to the target. For the same reason, spatial structure and spatial extent must not be conflated. Material spatial organisation can contribute causally or constitutively to biological phenomena; Scale identifies the explanatory extent across which such organisation is relevant.
+These distinctions can help prevent several explanatory conflations: treating continuity as its own explanation, identifying temporal duration with temporal organisation, confusing spatial structure with explanatory Scale, or attributing causal efficacy to an analytic projection.
 
-Finally, differences among spatial and temporal extents do not establish a hierarchy of biological causation. Where wider organisation affects local activity, explanation must identify the materially implemented constraints and relations through which local conditions are altered. A wider domain does not supersede local causation merely by being wider.
+They can also clarify the relationship between established biological explanations and the questions articulated through APS.
 
-## Explanatory Architecture
+Processual biology provides accounts of identity, transformation, and persistence. Organisational biology investigates the dependencies through which living organisation is maintained. Spatial and mechanistic explanations identify material relationships that contribute to particular biological phenomena. Scholarship on biological levels provides resources for investigating composition, organisation, and explanatory relationships.
 
-### Central Question
+APS does not establish an explanatory advance merely by bringing these resources into a common vocabulary.
 
-**How does materially realised living organisation maintain continuity through time, and across what spatial and temporal extents must that organisation be identified to explain its persistence?**
+Where an established account already identifies the relevant continuity, temporal organisation, material dependencies, and explanatory extent, redescribing that account in APS terms does not by itself constitute additional biological explanatory gain.
 
-### Architectural Role
+A stronger contribution would require demonstrating that the APS distinctions help identify a consequential dependency, resolve an explanatory ambiguity, improve the specification of a biological target, or support an investigation that is otherwise inadequately structured.
 
-This Synthesis article connects organised persistence with temporal continuity and the APS projection of Scale. It does not establish Scale as an additional biological mechanism or treat time and Scale as co-constitutive components of living organisation. Temporal analysis concerns the continuity and transformation through which organisation persists, while Scale concerns where that persistence is organised across spatial and temporal extents. The biological organisation itself performs the causal, regulatory, and coordinative work.
+Such contributions must be assessed against the strongest relevant established explanations, with the possibility that APS provides conceptual clarification without additional biological explanatory power.
 
-### Dependency on the Core Scale Article
+The relationship between the APS explanatory grammar and biological investigation is reciprocal. APS provides conceptual resources through which biological questions and evidential responsibilities can be clarified, while biological investigation remains a source of conceptual innovation, correction, and revision.
 
-The meaning of Scale used here is governed by the Core Scale article:
-
-**Scale is the analytic projection concerned with where persistence is organised across spatial and temporal extents.**
-
-Accordingly, this Synthesis article does not use Scale to denote an ontological level, a causal domain, a coordinating mechanism, a spatial structure, or an independently acting dimension of life. Material organisation can extend across multiple spatial and temporal extents without Scale itself becoming a material component of that organisation.
-
-### Spatial-Organisation Comparator
-
-Hermida and Ladyman (2026) provide a contemporary account of the biological importance of materially realised spatial structure. Their analysis helps clarify why position, configuration, boundary, orientation, and physical interaction can matter directly to biological organisation, but APS Scale should not be substituted for those material relations. Where spatial organisation itself explains the target, describing its extent in APS Scale terms does not by itself constitute additional explanatory gain. Any stronger APS contribution requires target-matched comparison.
-
-### Position Within APS
-
-The article therefore synthesises three closely connected questions without collapsing them:
-
-**What persists?**  
-Viability-oriented, constraint-closed organisation.
-
-**How does it persist?**  
-Through ongoing organisational activity that maintains and re-establishes continuity despite change.
-
-**Where is that persistence organised?**  
-Across the spatial and temporal extents established by the organisation relevant to the explanandum.
-
-Agency, Process, and Scale make different aspects of this single explanatory architecture explicit.
+The distinctions developed here are therefore available for critical examination rather than exempt from revision.
 
 ## Conclusion
 
-Life exists through organised continuity. Living systems persist not because their material components remain unchanged, but because their organisation is continually enacted, maintained, modified, and re-established through time. That organisation is materially realised through processes, structures, constraints, boundaries, interactions, and environmental relations whose relevant spatial and temporal extents differ with the biological explanandum.
+Living systems persist through organised continuity rather than material constancy. Their organisation can continue despite extensive changes in its constituents, activities, functional states, and environmental relationships.
 
-Time makes the continuity and transformation of living organisation explicit, while Scale makes its relevant extent explicit. Neither performs the causal work of persistence; living organisation does. APS therefore does not explain persistence as the product of interacting scales or as the outcome of independently acting Agency, Process, and Scale components. It explains one viability-oriented, constraint-closed organisation through complementary analytic projections.
+Explaining that continuity requires more than establishing that a system remains present through time. It requires identifying the materially realised activities, constraints, and dependencies through which its organisation is maintained, reorganised, or re-established, together with the conditions under which continuity fails.
 
-**Life persists through organised continuity; Process asks how that continuity is maintained despite change, and Scale asks where that persistence is organised across spatial and temporal extents.**
+Temporal organisation concerns the timing, duration, ordering, and coordination of biological activity. Process investigates how continuity is accomplished despite change. Scale investigates across what spatial and temporal extents, and through what relations among them, persistence is organised.
+
+These explanatory responsibilities are complementary without constituting separate biological components or prescribing a universal hierarchy of explanation.
+
+The spatial and temporal extent required for a biological investigation must be established from its target and relevant organisational dependencies. Neither a wider explanatory extent nor a more elaborate conceptual representation guarantees a better explanation.
+
+The contribution proposed by APS is to make these explanatory responsibilities explicit while preserving the legitimacy of established biological scholarship and remaining accountable to biological evidence.
+
+**Organised persistence identifies the continuity of living organisation through change. Temporal organisation concerns the materially realised ordering of biological activity. Process asks how continuity is accomplished, and Scale asks across what extents and through what relations that continuity is organised.**
+
+## Explanatory Architecture
+
+### Central Explanatory Question
+
+How does living organisation maintain continuity through material and functional change, and how do temporal organisation and explanatory extent contribute to understanding that continuity?
+
+### Explanatory Role
+
+This Synthesis article connects the explanatory responsibilities of Organised Persistence, Process, Scale, and Viability.
+
+Its distinctive concern is the relationship between temporal organisation, continuity through change, and the spatial and temporal extent required for biological explanation.
+
+It does not redefine the foundational APS concepts or introduce time, Process, or Scale as additional biological mechanisms.
+
+### Preceding Explanatory Dependencies
+
+The article draws upon the distinction between living organisation, biological agency, viability, and organised persistence established in their principal treatments.
+
+It also depends upon the distinction between materially realised biological processes and Process as an analytic projection, and between physical scale, spatial organisation, and Scale as an analytic projection.
+
+These are dependencies of the present explanatory argument. They do not establish a universal hierarchy of biological organisation or prescribe a compulsory sequence of scientific investigation.
+
+### Subsequent Explanatory Developments
+
+The distinctions developed here support more specific investigations of temporal organisation, developmental continuity, physiological regulation, perturbation and recovery, ecological dependencies, and evolutionary transformation.
+
+They also help clarify the temporal and organisational requirements of biological significance, evaluation, and cognition without inferring those capacities merely from the duration or spatial extent of biological activity.
+
+Such developments require their own biological evidence and explanatory commitments.
+
+### Related Explanatory Questions
+
+The article is closely related to questions concerning biological identity, organisational continuity, constraint closure, viability, homeorhesis, biological levels, observational resolution, and the explanatory significance of spatial structure.
+
+These relationships distinguish complementary concerns rather than interchangeable concepts.
+
+The relationship between the APS account and established processual, organisational, mechanistic, and spatial explanations remains subject to target-matched scholarly and empirical comparison.
+
+### Position Within APS
+
+Organised persistence identifies the continuity of living organisation through change.
+
+Biological agency identifies its viability-oriented organisational activity, while viability identifies the conditions under which continued functioning can be maintained or re-established.
+
+Process investigates how continuity is accomplished. Scale investigates the materially realised spatial and temporal extents, and the relations among them, relevant to explaining that continuity.
+
+Temporal organisation belongs to the biological organisation being investigated rather than constituting an additional analytic projection alongside Agency, Process, and Scale.
+
+These distinctions concern one materially realised living organisation.
+
+### Integration Within the APS Corpus
+
+This article integrates the principal treatments of Organised Persistence, Process, Scale, Viability, and Biological Organisation with the APS accounts of temporal organisation and explanatory architecture.
+
+Its conceptual formulations are governed by the corresponding canonical glossary entries and developed in relation to established biological and philosophical scholarship.
+
+It contributes to the wider APS explanatory grammar by distinguishing the continuity requiring explanation, the organisation through which continuity is accomplished, and the extent required for its investigation.
+
+Its comparative usefulness remains open to scholarly and empirical assessment.

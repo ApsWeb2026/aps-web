@@ -66,9 +66,9 @@ references:
 
 **Where This Article Fits**
 
-This article provides the principal APS treatment of Process, the analytic projection concerned with how continuity is maintained, reorganised, and transformed despite change. It develops the dynamic explanatory responsibility associated with [Organised Persistence](/articles/persistence-organised-continuity-through-time/) and distinguishes Process from the materially realised biological processes through which living organisation is maintained.
+*This article provides the principal APS treatment of Process, the analytic projection concerned with how continuity is maintained, reorganised, and transformed despite change. It develops the dynamic explanatory responsibility associated with [Organised Persistence](/articles/persistence-organised-continuity-through-time/) and distinguishes Process from the materially realised biological processes through which living organisation is maintained.*
 
-The article situates APS within the intellectual traditions of process philosophy, systems biology, biological autonomy, contemporary processual biology, and mechanistic explanation. Its central commitment is that the processual character of living organisation can be investigated without requiring process ontology as a metaphysical foundation. Together with the principal treatments of Agency and [Scale](/articles/scale-how-life-is-coordinated-across-space-and-time/), it establishes the complementary, target-sensitive explanatory projections through which APS investigates living organisation.
+*The article situates APS within the intellectual traditions of process philosophy, systems biology, biological autonomy, contemporary processual biology, and mechanistic explanation. Its central commitment is that the processual character of living organisation can be investigated without requiring process ontology as a metaphysical foundation. Together with the principal treatments of Agency and [Scale](/articles/scale-how-life-is-coordinated-across-space-and-time/), it establishes the complementary, target-sensitive explanatory projections through which APS investigates living organisation.*
 
 ## Introduction
 
