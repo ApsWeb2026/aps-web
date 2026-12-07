@@ -40,7 +40,7 @@ relatedGlossaryTerms:
   - viability
   - constraint-closure
   - temporal-organisation
-  - hierarchy
+  - levels-of-organisation
   - resolution
   - mechanism
   - biological-explanation
