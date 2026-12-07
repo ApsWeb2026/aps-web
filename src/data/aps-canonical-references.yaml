@@ -10481,3 +10481,45 @@ references:
     status: verified
     authority: SpringerLink / Birkhäuser
     verifiedDate: '2026-12-07'
+- id: wiens-1989-spatial-scaling-ecology
+  type: journal-article
+  authors: Wiens, J. A.
+  year: 1989
+  title: Spatial Scaling in Ecology
+  journal: Functional Ecology
+  volume: '3'
+  issue: '4'
+  pages: 385–397
+  doi: 10.2307/2389612
+  verification:
+    status: verified
+    authority: JSTOR published article / Montana State University
+    verifiedDate: 2026-12-07
+- id: levin-1992-pattern-scale-ecology
+  type: journal-article
+  authors: Levin, S. A.
+  year: 1992
+  title: 'The Problem of Pattern and Scale in Ecology: The Robert H. MacArthur Award Lecture'
+  journal: Ecology
+  volume: '73'
+  issue: '6'
+  pages: 1943–1967
+  doi: 10.2307/1941447
+  verification:
+    status: verified
+    authority: Ecological Society of America / Wiley / Princeton University
+    verifiedDate: 2026-12-07
+- id: craver-bechtel-2007-top-down-causation
+  type: journal-article
+  authors: Craver, C. F., & Bechtel, W.
+  year: 2007
+  title: Top-down Causation Without Top-down Causes
+  journal: Biology & Philosophy
+  volume: '22'
+  issue: '4'
+  pages: 547–563
+  doi: 10.1007/s10539-006-9028-8
+  verification:
+    status: verified
+    authority: Published Springer article / Washington University
+    verifiedDate: 2026-12-07

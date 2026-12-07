@@ -1,215 +1,448 @@
 ---
 date: 2026-04-09
-title: "Scale — How Life Is Coordinated Across Space and Time"
+title: "Scale — The Spatial and Temporal Extents of Biological Organisation"
 slug: "scale-how-life-is-coordinated-across-space-and-time"
 type: article
-abstract: "This article explains Scale in APS as the analytic projection concerned with where persistence is organised across spatial and temporal extents. It distinguishes Scale from physical size, explanatory hierarchy, and materially realised spatial structure while showing why biological explanation must identify the extents across which living organisation is maintained."
+abstract: >
+  Biological organisation is materially realised across spatial and temporal
+  extents, but the extent required for biological explanation cannot be
+  determined from physical size, conventional levels of organisation, or
+  observational resolution alone. APS defines Scale as the analytic projection
+  concerned with the spatial and temporal extents, and the relations among them,
+  through which persistence is organised. Drawing on hierarchy theory,
+  ecological scale research, mechanistic philosophy, organisational biology,
+  and contemporary levels scholarship, this article distinguishes the material
+  organisation of living systems from the explanatory representations through
+  which that organisation is investigated. Scale neither replaces biological
+  levels with interacting scales nor requires every biological explanation to
+  be multiscale. Its explanatory responsibility is to establish the extent
+  required by the biological explanandum and its materially realised
+  dependencies.
 status: canonical
-revised: 2026-11-11
+revised: 2026-12-07
 cluster: conceptual-foundations
 role: core
 keyPoints:
-  - "Scale is the APS analytic projection concerned with where persistence is organised across spatial and temporal extents."
-  - "Scale is not physical size, an explanatory level, or an independently acting causal domain."
-  - "Material spatial structure can be constitutive of biological organisation without being identical to Scale as an APS explanatory projection."
-  - "Biological organisation is materially realised across spatial and temporal extents, and explanatory claims must be warranted at the extents to which they apply."
-  - "Agency, Process, and Scale are analytic projections of one viability-oriented, constraint-closed organisation rather than independent causes, levels, or components."
-
+  - "Scale is the analytic projection that asks across what materially realised spatial and temporal extents, and through what relations among them, persistence is organised."
+  - "Physical scale, spatial organisation, observational resolution, biological levels, and APS Scale are distinguishable explanatory concerns."
+  - "APS does not replace biological levels with an ontology of interacting scales."
+  - "The spatial and temporal extent required for explanation depends on the explanandum and its materially realised dependencies."
+  - "Biological properties must be attributed only to the organisation for which the relevant evidence is available."
+  - "Wider, finer-grained, or more integrative explanations are not intrinsically superior."
+  - "Agency, Process, and Scale are complementary analytic projections of one viability-oriented, constraint-closed organisation."
 relatedGlossaryTerms:
   - scale
   - process
   - biological-organisation
+  - biological-agency
+  - organised-persistence
   - persistence
+  - viability
   - constraint-closure
+  - temporal-organisation
+  - hierarchy
+  - resolution
+  - mechanism
   - biological-explanation
-
 relatedArticles:
-  - description-explanation-and-definition-in-biology
+  - levels-vs-scale-why-biological-organisation-is-not-hierarchical
+  - why-aps-is-not-hierarchical
+  - scale-time-persistence
+  - temporal-organisation-and-organised-persistence
   - what-does-aps-mean-by-an-analytic-projection
-
+  - description-explanation-and-definition-in-biology
 references:
-  - hermida-ladyman-2026-spatial-structure-biology
+  - simon-1962-complexity
+  - wimsatt-1974-reductive-explanation
+  - eldredge-1985-unfinished-synthesis
+  - salthe-1985-evolving-hierarchical-systems
+  - wiens-1989-spatial-scaling-ecology
+  - levin-1992-pattern-scale-ecology
+  - craver-2007-explaining-the-brain
+  - craver-bechtel-2007-top-down-causation
+  - noble-2012-biological-relativity
+  - montevil-mossio-2015-closure-constraints
+  - nicholson-dupre-2018-everything-flows
   - durant-et-al-2019-bioelectric-planarian-polarity
+  - brooks-difrisco-wimsatt-2021-levels-of-organization
+  - brooks-baedke-2023-biological-agency-without-levels
+  - mcmillen-levin-2024-collective-intelligence
+  - hermida-ladyman-2026-spatial-structure-biology
+  - spencer-2026-agency-defining-activity-life
+  - brooks-petino-zappala-ressl-2026-leveling-biological-systems
 ---
 
-**Where this article fits:** 
+**Where This Article Fits**
 
-*This Core article establishes the meaning and explanatory role of Scale within APS. Scale asks where persistence is organised across spatial and temporal extents. It does not introduce an additional biological mechanism, causal level, or component of living organisation. Material spatial relations can themselves contribute constitutively to biological organisation; Scale provides the analytic projection through which the spatial and temporal extent of that organisation becomes the target of analysis.*
+*This Core article establishes the meaning, intellectual foundations, and explanatory responsibilities of Scale within APS. It complements the account of living organisation developed in [Biological Organisation — How Living Systems Sustain Themselves](/articles/biological-organisation/) and the treatment of continuity developed in [Organised Persistence](/articles/persistence-organised-continuity-through-time/). Its distinction between Scale and conventional levels of organisation is developed further in [Levels vs Scale — Why Biological Organisation Is Not Hierarchical](/articles/levels-vs-scale-why-biological-organisation-is-not-hierarchical/).*
 
 ## Introduction
 
-Biological organisation is materially realised across space and time. Molecules interact within cells; cellular structures occupy particular positions and orientations; cells form tissues whose organisation depends upon boundaries, geometries, local environments, and material relations. Organisms, in turn, maintain their activity through processes distributed across different spatial extents and temporal durations. Biology often describes such differences using terms such as level, hierarchy, size, resolution, or scale. These descriptions can be useful, but they do not by themselves explain how living organisation persists.
+Biological organisation is materially realised across space and time. Molecular interactions occur within particular physical environments; cellular activities depend upon boundaries, configurations, and local conditions; tissues develop through spatially distributed interactions; and organisms maintain their activity through relations extending across different spatial extents and temporal durations. Development, ecological interaction, inheritance, and evolutionary transformation introduce further questions concerning the extent over which biological phenomena must be investigated.
 
-APS uses **Scale** in a more specific explanatory sense:
+Biologists have long recognised that the organisation relevant to an explanation cannot always be identified at a single observational resolution or within a predetermined domain of investigation. The intellectual problem is therefore not whether scale matters to biology, but how the relevant spatial and temporal extent of an explanation should be established.
 
-**Scale is the analytic projection concerned with where persistence is organised across spatial and temporal extents.**
+APS addresses this problem through Scale:
 
-Scale therefore does not designate a separate entity or causal domain within a living system, nor is it simply another name for spatial structure. The explanatory object remains one viability-oriented, constraint-closed organisation. Scale makes explicit the spatial and temporal extents across which the organisation relevant to a particular biological explanandum is materially realised and maintained.
+**In APS, Scale is the analytic projection that asks across what materially realised spatial and temporal extents, and through what relations among them, persistence is organised.**
 
-## Scale Beyond Levels
+Scale does not introduce an additional biological mechanism, causal domain, or component of living organisation. It identifies an explanatory responsibility concerning the extent across which the organisation relevant to persistence must be investigated.
 
-Biology frequently organises phenomena into familiar domains such as molecular, cellular, tissue, organismal, population, ecological, and evolutionary, and nothing in APS requires abandoning those descriptions. The difficulty arises when descriptive divisions are treated as though they were independently acting causal levels, or when assigning a phenomenon to a level is taken to explain it. A molecule does not act because it belongs to a molecular level, a cell does not regulate because it occupies a cellular level, and an organism does not persist because organismal organisation occupies a higher position in a hierarchy. In each case, the relevant causal interactions are materially realised interactions among processes, structures, constraints, and environmental conditions.
+This responsibility is particularly important because the physical extent of a phenomenon, the resolution at which it is observed, its classification within a hierarchy, and the extent required for its explanation need not coincide.
 
-These relations can extend across spatial and temporal extents that do not correspond neatly to a single conventional level. APS therefore does not replace one hierarchy with another hierarchy called Scale. Instead, Scale asks:
+The argument developed here is that explanatory extent should be established from the biological target and its materially realised dependencies, rather than assumed from a predetermined hierarchy or a general preference for multiscale explanation.
 
-**Across what spatial and temporal extents is the organisation relevant to this explanandum actually realised?**
+## The Intellectual Foundations of Biological Scale
 
-This shifts explanatory attention from a presumed ordering of levels toward the organisation that must be identified in the biological case itself.
+Questions concerning the organisation of complex systems across space and time have a substantial intellectual history.
+
+Simon's (1962) analysis of complex systems emphasised the importance of hierarchical organisation and near-decomposability. Complex systems can often be investigated through relatively distinguishable subsystems because interactions within them may differ in strength or frequency from interactions extending beyond them. Such distinctions can make investigation tractable without requiring complete independence among the subsystems concerned.
+
+The explanatory usefulness of decomposition, however, depends upon the organisation of the system and the problem being investigated. A decomposition that is effective for one purpose may conceal dependencies important to another.
+
+Wimsatt (1974) examined the functional character of reductive explanation, while Eldredge (1985) and Salthe (1985) developed hierarchical approaches to biological and evolutionary organisation. These traditions demonstrate that hierarchy has served not merely as a classificatory convenience but also as a substantive resource for investigating composition, interaction, evolutionary relationships, and the organisation of complex systems.
+
+Ecological research established a complementary set of problems. Wiens (1989) distinguished the grain and extent of ecological investigations, showing why the spatial framework of observation matters to the patterns and relationships detected. Levin (1992) examined the relationship between ecological pattern and process, emphasising the difficulties of explaining phenomena whose relevant processes operate across different spatial and temporal scales.
+
+These investigations established that the scale at which a phenomenon is observed can affect the patterns identified, the relationships inferred, and the mechanisms considered relevant. They also demonstrated why explanatory adequacy cannot generally be determined by adopting a single preferred scale of investigation.
+
+Mechanistic philosophy subsequently developed detailed accounts of how organised components and activities contribute to biological phenomena (Craver 2007). Craver and Bechtel (2007) examined the relationship between causal and constitutive explanation in discussions of interlevel influence, while Noble (2012) challenged the assumption that biological causation belongs to a privileged level.
+
+More recent scholarship has reconsidered the diversity of meanings and scientific uses associated with levels of organisation (Brooks et al. 2021, 2027). Alongside organisational and processual approaches to biology (Montévil & Mossio 2015; Nicholson & Dupré 2018), this literature provides substantial resources for understanding the relationships among material organisation, temporal continuity, explanatory decomposition, and scientific investigation.
+
+APS inherits these intellectual problems and resources. It does not claim to have discovered the explanatory importance of spatial and temporal extent. Its proposed contribution is to assign the determination of explanatory extent an explicit responsibility within a broader explanatory grammar of living organisation (Spencer 2026).
+
+## Scale as an Analytic Projection
+
+The distinction between materially realised organisation and the explanatory perspectives through which it is investigated is central to APS.
+
+Living systems occupy space and undergo change through time. Their structures, activities, processes, constraints, and environmental relationships have physical extents and durations. These are features of the biological organisation itself, independently of how investigators describe them.
+
+Scale, in the APS sense, is not identical to these material features. It is the analytic projection through which their explanatory relevance is investigated.
+
+Physical scale concerns the spatial and temporal extent of materially realised phenomena. APS Scale asks which of those extents, and which relations among them, are relevant to explaining the organisation under investigation.
+
+The distinction is analytic, not a denial of material reality. Scale does not create the organisation it investigates, and the material organisation does not acquire additional causal powers merely because it is described through Scale.
+
+The philosophical basis of this distinction is developed in [Living Reality and Biological Explanation — What Does APS Mean by an Analytic Projection?](/articles/what-does-aps-mean-by-an-analytic-projection/).
+
+Within APS, Agency, Process, and Scale are complementary analytic projections of one viability-oriented, constraint-closed organisation.
+
+- **Agency:** concerns what living systems do through viability-oriented organisational activity.
+- **Process:** concerns how continuity is maintained, reorganised, and transformed despite change.
+- **Scale:** concerns the spatial and temporal extents, and the relations among them, through which persistence is organised.
+
+These projections distinguish explanatory questions without dividing living organisation into independently constituted components.
+
+Scale does not coordinate biological activity. Nor does persistence arise from an interaction among Agency, Process, and Scale. The causal and coordinative work belongs to materially realised living organisation.
+
+## Scale, Resolution, and Levels of Organisation
+
+Several concepts commonly associated with scale perform different explanatory functions.
+
+**Physical scale** concerns the spatial and temporal extent of structures, processes, activities, and relationships. **Resolution** concerns the granularity at which phenomena are observed, measured, represented, or investigated. The ecological distinction between grain and extent illustrates why these dimensions should not be conflated (Wiens 1989).
+
+A phenomenon may be investigated at different resolutions without changing its physical extent. Conversely, phenomena extending over different spatial or temporal extents may be investigated at comparable resolutions.
+
+**Levels of organisation** can identify compositional relationships, relatively distinguishable systems, characteristic domains of investigation, or other forms of scientific partitioning. Their explanatory usefulness depends upon the particular meaning assigned to levels and the material organisation to which that meaning refers.
+
+Brooks, DiFrisco, and Wimsatt (2021) examine the diversity of these uses. Brooks, Petino Zappala, and Ressl (2027) develop a materially grounded account of biological levels and investigate how levels can scaffold scientific advances without requiring a universal, strictly nested hierarchy.
+
+APS recognises the importance of this scholarship. It does not reject levels simply because they are levels, nor does it deny that particular biological systems can exhibit materially realised hierarchical relationships.
+
+The difficulty arises when a useful representation is taken, without further evidence, to establish the causal or ontological organisation of the phenomenon represented.
+
+A cellular description, for example, may identify a legitimate domain of investigation. But assigning a process to that domain does not establish the boundaries of the organisation required to explain it. Nor does the existence of a wider domain establish that an explanation must include it.
+
+APS Scale asks a different question: across what spatial and temporal extent must the materially relevant organisation be investigated?
+
+Sometimes the required extent will correspond closely to a familiar level description. Sometimes it will cut across conventional partitions. Sometimes a relatively local explanation will be sufficient.
+
+**APS does not replace biological levels with an ontology of interacting scales.**
+
+Levels and Scale answer different explanatory questions. Their relationship is examined in greater detail in [Levels vs Scale — Why Biological Organisation Is Not Hierarchical](/articles/levels-vs-scale-why-biological-organisation-is-not-hierarchical/).
 
 <div class="aps-diagram">
 
 <a href="/assets/diagrams/conceptual-hierarchy.png" target="_blank" rel="noopener">
-
   <img
     src="/assets/diagrams/conceptual-hierarchy.png"
-    alt="From hierarchical levels to an APS Scale analysis concerned with where persistence is organised across spatial and temporal extents"
+    alt="Comparison of conventional biological levels with APS Scale analysis, distinguishing descriptive partitions from the spatial and temporal extents of materially realised organisation relevant to explanation."
     loading="lazy"
   />
-
 </a>
 
 <p class="aps-diagram-caption">
-
-<strong>From Hierarchical Levels to Scale Analysis.</strong>
-
-Conventional level descriptions can distinguish molecular, cellular, organismal, ecological, and evolutionary domains, but these labels do not themselves identify causal organisation. APS Scale asks where the organisation relevant to a biological explanandum is materially realised across spatial and temporal extents. Scale is therefore an analytic projection of living organisation rather than an additional causal layer; organised persistence may be one explanatory target of Scale analysis.
-
+  <strong>From Levels Representation to Scale Analysis.</strong>
+  Conventional level descriptions can support biological classification and investigation. APS Scale asks which materially realised spatial and temporal extents, and which relations among them, are required to explain the biological target. Scale neither abolishes useful level descriptions nor introduces a replacement hierarchy of biological reality.
 </p>
 
 </div>
 
-## Scale as an Analytic Projection
+## Spatial Structure and Biological Organisation
 
-Scale does not itself organise biological activity; living systems do. Their organisation is materially realised through processes, structures, boundaries, constraints, interactions, and environmental relations extending through space and time. Scale identifies the analytic projection through which the extent of that organisation is investigated. This distinction matters because statements such as “Scale coordinates activity” or “causation operates between scales” can inadvertently turn an analytic distinction into a causal entity. The philosophical status of this distinction is developed in [Living Reality and Biological Explanation — What Does APS Mean by an Analytic Projection?](/articles/what-does-aps-mean-by-an-analytic-projection/). That article explains how Scale can direct an investigator-selected explanatory question toward materially real spatial and temporal organisation without turning Scale itself into a biological level, causal domain, or division of reality.
+The distinction between spatial organisation and Scale deserves particular attention because spatial relationships can themselves contribute constitutively to biological phenomena.
 
-APS instead asks what materially implemented relations alter the conditions under which local activity occurs, how those relations are maintained, and across what spatial and temporal extents the resulting organisation must be analysed. A physiological process, for example, may depend upon molecular reactions, cellular organisation, tissue architecture, vascular relations, neural regulation, and organism–environment interaction. The explanatory task is not completed by saying that these processes occur at different scales; it requires identifying the organisation through which those materially realised relations contribute to continued functioning.
+Hermida and Ladyman (2026) argue that biological organisation often consists in, or depends upon, spatial structure together with physical interactions among the parts of biological systems. Position, configuration, shape, directionality, orientation, boundaries, and location can therefore be essential to understanding biological organisation.
 
-Scale tells us **where that organisation must be sought and delimited**.
+A membrane is not merely a collection of molecules. Its configuration and the relationships among its constituents contribute to the conditions under which selective exchange and other activities occur. Likewise, the organisation of a tissue cannot always be understood from the properties of its cells considered independently of their positions, orientations, and interactions.
 
-## Spatial Structure and Scale
+These spatial relationships belong to the materially realised organisation of the system. They are not supplied by Scale.
 
-The distinction between **spatial structure** and **Scale** is especially important. Hermida and Ladyman (2026) argue that biological organisation often consists in, or depends upon, spatial structure together with physical interactions among the parts of biological systems. Spatial features such as position, configuration, shape, directionality, orientation, boundaries, and location can therefore matter directly to biological organisation. APS does not redescribe these material spatial relations as Scale. A membrane boundary, the orientation of a cellular structure, the position of a signalling component, or the geometry of a tissue can contribute materially to what a biological system does; those relations belong to the organisation being explained.
+**Spatial organisation concerns materially realised biological relationships; Scale concerns the explanatory identification of the spatial and temporal extents across which the relevant organisation must be investigated.**
 
-**Scale is the analytic projection under which we ask where that organisation is realised across spatial and temporal extents.**
+Recognising the constitutive importance of spatial structure does not require rejecting physical or part-whole explanation. Hermida and Ladyman distinguish their criticism of genetic and molecular reductionism from physical and suitably spatially informed compositional explanation.
 
-The distinction can therefore be stated simply:
+APS is compatible with this distinction. Its concern is not to establish Scale as a rival to spatial, physical, mechanistic, or compositional explanation, but to clarify the extent across which the organisation relevant to a particular explanatory target must be identified.
 
-**Spatial organisation concerns materially realised biological relations. Scale concerns the explanatory identification of the extents across which organised persistence is realised.**
+Where spatially informed mechanistic explanation already establishes that organisation and its relevant extent, an APS Scale analysis may add no further explanatory content.
 
-The two are closely related, but they are not interchangeable. Recognising the constitutive importance of spatial structure also does not require APS to make a general claim against physical or part–whole explanation. Hermida and Ladyman explicitly distinguish their criticism of genetic and molecular reductionism from physical and suitably spatially informed part–whole explanation, and APS is compatible with that methodological caution. Its concern is not to establish Scale as a rival to physical, mechanistic, spatial, or compositional explanation, but to clarify what must be specified when the organisation relevant to persistence extends beyond the boundaries assumed by a more local description.
+## Material Relations Across Spatial and Temporal Extents
 
-## Coordination Across Spatial and Temporal Extents
+Biological organisation frequently involves relationships extending beyond the immediate locality of a process. Cellular activity may depend upon extracellular conditions, physiological regulation, tissue architecture, or environmental circumstances. Organismal activity may alter environmental conditions that subsequently influence the organism.
 
-Living organisation often depends upon relations realised across more than one spatial or temporal extent. Molecular processes operate within cellular structures, cellular activity occurs within tissue organisation, and physiological regulation depends upon materially realised relations distributed through an organism. Organismal activity likewise modifies and is modified by environmental conditions. None of these statements requires scales themselves to interact: the causal work is performed by the materially realised processes and constraints.
+Such relationships can make spatially or temporally extended organisation relevant to explanation. But difference of extent does not itself constitute a causal relationship.
 
-A wider organisational arrangement can alter local conditions because that arrangement is implemented through material relations that constrain the possibilities available to local activity. Conversely, local processes can modify the material organisation within which other processes occur. APS therefore avoids treating cross-scale influence as causation exercised by one level over another. The explanatory question is instead:
+Hierarchical descriptions sometimes encourage explanations in terms of top-down or bottom-up causation. Craver and Bechtel (2007) show how apparently interlevel effects can be understood through combinations of causal and constitutive relationships without invoking independently acting top-down causes.
 
-**Which materially realised relations connect the relevant activities, and across what spatial and temporal extents must those relations be followed to explain continued organisation?**
+Their account is particularly relevant to APS because it directs explanatory attention towards the organisation through which effects occur. Nevertheless, its distinction between intralevel causation and interlevel constitution belongs to a mechanistic account of levels. APS Scale addresses the complementary question of the spatial and temporal extent required to identify the relevant organisation.
 
-Persistence may depend upon such distributed coordination, but the coordination belongs to the living organisation. Scale identifies where that organisation is distributed.
+Noble's (2012) principle of biological relativity similarly challenges the assumption that causation belongs intrinsically to a privileged biological level. APS shares the rejection of predetermined causal privilege while requiring the relationships relevant to a particular explanation to be materially specified.
 
-Experimental studies of planarian regeneration provide an example of why the spatial and temporal extent of biological organisation matters to explanation. Durant et al. (2019) demonstrated that transient alteration of bioelectric conditions during the first three hours following amputation can change subsequent polarity-related gene expression and regenerative anatomy. The explanatory significance lies in the materially realised relations connecting early physiological states with later developmental outcomes, rather than in any causal action attributed to Scale itself. For APS, this case illustrates why identifying the relevant spatial and temporal extents can clarify the organisation being investigated, without establishing that APS provides a superior explanation to the underlying developmental and bioelectric mechanisms.
+Where wider organisation alters local activity, explanation should identify the conditions, interactions, or constraints through which that alteration occurs. Conversely, where local activity contributes to wider organisation, the relevant material relationships must be established.
 
-## Homeorhesis and Organised Persistence
+Expressions such as cross-scale coupling or cross-scale coordination can serve as convenient shorthand for materially realised relationships extending across different extents. They should not be understood as identifying causal interactions between scales themselves.
 
-Living organisation is not maintained by preserving an unchanged state. Material components turn over, structures change, development alters form, environmental conditions vary, and regulatory relations are repeatedly maintained, modified, and re-established. Homeorhesis can describe this persistence through an organised trajectory rather than through static constancy.
+**Scales do not cause, constrain, coordinate, or integrate biological activity. Materially realised organisation does.**
 
-Scale does not provide the continuity of such a trajectory. Rather, it asks across what spatial and temporal extents the materially realised organisation underlying that continuity must be tracked. A trajectory may therefore require explanation over seconds or years, within a cell or across an organism, depending upon the explanandum. What persists is the organisation; Scale identifies the extent over which that persistence is organised.
+Organisational approaches to biology provide further resources for identifying these relationships. Montévil and Mossio (2015), for example, investigate the distinction between processes and constraints, including the relevance of characteristic timescales to the identification of constraints and their organisational dependencies.
 
-## Scale and the APS Triad
+This illustrates how spatial and temporal extent can matter to the characterisation of biological organisation without establishing a universal requirement for multiscale constraint closure.
 
-Scale is one of three analytic projections through which APS organises biological explanation:
+The explanatory task is to establish which relationships are present, how they are materially realised, and whether their inclusion makes a difference to the explanandum.
 
-- **Agency** concerns what living systems do.
-- **Process** concerns how continuity is maintained despite change.
-- **Scale** concerns where persistence is organised across spatial and temporal extents.
+## Temporal Scale and Organised Persistence
 
-These are **analytic projections rather than components of reality**. They are not three independent mechanisms, three stages through which living systems pass, or biological levels, and persistence does not arise from their interaction. The explanatory object is one viability-oriented, constraint-closed organisation: Agency makes its activity explicit, Process makes its continuity through change explicit, and Scale makes the spatial and temporal extent of its organised persistence explicit.
+Scale concerns temporal as well as spatial extent.
 
-The three projections can therefore place different explanatory questions before the same biological case without dividing the living organisation into separate ontological dimensions.
+Living organisation is not maintained by preserving an unchanged material state. Components turn over, structures are renewed, regulatory relationships are maintained or re-established, and developmental processes transform the organisation itself.
 
-## Scale-Indexed Organisation
+Processual approaches to biology emphasise the importance of understanding organisms through their continuing activity and transformation rather than treating them simply as enduring material objects (Nicholson & Dupré 2018).
 
-Biological properties cannot automatically be transferred from one spatial or temporal extent to another. Evidence that a local process contributes to regulation does not establish that a larger aggregate is itself an agent; evidence that components exchange information does not establish cognition at every encompassing domain; and the persistence of an ecological or evolutionary pattern does not automatically establish that the ecological system, species, or lineage possesses the same organisational properties as a living organism.
+The concept of homeorhesis can help describe the maintenance or recovery of an organised trajectory rather than the preservation of a fixed state. Its relevance is especially apparent in development, where continuity may involve systematic transformation rather than the restoration of an earlier configuration.
 
-Scale therefore performs an important discriminatory role in explanation. Claims must be warranted for the organisation to which they are attributed and for the spatial and temporal extent over which that organisation is materially realised. This is particularly important for concepts such as:
+Scale does not provide the continuity of such a trajectory. It asks across what temporal and spatial extents the organisation relevant to that continuity must be investigated.
 
-- biological agency
-- normativity
-- cognition
-- semiosis
-- individuality
-- and organised persistence
+This distinguishes temporal scale from Process. Process concerns how continuity is maintained, reorganised, and transformed despite change. Scale concerns the extent and relationships across which that continuity is materially realised.
 
-Similarity across domains can justify comparison, but it does not by itself establish identity of biological organisation. Scale analysis therefore helps prevent the uncritical projection of explanatory concepts from one domain or extent to another.
+The distinction also matters when comparing physiology, development, inheritance, and evolution. These investigations frequently address different temporal extents, but their differences are not exhausted by duration.
 
-## Why Scale Matters
+Physiology may investigate the maintenance of functioning under changing conditions. Development concerns organised transformation during the history of an individual. Inheritance concerns the transmission and reconstruction of biological organisation across reproductive sequences. Evolution investigates historical changes in populations and lineages.
 
-Scale matters because biological explananda frequently depend upon organisation whose relevant boundaries cannot be assumed in advance. A local mechanism may be sufficient for one question, while another may require relations extending across cells, tissues, an organism, or organism–environment coupling. Still other questions concern developmental, ecological, or evolutionary phenomena whose spatial and temporal extents differ from those of organismal self-maintenance.
+These are distinguishable explananda, not merely different temporal scales of a single process.
 
-APS does not assume that every biological explanation must encompass the widest available extent, nor does it presume that a broader description is intrinsically more explanatory than a local one. The relevant extent is determined by the explanandum and by the materially realised dependencies required to explain it. Scale therefore helps clarify:
+A physiological mechanism need not be explained through its evolutionary history when the target concerns its immediate operation. Conversely, explaining the historical emergence of that mechanism may require evidence extending across generations and lineages.
 
-- why conventional level labels do not by themselves supply explanations;
-- where the organisation relevant to an explanandum is materially realised;
-- when a more local or more extended explanatory domain is required;
-- how spatial and temporal organisation contribute to biological persistence;
-- and why biological properties must be attributed only where the relevant organisation is established.
+Scale therefore provides no presumption in favour of the longest temporal account. The required duration depends upon the phenomenon being explained and the relationships necessary to account for it.
 
-Scale is therefore **target-sensitive**. More Scale is not more explanation; the relevant Scale is the spatial and temporal extent required by the explanatory target.
+## Scale, Mechanism, and Explanatory Sufficiency
+
+Mechanistic explanations identify organised components and activities that contribute to the production or maintenance of a phenomenon (Craver 2007). Their explanatory adequacy depends upon whether the mechanism identified accounts for the relevant target.
+
+APS does not regard mechanistic explanations as incomplete merely because they are relatively local. Nor does it assume that molecular, cellular, physiological, or organismal investigations must always be integrated into a wider explanatory account.
+
+The appropriate question is whether the boundaries of the proposed mechanism include the organisation required to explain the phenomenon.
+
+For one target, a relatively restricted set of molecular interactions may be sufficient. For another, those interactions may depend upon physiological conditions, tissue organisation, environmental relationships, or developmental history that must also be considered.
+
+The importance of additional context cannot be inferred simply from its existence. It must be established through its explanatory relevance.
+
+The methodological reasoning can be expressed through three related questions:
+
+- **Explanandum:** What biological phenomenon or relationship requires explanation?
+- **Materially relevant organisation:** Which activities, structures, constraints, and dependencies are necessary to account for it?
+- **Required explanatory extent:** Across what spatial and temporal extents must those relationships be investigated?
+
+These questions need not be answered in a fixed sequence. Biological investigation frequently proceeds iteratively, with discoveries about material organisation changing the specification of the explanandum or the extent considered relevant.
+
+Nevertheless, their distinction prevents the explanatory scope of an investigation from being determined solely by conventional disciplinary boundaries or a general preference for more extensive explanation.
+
+A wider explanation is warranted when the additional organisation makes an explanatory difference to the target. A finer-grained explanation is warranted when the additional detail resolves a relevant explanatory problem.
+
+**More extensive explanation is not necessarily better explanation.**
+
+## Scale-Indexed Biological Properties
+
+Scale also establishes an important responsibility concerning the attribution of biological properties.
+
+Evidence that a process contributes to regulation within a living system does not establish that the process is independently an agent. Evidence that cells coordinate their activity does not establish that every encompassing organisation possesses cognition. The persistence of a population, lineage, or ecological pattern does not establish that the organisation concerned possesses the same properties as an individual organism.
+
+Such attributions require evidence appropriate to the organisation and property under investigation.
+
+Brooks and Baedke (2023) examine biological agency without assuming that its occurrence or character can be determined from an entity's position within a hierarchy of organisation. Their discussion of the social amoeba *Dictyostelium discoideum* illustrates why changes in agential capacities cannot simply be equated with transitions between conventional levels.
+
+This is compatible with the APS definition of biological agency as viability-oriented organisational activity. The attribution of agency requires identification of the organisation whose activity is being investigated and the viability-relative character of that activity.
+
+It does not require the assumption that agency is necessarily multiscale.
+
+The same evidential caution applies to cognition, semiosis, normativity, individuality, and organised persistence. Evidence relevant to one property does not automatically establish another, and evidence concerning one organisation cannot automatically be transferred to another organisation merely because the two are materially related.
+
+Scale-indexed attribution therefore concerns the scope of an explanatory claim. It asks whether the property attributed has been established for the organisation, spatial extent, and temporal duration to which the claim applies.
+
+This responsibility is especially important when concepts developed through the investigation of organisms are extended to cellular collectives, ecological systems, populations, or lineages.
+
+Similarity may justify comparison. Material interaction may establish dependency. Neither alone establishes identity of biological organisation.
+
+## Investigating Scale: Biological Examples
+
+The explanatory importance of spatial and temporal extent can be illustrated through biological cases in which relatively local descriptions may omit relationships relevant to the phenomenon being investigated.
+
+### Planarian regeneration
+
+Experimental research on planarian regeneration demonstrates the importance of identifying relationships between early physiological conditions and subsequent developmental outcomes.
+
+Durant et al. (2019) investigated the role of early bioelectric signals in the regeneration of anterior-posterior polarity. Their experiments showed that transient alteration of bioelectric conditions during the first three hours following amputation could influence subsequent polarity-related gene expression and regenerative anatomy.
+
+The explanatory significance of these findings lies in the relationships connecting early physiological conditions with later developmental outcomes.
+
+An investigation restricted to the final regenerative anatomy would omit experimentally relevant earlier conditions. Conversely, identifying the early bioelectric alteration alone would not constitute a complete explanation of the subsequent regenerative process.
+
+The case therefore illustrates why the temporal extent of an explanation must be established from the relationships relevant to the target. It also illustrates the importance of distinguishing experimentally established dependencies from the fuller mechanisms through which their effects are realised.
+
+APS Scale provides a way of making these explanatory responsibilities explicit. The empirical findings and their developmental and bioelectric explanations, however, belong to the underlying biological research. The example does not establish that APS supplies a superior explanation.
+
+### Developmental compensation and collective organisation
+
+McMillen and Levin (2024) discuss flexible coordination among cells and tissues through the concept of collective intelligence. Their examples include developmental compensation in which craniofacial structures can reach a typical adult arrangement through altered developmental trajectories.
+
+Such cases raise questions concerning the organisation that permits local activity to contribute to wider developmental outcomes despite variation in the conditions under which development proceeds.
+
+From an APS perspective, the explanatory task is to identify the interactions, constraints, and dependencies that make this compensation possible, together with the spatial and temporal extent across which those relationships must be investigated.
+
+This does not require adopting collective intelligence as the explanation of the phenomenon or assuming that the organisation concerned is cognitive. Those claims carry additional explanatory and evidential responsibilities.
+
+The example illustrates how the determination of explanatory extent can be distinguished from the attribution of a particular biological property.
+
+### Ecological pattern and process
+
+Ecological investigations provide further examples of why observational extent and explanatory extent must be distinguished.
+
+Patterns of distribution or abundance may differ depending upon the grain and extent of observation. Processes that account for variation within a restricted locality may not account for patterns across a wider region, while relationships identified through aggregation may conceal locally important differences (Wiens 1989; Levin 1992).
+
+The relevant explanatory task is not necessarily to combine all available scales of observation. It is to establish which patterns require explanation and which processes and relationships account for them.
+
+These problems are already recognised within ecological scale theory. APS does not replace that scholarship. It incorporates the determination of explanatory extent into a broader set of questions concerning biological organisation, continuity, and the scope of explanatory claims.
+
+Together, these examples demonstrate the importance of explanatory extent. They do not demonstrate that APS has discovered previously unrecognised mechanisms or that its terminology necessarily improves established biological explanations.
+
+## Explanatory Responsibilities and Comparative Assessment
+
+The scholarly traditions considered here already provide sophisticated resources for investigating biological organisation across spatial and temporal extents.
+
+Hierarchy theory examines the organisation and decomposition of complex systems. Ecological scale research investigates the relationships among observational extent, grain, pattern, and process. Mechanistic philosophy examines the organisation of components and activities and the relationships between causal and constitutive explanation. Organisational and processual approaches investigate the relationships through which living systems maintain and transform their organisation.
+
+APS Scale should therefore be assessed against these established resources rather than against an impoverished alternative in which biological explanation is assumed to be rigidly hierarchical or exclusively molecular.
+
+The proposed APS contribution is architectural. It makes the determination of explanatory extent an explicit responsibility within an explanatory grammar that distinguishes biological activity, continuity, material organisation, and the conditions of continued functioning.
+
+Several evidential responsibilities follow.
+
+- **Specification of extent:** the relevant spatial and temporal extents should be identified in relation to the explanandum.
+- **Specification of material relationships:** differences of extent should not substitute for evidence of interactions, constraints, or dependencies.
+- **Justification of additional organisation:** extending an explanation should be warranted by the explanatory contribution of the additional relationships.
+- **Scope of attribution:** biological properties should be attributed only to the organisation for which the relevant evidence is available.
+- **Comparative assessment:** any proposed APS explanatory gain should be evaluated against the strongest established explanation of the same target.
+
+The final responsibility is particularly important. An APS analysis may clarify explanatory scope, reveal an overlooked dependency, distinguish previously conflated questions, or make explicit a relationship that an existing explanation leaves implicit.
+
+However, where established explanations already perform these tasks adequately, the APS formulation may provide a useful restatement without establishing an additional explanatory achievement.
+
+Where APS identifies a proposed dependency not established by existing research, that dependency requires independent investigation. Its identification within an explanatory grammar does not constitute evidence of its biological operation.
+
+The value of Scale as a comparative explanatory resource therefore remains open to investigation.
 
 ## Conclusion
 
-Scale is not size, hierarchy, or an independently acting biological level, nor is it identical to spatial structure. Material spatial relations can contribute constitutively to biological organisation: boundaries, positions, configurations, orientations, shapes, constraints, and physical interactions can all matter to how living systems function and persist. APS Scale asks a different but complementary explanatory question:
+Biological organisation is materially realised across space and time, but neither physical extent nor conventional levels of organisation determine in advance the extent required for biological explanation.
 
-**Where is the organisation through which persistence is maintained realised across spatial and temporal extents?**
+Scale, in APS, identifies the analytic projection through which the relevant spatial and temporal extents, and the relationships among them, are investigated.
 
-The answer must be established from the biological case rather than imposed by a predetermined hierarchy. Living organisation performs the causal and coordinative work; Scale makes its relevant extent explicit. Within APS, Scale therefore remains an analytic projection of one viability-oriented, constraint-closed organisation: the projection concerned with **where persistence is organised across spatial and temporal extents**.
+It is not physical size, observational resolution, spatial structure, a biological mechanism, or an independently acting causal domain. Nor does it replace useful descriptions of biological levels with a hierarchy of interacting scales.
 
+The explanatory responsibility of Scale is to establish where the organisation relevant to persistence is materially realised and how far that organisation must be investigated to account for the biological target.
+
+This responsibility complements Agency and Process without dividing living organisation into independent explanatory components. Agency concerns viability-oriented organisational activity; Process concerns continuity through change; Scale concerns the extent and relationships across which that continuity is organised.
+
+APS inherits substantial intellectual resources from hierarchy theory, ecological scale research, mechanistic philosophy, organisational biology, and processual approaches to living systems. Its proposed contribution is to integrate the determination of explanatory extent into an explicit explanatory grammar while preserving the legitimacy of established biological explanations.
+
+Whether this integration provides additional explanatory gain must be established through comparative investigation.
+
+**Scale identifies the extent required for explanation, not a preferred extent at which biological explanation should occur.**
 
 ## Explanatory Architecture
 
 ### Central Question
 
-Where is the organisation relevant to biological persistence realised across spatial and temporal extents, and what explanatory difference does identifying those extents make?
+Across what materially realised spatial and temporal extents, and through what relationships among them, is the organisation relevant to biological persistence realised, and what explanatory difference does identifying those extents make?
 
 ### Architectural Role
 
-This Core article establishes the APS meaning of **Scale**:
+This Core article establishes Scale as one of the three complementary analytic projections of living organisation within APS.
 
-**Scale is the analytic projection concerned with where persistence is organised across spatial and temporal extents.**
+Scale identifies the explanatory responsibility of determining the spatial and temporal extent required by a biological explanandum. It does not introduce an additional mechanism, causal domain, ontological dimension, or biological hierarchy.
 
-Scale is not a biological mechanism, causal level, spatial structure, or independent organisational dimension. Material organisation may include boundaries, configurations, spatial relations, constraints, interactions, trajectories, and environmental couplings. These belong to the biological system being investigated; Scale identifies their relevant explanatory extent.
+Its role is to distinguish materially realised organisation from the explanatory extent across which that organisation must be investigated.
 
 ### Preceding Explanatory Dependencies
 
-The account depends conceptually upon the APS definitions of Life, Biological Organisation, Organised Persistence, Agency, and Process. It also requires distinguishing materially realised spatial and temporal relations from the analytic projections through which those relations are investigated.
+The APS account of Scale draws upon several distinguishable conceptual commitments:
 
-These are conceptual dependencies, not claims of historical derivation or theoretical priority.
+- **Life:** viability-oriented, constraint-closed organisation.
+- **Biological organisation:** the materially realised relationships through which living systems maintain and re-establish conditions compatible with continued functioning.
+- **Organised persistence:** the continuity of living organisation through change.
+- **Biological agency:** viability-oriented organisational activity.
+- **Process:** the analytic projection concerned with how continuity is maintained, reorganised, and transformed despite change.
 
-### Subsequent and Related Explanatory Developments
+The account also requires distinguishing physical scale, spatial structure, observational resolution, and biological levels from Scale as an analytic projection.
 
-Scale provides an analytic perspective for investigating biological organisation across spatial and temporal extents, including development, physiological regulation, regeneration, ecological relations, and evolutionary processes.
+These are relationships of conceptual clarification, not claims of universal causal sequence, historical derivation, or explanatory priority.
 
-It does not require every biological explanation to be multiscale or establish explanatory priority for any particular spatial or temporal extent.
+### Subsequent Explanatory Developments
+
+Scale provides an analytic perspective for investigating the extent of materially realised organisation relevant to physiological regulation, development, regeneration, biological individuality, ecological relationships, inheritance, and evolutionary transformation.
+
+It also supports investigations of the scope of biological properties and the explanatory relevance of dependencies extending beyond relatively local mechanisms.
+
+These developments do not require every biological explanation to be multiscale or establish a preferred spatial or temporal extent.
 
 ### Related Explanatory Questions
 
-The principal related questions concern how materially realised spatial organisation contributes to biological phenomena, when an explanation requires relations extending beyond a local mechanism, and how explanatory claims should be restricted to the organisation for which evidence is available.
+The principal related questions concern the relationship between biological levels and explanatory extent, the constitutive importance of spatial structure, the relevance of observational resolution, and the circumstances under which materially realised relationships extending beyond a local boundary are required for explanation.
 
-Hermida and Ladyman (2026) provide an important contemporary comparator. They defend the constitutive explanatory importance of spatial structure in biology. Their account and APS Scale are not identical: they investigate how material spatial organisation contributes to biological phenomena, whereas APS Scale asks where persistence-relevant organisation is realised across spatial and temporal extents.
+Established hierarchy theory, ecological scale research, mechanistic philosophy, and contemporary levels scholarship provide important comparative resources.
 
-Where the approaches address the same explanatory target, APS cannot claim an additional contribution merely by redescribing the phenomenon in Scale terminology. Any proposed explanatory gain requires comparison with the strongest established explanation of that target.
+Where these approaches already establish the organisation and extent required by an explanandum, APS cannot claim an additional explanatory contribution merely by redescribing their findings in Scale terminology.
 
 ### Position Within APS
 
 **Life is viability-oriented, constraint-closed organisation.**
 
-Agency concerns what that organisation does, Process concerns how its continuity is maintained despite change, and Scale concerns where persistence is organised across spatial and temporal extents.
+Agency, Process, and Scale are complementary analytic projections of that organisation.
 
-These are analytically distinguishable projections of the same materially realised organisation, not independently acting components, causal domains, or levels of reality. Different biological questions may give different explanatory priority to activity, continuity, or extent without dividing the organisation itself.
+Agency concerns viability-oriented organisational activity. Process concerns how continuity is maintained, reorganised, and transformed despite change. Scale concerns the spatial and temporal extents, and the relationships among them, through which persistence is organised.
 
-### Where This Article Fits
+These projections distinguish explanatory responsibilities without constituting independent components, causal domains, or hierarchical levels of living reality.
 
-This Core article belongs to the Conceptual Foundations cluster. It establishes the meaning and explanatory limits of Scale within APS and complements the corresponding accounts of Agency, Process, Biological Organisation, and Organised Persistence.
+Different biological questions may assign different explanatory importance to activity, continuity, or extent without dividing the organisation itself.
 
-It provides a conceptual basis for subsequent applications of Scale while preserving the independence of established mechanistic, developmental, physiological, ecological, and evolutionary explanations wherever further integration is unnecessary.
+### Integration Within the APS Corpus
+
+This article establishes the principal scholarly treatment of Scale within the Conceptual Foundations cluster.
+
+It complements the accounts of Biological Organisation, Biological Agency, Process, Organised Persistence, Viability, and Constraint Closure by identifying the explanatory responsibility associated with spatial and temporal extent.
+
+The relationship between Scale and hierarchical representations is developed further in [Levels vs Scale — Why Biological Organisation Is Not Hierarchical](/articles/levels-vs-scale-why-biological-organisation-is-not-hierarchical/) and [Why APS Is Not Hierarchical](/articles/why-aps-is-not-hierarchical/).
+
+The temporal implications are developed in [Scale, Time, and Persistence](/articles/scale-time-persistence/) and [Temporal Organisation and Organised Persistence](/articles/temporal-organisation-and-organised-persistence/).
+
+Together, these resources establish a conceptual and methodological basis for investigating explanatory extent throughout the APS corpus without imposing a universal hierarchy, a compulsory multiscale methodology, or a presumption of comparative explanatory superiority.
