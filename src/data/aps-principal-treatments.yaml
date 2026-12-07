@@ -62,3 +62,19 @@ principalTreatments:
         slug: persistence-organised-continuity-through-time
       - collection: articles
         slug: aps-and-autonomy-theory
+
+  - concept: biological-organisation
+    principal:
+      collection: articles
+      slug: biological-organisation
+    relatedReading:
+      - collection: articles
+        slug: biological-explanation-and-organised-persistence
+      - collection: articles
+        slug: what-is-life-a-biological-question-revisited
+      - collection: articles
+        slug: constraint-closure-what-it-does-and-does-not-do
+      - collection: articles
+        slug: aps-and-autonomy-theory
+      - collection: articles
+        slug: persistence-organised-continuity-through-time

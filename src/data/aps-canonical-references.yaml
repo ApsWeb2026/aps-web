@@ -10415,3 +10415,16 @@ references:
     status: verified
     authority: Stanford University / bibliographic records
     verifiedDate: '2026-12-07'
+- id: ramirez-sosa-2026-affordances-development
+  type: journal-article
+  authors: Ramírez, M. N., & Sosa, R.
+  year: 2026
+  title: 'Affordances and Development: Distinguishing Ecological and Standard Evolutionary Psychology Approaches'
+  journal: Behavioral and Brain Sciences
+  volume: '49'
+  article-number: 'e76'
+  doi: 10.1017/S0140525X25103300
+  verification:
+    status: verified
+    authority: Cambridge University Press / PubMed
+    verifiedDate: 2026-12-07

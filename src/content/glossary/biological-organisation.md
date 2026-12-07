@@ -11,11 +11,13 @@ inBrief: "Biological organisation is the ongoing organisation through which livi
 status: canonical
 canonical: true
 canonicalLockDate: 2026-04-08
-revised: 2026-11-01
+revised: 2026-12-07
 cluster: conceptual-foundations
 
 seeAlso:
+  - life
   - biological-agency
+  - organised-persistence
   - constraint
   - constraint-closure
   - process
@@ -26,68 +28,116 @@ seeAlso:
   - function
 
 references:
-  - mossio-2023-organization-biology
-  - moreno-mossio-2015-biological-autonomy
-  - nicholson-dupre-2018-everything-flows
+  - kant-2000-critique-power-judgment
+  - bertalanffy-1968-general-system-theory
+  - maturana-varela-1980-autopoiesis-cognition
   - di-paolo-2005-autopoiesis-adaptivity
   - mossio-saborido-moreno-2009-functions
+  - moreno-mossio-2015-biological-autonomy
+  - montevil-mossio-2015-closure-constraints
   - bich-ruiz-mirazo-moreno-2016-regulation
+  - mossio-montevil-longo-2016-theoretical-principles-organization
   - green-batterman-2017-biology-meets-physics
+  - nicholson-dupre-2018-everything-flows
+  - bich-bechtel-2022-organization-needs-organization
+  - mossio-2023-organization-biology
   - spencer-2026-agency-defining-activity-life
 ---
 
-## Biological Organisation
+## Scholarly Origins and APS Usage
 
-Biological organisation is more than the arrangement of biological parts. Living systems are materially structured, but many of their apparently stable structures persist only because continuing activity produces, maintains, repairs, regulates, or replaces them. Organisation therefore concerns not simply what components are present, but the materially realised activities and dependencies through which continued functioning is maintained.
+The problem of biological organisation has a substantial intellectual history. Kant's account of natural purposes drew attention to the reciprocal relationships through which the parts of an organism participate in producing and sustaining the organised whole (Kant 1790/2000). This provided an influential philosophical formulation of a problem that continues to concern contemporary biology: how living systems maintain the conditions of their own existence through the activities and relationships of their constituent parts.
 
-This distinction does not oppose structure to organisation. Structures, mechanisms, and material components are indispensable. The point is that a structural description alone does not explain how a living system remains organised while its constituents, activities, and conditions change. Biological organisation must therefore be understood as ongoing organisation rather than as a static configuration.
+Organismic biology and general systems theory subsequently emphasised organised relationships, dynamic interactions, and the material openness of living systems (von Bertalanffy 1968). The theory of autopoiesis gave particular prominence to the networks of production through which living systems continually constitute and maintain themselves (Maturana and Varela 1980).
 
-## Constraint Closure and Viability
+Contemporary theories of biological autonomy have developed these insights through more precise accounts of organisational dependence, adaptivity, biological function, and self-maintenance (Di Paolo 2005; Mossio et al. 2009; Moreno and Mossio 2015). Montévil and Mossio (2015) characterise biological organisation through the closure of constraints, while Mossio et al. (2016) examine the theoretical significance of organisation for understanding biological stability and variation.
 
-Constraint closure identifies an important feature of living organisation. Biological constraints channel processes while depending upon other processes and constraints for the conditions of their own continued operation. Living systems are materially open to their environments, but relations among their constraints can nevertheless form mutually dependent organisation through which the system contributes to maintaining itself.
+The relationships between organisation, regulation, and mechanistic explanation have been further developed by Bich et al. (2016) and Bich and Bechtel (2022). Their work demonstrates the compatibility of organisational and mechanistic approaches: mechanisms can be investigated both for the phenomena they produce and for their contributions to maintaining the systems within which they operate.
 
-Constraint closure does not by itself exhaust the APS account of biological organisation. Living organisation is also viability-oriented. Changes in organisation are not biologically equivalent: some sustain or restore continued functioning, while others progressively undermine the conditions on which that functioning depends.
+Processual philosophy of biology provides a complementary intellectual context by emphasising the dynamic constitution and continuity of biological entities (Nicholson and Dupré 2018). The collection edited by Mossio (2023) further illustrates the diversity and theoretical maturity of contemporary research on biological organisation.
 
-This difference provides the basis of biological normativity in the limited sense relevant here. APS characterises it as **viability-relative asymmetry**. No conscious judgement, intention, or external evaluator is required.
+APS inherits this substantial scholarly tradition. It characterises living organisation as viability-oriented and constraint-closed and examines it through the complementary, target-sensitive analytic projections of Agency, Process, and Scale (Spencer 2026).
 
-## Organisation as Activity
+Its proposed contribution is not the discovery of biological organisation, self-maintenance, or organisational dependence, but an explanatory architecture for distinguishing and coordinating the biological questions associated with them. The comparative usefulness of this architecture remains open to investigation.
 
-Biological organisation is continually enacted through activity. Regulation, repair, compensation, reconstruction, metabolism, and other forms of biological activity contribute to maintaining or re-establishing the conditions under which the living system can continue.
+## Explanatory Significance
 
-**Biological agency is viability-oriented organisational activity.** Agency is therefore not an additional property attached to an otherwise complete biological organisation. It concerns what living systems do in enacting and sustaining that organisation.
+Biological organisation concerns more than the arrangement of biological parts. Living systems possess material structures, but many of these structures persist only because continuing activity produces, maintains, repairs, regulates, or replaces them.
 
-Organisation and organisational activity are analytically distinguishable but biologically inseparable: organisation identifies the continuing organisation of the living system, while agency identifies the present-tense activity through which that organisation is enacted.
+The explanatory question therefore concerns not only which components are present, but also how their activities and relationships contribute to the continued functioning of the system.
 
-## Agency, Process, and Scale
+Constraint closure identifies a particular form of organisational dependence. Constraints influence biological processes while depending upon other processes and constraints for the conditions of their continued operation. Where these dependencies form mutually sustaining relationships, they can contribute to maintaining the organisation within which they occur.
 
-APS examines biological organisation through three complementary analytic projections.
+Within APS, living organisation is also characterised as viability-oriented. Changes in organisation are not biologically equivalent: some sustain or restore the conditions of continued functioning, while others impair or destroy them. This difference provides the basis of biological normativity understood as viability-relative asymmetry, without requiring conscious judgement, intention, or an external evaluator.
 
-**Agency** concerns what living systems do.
+Regulation, repair, compensation, metabolism, and developmental reconstruction illustrate activities through which living organisation may be maintained, re-established, or transformed. Their contributions must nevertheless be established in particular biological circumstances. Regulation can fail, repair can be ineffective, and organisational change can undermine rather than sustain viability.
 
-**Process** concerns how continuity is maintained despite change.
+Development is especially instructive because biological continuity can require substantial changes in structure and organisation. The persistence of a developing organism need not depend upon the preservation of an earlier configuration. Continuity may instead be achieved through the regulated transformation of organisation.
 
-**Scale** concerns where persistence is organised across spatial and temporal extents.
+Biological organisation thus provides a common explanatory target to which molecular, mechanistic, physiological, developmental, ecological, and evolutionary investigations may contribute, without requiring their reduction to a single form of explanation.
 
-Agency, Process, and Scale are not components, independent causes, stages, or hierarchical levels. They are analytic projections of one viability-oriented, constraint-closed organisation. The distinctions belong to explanation; the organisation and activities they disclose are biologically real.
+## Conceptual Boundaries
 
-Biological dependencies may extend across different spatial and temporal extents, but this does not require higher or lower levels to act upon one another as independent causal domains. Cross-scale influence is materially implemented through constraints, boundary conditions, signals, interactions, resource distributions, histories, and other relations that alter the conditions under which biological activity occurs.
+Biological organisation is not synonymous with structure. This distinction does not diminish the importance of structures, components, or mechanisms. Rather, it identifies the additional question of how their materially realised activities and relationships contribute to continued functioning.
 
-## Biological Organisation and Organised Persistence
+Organisation is neither an abstract pattern detached from its material implementation nor an independent directing force acting upon biological mechanisms.
 
-Living systems persist despite continual material turnover, regulation, environmental change, and sometimes substantial transformation. Their persistence therefore cannot be identified with preservation of the same material constituents or an invariant structural configuration.
+Organisational closure does not imply material isolation. Living systems depend upon exchanges of matter and energy and upon environmental conditions that they do not necessarily produce or control. Environmental dependence alone, however, does not establish participation in mutually sustaining constraint relationships.
 
-APS uses **organised persistence** for continuity achieved through continuing organisation. Biological organisation is the viability-oriented, constraint-closed organisation through which this continuity is maintained and re-established; organised persistence characterises the continuity thereby achieved.
+Biological organisation must also be distinguished from biological agency. Organisation identifies the materially realised relationships through which living systems are constituted and maintained; agency identifies the viability-oriented activity through which living organisation is enacted. These are analytically distinguishable concerns within one materially realised biological organisation, not independently constituted components.
 
-This distinction is important. Organised persistence is not itself the definition of Life. The canonical formulation remains:
+Similarly, biological organisation must be distinguished from organised persistence. Organisation concerns the relationships and activities through which continuity is maintained or re-established; organised persistence identifies the continuity of living organisation through change.
+
+The general concept of biological organisation should not be identified exclusively with the particular characterisation adopted by APS. The canonical APS formulation remains:
 
 **Life is viability-oriented, constraint-closed organisation.**
 
-Living organisation persists because it is continually enacted, regulated, repaired, reconstructed, and, where necessary, transformed.
+This formulation establishes the APS theoretical characterisation of living organisation. It does not establish that every biological explanation must invoke constraint closure, viability, or organised persistence.
 
-## Summary
+Biological organisation is a central explanatory target within APS, not the universal target of biological explanation.
 
-Biological organisation is the ongoing viability-oriented, constraint-closed organisation through which living systems maintain and re-establish the conditions of their own persistence.
+## Conceptual Relationships
 
-It cannot be reduced to static structure, component lists, mechanical assembly, or an abstract pattern detached from material realisation. Its constraints and activities are materially implemented; its continuation depends upon viability-sensitive regulation and reconstruction; and its relevant dependencies may extend across spatial and temporal extents.
+Biological organisation connects several distinguishable explanatory concerns within APS.
 
-Agency, Process, and Scale provide complementary analytic projections of this same organisation: what living systems do, how continuity is maintained despite change, and where persistence is organised. The resulting continuity is organised persistence—persistence achieved through organisation rather than through material sameness or structural invariance.
+- **Life:** What characterises living organisation?
+- **Organised Persistence:** What continuity is maintained through biological change?
+- **Viability:** Under what conditions can living organisation continue to function?
+- **Constraint:** How are the possibilities available to ongoing activity selectively altered?
+- **Constraint Closure:** How are the conditions of constraint operation reciprocally maintained?
+- **Normativity:** How do conditions and activities differ in their consequences for viability?
+- **Function:** What contribution does a structure, process, or activity make within living organisation?
+
+Agency, Process, and Scale provide complementary, target-sensitive analytic projections through which this organisation can be investigated.
+
+- **Agency:** What viability-oriented organisational activity do living systems exhibit?
+- **Process:** How is continuity maintained, reorganised, and transformed despite change?
+- **Scale:** Across what spatial and temporal extents, and through what relations among them, is persistence organised?
+
+These projections are not independent causes, biological components, successive stages, or hierarchical levels. The distinctions belong to explanation, while the activities, structures, processes, and dependencies they disclose are materially realised.
+
+Relations across spatial and temporal extents require specification of the interactions, constraints, boundary conditions, and other dependencies through which they occur. Research on multiscale biological modelling provides a complementary context for examining the relationships among explanatory descriptions at different scales (Green and Batterman 2017).
+
+Differences of scale alone do not establish causal coupling. Where cross-scale relationships are invoked, their material implementation and explanatory relevance must be established.
+
+These conceptual relationships identify complementary explanatory responsibilities rather than a universal hierarchy of biological or explanatory dependence.
+
+## Evidential Responsibility
+
+Identifying biological organisation requires more than recognising an arrangement of components or observing that a system persists.
+
+An organisational explanation must identify the relevant activities, structures, constraints, and dependencies and establish their contributions to the phenomenon under investigation.
+
+Claims about viability orientation require evidence relating organisational activity to identifiable conditions of continued functioning. Claims about constraint closure require evidence of mutually sustaining constraint relationships. Neither follows automatically from the observation of biological continuity.
+
+Perturbation, regulatory failure, repair, and developmental disruption can help distinguish consequential organisational dependencies from relationships that merely accompany continued functioning. Their interpretation nevertheless depends upon the biological circumstances, the specificity of the intervention, and the explanatory claim being investigated.
+
+The explanatory adequacy of an organisational account depends upon the mechanisms and dependencies actually established. In some circumstances, an existing mechanistic or physiological explanation may be sufficient without additional organisational analysis.
+
+Three questions must therefore remain distinguishable: whether the proposed organisational relationships exist, whether they explain the biological phenomenon under investigation, and whether the APS explanatory architecture provides an identifiable improvement over established accounts.
+
+The canonical APS characterisation of living organisation constitutes a theoretical commitment. Its empirical adequacy, operational applicability, and comparative explanatory usefulness require appropriate evidence and assessment against the strongest relevant existing explanations.
+
+## Key Point
+
+**Biological organisation identifies the materially realised relationships through which living systems maintain and re-establish the conditions of their continued functioning; biological agency identifies the viability-oriented activity through which this organisation is enacted, and organised persistence identifies its continuity through change.**

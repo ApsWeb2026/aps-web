@@ -145,8 +145,8 @@
     "lockedSince": "2026-05-16"
   },
   "glossary/biological-organisation": {
-    "hash": "f6f27a6cdc5deb1e",
-    "revised": "2026-11-01",
+    "hash": "75db329be7efd23f",
+    "revised": "2026-12-07",
     "lockedSince": "2026-04-08"
   },
   "glossary/evolution": {
@@ -2105,8 +2105,8 @@
     "lockedSince": "2026-11-12"
   },
   "articles/what-is-an-affordance": {
-    "hash": "b7cbc834c27c5ed9",
-    "revised": "2026-12-06",
+    "hash": "724fc567a67f0380",
+    "revised": "2026-12-07",
     "lockedSince": "2026-12-06"
   }
 }

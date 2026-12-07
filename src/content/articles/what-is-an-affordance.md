@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-12-06
-revised: 2026-12-06
+revised: 2026-12-07
 cluster: cognition-and-mind
 role: anchor
 
@@ -82,6 +82,7 @@ references:
   - heras-escribano-2020-evolutionary-role-affordances
   - saborido-heras-escribano-2023-affordances-organizational-functions
   - corris-2026-creating-novel-affordances
+  - ramirez-sosa-2026-affordances-development
   - spencer-2026-agency-defining-activity-life
 ---
 
@@ -111,7 +112,7 @@ These distinctions do not establish a universal sequence through which biologica
 
 The purpose of this article is to examine the theoretical foundations of affordance, its relationships with other biological concepts, and the explanatory usefulness of distinguishing biological possibility from its consequences and actualisation.
 
-## 1. The Origins of Affordance Theory
+## The Origins of Affordance Theory
 
 The concept of affordance was introduced by James J. Gibson as part of a wider transformation in the understanding of perception (Gibson 1977, 1979).
 
@@ -131,7 +132,7 @@ These developments established an important alternative to accounts that locate 
 
 APS inherits this ecological insight. Its concern is not to establish the relational character of affordances anew, but to examine how biological possibility can be distinguished from other explanatory concerns within a wider account of living organisation.
 
-## 2. What Kind of Thing Is an Affordance?
+## What Kind of Thing Is an Affordance?
 
 Although affordance theory has become influential across several disciplines, the precise ontological status of affordances remains contested.
 
@@ -161,7 +162,7 @@ An affordance concerns a possibility grounded in the relationship between the ch
 
 This formulation also leaves open the question of whether the concept should be restricted to organisms possessing particular behavioural or perceptual capacities. Its extension beyond the traditional domain of ecological psychology is a theoretical proposal whose usefulness must be assessed rather than assumed.
 
-## 3. Affordance and Biological Significance
+## Affordance and Biological Significance
 
 A possibility for activity and the biological consequences of that activity are distinguishable.
 
@@ -191,7 +192,7 @@ These distinctions become particularly important when biological explanation mov
 
 The relationship between possibility and significance must be investigated in the circumstances of the particular system.
 
-## 4. Affordance, Perception, and Cognition
+## Affordance, Perception, and Cognition
 
 Affordance theory originated within the investigation of perception and action. Its relationship with cognition is therefore historically and theoretically important.
 
@@ -223,7 +224,7 @@ Within APS, biological detection, evaluation, semiosis, meaning, and cognition r
 
 The existence of a biological possibility is not, by itself, evidence of cognition.
 
-## 5. Affordance and Organisational Function
+## Affordance and Organisational Function
 
 The relationship between affordance and biological organisation presents a particularly important theoretical problem.
 
@@ -307,7 +308,7 @@ The contribution of the APS explanatory grammar would be to make these distincti
 
 Whether this provides an identifiable improvement over existing organisational theory remains a comparative question.
 
-## 6. Creating, Destroying, and Transforming Affordances
+## Creating, Destroying, and Transforming Affordances
 
 Affordances are not necessarily permanent features of organism–environment relationships.
 
@@ -323,7 +324,7 @@ Niche construction theory emphasises that organisms are not merely subject to in
 
 Heras-Escribano and De Pinedo-García (2018) connected affordances and niche construction with the historical transformation of landscapes. Heras-Escribano (2020) further examined the evolutionary roles of affordances, including their relationships with selection and ecological inheritance.
 
-Corris (2026) develops this line of investigation by examining the generation of novel affordances through exploratory activity and its potential evolutionary consequences.
+Corris (2026) develops this line of investigation by examining the generation of novel affordances through exploratory activity and its potential evolutionary consequences. Ramírez and Sosa (2026) extend this discussion into developmental science, arguing that developmental change can be understood partly through the reorganisation of action possibilities as bodily capacities, acquired skills, environmental structures, and cultural practices change. Their account of the acquisition of independent walking illustrates how developmental transformations can establish new possibilities for activity, the actualisation of which may subsequently alter the range of possibilities available to the developing organism. This perspective directs explanatory attention towards the changing constitution of organism–environment relationships rather than exclusively towards the acquisition of traits or changes in goal priorities.
 
 These contributions establish that the creation and transformation of affordances are not novel theoretical concerns introduced by APS.
 
@@ -343,7 +344,7 @@ It prevents the existence of an environmental modification from being identified
 
 Biological activity occurs within a changing organisation of possibilities to which living systems may themselves contribute.
 
-## 7. Biological Possibility Across Scale
+## Biological Possibility Across Scale
 
 Affordances can be investigated through the complementary analytical dimensions of Agency, Process, and Scale.
 
@@ -369,7 +370,7 @@ Their usefulness lies in distinguishing and relating the explanatory responsibil
 
 The organisation of biological possibility is consequently neither exclusively an organismal phenomenon nor exclusively an environmental one. It concerns relationships whose relevant extent depends upon the biological question being investigated.
 
-## 8. The APS Explanatory Grammar in Practice
+## The APS Explanatory Grammar in Practice
 
 The explanatory usefulness of the proposed distinctions can be illustrated through the example of plant climbing.
 
@@ -430,7 +431,7 @@ A positive comparative result would require more than showing that APS can descr
 
 Where existing approaches already achieve the same result, convergence rather than distinctive explanatory gain would be the appropriate conclusion.
 
-## 9. Evidential Responsibilities and Limitations
+## Evidential Responsibilities and Limitations
 
 The usefulness of affordance as a biological concept depends upon the ability to distinguish claims about possibilities from claims about their actualisation and consequences.
 
@@ -459,7 +460,7 @@ These propositions are candidates for investigation rather than established APS 
 
 There are also limitations to the wider biological application of affordance terminology.
 
-Ecological psychology has developed the concept primarily within the investigation of perception and action. Its extension to physiological, developmental, or microbial processes may prove useful, but it may also duplicate established concepts without providing additional explanatory resources.
+Ecological psychology has developed the concept primarily within the investigation of perception and action. Its extension to physiological, developmental, or microbial processes may prove useful, but it may also duplicate established concepts without providing additional explanatory resources. Ramírez and Sosa (2026) caution that the adoption of affordance terminology outside its ecological theoretical foundations risks diminishing its explanatory coherence and power. They emphasise the need to identify the mechanisms through which organism–environment relationships and their associated possibilities are reorganised. This criticism constitutes an important challenge for the broader biological application proposed by APS: extending the domain of a concept does not, by itself, establish an extension of its explanatory power.
 
 The distinction between an affordance and a general enabling condition must therefore remain explicit. Not every environmental dependency is an affordance, and not every affordance constitutes a biological function.
 
