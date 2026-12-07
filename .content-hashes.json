@@ -30,8 +30,8 @@
     "lockedSince": "2026-05-26"
   },
   "glossary/constraint-closure": {
-    "hash": "914a0f2091f8a38b",
-    "revised": "2026-12-03",
+    "hash": "c317a8071119bc1e",
+    "revised": "2026-12-07",
     "lockedSince": "2026-05-22"
   },
   "glossary/life": {
@@ -355,8 +355,8 @@
     "lockedSince": "2026-05-15"
   },
   "articles/constraint-closure-what-it-does-and-does-not-do": {
-    "hash": "8a3f38065024858b",
-    "revised": "2026-12-06",
+    "hash": "1b5b1f36f8dbe5da",
+    "revised": "2026-12-07",
     "lockedSince": "2026-05-28"
   },
   "articles/constraint-how-organisation-becomes-persistence": {

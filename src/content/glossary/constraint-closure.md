@@ -8,19 +8,25 @@ inBrief: Constraint closure is the mutual dependence of constraints, sustained t
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-22
-revised: 2026-12-03
+revised: 2026-12-07
 cluster: conceptual-foundations
 seeAlso:
   - constraint
+  - life
   - biological-organisation
   - biological-agency
   - persistence
+  - organised-persistence
   - process
   - viability
   - viability-orientation
   - normativity
   - scale
   - temporal-organisation
+  - organisational-dependency
+  - dependency-hypothesis
+  - function
+  - regulation
 relatedArticles:
   - aps-architecture-map
   - what-is-aps
@@ -35,256 +41,107 @@ relatedArticles:
   - perturbation-reveals-organisation
   - adaptation-how-living-systems-sustain-themselves-through-change
 references:
-  - id: varela1979
-    authors: "Varela, F. J."
-    year: 1979
-    title: "Principles of Biological Autonomy"
-    source: "North Holland"
-  - id: maturana-varela1980
-    authors: "Maturana, H. R., & Varela, F. J."
-    year: 1980
-    title: "Autopoiesis and Cognition: The Realization of the Living"
-    source: "D. Reidel Publishing Company"
-  - id: rosen1991
-    authors: "Rosen, R."
-    year: 1991
-    title: "Life Itself: A Comprehensive Inquiry into the Nature, Origin, and Fabrication of Life"
-    source: "Columbia University Press"
-  - id: mossio2013
-    authors: "Mossio, M., Saborido, C., & Moreno, A."
-    year: 2013
-    title: "An Organizational Account of Biological Functions"
-    journal: "British Journal for the Philosophy of Science"
-    volume: "64"
-    pages: "813–841"
-    doi: "10.1093/bjps/axs009"
-  - id: moreno2015
-    authors: "Moreno, A., & Mossio, M."
-    year: 2015
-    title: "Biological Autonomy: A Philosophical and Theoretical Enquiry"
-    source: "Springer"
-  - id: deacon2011
-    authors: "Deacon, T. W."
-    year: 2011
-    title: "Incomplete Nature"
-    source: "W. W. Norton & Company"
-  - id: nicholson2019
-    authors: "Nicholson, D. J., & Dupré, J."
-    year: 2019
-    title: "Everything Flows: Towards a Processual Philosophy of Biology"
-    source: "Oxford University Press"
+  - varela-1979-principles-biological-autonomy
+  - maturana-varela-1980-autopoiesis-cognition
+  - rosen-1991-life-itself
+  - di-paolo-2005-autopoiesis-adaptivity
+  - mossio-saborido-moreno-2009-functions
+  - deacon-2011-incomplete-nature
+  - moreno-mossio-2015-biological-autonomy
+  - montevil-mossio-2015-closure-constraints
+  - bich-ruiz-mirazo-moreno-2016-regulation
+  - mossio-montevil-longo-2016-theoretical-principles-organization
+  - nicholson-dupre-2018-everything-flows
+  - mossio-2023-organization-biology
+  - spencer-2026-agency-defining-activity-life
 ---
 
-## Conventional Framing
+## Scholarly Origins and APS Usage
 
-A constraint is often understood as an externally imposed limitation or boundary condition that channels the behaviour of a system.
+The concept of organisational closure emerged from attempts to explain how living systems participate in establishing and maintaining the conditions of their own existence. Rather than treating biological organisation solely as an arrangement of material components, these approaches investigate the dependencies through which biological activities contribute to sustaining the organisation within which they occur.
 
-Under this framing, organised behaviour may emerge under constraint without the system itself maintaining the conditions that sustain that organisation. Constraints may therefore be treated as relatively fixed with respect to the system they regulate.
+Varela (1979) and Maturana and Varela (1980) developed accounts of biological autonomy and autopoiesis in which the organisation of living systems involves networks of processes that participate in producing and maintaining the organisation itself. Rosen (1991), working within relational biology, investigated a related but theoretically distinct problem through his account of closure to efficient causation. These approaches share a concern with the organisation of biological dependence, but their formulations of closure should not be treated as interchangeable.
 
-APS addresses a more specifically organisational question: how constraints within living organisation can participate in maintaining one another and the conditions under which that organisation persists.
+The more specific concept of constraint closure was developed within organisational autonomy theory, particularly by Montévil and Mossio (2015) and Moreno and Mossio (2015). Their account distinguishes processes from constraints that remain relatively conserved over the timescales of the processes upon which they act. Closure concerns the organisation of dependencies through which constraints contribute to maintaining the conditions required for one another's continued operation.
 
-## The APS Reframing
+This theoretical development draws attention not simply to the presence of constraints, but to the organisation through which their conditions of operation are reciprocally sustained. Related work has investigated the explanatory significance of constraints, biological function, regulation, and organisational autonomy (Mossio et al. 2009; Deacon 2011; Bich et al. 2016; Mossio et al. 2016; Mossio 2023).
 
-APS distinguishes between the presence of constraints and the organisation of constraints into reciprocally sustaining relations.
+APS incorporates this established theoretical achievement into its characterisation of Life as viability-oriented, constraint-closed organisation. It does not claim to have originated constraint closure or to provide an alternative mechanism of closure.
 
-Within APS, constraint closure refers to the reciprocal organisation of mutually sustaining constraints that participate in maintaining the conditions of living organisation over time. Constraint relations are not treated as independent elements whose effects can always be understood in isolation; their organisational significance can depend on relations through which constraints contribute to maintaining one another.
+Its proposed contribution concerns the explicit differentiation of reciprocal organisational dependence, viability-relative consequences, viability-oriented activity, and continuity through change within a wider explanatory grammar.
 
-> **Where this concept fits:** Constraint closure is part of the canonical APS account of Life as viability-oriented, constraint-closed organisation. Within the framework, it is related to organised persistence, agency, viability, normativity, adaptation, temporal organisation, and biological diagnosis. These relations do not establish constraint closure as a universal explanatory foundation or independently validate the associated APS propositions. For the broader structure of APS, see *[APS Architecture Map — Navigating the Framework](/orientation/aps-architecture-map/)*.
+## Explanatory Significance
 
-Membranes regulate exchange while being regenerated through metabolism. Metabolic organisation sustains the production of enzymes that in turn constrain metabolic activity. Physiological organisation can support behavioural activity that affects environmental conditions relevant to continued viability.
+The explanatory significance of constraint closure lies in identifying how the conditions of biological activity can themselves be maintained through the activities they constrain.
 
-Such examples illustrate the reciprocal maintenance of constraints and processes that APS characterises in terms of constraint closure.
+A cellular membrane, for example, regulates exchanges between a cell and its surroundings, helping establish conditions under which metabolic processes can occur. Metabolic activity contributes in turn to the production, maintenance, and renewal of membrane constituents. These relationships illustrate how constraints can participate in maintaining conditions required for their continued operation.
 
-Constraint closure is therefore not identical to organised persistence. Constraint closure concerns reciprocal organisation among constraints; biological agency concerns viability-oriented organisational activity; organised persistence concerns continuity of living organisation despite ongoing change.
+The example does not establish closure merely by identifying two reciprocally interacting components. Demonstrating closure requires investigation of the wider network of materially realised dependencies through which the relevant conditions are sustained.
 
-## Constraint Closure and Biological Organisation
+Constraint closure also helps explain why the continuity of living organisation need not depend upon the unchanged preservation of its material constituents. Constraints may remain relatively conserved over particular timescales while being renewed, modified, or replaced over others. The organisation of these dependencies can therefore contribute to continuity despite material turnover and transformation.
 
-Within APS, constraint closure is a central feature of the account of biological organisation.
+This concern connects organisational autonomy theory with processual approaches to biological organisation (Nicholson and Dupré 2018), without implying that the two traditions are theoretically identical.
 
-Living systems are materially and energetically open while maintaining forms of organisation through ongoing activity.
+Within APS, constraint closure identifies an important form of organisational dependence. Its identification does not establish that every dependency contributes positively to viability, that every constraining relationship is indispensable, or that the wider organisation will necessarily persist.
 
-APS characterises one aspect of this maintenance in terms of networks of constraints whose continued operation depends on relations that also contribute to maintaining the organisation in which those constraints occur.
+## Conceptual Boundaries
 
-Constraint closure therefore directs attention away from treating biological organisation solely as an arrangement of components and towards relations among constraints, processes, and the conditions under which organised activity can continue.
+Constraint closure should be distinguished from several related phenomena.
 
-These constraint relations themselves require maintenance through time. Within the APS account, their renewal can contribute to the continuity of living organisation despite material turnover and environmental perturbation.
+- **Constraint:** A constraining relationship can selectively alter the possibilities available to activity without participating in a network of mutually sustaining constraints.
+- **Causal interaction:** Processes may influence one another without contributing to maintaining the conditions required for their continued operation.
+- **Feedback:** Circular causal relationships may regulate activity without sustaining the organisation through which those relationships are materially realised.
+- **Physical isolation:** Organisational closure is compatible with, and in living systems depends upon, exchanges of matter and energy with the environment.
+- **Viability:** Reciprocal organisational dependence does not independently establish the conditions under which the wider organisation can continue functioning.
+- **Biological agency:** Constraint closure concerns reciprocal organisational dependencies, whereas biological agency concerns viability-oriented organisational activity.
+- **Organised persistence:** Closure identifies dependencies that can contribute to continuity; organised persistence identifies the continuity of living organisation through change.
 
-This formulation is a current APS framework commitment. It does not establish constraint closure as a universally necessary or sufficient explanation of biological organisation.
+These distinctions do not divide living organisation into independently constituted components. Nor do they imply that closure is established first and viability orientation or biological agency subsequently added.
 
-## Constraint Closure Is Not Isolation
+The identification of closure must also be distinguished from the attribution of biological identity. Chemical networks, engineered systems, and other organisations may exhibit reciprocal dependencies without thereby establishing that they instantiate the form of organisation characteristic of Life.
 
-Constraint closure does not imply isolation from the environment.
+Whether particular systems exhibit biologically relevant forms of closure remains a question concerning their materially realised organisation and the evidence available to support that characterisation.
 
-Living systems remain thermodynamically, materially, energetically, and informationally open.
+## Conceptual Relationships
 
-Environmental exchange is compatible with organisational closure and can be required for maintaining living organisation.
+Constraint closure occupies a central position within the APS account of biological organisation, while retaining an explanatory responsibility distinct from those of neighbouring concepts.
 
-Closure therefore refers not to separation from surroundings, but to reciprocal organisational relations among constraints involved in maintaining the system.
+Its relationship to viability concerns the consequences of maintaining, disrupting, or reorganising particular dependencies for the conditions of continued functioning. A dependency may remain operative while other conditions of viability deteriorate. Conversely, disruption of a particular dependency may be compensated for through alternative organisational arrangements.
 
-APS consequently distinguishes:
+These possibilities are relevant to biological significance, function, and normativity. Organisational accounts of function investigate the contributions that components make to the organisation within which they operate (Mossio et al. 2009; Moreno and Mossio 2015). APS distinguishes such contributions from the wider significance of changes that may support or undermine viability.
 
-- organisational closure;
+Constraint closure is also related to biological agency. Established accounts of adaptivity and regulation investigate how living systems modify aspects of their own functioning in relation to changing circumstances (Di Paolo 2005; Bich et al. 2016). APS characterises biological agency as viability-oriented organisational activity (Spencer 2026), distinguishing this activity from the reciprocal dependencies through which constraints participate in maintaining their conditions of operation.
 
-- from physical isolation.
+Agency, Process, and Scale provide complementary, target-sensitive analytic projections through which these relationships can be investigated:
 
-This distinction specifies how APS uses closure in analysing materially open, self-maintaining living organisation; it is not a claim that all biological explanation must adopt closure as its foundation.
+- **Agency:** What viability-oriented organisational activity maintains, modifies, or reconstructs relevant constraints and their conditions of operation?
+- **Process:** How is continuity maintained, reorganised, or transformed despite changes in particular constraints and their relationships?
+- **Scale:** Across what materially realised spatial and temporal extents do the relevant constraints, processes, and dependencies operate?
 
-## Constraint Closure Is Not Mere Feedback
+Constraint closure is not a fourth analytic projection, a separate structural layer, or a universal foundation from which the other explanatory concerns can be derived.
 
-Constraint closure should not be confused with circular causation, feedback loops, or self-reference alone.
+Its relationship to biological purpose likewise requires further explanation. Reciprocal organisational dependence and viability-oriented activity provide resources for investigating how biological activity is organised relative to conditions of continued functioning without invoking conscious intention or future-directed causation. Whether these resources provide a sufficient naturalised account of biological purposiveness remains a stronger theoretical and comparative question.
 
-Many non-living dynamical systems exhibit forms of recurrence or feedback without thereby satisfying the organisational relation APS identifies as biological constraint closure.
+## Evidential Responsibility
 
-Within the APS account, the relevant distinction is that constraint relations participate in maintaining an organisation whose continued functioning depends upon their continued operation.
+Establishing constraint closure requires more than identifying circular relationships or observing that a system continues functioning.
 
-Closure is therefore organisational rather than merely a description of dynamical recurrence.
+Investigators must establish the materially realised constraints involved, the processes through which they operate, the conditions required for their continued operation, and the dependencies through which those conditions are maintained or re-established.
 
-APS uses constraint closure to characterise relations relevant to organised persistence without treating recurrence, circularity, or feedback alone as sufficient evidence of living organisation.
-
-## Constraint Closure and Viability
-
-Within APS, constraint closure is related to viability because changes in constraint relations can alter the conditions under which living organisation continues to function and persist.
-
-Some transformations preserve or restore those conditions, while others degrade or destroy them.
-
-These differences create viability-relative asymmetries in the consequences of organisational change.
-
-APS uses such asymmetries in its analysis of biological normativity. This conceptual relation does not establish constraint closure as the uniquely correct or universally sufficient ground of biological normativity, whose stronger comparative status remains open.
-
-Constraint closure is therefore part of the APS account of viability-oriented living organisation without being presented as an independently demonstrated universal requirement for organised biological persistence.
-
-## Constraint Closure and Agency
-
-APS distinguishes constraint closure from biological agency.
-
-Constraint closure concerns reciprocal organisational relations among constraints involved in maintaining living organisation.
-
-Biological agency is viability-oriented organisational activity. Within APS, such activity can regulate, modify, reinforce, relax, or reorganise constraints as conditions change.
-
-Constraint closure and agency are therefore related within the APS account without one being treated as a demonstrated derivational foundation for the other.
-
-Within the APS analytic architecture, Agency, Process, and Scale provide complementary, target-sensitive analytic projections of one viability-oriented, constraint-closed organisation. Agency concerns what living systems do; Process concerns how continuity is maintained despite change; and Scale concerns where persistence is organised across spatial and temporal extents.
-
-They are not independent components or hierarchical levels of biological reality, nor do they constitute a general Explanatory Grammar or a universally required sequence of biological explanation.
-
-## Constraint Closure Across Scale
-
-Constraints and the relations among them can be materially implemented across different spatial and temporal extents.
-
-Molecular constraints can contribute to cellular organisation. Physiological organisation can affect behaviour. Behaviour can modify ecological conditions relevant to organismal persistence. Evolutionary change can alter organisational relations across generations.
-
-These relations should not be treated as hierarchical levels of control or as evidence of a universal scale-coupled closure architecture.
-
-The relevant explanatory question is where the constraints, processes, and dependency relations bearing on the organisation under investigation are materially implemented.
-
-Scale therefore provides a target-sensitive analytic perspective on the spatial and temporal extent of relevant organisational relations rather than establishing a separate domain or source of causation.
-
-## Constraint Closure and Temporal Organisation
-
-Constraint relations involved in maintaining living organisation must themselves persist, change, or be renewed through time.
-
-Living systems do not merely consist of structures that remain materially unchanged.
-
-Renewal, repair, regulation, adaptation, and reorganisation can contribute to maintaining or re-establishing constraints and relations relevant to continued functioning.
-
-Within APS, constraint closure therefore provides one way of analysing how reciprocal constraint relations participate in organised continuity despite transformation and material turnover.
-
-Constraint closure should not, however, be identified with organised persistence itself. Organised persistence concerns continuity despite change; constraint closure concerns reciprocal relations among constraints that, within the APS account, participate in maintaining the organisation whose continuity is at issue.
-
-## Constraint Closure and Purpose
-
-Constraint closure is relevant to the APS analysis of biological purpose without by itself establishing a complete or comparator-validated account of purposiveness.
-
-APS does not require intelligent design, externally imposed goals, disembodied representation, or future-directed causation in order to investigate purpose in living organisation.
-
-Within the framework, viability-oriented activity and the reciprocal maintenance of organisational constraints provide resources for analysing how biological activity can be organised relative to conditions of continued functioning and persistence.
-
-Constraint closure is therefore one organisational relation relevant to the APS account of purpose. The stronger claim that viability-oriented, constraint-closed organisation provides a sufficient naturalised account of biological purposiveness remains conditional and untested.
-
-## Constraint Closure and Diagnosis
-
-Perturbation can help investigate organisational dependencies relevant to constraint closure.
-
-Disruption may:
-
-- preserve organisational continuity;
-
-- trigger compensatory reorganisation;
-
-- progressively degrade constraint relations;
-
-- or produce organisational collapse.
-
-Such responses can provide evidence about dependencies among constraints, processes, and conditions relevant to continued functioning.
-
-Within APS, breakdown, repair, adaptation, and recovery can therefore be organisationally informative. This does not by itself establish a validated APS-specific diagnostic, biosignature, or universal operational criterion for constraint closure.
+Perturbation can help make these relationships accessible to investigation. Disruption of a constraint may leave wider organisational continuity intact, induce compensatory reorganisation, progressively degrade relevant dependencies, or result in organisational collapse.
 
 [[box:perturbation-reveals-organisation]]
 
-## Summary
+These outcomes require interpretation. Successful recovery does not independently establish closure, and failure to recover does not necessarily demonstrate that a particular constraint was uniquely indispensable. Alternative dependencies, environmental conditions, and the extent of the disturbance may all affect the outcome.
 
-In APS, constraint closure refers to the reciprocal organisation of mutually sustaining constraints that participate in maintaining the conditions of living organisation over time.
+Formal representations of reciprocal dependence can clarify organisational relationships, but their biological interpretation requires evidence of material realisation and of the consequences relevant to the explanatory claim being made.
 
-Constraint closure is related within APS to:
+Where constraint closure is proposed as an explanation, the dependencies claimed should be specified sufficiently clearly for investigators to identify observations that would support, weaken, or overturn the proposed account.
 
-- biological organisation;
+The canonical APS characterisation of Life as viability-oriented, constraint-closed organisation should therefore be distinguished from empirical demonstrations of closure in particular systems, from claims of universal biological necessity, and from claims of additional explanatory gain.
 
-- organised persistence;
-
-- viability;
-
-- normativity;
-
-- purpose;
-
-- adaptation;
-
-- temporal organisation;
-
-- and biological agency.
-
-These relations organise connections among APS concepts. They do not establish constraint closure as their universal foundation, make it a universally required biological explanation, or independently validate the associated propositions.
-
-Constraint closure is part of the canonical APS account of Life as viability-oriented, constraint-closed organisation. Its status as a canonical framework commitment should be distinguished from evidence of comparative explanatory superiority or universal biological necessity.
+Organisational autonomy theory already provides substantial explanatory resources for investigating closure, self-maintenance, function, regulation, and adaptivity. Any additional contribution attributed to APS must be assessed relative to the strongest established explanations addressing the same biological question.
 
 ## Key Point
 
-**In APS, constraint closure refers to the reciprocal organisation of mutually sustaining constraints that participate in maintaining the conditions of living organisation over time.**
-
-## Related APS Articles
-
-### Orientation
-
-- *[What Is APS?](/orientation/what-is-aps/)*
-
-- *[The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/)*
-
-- *[APS Architecture Map — Navigating the Framework](/orientation/aps-architecture-map/)*
-
-### Core Framework
-
-- *[The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/)*
-
-- *[The Explanatory Geometry of Biology — How APS Organises Biological Explanation](/articles/explanatory-geometry-of-biology/)*
-
-- *[APS as Philosophy — A Viability-Oriented Account of Biological Reality](/articles/aps-as-philosophy-biological-intelligibility/)*
-
-### Organisation, Persistence, and Temporality
-
-- *[APS and Autonomy Theory](/articles/aps-and-autonomy-theory/)*
-
-- *[Temporal Organisation and Organised Persistence](/articles/temporal-organisation-and-organised-persistence/)*
-
-- *[Adaptation — How Living Systems Sustain Themselves Through Change](/articles/adaptation-how-living-systems-sustain-themselves-through-change/)*
-
-### Diagnosis and Perturbation
-
-- *[How to Diagnose a Biological System](/articles/how-to-diagnose-a-biological-system/)*
-
-- *[Perturbation Reveals Organisation](/boxes/perturbation-reveals-organisation/)*
-
-### Clarification Articles
-
-- *[Emergence — An APS Clarification](/articles/emergence-in-biology-an-aps-clarification/)*
-
-- *[Why APS Is Not Hierarchical](/articles/why-aps-is-not-hierarchical/)*
+**Constraint closure identifies how constraints participate in maintaining their conditions of operation; it does not, by itself, establish the viability orientation, agential character, or continuity of the organisation in which those dependencies occur.**

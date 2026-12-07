@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-28
-revised: 2026-12-06
+revised: 2026-12-07
 cluster: conceptual-foundations
 role: core
 abstract: >
@@ -92,9 +92,9 @@ references:
   - spencer-2026-agency-defining-activity-life
 ---
 
-**Where This Article Fits**
+**Where This Article Fits:**
 
-***This article provides the principal APS treatment of Constraint Closure, examining the reciprocal organisational dependencies through which constraints participate in maintaining their conditions of operation. It develops the contribution of organisational autonomy theory while distinguishing the identification of closure from the explanation of viability orientation, biological agency, normativity, and organised persistence. It complements the broader treatments of [Constraint](/articles/constraint-how-organisation-becomes-persistence/), [Biological Organisation](/articles/biological-organisation/), and [Persistence](/articles/persistence-organised-continuity-through-time/), and establishes a conceptual and methodological foundation for assessing the relationship between APS and contemporary organisational approaches to biology.***
+*This article provides the principal APS treatment of Constraint Closure, examining the reciprocal organisational dependencies through which constraints participate in maintaining their conditions of operation. It develops the contribution of organisational autonomy theory while distinguishing the identification of closure from the explanation of viability orientation, biological agency, normativity, and organised persistence. It complements the broader treatments of [Constraint](/articles/constraint-how-organisation-becomes-persistence/), [Biological Organisation](/articles/biological-organisation/), and [Organised Persistence](/articles/persistence-organised-continuity-through-time/), and establishes a conceptual and methodological foundation for assessing the relationship between APS and contemporary organisational approaches to biology.*
 
 ## Introduction
 
@@ -315,7 +315,7 @@ Closure is not an independently constituted structural component to which viabil
 Understanding constraint closure draws upon:
 
 - [Constraint](/glossary/constraint/) — materially realised organisational relations that selectively alter the possibilities available to ongoing activity.
-- [Process](/glossary/process/) — the ongoing activity and transformation through which constraining relationships operate and are maintained.
+- [Process](/glossary/process/) — the analytic projection concerned with how continuity is maintained, reorganised, and transformed despite change, including through the processes that sustain or modify constraining relationships.
 - [Biological Organisation](/glossary/biological-organisation/) — the materially realised organisational relationships within which biological constraints participate.
 - [Organisational Dependency](/glossary/organisational-dependency/) — relationships of dependence relevant to the constitution, maintenance, or operation of organisation.
 - [Scale](/glossary/scale/) — the spatial and temporal extents relevant to the processes and dependencies concerned.
@@ -324,7 +324,7 @@ Assessment of the biological consequences of closure additionally requires refer
 
 These dependencies concern explanatory understanding. They do not constitute a hierarchy, chronology, universal causal sequence, or assembly of independently constituted biological components.
 
-### Subsequent and Related Explanatory Developments
+### Subsequent Explanatory Developments
 
 The account of constraint closure supports investigations of:
 
@@ -367,7 +367,7 @@ Constraint Closure occupies a central position within the conceptual foundations
 Its relationship to the three analytic projections is complementary:
 
 - **Agency:** the viability-oriented organisational activity through which constraints and their conditions of operation may be maintained, modified, or reconstructed.
-- **Process:** the maintenance, regeneration, reorganisation, and transformation of constraint relations through time.
+- **Process:** how continuity is maintained, reorganised, and transformed despite change, including through the maintenance, regeneration, modification, or replacement of constraint relations.
 - **Scale:** the spatial and temporal extents across which reciprocal organisational dependencies operate and interact.
 
 Constraint Closure is not a fourth analytic projection, an underlying structural layer, or an additional causal component.
@@ -384,7 +384,7 @@ Complementary principal treatments include:
 - [Biological Organisation — How Living Systems Sustain Themselves](/articles/biological-organisation/)
 - [What Is Life? — A Biological Question Revisited](/articles/what-is-life-a-biological-question-revisited/)
 - [Biological Agency as the Activity of Self-Maintenance](/articles/biological-agency-as-the-activity-of-self-maintenance/)
-- [Viability — The Organising Principle of Biological Persistence](/articles/viability-the-organising-principle-of-biological-persistence/)
+- [Viability — The Conditions of Continued Biological Functioning](/articles/viability-the-organising-principle-of-biological-persistence/)
 - [Persistence — Organised Continuity Through Time](/articles/persistence-organised-continuity-through-time/)
 
 The relationship between closure, temporal continuity, and organisational transformation is developed further in [Temporal Organisation and Organised Persistence](/articles/temporal-organisation-and-organised-persistence/).

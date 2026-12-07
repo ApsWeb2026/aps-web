@@ -108,3 +108,18 @@ principalTreatments:
         slug: what-is-biological-significance
       - collection: articles
         slug: aps-and-autonomy-theory
+  - concept: constraint-closure
+    principal:
+      collection: articles
+      slug: constraint-closure-what-it-does-and-does-not-do
+    relatedReading:
+      - collection: articles
+        slug: constraint-how-organisation-becomes-persistence
+      - collection: articles
+        slug: biological-organisation
+      - collection: articles
+        slug: viability-the-organising-principle-of-biological-persistence
+      - collection: articles
+        slug: persistence-organised-continuity-through-time
+      - collection: articles
+        slug: aps-and-autonomy-theory
