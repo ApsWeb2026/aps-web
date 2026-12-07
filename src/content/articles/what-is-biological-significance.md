@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-05
-revised: 2026-12-05
+revised: 2026-12-08
 cluster: cognition-and-mind
 role: core
 
@@ -51,6 +51,11 @@ relatedGlossaryTerms:
   - mind
   - selfhood
   - reflective-evaluation
+  - affordance
+  - function
+  - process
+  - scale
+  - organised-persistence
 
 relatedArticles:
   - agency-as-the-defining-activity-of-life
@@ -75,13 +80,11 @@ references:
 
 **Where This Article Fits**
 
-*This Core article belongs to the APS Cognition and Mind cluster and establishes the biological foundations of significance: what matters to living systems and why.*
+*This Core article establishes the biological foundations of significance: what matters to living systems and why. Where the foundational APS accounts of Life, Biological Agency, and Viability establish the characteristic organisation, activity, and conditions of continued functioning of living systems, the present article investigates the relevance of particular conditions, events, activities, and possibilities to that organisation.*
 
-*Where the foundational APS accounts of life and biological agency establish the organisational conditions and activities associated with viability, the present article examines the relevance of particular conditions to that organisation.*
+*The companion treatments of [Biological Evaluation](/articles/what-is-biological-evaluation/), [Semiosis](/articles/semiosis-how-differences-come-to-matter-in-living-systems/), meaning, information, representation, cognition, and mind examine further explanatory questions that cannot be resolved by establishing biological significance alone. The wider scholarly context is developed in [APS and Autonomy Theory](/articles/aps-and-autonomy-theory/) and [APS and Biosemiotics](/articles/aps-and-biosemiotics/).*
 
-*The companion article on [Biological Evaluation](/articles/what-is-biological-evaluation/) examines how living systems modulate activity relative to viability. [Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/) investigates when biologically significant differences function as signs. The articles on meaning, information, representation, cognition, and mind examine further explanatory questions that cannot be resolved by establishing biological significance alone.*
-
-*The wider theoretical context is developed in [APS and Autonomy Theory](/articles/aps-and-autonomy-theory/) and [APS and Biosemiotics](/articles/aps-and-biosemiotics/). The distinctive responsibility of the present article is to establish what biological significance is, independently of whether a living system detects, evaluates, interprets, or represents the conditions that matter to it.*
+**What matters to a living system is not necessarily what the system detects, evaluates, interprets, or experiences.**
 
 ## Introduction — Why Do Some Things Matter?
 
@@ -117,7 +120,13 @@ Water has biological significance for a plant because of its materially realised
 
 A toxin has biological significance because of its capacity to disrupt particular biological processes. Its significance does not depend upon the organism recognising it as dangerous.
 
-The biological significance of a condition can consequently be investigated through evidence concerning its effects, the organisation it affects, and the circumstances under which those effects occur.
+Biological significance is not restricted to consequences that have already occurred. An available resource, a potential disturbance, or a possible interaction may be significant because of its evidenced or reasonably inferred consequences for living organisation. This establishes an important relationship with affordance: a possibility for action or interaction is distinguishable from what matters about that possibility relative to viability.
+
+The biological significance of a condition can consequently be investigated through evidence concerning its actual or possible effects, the organisation it affects, and the circumstances under which those effects occur. Demonstrated consequences must be distinguished from conditional inferences and untested possibilities.
+
+Biological significance does not introduce an additional causal property into living organisation. A toxin compromises functioning through its material interactions with biological structures and processes, not because significance acts upon the organism. Significance identifies the relevance of those material relationships to viability.
+
+Establishing that a condition matters and explaining the material relationships through which it matters are distinguishable but complementary explanatory undertakings.
 
 This does not require that significance be consciously experienced, mentally represented, or explicitly interpreted.
 
@@ -311,7 +320,7 @@ The same biological phenomenon can therefore support several related inquiries:
 
 Distinguishing these questions clarifies the explanatory task without assuming that APS supplies an additional biological explanation.
 
-## Biological Significance Across Scales
+## Biological Significance and Explanatory Extent
 
 Biological significance can be investigated across different spatial and temporal extents of living organisation.
 
@@ -327,19 +336,21 @@ Biological significance can also be investigated in ecological relationships. Th
 
 This does not establish that an ecosystem, population, or lineage constitutes a single biological agent. The system relative to which significance is assessed must be identified rather than assumed.
 
-Within APS, Scale directs attention to the spatial and temporal extents across which the relevant dependencies operate.
+Within APS, Scale is the analytic projection that asks across what materially realised spatial and temporal extents, and through what relations among them, persistence is organised.
 
-Significance is therefore applicable across scales while remaining system-relative and context-dependent.
+Applied to biological significance, Scale directs investigation towards the extent required to establish the relevant viability relationships. It does not determine in advance whether those relationships require a local, wider, or multiscale explanation.
+
+Biological significance remains system-relative and context-dependent. The explanatory extent required to establish it must be determined from the biological target and its materially realised dependencies.
 
 ## Significance Within Agency, Process, and Scale
 
 Agency, Process, and Scale provide complementary analytic projections through which biological significance can be investigated.
 
-**Agency** concerns the viability-oriented activities through which living systems maintain, modify, or re-establish their organisation. It directs attention to how living systems respond to conditions that matter.
+**Agency** identifies viability-oriented organisational activity. It directs attention to the activities through which living systems address conditions relevant to their continued functioning.
 
-**Process** concerns the temporal organisation through which continuity is maintained or transformed. It directs attention to how relations of significance arise, persist, and change through ongoing biological activity.
+**Process** investigates how continuity is maintained, reorganised, and transformed despite change. In relation to significance, it directs attention to how relevant conditions and their viability relationships arise, persist, and change through ongoing biological activity.
 
-**Scale** concerns the spatial and temporal extents across which the dependencies relevant to significance operate.
+**Scale** investigates across what materially realised spatial and temporal extents, and through what relations among them, persistence is organised. It directs attention to the extent required to establish the dependencies relevant to biological significance.
 
 These projections do not independently establish the existence or importance of a particular biological relationship.
 
@@ -357,7 +368,9 @@ Memory, learning, anticipation, decision-making, and other forms of cognitive ac
 
 The investigation of such capacities requires additional evidence concerning the processes and organisational relationships through which significant conditions are retained, anticipated, interpreted, or otherwise integrated into activity.
 
-Significance alone does not establish any of these capacities.
+Significance alone does not establish any of these capacities. APS characterises cognition as the organisation of biological significance across time. However, neither the temporal persistence of a biological effect nor the occurrence of a delayed or adaptive response is sufficient to establish cognitive organisation. The attribution of cognition requires further evidence concerning how significant relationships are integrated into the modulation of activity across a temporal field of viability-relevant possibilities.
+
+These evidential requirements remain subject to investigation and should not be treated as an empirically validated universal diagnostic criterion.
 
 Nor does the relationship between significance and cognition establish a universal developmental or evolutionary sequence through which all living systems must pass.
 
@@ -403,11 +416,11 @@ The scientific value of biological significance as an explanatory concept depend
 
 ## Explanatory Architecture
 
-### Central Question
+### Central Explanatory Question
 
 What makes conditions biologically significant to living systems, and how can their significance be distinguished from the activities and capacities through which living systems respond to them?
 
-### Architectural Role
+### Explanatory Role
 
 This article establishes the viability-relative foundations of biological significance. It distinguishes the relevance of conditions from biological evaluation, information, function, semiosis, meaning, representation, and cognition.
 
@@ -415,13 +428,13 @@ Its role is to clarify the explanatory relationships among these concepts withou
 
 ### Preceding Explanatory Dependencies
 
-The account depends upon the foundational APS definitions of life as viability-oriented, constraint-closed organisation and biological agency as viability-oriented organisational activity.
+The account draws upon the foundational APS characterisations of Life as viability-oriented, constraint-closed organisation, Biological Agency as viability-oriented organisational activity, and Viability as the system-relative conditions under which continued functioning can be maintained or re-established.
 
-It also draws upon the accounts of viability, biological normativity, and [Biological Evaluation](/articles/what-is-biological-evaluation/), together with the organisational foundations developed in [APS and Autonomy Theory](/articles/aps-and-autonomy-theory/).
+These provide the organisational context within which the relevance of particular conditions can be investigated.
 
-These establish the context within which conditions can be assessed relative to the continued functioning of living organisation.
+These relationships identify dependencies of the present explanatory argument rather than a universal causal, developmental, or evolutionary sequence.
 
-### Subsequent and Related Explanatory Developments
+### Subsequent Explanatory Developments
 
 [Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/) examines when significant differences function as signs.
 
@@ -438,6 +451,7 @@ These establish the context within which conditions can be assessed relative to 
 - What additional evidence warrants the attribution of meaning, representation, or cognition?
 - How does biological significance relate to biological normativity without establishing moral value?
 - Does making viability-relative significance explicit improve an existing biological explanation?
+- Biological normativity, affordance, and biological evaluation introduce closely related explanatory questions, but establishing significance does not presuppose the occurrence of evaluative activity.
 
 ### Position Within APS
 
