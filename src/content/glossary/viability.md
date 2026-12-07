@@ -11,16 +11,19 @@ inBrief: >
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-22
-revised: 2026-12-03
+revised: 2026-12-07
 cluster: conceptual-foundations
 
 seeAlso:
+  - life
   - persistence
+  - organised-persistence
   - viability-orientation
   - biological-agency
   - biological-organisation
   - constraint
   - constraint-closure
+  - significance
   - normativity
   - function
   - process
@@ -28,6 +31,7 @@ seeAlso:
   - adaptation
   - evolution
   - temporal-organisation
+  - resilience
 
 relatedArticles:
   - aps-architecture-map
@@ -43,295 +47,112 @@ relatedArticles:
   - perturbation-reveals-organisation
 
 references:
-  - id: jonas1966
-    authors: "Jonas, H."
-    year: 1966
-    title: "The Phenomenon of Life"
-    source: "Harper & Row"
-
-  - id: varela1979
-    authors: "Varela, F. J."
-    year: 1979
-    title: "Principles of Biological Autonomy"
-    source: "North Holland"
-
-  - id: thompson2007
-    authors: "Thompson, E."
-    year: 2007
-    title: "Mind in Life: Biology, Phenomenology, and the Sciences of Mind"
-    source: "Harvard University Press"
-
-  - id: deacon2011
-    authors: "Deacon, T. W."
-    year: 2011
-    title: "Incomplete Nature"
-    source: "W. W. Norton & Company"
-
-  - id: moreno2015
-    authors: "Moreno, A., & Mossio, M."
-    year: 2015
-    title: "Biological Autonomy: A Philosophical and Theoretical Enquiry"
-    source: "Springer"
-
-  - id: nicholson2019
-    authors: "Nicholson, D. J., & Dupré, J."
-    year: 2019
-    title: "Everything Flows: Towards a Processual Philosophy of Biology"
-    source: "Oxford University Press"
+  - jonas-1966-phenomenon-life
+  - varela-1979-principles-biological-autonomy
+  - di-paolo-2005-autopoiesis-adaptivity
+  - thompson-2007-mind-in-life
+  - aubin-2009-viability-theory
+  - deacon-2011-incomplete-nature
+  - moreno-mossio-2015-biological-autonomy
+  - montevil-mossio-2015-closure-constraints
+  - nicholson-dupre-2018-everything-flows
+  - spencer-2026-agency-defining-activity-life
 ---
 
-## Conventional Framing
+## Scholarly Origins and APS Usage
 
-Viability is commonly understood as the capacity of a system to survive, function, develop, or reproduce under given conditions.
+Viability has several established meanings within biology. It may refer to observed survival, the capacity for continued functioning or development, or the conditions under which such functioning remains possible. Experimental assessments of cellular viability, seed germination, physiological tolerance, and recovery from perturbation operationalise different aspects of these concerns.
 
-In biology, viability is often treated as:
+Mathematical viability theory provides a formal treatment of the conditions under which dynamical systems can evolve while satisfying specified constraints. Aubin (2009) develops mathematical resources for investigating admissible trajectories and distinguishing presently acceptable states from states from which acceptable functioning can continue.
 
-- a measurable outcome;
+A complementary intellectual tradition concerns the organisation of living systems and their dependence upon conditions that their own activity helps maintain. Jonas (1966) examined living continuity despite material turnover, while Varela (1979) developed an organisational account of biological autonomy.
 
-- a statistical property;
+Di Paolo (2005) explicitly connected viability with adaptivity, distinguishing the maintenance of living organisation from the regulation of activity relative to conditions that support or threaten its continuation. Thompson (2007) developed related accounts of autonomy, adaptivity, and sense-making.
 
-- or a criterion of fitness and survival.
+Contemporary organisational biology examines how materially realised processes and constraints contribute to maintaining conditions relevant to continued functioning (Deacon 2011; Moreno & Mossio 2015; Montévil & Mossio 2015). Processual accounts of living systems further emphasise the importance of continuity through material and organisational transformation (Nicholson & Dupré 2018).
 
-Under these framings, viability is frequently defined relative to externally specified conditions or environmental constraints.
+APS inherits substantial explanatory resources from these traditions. Its particular use of viability identifies the system-relative conditions under which continued functioning can be maintained or re-established (Spencer 2026).
 
-These uses describe important aspects of biological survival, functioning, and persistence. APS uses viability for a more specifically organisational question: the conditions compatible with the continued functioning and organised persistence of living organisation.
+Viability is therefore distinguishable from the organisational activity through which those conditions are maintained and from the continuity of the organisation concerned.
 
-## The APS Reframing
+## Explanatory Significance
 
-In APS, viability refers to the conditions compatible with the continued functioning and organised persistence of living organisation.
+Viability identifies the conditions relative to which biological activities, organisational changes, and environmental relations can support, undermine, or restore continued functioning.
 
-Viability therefore does not name the activity through which persistence is maintained. Biological agency identifies viability-oriented organisational activity, while organised persistence identifies the continuity of living organisation despite ongoing change.
+These conditions are system-relative rather than arbitrarily assigned by an observer. Their relevance depends upon the materially realised organisation of the living system, its circumstances, and its capacities for continued functioning.
 
-Viability instead specifies conditions relative to which organised activity can contribute to, restore, undermine, or fail to sustain continued functioning and persistence.
+Viability conditions can themselves change. Development may alter physiological requirements; acclimation may modify tolerances; injury may reduce capacities for compensation; and repair may restore previously unavailable possibilities of functioning.
 
-> **Where this concept fits:** Viability is a central organising concept within APS. It is related within the framework to agency, normativity, adaptation, semiosis, cognition, evolution, temporal organisation, and biological diagnosis. These conceptual relations do not establish viability as a universal explanatory foundation or independently validate the associated APS propositions. For the broader structure of the framework, see *[APS Architecture Map — Navigating the Framework](/orientation/aps-architecture-map/)*.
+Living systems can therefore remain viable through organisational transformation rather than through the preservation of an invariant state.
 
-Living systems regulate and reorganise activity under conditions that differ in their consequences for continued functioning and persistence.
+Within APS, viability also provides the reference relative to which conditions, events, activities, and possibilities can be biologically significant. Such significance does not require that the relevant differences be detected, evaluated, interpreted, or experienced.
 
-Within APS, viability provides the reference relative to which such consequences can be characterised as supporting, degrading, restoring, or threatening organised persistence.
+Viability-relative asymmetry provides the proposed APS basis for biological normativity. However, the conceptual relationship between viability and normativity does not independently establish that viability is the uniquely correct or universally sufficient basis of biological normativity.
 
-Viability is therefore closely related to organised continuity across time without being identical to the activity through which that continuity is maintained.
+## Conceptual Boundaries
 
-## Viability and Biological Organisation
+Viability should be distinguished from several neighbouring concepts.
 
-Within APS, viability is understood in relation to biological organisation.
+- **Survival:** The continued existence of a system over a specified interval. Survival is an outcome, whereas viability concerns the conditions under which continued functioning remains possible.
 
-Living systems remain viable insofar as their organisation continues to sustain conditions compatible with continued functioning and organised persistence.
+- **Stability:** The behaviour of a system or its organisation under specified conditions and perturbations. Viability may require organisational change rather than the preservation or restoration of an existing state.
 
-Membranes regulate exchange. Metabolic organisation must remain sufficiently coherent. Physiological regulation can compensate for perturbation. Behaviour can remain coupled to conditions that support continued persistence.
+- **Homeostasis:** Regulatory activity that maintains particular variables within appropriate ranges. Homeostatic mechanisms can contribute to viability without being equivalent to it.
 
-Viability therefore concerns the conditions under which organised persistence remains possible.
+- **Resilience:** Capacities to accommodate disturbance, sustain relevant organisation, or recover functioning. These capacities can contribute to viability but do not themselves define its conditions.
 
-APS treats these conditions as arising from relations within and between living organisation and its surroundings rather than as criteria imposed solely by an external observer.
+- **Fitness:** Reproductive success or expected reproductive contribution within an evolutionary context. Organismal viability can influence fitness without being identical to it.
 
-In this sense, viability within APS is organisation-relative rather than merely externally assigned.
+- **Viability orientation:** The organisation of activity relative to conditions of continued functioning. Viability identifies those conditions rather than the orientation of activity towards their maintenance or restoration.
 
-## Viability and Normativity
+- **Organised persistence:** The continuity of living organisation through change. Viability identifies conditions relevant to that continuity rather than continuity itself.
 
-APS characterises biological normativity in viability-relative terms.
+Viability is neither an independently sufficient criterion for Life nor a universal explanation of biological phenomena. Its explanatory responsibility must be specified in relation to the organisation and phenomenon under investigation.
 
-Some conditions support organised persistence, while others undermine or destroy it. Processes and outcomes can therefore differ in their consequences for the continued functioning of a living system.
+## Conceptual Relationships
 
-Within the APS account, these viability-relative asymmetries provide the basis for distinguishing conditions that sustain, degrade, restore, or threaten organised persistence.
+Within APS, viability belongs to the canonical characterisation of Life as viability-oriented, constraint-closed organisation.
 
-APS uses this relation to investigate biological normativity without treating the conceptual connection itself as evidence that viability has been established as the uniquely correct or universally sufficient basis of biological normativity.
+Its principal explanatory relationships include:
 
-Normativity remains a distinct APS proposition whose comparative validation is open.
+- **Life:** Viability orientation and constraint closure characterise one form of materially realised living organisation.
 
-## Viability Is Dynamic
+- **Biological agency:** Viability-oriented organisational activity through which living systems can contribute to maintaining or re-establishing conditions of continued functioning.
 
-Viability is not treated in APS as a fixed or simply binary property.
+- **Biological organisation:** The materially realised relationships through which relevant activities, processes, structures, and constraints participate in sustaining living organisation.
 
-The conditions compatible with continued functioning can change with:
+- **Constraint closure:** The reciprocal organisation of mutually sustaining constraints. Establishing closure does not, by itself, establish the range of conditions under which continued functioning remains possible.
 
-- environmental conditions;
+- **Biological significance:** The relevance of conditions, events, activities, or possibilities relative to viability.
 
-- organisational stability;
+- **Normativity:** The viability-relative asymmetry through which APS characterises differences in the consequences of biological activity.
 
-- adaptive flexibility;
+- **Function:** The viability-relative organisational contribution made by a structure, process, or activity within living organisation.
 
-- repair capacity;
+- **Process:** The analytic projection concerned with how continuity is maintained, reorganised, and transformed despite change.
 
-- resilience under perturbation;
+- **Scale:** The analytic projection concerned with the spatial and temporal extents, and relations among them, across which persistence is organised.
 
-- and the ongoing coordination of organised activity across time.
+- **Adaptation and evolution:** Changes in organisation and its historical transformation can alter the conditions under which living systems function. Viability does not replace established developmental, ecological, or evolutionary explanations.
 
-A living system's capacity to remain within viable conditions may therefore be:
+These relationships distinguish complementary explanatory concerns. They do not establish viability as an intermediate stage between agency and persistence or impose a universal hierarchy upon biological explanation.
 
-- strengthened;
+## Evidential Responsibility
 
-- weakened;
+Identifying viability-relevant conditions requires specification of the living organisation concerned, the functioning under investigation, the relevant variables and relationships, and the temporal extent over which continued functioning or recovery is assessed.
 
-- restored;
-
-- reorganised;
-
-- or lost.
-
-Living systems can regulate and reorganise activity in ways that maintain or re-establish conditions compatible with continued functioning under change.
-
-Viability in APS therefore concerns changing organisational conditions rather than static survival status alone.
-
-Living systems do not merely occupy viable conditions.
-
-Through biological agency, they can contribute actively to maintaining and re-establishing the conditions under which their organised persistence remains possible.
-
-## Viability Across Scale
-
-Conditions relevant to viability can be materially organised across different spatial and temporal extents.
-
-Molecular organisation can contribute to cellular viability. Physiological organisation can contribute to organismal functioning. Ecological relations can affect organismal persistence. Evolutionary change can alter conditions under which forms of living organisation persist across generations.
-
-These should not be treated as separate hierarchical levels of viability.
-
-Rather, the relevant explanatory question is where the conditions, processes, and constraints bearing on the viability of the organisation under investigation are materially organised across space and time.
-
-Within the APS analytic architecture, Agency, Process, and Scale provide complementary, target-sensitive projections of one viability-oriented, constraint-closed organisation. Agency concerns what living systems do; Process concerns how continuity is maintained despite change; and Scale concerns where persistence is organised across spatial and temporal extents.
-
-They are not dimensions of a general explanatory grammar, independent components of biological reality, or universally required explanatory steps.
-
-## Viability and Agency
-
-Biological agency is viability-oriented.
-
-Within APS, living systems can regulate and modulate activity relative to conditions that support or threaten organised persistence.
-
-Agency may be expressed through:
-
-- behaviour;
-
-- physiology;
-
-- adaptation;
-
-- repair;
-
-- and environmental modulation.
-
-Viability is therefore not merely an external background condition for agency.
-
-It specifies the conditions relative to which APS characterises agential activity as contributing to, restoring, undermining, or failing to sustain organised persistence.
-
-## Viability and Adaptation
-
-Changes in organisation can contribute to maintaining or re-establishing viable conditions.
-
-Living systems can reorganise activity in response to changing circumstances in ways that preserve continued functioning and organised persistence.
-
-Within APS, adaptation can therefore be analysed in relation to changes that affect viability without treating all forms of adaptation as instances of a single universal viability-maintenance mechanism.
-
-Persistence does not require static stability. Continued functioning can depend on reorganisation as conditions change.
-
-The relation between adaptation and viability is therefore one way APS investigates how living organisation persists through change.
-
-## Viability and Evolution
-
-Viability is related to evolution within APS, but it is not treated as a universal explanatory foundation for evolutionary biology.
-
-Evolutionary change occurs across generations of living systems whose organisation, reproduction, development, and relations with their environments are themselves subject to conditions affecting persistence.
-
-APS uses viability to characterise one aspect of this relation: forms of living organisation differ in the conditions under which their continued functioning and persistence are possible, and those conditions can themselves change historically.
-
-The APS evolutionary formulation treats evolution as historical transformation of viable organisation. This is an integrative formulation within the framework rather than evidence that viability provides a uniquely sufficient explanation of evolutionary change or replaces established evolutionary explanations.
-
-## Viability and Temporal Organisation
-
-Viability is temporally extended in the sense that the conditions relevant to continued functioning are not confined to isolated moments.
-
-Living systems organise activity in relation to conditions whose consequences can unfold across different temporal extents.
-
-Repair, adaptation, compensation, regulation, and reorganisation can contribute to maintaining or re-establishing conditions compatible with continued functioning.
-
-APS therefore treats viability as temporally organised without identifying viability itself with the activity that maintains it.
-
-Biological agency concerns that activity; organised persistence concerns the continuity maintained through change; viability specifies the conditions relative to which continued functioning and persistence remain possible.
-
-## Viability as an Operational Concept
-
-Perturbation can help investigate the organisational conditions relevant to continued functioning and persistence.
-
-A system's response to disruption may:
-
-- preserve viable functioning;
-
-- involve compensatory reorganisation;
-
-- degrade progressively;
-
-- or culminate in loss of organised functioning.
-
-Such responses can help identify processes and constraints that contribute to organised persistence.
-
-Viability can therefore guide empirical questions about the conditions under which living organisation continues, reorganises, degrades, or fails. This does not by itself constitute a validated APS-specific diagnostic, biosignature, or universal operational criterion.
+Perturbation can help reveal conditions consequential for continued functioning. Responses to disruption may provide evidence of compensation, recovery, progressive impairment, or irreversible organisational failure.
 
 [[box:perturbation-reveals-organisation]]
 
-Diagnosis, malfunction, breakdown, and recovery can be organisationally informative because perturbation can expose conditions relevant to continued functioning and organised persistence.
+The observation of a favourable biological response does not necessarily establish continued viability. Nor does evidence of continued functioning independently establish the particular mechanisms or organisational dependencies responsible for it.
 
-## Summary
+Mathematical viability theory offers established resources for investigating possible trajectories under specified constraints. The biological interpretation of those constraints and trajectories nevertheless requires empirical justification.
 
-In APS, viability refers to the conditions compatible with the continued functioning and organised persistence of living organisation.
+APS does not currently establish a universal viability threshold or validated APS-specific operational criterion through its definition of viability alone.
 
-Viability is related within APS to:
-
-- normativity;
-
-- agency;
-
-- adaptation;
-
-- persistence;
-
-- semiosis;
-
-- cognition;
-
-- diagnosis;
-
-- evolution;
-
-- and temporal organisation.
-
-These relations organise connections among APS concepts; they do not establish viability as their universal foundation or independently validate the associated propositions.
-
-Viability does not describe what living systems do.
-
-Within APS, it specifies conditions relative to which what living systems do can contribute to the continued functioning and organised persistence of living organisation.
+Its comparative contribution must be assessed against established mathematical, physiological, and organisational approaches. In particular, the substantial treatment of viability and adaptivity within biological autonomy theory should be acknowledged before additional explanatory gain is attributed to APS.
 
 ## Key Point
 
-**In APS, viability specifies the conditions compatible with the continued functioning and organised persistence of living organisation.**
-
-## Related APS Articles
-
-### Orientation
-
-- *[What Is APS?](/orientation/what-is-aps/)*
-
-- *[The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/)*
-
-- *[APS Architecture Map — Navigating the Framework](/orientation/aps-architecture-map/)*
-
-### Core Framework
-
-- *[The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/)*
-
-- *[The Explanatory Geometry of Biology — How APS Organises Biological Explanation](/articles/explanatory-geometry-of-biology/)*
-
-- *[APS as Philosophy — A Viability-Oriented Account of Biological Reality](/articles/aps-as-philosophy-biological-intelligibility/)*
-
-### Viability, Persistence, and Temporality
-
-- *[Scale, Time, and Persistence](/articles/scale-time-persistence/)*
-
-- *[Temporal Organisation and Organised Persistence](/articles/temporal-organisation-and-organised-persistence/)*
-
-- *[Adaptation — How Living Systems Sustain Themselves Through Change](/articles/adaptation-how-living-systems-sustain-themselves-through-change/)*
-
-- *[What Is Evolution in APS?](/articles/evolution/)*
-
-### Diagnosis and Perturbation
-
-- *[How to Diagnose a Biological System](/articles/how-to-diagnose-a-biological-system/)*
-
-- *[Perturbation Reveals Organisation](/boxes/perturbation-reveals-organisation/)*
+**Viability identifies the conditions of continued biological functioning, not the mechanisms that maintain those conditions or the continuity that they make possible.**

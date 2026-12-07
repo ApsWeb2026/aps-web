@@ -93,3 +93,18 @@ principalTreatments:
         slug: temporal-organisation-and-organised-persistence
       - collection: articles
         slug: development-as-organised-persistence
+  - concept: viability
+    principal:
+      collection: articles
+      slug: viability-the-organising-principle-of-biological-persistence
+    relatedReading:
+      - collection: articles
+        slug: what-is-life-a-biological-question-revisited
+      - collection: articles
+        slug: agency-as-the-defining-activity-of-life
+      - collection: articles
+        slug: persistence-organised-continuity-through-time
+      - collection: articles
+        slug: what-is-biological-significance
+      - collection: articles
+        slug: aps-and-autonomy-theory

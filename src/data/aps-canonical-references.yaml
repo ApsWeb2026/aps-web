@@ -10470,3 +10470,14 @@ references:
     status: verified
     authority: Cambridge University Press / White Rose Research Online
     verifiedDate: '2026-12-07'
+- id: aubin-2009-viability-theory
+  type: book
+  authors: Aubin, J.-P.
+  year: 2009
+  title: 'Viability Theory'
+  publisher: Birkhäuser
+  doi: 10.1007/978-0-8176-4910-4
+  verification:
+    status: verified
+    authority: SpringerLink / Birkhäuser
+    verifiedDate: '2026-12-07'
