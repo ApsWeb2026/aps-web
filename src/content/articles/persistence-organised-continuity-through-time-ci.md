@@ -6,34 +6,27 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-22
-revised: 2026-09-14
+revised: 2026-12-07
 cluster: conceptual-foundations
 role: anchor
 
 abstract: |
-  Persistence is a central explanatory concept within APS because living systems remain continuous despite ongoing material, physiological, developmental, and environmental change. APS treats persistence not as static endurance or material permanence but as organised continuity through transformation. Life itself is defined as viability-oriented, constraint-closed organisation; organised persistence identifies the further explanatory problem of how that organisation maintains and re-establishes the conditions of its continuity through time. Agency, Process, and Scale provide complementary analytic projections through which this problem can be investigated. Organised persistence is therefore a principal APS explanatory target without being the universal explanandum of biology.
+  Living systems remain continuous despite ongoing material, physiological, developmental, and environmental change. This phenomenon has received extensive attention in biological autonomy theory, organisational biology, and processual philosophy. APS uses organised persistence to identify the continuity of living organisation through change, distinguishing this phenomenon from the organisation characteristic of life and the biological activity through which that organisation is enacted. Agency, Process, and Scale provide complementary analytic projections through which persistence-related dependencies can be investigated. Organised persistence is a principal APS explanatory target without being the universal explanandum of biology, a commitment to process ontology, or an explanation in its own right. Its explanatory value depends upon the identification of materially realised dependencies and their assessment against established biological explanations.
 
 keyPoints:
-
-  - Persistence in living systems concerns organised continuity through transformation rather than static endurance or material permanence.
-
-  - Life is viability-oriented, constraint-closed organisation; organised persistence is the explanatory problem of how that organisation maintains and re-establishes continuity through change.
-
-  - Biological agency is the viability-oriented organisational activity through which living systems can maintain, modify, and re-establish conditions required for continued functioning.
-
-  - Process concerns how continuity is maintained despite change, including through regulation, development, repair, resilience, and reorganisation.
-
-  - Scale concerns where persistence and its relevant dependencies are organised across spatial and temporal extents.
-
-  - Organisational continuity provides an important basis for investigating biological identity without reducing identity to material sameness.
-
-  - Viability-oriented organisation establishes biological normativity through viability-relative asymmetries among conditions, processes, and outcomes.
-
-  - Organised persistence can connect questions across biological domains where continuity is genuinely part of the explanandum, but it is not the obligatory target of biological explanation.
+  - Organised persistence is the continuity of living organisation through change.
+  - Biological continuity through material turnover and transformation is an established concern of biological autonomy theory, organisational biology, and processual philosophy.
+  - Life identifies the characteristic organisation of living systems; biological agency identifies their viability-oriented organisational activity; organised persistence identifies their continuity through change.
+  - Organised persistence identifies a phenomenon requiring explanation rather than a mechanism that explains it.
+  - APS distinguishes Process as an analytic projection from process ontology as a metaphysical commitment.
+  - Organisational continuity provides an important basis for investigating biological identity without supplying a universal criterion of individuality.
+  - Persistence-related explanations require evidence of materially realised dependencies, including appropriate contrasts between maintenance, disruption, recovery, and failure.
+  - Organised persistence is a principal APS explanatory target where continuity is genuinely part of the explanandum, not the obligatory target of biological explanation.
 
 relatedGlossaryTerms:
-
+  - organised-persistence
   - persistence
+  - life
   - viability
   - biological-organisation
   - biological-agency
@@ -51,7 +44,6 @@ relatedGlossaryTerms:
   - biological-explanation
 
 relatedArticles:
-
   - agency-as-the-defining-activity-of-life
   - viability-the-organising-principle-of-biological-persistence
   - temporal-organisation-and-organised-persistence
@@ -69,162 +61,219 @@ relatedArticles:
   - aps-and-the-free-energy-principle
 
 references:
-
-  - id: nicholsondupre2018
-    authors: "Nicholson, D. J. & Dupré, J."
-    year: 2018
-    title: "Everything Flows: Towards a Processual Philosophy of Biology"
-    publisher: "Oxford University Press"
-
-  - id: morenomossio2015
-    authors: "Moreno, A. & Mossio, M."
-    year: 2015
-    title: "Biological Autonomy: A Philosophical and Theoretical Enquiry"
-    publisher: "Springer"
-
-  - id: mossio2023
-    authors: "Mossio, M."
-    year: 2023
-    title: "Organization in Biology"
-    publisher: "Springer"
-
-  - id: deacon2011
-    authors: "Deacon, T. W."
-    year: 2011
-    title: "Incomplete Nature: How Mind Emerged from Matter"
-    publisher: "W. W. Norton"
-
-  - id: spencer2026
-    authors: "Spencer, R. D."
-    year: 2026
-    title: "Agency as the Defining Activity of Life: A Viability-Oriented Framework Integrating Process and Scale"
-    journal: "Biological Theory"
-    doi: "10.1007/s13752-026-00547-6"
+  - jonas-1966-phenomenon-life
+  - maturana-varela-1980-autopoiesis-cognition
+  - di-paolo-2005-autopoiesis-adaptivity
+  - deacon-2011-incomplete-nature
+  - moreno-mossio-2015-biological-autonomy
+  - montevil-mossio-2015-closure-constraints
+  - bich-ruiz-mirazo-moreno-2016-regulation
+  - mossio-montevil-longo-2016-theoretical-principles-organization
+  - nicholson-dupre-2018-everything-flows
+  - dupre-nicholson-2018-manifesto
+  - nicholson-2018-reconceptualizing-organism
+  - difrisco-2018-biological-processes-identity-persistence
+  - steward-2020-substances-agents-processes
+  - bich-bechtel-2022-organization-needs-organization
+  - mossio-2023-organization-biology
+  - spencer-2026-agency-defining-activity-life
 ---
 
-# Persistence — Organised Continuity Through Time
+**Where This Article Fits:**
+
+*This Anchor article provides the principal APS conceptual treatment of organised persistence. It establishes the intellectual provenance of the concept, distinguishes it from neighbouring biological concepts, and clarifies its explanatory responsibilities and limits.*
+
+*Two complementary articles develop different aspects of this account. *Biological Explanation — What Needs to Be Explained* establishes organised persistence as a principal APS explanandum without making it the universal target of biological explanation. *Biological Explanation and Organised Persistence* develops the methodology through which persistence-related dependencies can be investigated and comparatively assessed.*
+
+*The present article establishes the concept; the first complementary article establishes its explanatory status; and the second develops the methodology appropriate to its investigation.*
 
 ## Introduction
 
-Living systems are continuous without remaining unchanged. Their molecular constituents turn over, physiological states fluctuate, cells divide and die, tissues remodel, development transforms structure and function, and relations with surrounding environments continually alter. Nevertheless, organisms can maintain a recognisable continuity through these transformations.
+A living organism remains continuous without remaining unchanged. Molecular constituents are continually synthesised and degraded, physiological conditions fluctuate, cells and tissues are renewed, development transforms structure and function, and relationships with surrounding environments alter. Yet these transformations need not interrupt the continuity of the organism.
 
-This continuity presents an important biological problem. Material permanence cannot provide a general explanation because living systems continually exchange matter with their surroundings. Structural immobility cannot provide the answer because development, repair, adaptation, and ageing involve substantial organisational change. Persistence in living systems therefore cannot be equated with remaining materially or structurally the same.
+This phenomenon presents a fundamental problem for biological explanation. Material permanence cannot provide a general account of living continuity because organisms continually exchange matter and energy with their surroundings. Structural invariance is equally inadequate because development, repair, adaptation, and ageing involve substantial organisational transformation.
 
-APS approaches this problem through **organised persistence**: the continuity of living organisation through change. Persistence in this sense is neither static endurance nor mere duration. It concerns how living organisation maintains and, when disrupted, re-establishes conditions required for continued functioning while the system itself undergoes continual transformation.
+The problem is not newly identified by APS. It has received sustained attention in philosophical biology, autopoietic theory, biological autonomy, organisational biology, and contemporary processual philosophy. These traditions have investigated how biological entities maintain their identity, how their organisation contributes to their continued existence, and how continuity can be achieved through rather than in the absence of change.
 
-This concept must be distinguished from the APS definition of life. **Life is viability-oriented, constraint-closed organisation.** Organised persistence is not an alternative definition. It identifies a further explanatory problem: given such living organisation, how is its continuity maintained, re-established, or transformed through time?
+APS uses **organised persistence** to identify the continuity of living organisation through change.
 
-Agency, Process, and Scale provide complementary analytic projections through which APS investigates that question. Agency concerns what living systems do. Process concerns how continuity is maintained despite change. Scale concerns where persistence and its relevant dependencies are organised across spatial and temporal extents. These are analytic projections of one living organisation rather than independent components, causes, domains, or hierarchical levels.
+This formulation identifies a phenomenon requiring explanation. It does not specify in advance the mechanisms responsible for continuity, the criteria by which every biological individual should be identified, or the metaphysical interpretation that should be given to living systems.
 
-Organised persistence is therefore a principal explanatory target within APS. It does not follow that every biological explanation must ultimately become an explanation of persistence. The relevance of persistence depends upon the explanandum.
+The central question is how particular forms of living organisation remain continuous through the transformations characteristic of their existence.
 
-## Where This Article Fits
+## The Intellectual History of Biological Persistence
 
-This Anchor article provides the principal APS conceptual account of **persistence as organised continuity through time**. Its task is to clarify what persistence means in living systems, why it cannot be reduced to material permanence or static endurance, and how continuity can be maintained through continual transformation.
+The relationship between material turnover and organismic identity has long occupied philosophical reflection on life. Jonas (1966) identified metabolism as a particularly revealing feature of living existence: an organism maintains its identity despite continual exchange of the material constituents through which that identity is realised. Living identity is therefore not adequately characterised by possession of an invariant collection of matter.
 
-It should be distinguished from two closely related articles in the APS explanation architecture. *Biological Explanation — What Needs to Be Explained* establishes organised persistence as a principal APS explanandum while explicitly rejecting the claim that it is the universal target of biological explanation. *Biological Explanation and Organised Persistence* takes the further methodological step of asking how that explanandum should be investigated, what organisational dependencies would count as explanatory, and when an APS analysis provides explanatory gain relative to an adequate comparator.
+This insight acquired a more explicitly organisational formulation in autopoietic theory. Maturana and Varela (1980) characterised living systems through networks of processes that participate in producing the components and organisation through which those networks continue to exist. The continuity of the living system is understood in relation to ongoing self-production rather than the permanence of its constituents.
 
-The relationship is therefore controlled and cumulative. The present article clarifies **the concept of organised persistence**; *Biological Explanation — What Needs to Be Explained* establishes **its status as an APS explanatory target**; and *Biological Explanation and Organised Persistence* develops **the methodology through which that target can be investigated**.
+Autopoietic theory thereby directs explanatory attention towards the organisation of material processes. It also raises further questions concerning how such organisation responds to environmental change, how disruption is accommodated, and how the conditions of continued existence are maintained.
 
-This article should consequently be read as a conceptual foundation for organised-persistence inquiry, not as a claim that persistence provides the hidden explanandum of every biological science.
+Di Paolo (2005) developed these questions through the concept of adaptivity, distinguishing the constitution of an autonomous system from its capacity to regulate activity in relation to conditions bearing upon its continued existence. This distinction is important because the existence of self-producing organisation does not by itself explain every way in which a living system responds to threats or opportunities.
 
-## Why Persistence Is a Biological Problem
+Contemporary biological autonomy theory has developed these organisational insights into a broader account of biological individuality, function, regulation, agency, and normativity (Moreno & Mossio 2015). Related work on constraint closure has provided a more specific theoretical account of the dependencies through which biological organisation can contribute to maintaining its own conditions of operation (Montévil & Mossio 2015).
 
-Persistence can initially appear straightforward: an organism exists at one time and continues to exist at another. Yet the apparent simplicity disappears once the material and organisational dynamics of living systems are considered.
+Processual philosophy has approached biological continuity from a complementary direction. The contributions assembled by Nicholson and Dupré (2018) investigate the consequences of understanding living systems as dynamically maintained entities rather than as static objects to which change is subsequently attributed.
 
-Organisms continually exchange matter and energy with their surroundings. Molecular components are synthesised and degraded, physiological states change, cells and tissues are reorganised, and behaviour alters in relation to changing circumstances. Development transforms the organism throughout its life history, while damage, disease, environmental perturbation, and ageing can disrupt previously established organisation.
+Dupré and Nicholson (2018) identify metabolic turnover, life cycles, and ecological interdependence as major considerations motivating a processual understanding of biology. Nicholson (2018) develops the implications of continuing material turnover for the conception of the organism, while DiFrisco (2018) examines the criteria through which biological processes can be individuated and their continuity investigated.
 
-If biological continuity required material sameness, these transformations would continually destroy it. If it required structural immobility, development and repair would themselves become incompatible with persistence. Living continuity must therefore be compatible with substantial change.
+Together, these traditions establish that the continuity of living systems through transformation is already a substantial biological and philosophical concern.
 
-APS treats this as an organisational problem. The explanatory question is not how an organism avoids transformation, but how living organisation remains sufficiently continuous while transformation occurs. In some circumstances this involves maintaining existing organisation; in others it requires compensation, repair, reorganisation, or the establishment of new viable relations.
+APS inherits this problem. Its proposed contribution lies in distinguishing and coordinating the explanatory questions through which organised persistence can be investigated, rather than claiming originality for the recognition that living systems persist through change.
 
-Persistence is therefore not resistance to change. It is continuity organised through change.
+## Organised Persistence in APS
 
-This formulation also distinguishes biological persistence from mere duration. Many non-living structures can remain present for long periods, but their continued existence need not depend upon activity that maintains and re-establishes the conditions of their own functioning. APS is concerned with the distinctive case in which continuity depends upon living organisation itself.
+APS distinguishes three closely related aspects of living existence.
 
-## Organised Persistence
+**Life is viability-oriented, constraint-closed organisation.**
 
-APS uses **organised persistence** to identify the continuity of living organisation through transformation. The concept directs attention away from the preservation of fixed material states and toward the activities, constraints, relations, and processes through which viable organisation continues.
+**Biological agency is viability-oriented organisational activity.**
 
-Living systems regulate physiological conditions, coordinate development, repair damage, modify behaviour, reorganise activity following perturbation, and alter their relations with surrounding environments. Depending upon the explanandum, these activities may contribute to maintaining or re-establishing the organisation required for continued functioning.
+**Organised persistence is the continuity of living organisation through change.**
 
-Organised persistence does not imply that every process occurring within an organism contributes positively to continuity. Biological activity can be ineffective, damaging, pathological, or incompatible with continued viability. Nor does persistence imply indefinite survival. Every organism eventually ceases to persist.
+These formulations distinguish organisation, activity, and continuity without dividing living systems into independently constituted components (Spencer 2026).
 
-The explanatory issue is instead how particular forms of living organisation maintain continuity for some period despite conditions under which that continuity could fail.
+The distinction is consequential because each formulation carries a different explanatory responsibility. The characterisation of life concerns the kind of organisation under investigation. Biological agency concerns the activity through which that organisation is enacted. Organised persistence concerns the continuity of the organisation through time.
 
-This makes organised persistence an explanatory problem rather than a property that can simply be attributed to a system. To explain persistence in a particular case requires identification of the dependencies through which continuity is maintained or restored. Invoking organisation, viability, or persistence without specifying those dependencies does not itself provide the explanation.
+An account of the characteristic organisation of living systems does not automatically explain how a particular organism maintains continuity under changing conditions. Similarly, identifying viability-oriented activity does not establish that the activity succeeds in maintaining or restoring the conditions of continued functioning.
 
-Organised persistence therefore supplies APS with a target for inquiry. What maintains continuity? What can disrupt it? Which organisational relations are required? What changes can be accommodated? Which cannot? How is viable organisation restored after perturbation? These questions convert the general concept into case-specific explanatory problems.
+Organised persistence therefore directs inquiry towards a further question: how does the organisation remain continuous through the changes it undergoes?
 
-## Persistence, Life, and Viability
+In some circumstances, continuity depends upon maintaining existing organisational relations. In others, it requires compensation, repair, replacement, developmental transformation, or the establishment of new viable relations. These possibilities cannot be reduced to a single mechanism or assumed to operate in every living system.
 
-The relation among life, viability, and persistence requires particular care because the concepts are closely connected without being interchangeable.
+Nor does organised persistence imply indefinite survival. Organisms can remain continuous for limited periods, undergo progressive deterioration, recover from some disruptions but not others, and eventually cease to exist.
 
-APS defines life as **viability-oriented, constraint-closed organisation**. This organisation consists in the ongoing modulation of constraints through which a system actively maintains and re-establishes the conditions of its own persistence.
+The concept identifies the continuity that requires explanation, while leaving the explanation dependent upon the particular biological circumstances.
 
-Viability concerns the conditions within which continued functioning remains possible. These conditions need not correspond to a single fixed state. Living systems can remain viable across ranges of physiological, developmental, behavioural, and environmental conditions, and those ranges can themselves change.
+**Organised persistence identifies the continuity to be explained, not the mechanism that explains it.**
 
-Persistence concerns continuity through time. The connection with viability is therefore substantive: a living system can persist only while its organisation remains compatible with continued functioning. Yet persistence should not be defined simply as successful viability, nor viability as persistence viewed from another perspective.
+## Persistence, Autonomy, and Constraint Closure
 
-The distinction becomes clearer when disruption is considered. A system may move toward conditions that threaten viability while still remaining temporarily continuous. Conversely, reorganisation may alter many features of the system while restoring conditions required for continued functioning. The explanatory task is to identify how these changes affect the organisation through which persistence is maintained.
+Biological autonomy theory provides one of the strongest established theoretical accounts of the relationship between living organisation and continued existence.
 
-Viability also provides the basis for biological normativity within APS. Conditions are not biologically equivalent because they differ in how they bear upon continued functioning. This **viability-relative asymmetry** makes success, failure, function, malfunction, regulation, and repair biologically intelligible without requiring mental evaluation or external purpose.
+Moreno and Mossio (2015) develop an account of autonomous organisation in which biological systems contribute to maintaining the conditions of their own existence. This account encompasses not only organisational closure but also regulation, interaction, agency, and other features of living systems.
 
-Persistence does not generate that normativity simply because continuity can succeed or fail. Rather, viability-oriented organisation establishes the asymmetries through which particular changes become relevant to persistence.
+The theory of constraint closure provides a more specific account of how materially realised constraints can participate in mutually sustaining organisational dependencies (Montévil & Mossio 2015). Constraints channel or modify processes, while those processes can contribute to maintaining or re-establishing the constraints themselves.
 
-## Persistence and Biological Agency
+Such closure does not imply material or energetic isolation. Living systems remain thermodynamically open and dependent upon exchanges with their surroundings.
 
-Biological persistence is active because living continuity depends upon what living systems do.
+The explanatory significance of closure lies in the organisation of these dependencies. A constraint can contribute to maintaining another constraint, which in turn participates in sustaining conditions required for the operation of the first. These relations can help explain how biological organisation continues despite the turnover of its material constituents.
 
-APS defines **biological agency as viability-oriented organisational activity**. Agency is the present-tense activity through which living organisation is enacted and sustained. Regulation, repair, behavioural adjustment, developmental coordination, and other forms of activity can contribute to persistence where they materially affect the conditions required for continued functioning.
+Deacon (2011) likewise emphasises the explanatory importance of constraints and the organisation of mutually dependent processes in understanding living and other complex systems. Contemporary organisational biology has developed these questions further, examining how biological organisation accommodates both stability and variation (Mossio et al. 2016; Mossio 2023).
 
-Agency should not, however, be represented as a separate mechanism added to persistence. Nor should persistence be treated as an external goal toward which an independent agent acts. Agency and persistence concern different analytic aspects of the same living organisation.
+Nevertheless, identifying organisational closure does not automatically establish the complete explanation of persistence in a particular case. The relevant constraints, their material implementation, their mutual dependencies, and their contributions to continuity must be specified.
 
-The relation becomes particularly clear under perturbation. Damage, physiological disturbance, environmental change, or developmental disruption can alter conditions relevant to viability. Living systems may respond by modifying activity, reorganising constraints, repairing damaged structures, or establishing different viable relations. Where such changes restore conditions required for continued functioning, agency contributes materially to organised persistence.
+The organisation may also require regulatory activity that modifies existing dependencies in response to changing conditions. Bich et al. (2016) distinguish biological regulation from the mere existence of organisational closure, drawing attention to the organisation through which biological systems can modify their activity under changing circumstances.
 
-The relevant contribution must nevertheless be demonstrated rather than inferred from the fact that the activity occurs in a living system. Some responses fail, some are neutral with respect to the persistence being investigated, and some may worsen the disruption. APS therefore asks what difference the activity makes to the viability-relevant organisation at issue.
+APS preserves these distinctions. Constraint closure concerns mutually sustaining organisational dependencies. Viability concerns conditions compatible with continued functioning. Biological agency concerns viability-oriented organisational activity. Organised persistence concerns continuity through change.
 
-Agency identifies the activity through which persistence can be enacted and re-established; it does not guarantee successful persistence.
+These distinctions do not establish that autonomy theory lacks the resources to investigate persistence. On the contrary, autonomy theory already addresses many of the relevant questions.
 
-## Persistence and Biological Identity
+The comparative issue is whether the APS explanatory architecture makes particular dependencies more intelligible, reveals consequential distinctions, or supports investigations not adequately supplied by an established comparator.
 
-The continuity of living systems also bears upon questions of biological identity. An organism can undergo extensive material turnover and developmental transformation while remaining recognisably the same biological individual. This makes material sameness an inadequate general criterion of organismal identity.
+That issue remains open to case-specific assessment.
 
-APS treats organisational continuity as an important basis for investigating this problem. An embryo and an adult can differ profoundly in morphology, physiology, behaviour, and ecological relations while remaining connected through one continuing developmental history. Repair and regeneration can likewise replace or reorganise material structures without necessarily creating a new individual.
+## Persistence and Process Ontology
 
-Organised persistence helps explain how such continuity is possible. What persists is not an invariant collection of matter but a living organisation capable of remaining continuous through transformation.
+Processual philosophy provides another major intellectual context for the APS account of persistence.
 
-This does not mean that organised persistence by itself resolves every problem of biological individuality or identity. Different biological cases can require different criteria, and questions concerning organisms, colonies, symbioses, developmental systems, or other biological individuals cannot be settled merely by invoking continuity.
+The continuing turnover of biological constituents motivates a conception of organisms in which stability is dynamically achieved rather than simply possessed. Nicholson (2018) develops this argument through a critique of the conception of organisms as complex machines whose identity can be understood independently of their continuing self-maintenance.
 
-The more limited APS claim is that material turnover does not preclude biological identity and that continuity of living organisation provides an important explanatory basis for investigating identity through change.
+More broadly, Dupré and Nicholson (2018) argue that the biological world is fundamentally processual. From this perspective, biological entities are better understood as dynamically stabilised processes than as enduring substances to which processes happen.
 
-## Process and Persistence
+APS shares the emphasis on turnover, transformation, activity, and dynamically maintained continuity. It does not, however, require acceptance of the stronger metaphysical conclusion in order to investigate organised persistence.
 
-Persistence is intrinsically temporal. It cannot be identified from an isolated state because persistence concerns relations among states and activities through time.
+Steward (2020) challenges the inference from characteristic features of living systems to the necessity of abandoning substance ontology. Her argument illustrates that agreement concerning biological dynamics need not entail agreement concerning the fundamental metaphysical categories through which those dynamics should be understood.
 
-Within APS, **Process concerns how continuity is maintained despite change**. This makes process central to the analysis of organised persistence without turning every biological process into a persistence mechanism.
+Three questions should therefore be distinguished.
 
-Metabolism, physiological regulation, development, repair, behavioural activity, and other processes can contribute to persistence where they maintain or re-establish relevant organisational conditions. Their explanatory significance depends upon what difference they make to the continuity being investigated.
+- **Biological:** How do living systems remain continuous through change?
+- **Metaphysical:** Should living systems be understood fundamentally as processes, substances, or through some other ontological framework?
+- **Explanatory:** Which materially realised activities and organisational dependencies account for their continuity?
 
-Development provides a particularly clear illustration. Organisms persist through developmental change not because developmental organisation remains constant, but because transformation occurs within a continuing biological history. Structures emerge, functions alter, capacities develop, and organism–environment relations change. Continuity is therefore maintained through organised transformation rather than through preservation of a fixed state.
+APS is principally concerned with the biological and explanatory questions. Its investigations need not await resolution of the metaphysical dispute.
 
-Repair illustrates a different temporal relation. Here previously established organisation has been disrupted and activity contributes to restoring or replacing conditions required for continued functioning. Persistence can therefore involve both maintenance and re-establishment.
+This distinction is particularly important for the APS use of Process. Biological processes are materially realised activities and transformations. Process, capitalised as an APS term, is the analytic projection concerned with how continuity is maintained, reorganised, or transformed despite change.
 
-Process allows these different temporal patterns to be analysed without treating persistence as stasis. The relevant question is how continuity is organised through the transformations characteristic of the biological system under investigation.
+Process is not an additional biological entity, a causal force, or a commitment that all biological explanation must adopt process ontology.
 
-## Scale and the Organisation of Persistence
+The APS account is therefore compatible with substantial insights from processual philosophy while retaining a distinct explanatory responsibility.
 
-Persistence also raises questions about where relevant dependencies are organised.
+## Persistence, Life, Viability, and Agency
 
-Within APS, **Scale concerns where persistence is organised across spatial and temporal extents**. Scale does not refer to a hierarchy of biological levels, nor does APS assume that persistence is produced by interactions among independently explanatory scales.
+The continuity of living organisation depends upon conditions that permit its continued functioning. These conditions can include physiological ranges, environmental resources, structural relationships, regulatory capacities, and the organisation of activity itself.
 
-The dependencies relevant to organismal persistence can be materially implemented across different spatial extents. Physiological regulation may involve relations among molecular processes, cells, tissues, organs, behaviour, and environmental conditions. The temporal extent of those dependencies may range from rapid regulatory activity to development, repair, ageing, or longer histories of organism–environment interaction.
+APS uses viability to identify the system-relative conditions under which continued functioning can be maintained or re-established.
 
-Which extents matter cannot be determined from APS architecture alone. They depend upon the explanandum and upon evidence showing that particular relations make a difference to the persistence being explained.
+Viability need not correspond to a single fixed state. The conditions compatible with continued functioning can change through development, acclimation, adaptation, environmental change, and organisational reconfiguration.
 
-Nor does wider extent automatically confer explanatory priority. A dependency extending beyond the immediate site of a phenomenon matters only where materially implemented constraints or interactions alter conditions relevant to that phenomenon. APS therefore does not replace local causation with explanation from a supposedly higher level.
+Persistence and viability are therefore related without being interchangeable.
 
-Scale-sensitive analysis asks where the relevant organisation is realised, over what temporal extent it operates, and how materially implemented relations across those extents contribute to the continuity under investigation.
+A living system may remain temporarily continuous while undergoing changes that threaten its future viability. Conversely, extensive organisational transformation may restore conditions compatible with continued functioning without returning the system to its previous state.
+
+The relevant explanatory question is how particular conditions and activities bear upon the continuity of the living organisation.
+
+This relationship also bears upon biological normativity. The conditions confronting a living system are not biologically equivalent because they can differ in their consequences for its viability. Such viability-relative asymmetries provide a basis for distinguishing successful regulation from regulatory failure, repair from continuing deterioration, and functional contributions from malfunction.
+
+The mere fact that something persists does not establish biological normativity. Non-living structures can remain continuous without exhibiting the viability-oriented organisation characteristic of living systems.
+
+Biological agency introduces a complementary distinction. Living continuity depends partly upon what living systems do, but the activity of a living system does not guarantee its successful persistence.
+
+Regulation, repair, behavioural adjustment, and developmental coordination can contribute to continuity where they maintain or re-establish relevant organisational conditions. Their contribution must be investigated rather than inferred merely from their occurrence.
+
+Some activities fail to achieve the conditions towards which they are organised. Others have damaging consequences or are irrelevant to the particular persistence-related explanandum.
+
+APS consequently distinguishes the organisation characteristic of life, the activity through which that organisation is enacted, the conditions compatible with continued functioning, and the continuity that may result.
+
+These are distinguishable explanatory concerns within one materially realised living organisation.
+
+## Biological Identity Through Transformation
+
+Questions of persistence are closely connected with questions of biological identity.
+
+An organism can undergo extensive material turnover while remaining recognisably the same individual. Development introduces a further complication because the organism's morphology, physiological organisation, capacities, behaviour, and environmental relationships may change substantially throughout its life history.
+
+The continuity of an embryo and an adult cannot generally be established through structural resemblance alone. It requires attention to the continuing developmental history through which their relationship is constituted.
+
+DiFrisco (2018) examines biological identity and persistence through considerations including causal cohesion and causal continuity. This work is particularly relevant because it shows that a processual account must do more than recognise that biological entities change. It must also identify the relations through which a particular continuing process or individual can be distinguished.
+
+APS similarly treats organisational continuity as an important basis for investigating biological identity. The relevant continuity concerns materially realised relationships among activities, structures, constraints, and processes, rather than the permanence of an invariant material inventory.
+
+Repair and regeneration illustrate the importance of this distinction. Damaged structures can be replaced, tissues reorganised, and functions restored without necessarily interrupting the continuity of the individual.
+
+However, organised persistence does not supply a universal criterion of biological individuality. Cases involving fission, fusion, colonial organisation, symbiosis, regeneration, and reproduction can require different criteria of identity and individuation.
+
+The identification of a persisting subject is therefore part of the explanatory responsibility of persistence-related inquiry.
+
+It cannot be assumed that every instance of biological continuity concerns the same kind of individual, nor that the persistence of one organisational relation establishes the persistence of the entire system.
+
+The bounded APS claim is that continuity of living organisation provides an important explanatory basis for investigating biological identity through change, without settling every question concerning individuality.
+
+## Process, Scale, and Temporal Organisation
+
+Organised persistence is intrinsically temporal. It concerns relationships among activities, conditions, and organisational configurations through time rather than the properties of an isolated state.
+
+Process is the APS analytic projection concerned with how continuity is maintained, reorganised, or transformed despite change.
+
+Different biological processes can contribute to continuity in different ways. Metabolism renews material constituents; regulation can maintain or restore physiological conditions; repair can re-establish damaged organisation; and development can transform the system while sustaining its continuing biological history.
+
+The explanatory significance of these processes depends upon their relationship to the continuity under investigation. Temporal succession alone is insufficient to establish an organisational contribution.
+
+Development is especially informative because persistence need not consist in maintaining an existing organisational configuration. The organism can acquire new structures, functions, capacities, and environmental relationships while remaining continuous through its developmental history.
+
+Repair presents a different temporal pattern. Previously established organisation is disrupted, and subsequent activity can restore or replace conditions required for continued functioning.
+
+These examples distinguish continuity through transformation from continuity through the maintenance of relatively stable conditions.
+
+Scale introduces a complementary explanatory question. It asks across what materially realised spatial and temporal extents, and through what relations among them, persistence is organised.
+
+Physiological regulation may depend upon molecular processes, cellular activities, tissue relationships, organ function, behaviour, and environmental conditions. The temporal extents of these dependencies can range from rapid regulatory activity to longer histories of development, repair, and environmental interaction.
+
+Neither the relevant spatial extent nor the relevant temporal extent can be established from APS architecture alone. Their explanatory importance depends upon evidence showing that particular materially implemented relations make a difference to the continuity being investigated.
+
+Wider extent does not automatically confer explanatory priority. Local mechanisms may provide adequate explanations, and cross-scale dependencies become relevant only where their contribution can be specified.
+
+Agency, Process, and Scale consequently provide complementary analytic projections of living organisation. They do not constitute independent mechanisms, hierarchical levels, or a compulsory sequence of explanation.
 
 <div class="aps-diagram">
 
@@ -238,215 +287,189 @@ Scale-sensitive analysis asks where the relevant organisation is realised, over 
 
   <p class="aps-diagram-caption">
     <strong>Temporal Organisation and Organised Persistence.</strong>
-    Living systems persist not by remaining unchanged but through organised continuity across transformation. Process clarifies how continuity is maintained despite change, while Scale clarifies where persistence and its relevant dependencies are materially organised across spatial and temporal extents.
+    Living systems persist not by remaining unchanged but through organised continuity across transformation. Process concerns how continuity is maintained, reorganised, or transformed despite change, while Scale concerns the spatial and temporal extents and relations across which persistence is organised.
   </p>
 
 </div>
 
 ## Persistence Across Biological Explananda
 
-Questions of persistence arise in many areas of biology, but they do not necessarily concern the same persisting subject or require the same explanation. APS therefore distinguishes the recurrence of persistence questions from the stronger claim that all biological domains investigate one underlying persistence process.
+Questions of persistence arise throughout biology, but their recurrence does not establish that all biological domains investigate a single underlying persistence process.
 
-In physiology, persistence questions can concern how metabolic, regulatory, and functional organisation remains within or returns to conditions compatible with continued functioning. Compensation, homeostatic regulation, repair, and physiological reorganisation can become relevant where they materially contribute to such continuity.
+In physiology, persistence-related questions often concern the maintenance or restoration of conditions compatible with continued functioning. Homeostatic regulation, metabolic compensation, repair, and physiological reorganisation can become relevant where they contribute materially to such continuity.
 
-Development presents a different problem because continuity occurs through substantial transformation. The organism does not merely preserve an existing organisation; its organisation changes through growth, differentiation, maturation, and ageing. Development therefore provides a particularly important case for examining continuity without material or structural sameness.
+Development introduces questions concerning continuity through transformation. The organism does not simply preserve its existing organisation. Growth, differentiation, maturation, and ageing alter the organisation through which its continuing existence is realised.
 
-Ecological explanation introduces further questions. Organismal persistence can depend upon resources, interactions, environmental conditions, and other relations extending beyond the organism's immediate boundaries. These dependencies can be essential to explaining persistence without requiring APS to treat an ecosystem itself as an agent or as an organism-like persisting subject.
+Ecological inquiry draws attention to dependencies extending beyond the immediate boundaries of organisms. Resources, environmental conditions, interactions with other organisms, and the modification of surroundings can all contribute to organismal persistence.
 
-Evolution must be distinguished still more carefully. Evolutionary explanation concerns historical transformations in populations and lineages and cannot simply be identified with organismal self-maintenance extended across generations. Organised persistence can nevertheless generate specific evolutionary questions—for example, concerning how forms of living organisation remain viable, reproduce, vary, and become historically transformed. Whether persistence adds explanatory value to a particular evolutionary explanandum must be established rather than assumed.
+Recognising these dependencies does not require treating an ecosystem as an autonomous biological agent or an organism-like individual. The persistence of an ecological assemblage and the organised persistence of an organism are distinguishable phenomena.
 
-Cognition likewise should not be reduced to persistence. Biological agency becomes cognitive when integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation. Such cognition remains realised within living organisation and can contribute to viability, but its distinctive explanatory target concerns the organisation of biological significance across time rather than persistence alone.
+Evolutionary explanation requires particular care. The historical continuity and transformation of populations and lineages cannot simply be identified with organismal self-maintenance extended across generations.
 
-Organised persistence can therefore connect questions across biological inquiry when continuity is genuinely at issue. It does not convert physiology, development, ecology, evolution, and cognition into different expressions of one universal explanatory problem.
+Nevertheless, organised persistence can generate specific evolutionary questions concerning how forms of living organisation remain viable, reproduce, vary, and undergo historical transformation. Whether such questions contribute to a particular evolutionary explanation depends upon the explanandum and the evidence.
 
-## Persistence, Resilience, and Perturbation
+Cognition likewise has explanatory responsibilities that cannot be reduced to persistence. Cognitive organisation can contribute to the viability of living systems, but investigating cognition requires further attention to how biological significance is integrated and modulates activity across a temporal field of possibilities.
 
-Persistence does not require the absence of disruption. Living systems encounter injury, physiological disturbance, developmental perturbation, environmental fluctuation, disease, and other conditions capable of undermining viability. Continuity can therefore depend upon capacities for compensation, repair, recovery, and reorganisation.
+The occurrence of a persistence-related contribution does not, by itself, establish cognition.
 
-Resilience is relevant where a system can maintain or re-establish viable organisation despite such disruption. This need not mean returning to precisely the previous state. A resilient system may reorganise in ways that preserve continued functioning under altered conditions.
+Organised persistence can therefore connect questions across biological domains without eliminating the distinctive explanatory responsibilities of those domains.
 
-This distinguishes resilience from simple resistance. Resistance limits the effect of perturbation; resilience can also involve changes through which viable organisation is restored or reorganised after disturbance.
+The integrating potential of the concept depends upon the identification of genuine explanatory relationships, not upon the recurrence of a common vocabulary.
 
-Perturbation is especially informative because disrupting a candidate dependency can reveal whether it contributes materially to persistence. If altering a regulatory relation, constraint, signalling pathway, environmental dependency, or other organisational feature systematically changes the system's capacity to maintain or restore viable organisation, the perturbation can provide evidence about the dependency under investigation.
+## Perturbation, Resilience, and Organisational Failure
 
-Perturbation does not automatically reveal organisation, however. A system may change following intervention for many reasons. The explanatory claim requires a specified dependency, an appropriate contrast, and evidence connecting the perturbation to the persistence-related outcome.
+Living continuity is contingent. Organisms encounter injury, physiological disturbance, developmental disruption, environmental fluctuation, disease, and other conditions capable of undermining their viability.
+
+Continuity can consequently depend upon capacities for compensation, repair, recovery, and reorganisation.
+
+Resilience concerns the capacity to withstand or recover from disruption, with its precise meaning depending upon the biological system and explanatory context. Recovery need not involve returning to an identical previous state. A system can reorganise in ways that preserve or restore continued functioning under altered circumstances.
+
+Resistance and resilience should nevertheless be distinguished where they identify different responses to perturbation. Resistance concerns limiting the effects of disturbance, whereas resilience can also concern the capacity to recover or reorganise after disturbance.
+
+Perturbation provides an important opportunity for investigating persistence-related dependencies.
+
+If disruption of a candidate regulatory relation, constraint, signalling pathway, or environmental dependency systematically alters the capacity of a system to maintain or restore viable organisation, the intervention may provide evidence concerning the contribution of that dependency.
+
+The evidential inference is not automatic. Changes following intervention may result from unintended effects, alternative causal pathways, general damage, or dependencies unrelated to the proposed explanation.
+
+A persistence-related investigation therefore requires specification of the candidate dependency, the relevant outcome, the conditions under which the relationship is expected to hold, and appropriate contrasts.
 
 [[box:perturbation-reveals-organisation]]
 
-Perturbation therefore provides one important route for testing organised-persistence hypotheses. Repair, compensation, adaptation, and recovery can make otherwise difficult-to-observe dependencies experimentally accessible, but their interpretation remains relative to the explanandum and evidence.
+Failure is particularly informative in this context. Contrasts between successful maintenance and breakdown, recovery and non-recovery, or viable and non-viable trajectories can help distinguish organisational relations that contribute materially to persistence from those that merely accompany it.
 
-## Persistence and Organisational Failure
+The presence of living organisation does not guarantee successful persistence. Regulation can fail, repair can be incomplete, developmental trajectories can become pathological, and environmental conditions can exceed the capacities of the system.
 
-An account of organised persistence must also accommodate failure.
+An adequate account of organised persistence must therefore accommodate both continuity and its failure.
 
-Living organisation does not guarantee continued viability. Regulatory processes can become ineffective, repair can fail, developmental trajectories can become pathological, environmental conditions can exceed tolerable ranges, and accumulated disruption can undermine the organisation required for continued functioning.
-
-Failure is not external to the explanatory problem. It helps identify the dependencies through which persistence is maintained. Contrasts between successful maintenance and breakdown, recovery and non-recovery, or viable and non-viable trajectories can reveal which organisational relations are consequential.
-
-This is another reason APS should not define persistence simply as the inevitable result of living organisation. Persistence is contingent upon materially realised relations that can be disrupted. Its explanation therefore requires attention to both the organisation through which continuity is achieved and the conditions under which that organisation ceases to be sufficient.
-
-Viability-relative asymmetry makes these differences biologically consequential. Some organisational changes maintain or restore conditions of continued functioning; others undermine them. The distinction provides a naturalised basis for discussing biological success and failure without treating persistence as intentional purpose.
-
-## Why Organised Persistence Matters
-
-Organised persistence matters within APS because continuity through change is a genuine explanatory problem presented by living organisation.
-
-The concept draws together questions concerning maintenance, repair, development, resilience, identity, and temporal organisation without requiring them to be reduced to a single mechanism. It directs attention to the dependencies through which living systems remain continuous despite material turnover, internal transformation, and changing relations with their environments.
-
-Its integrating value must nevertheless remain conditional. A molecular mechanism can be explained adequately without explaining organismal persistence if persistence is not part of the explanandum. An evolutionary change can be explained without treating lineage continuity as organised self-maintenance. An ecological interaction need not be reconstructed as a persistence relation merely because it occurs among living systems.
-
-APS therefore does not place organised persistence at the centre of every biological explanation. It identifies persistence as a principal explanatory target **where the maintenance, re-establishment, or transformation of living continuity is genuinely at issue**.
-
-This bounded formulation makes the concept more rather than less scientifically useful. It permits persistence claims to be specified, compared with established explanations, tested through material dependencies, and rejected where the APS framing adds no explanatory gain.
-
-Organised persistence consequently functions as an important conceptual bridge between the APS account of life and its methodology of biological explanation without becoming a universal explanatory principle imposed upon biology.
+These considerations are consistent with established experimental and organisational approaches. They do not constitute a validated APS-specific diagnostic protocol. Any distinctive diagnostic prediction or methodological advantage must be formulated and assessed separately.
 
 ## From Persistence to Biological Explanation
 
-The conceptual account developed here establishes a phenomenon requiring explanation but does not itself determine how that explanation should proceed.
+Organised persistence identifies a legitimate biological phenomenon requiring explanation. The concept does not determine in advance what constitutes an adequate explanation of that phenomenon.
 
-To say that an organism exhibits organised persistence is not yet to identify the dependencies through which it persists. Explanation requires specification of what is being maintained, what threatens or transforms it, which relations make a difference to continuity, how those relations are materially implemented, and what evidence supports the proposed dependency.
+Mechanistic explanation can identify the components, activities, and causal relationships responsible for particular persistence-related outcomes. Organisational approaches can investigate the relationships through which these mechanisms participate in maintaining their conditions of operation.
 
-This distinction separates the present article from the two principal explanatory articles that follow from it.
+These explanatory resources need not be competitors. Bich and Bechtel (2022) examine the relationship between biological organisation and the organisation of mechanisms, illustrating the importance of understanding how mechanistic activity participates in continuing biological organisation.
 
-*Biological Explanation — What Needs to Be Explained* asks why organised persistence constitutes a legitimate APS explanandum while preserving the plurality of biological explanation.
+APS does not propose replacing established mechanisms with references to persistence, agency, viability, or constraint closure. Such concepts identify explanatory questions and organisational relationships whose material implementation must be investigated.
 
-*Biological Explanation and Organised Persistence* then develops a controlled methodology for investigating that explanandum. It asks how organisational dependencies can be specified, how perturbation and contrast can provide evidence, how relevant spatial and temporal extents should be identified, and how any claim of explanatory gain should be assessed relative to an adequate comparator addressing the same target.
+A persistence-related explanation should establish what is continuing, which transformations or disruptions are relevant, which dependencies contribute to continuity, and what evidence supports those contributions.
 
-The conceptual movement is therefore:
+The explanatory adequacy of the resulting account must then be assessed relative to the specified explanandum.
 
-**organised continuity through change → organised persistence as an explanandum → controlled investigation of persistence-related dependencies**
+Where an established explanation already identifies the relevant mechanisms and organisational dependencies, an APS reformulation may provide conceptual clarification or improved communication without establishing additional causal or predictive knowledge.
 
-This is an explanatory dependency within the APS corpus, not a claim that every biological inquiry must follow the sequence.
+Where APS identifies a previously neglected dependency, distinguishes consequential explanatory questions, or supports an investigation that produces additional understanding, a stronger contribution may be possible.
+
+Neither outcome should be presumed.
+
+The relationship among the principal APS articles can consequently be understood as a relationship among explanatory responsibilities.
+
+The present article establishes organised persistence as a concept. *Biological Explanation — What Needs to Be Explained* establishes its status as a principal APS explanatory target. *Biological Explanation and Organised Persistence* develops the controlled investigation and comparative assessment of persistence-related dependencies.
+
+This is an explanatory relationship within the APS corpus, not a universal sequence that biological inquiry must follow.
 
 ## Conclusion
 
-Living systems remain continuous while undergoing continual transformation. Their matter changes, their physiological states fluctuate, development reorganises them, environmental relations alter, and disruption can require repair or reorganisation. Biological persistence therefore cannot generally be understood as material permanence, structural immobility, equilibrium, or passive endurance.
+Living systems remain continuous despite continual material turnover, physiological change, developmental transformation, and changing environmental relationships.
 
-APS describes this problem as **organised persistence**.
+The problem of explaining such continuity has substantial intellectual foundations in autopoietic theory, biological autonomy, organisational biology, and processual philosophy. APS inherits these traditions rather than claiming to originate their central insights.
 
-The concept must remain distinct from the definition of life. **Life is viability-oriented, constraint-closed organisation.** Organised persistence asks how that organisation maintains and re-establishes continuity through change.
+Its proposed contribution lies in distinguishing and coordinating the explanatory responsibilities associated with living organisation, viability-oriented activity, conditions of continued functioning, and continuity through change.
 
-Agency, Process, and Scale provide complementary analytic projections through which this problem can be investigated. Biological agency concerns the viability-oriented organisational activity through which continuity can be maintained or restored. Process concerns how continuity is maintained despite transformation. Scale concerns where persistence and its relevant dependencies are organised across spatial and temporal extents.
+Life identifies the characteristic organisation of living systems. Biological agency identifies their viability-oriented organisational activity. Organised persistence identifies their continuity through change.
 
-These analytic resources do not establish the explanation in advance. Particular persistence claims require materially implemented dependencies, appropriate contrasts, and evidence showing how the proposed organisation contributes to continuity. Failure and perturbation are therefore as informative as successful maintenance.
+Agency, Process, and Scale provide complementary analytic projections through which persistence-related dependencies can be investigated. They do not determine those dependencies in advance or replace the mechanisms through which continuity is materially realised.
 
-Organised persistence also does not subsume biological explanation generally. It is a principal APS explanatory target when continuity, maintenance, repair, resilience, identity, or transformation of living organisation forms part of the explanandum. Other biological explanations can remain adequate without being reconstructed in persistence terms.
+Organised persistence can connect questions concerning maintenance, development, repair, resilience, identity, and temporal organisation. Its integrating value remains conditional upon continuity genuinely forming part of the explanandum.
 
-The resulting APS claim is deliberately bounded but substantial: **living continuity through change is an organisational phenomenon requiring explanation, and organised persistence identifies that phenomenon without turning it into either a second definition of life or the universal explanandum of biology.**
+The concept neither requires acceptance of process ontology nor establishes that every biological explanation must ultimately concern persistence.
+
+**Organised persistence identifies a biological phenomenon requiring explanation. It does not constitute an explanation of that phenomenon, a commitment to a particular metaphysics, or a universal explanatory target for biology.**
 
 ## Related Pathways
 
 - **[Agency as the Defining Activity of Life](/articles/agency-as-the-defining-activity-of-life/)**
-
 - **[Viability — The Organising Principle of Biological Persistence](/articles/viability-the-organising-principle-of-biological-persistence/)**
-
 - **[Temporal Organisation and Organised Persistence](/articles/temporal-organisation-and-organised-persistence/)**
-
 - **[The Developmental Organisation of Life](/articles/the-developmental-organisation-of-life/)**
-
 - **[Developmental Temporality](/articles/developmental-temporality/)**
-
 - **[Ageing and Organisational Persistence](/articles/ageing-and-organisational-persistence/)**
-
-## Key Terms
-
-persistence · organised persistence · continuity · viability · biological organisation · agency · temporal organisation · development · resilience · adaptation · repair · ageing · ecology · evolution
 
 ## Explanatory Architecture
 
 ### Central Question
 
-How do living systems maintain and re-establish organised continuity through continual material, physiological, developmental, and environmental transformation?
+How can living organisation remain continuous through material turnover, physiological change, developmental transformation, and changing environmental relationships?
 
 ### Architectural Role
 
-This Anchor article establishes the APS concept of persistence as organised continuity through change. It distinguishes organised persistence from static endurance, material permanence, equilibrium, mere survival, and the APS definition of life itself.
+This Anchor article establishes the conceptual identity, scholarly provenance, explanatory responsibilities, and limits of organised persistence within APS.
 
-Its role is conceptual rather than universally methodological. It identifies the phenomenon of organised persistence and clarifies how Agency, Process, and Scale can organise inquiry into it. *Biological Explanation — What Needs to Be Explained* establishes the status of organised persistence as a principal APS explanandum, while *Biological Explanation and Organised Persistence* develops the controlled methodology through which persistence-related dependencies can be investigated and comparatively assessed.
+It distinguishes the phenomenon of living continuity from the organisation characteristic of life, the activity through which that organisation is enacted, and the mechanisms and dependencies through which continuity can be explained.
 
 ### Preceding Explanatory Dependencies
 
-These concepts and articles establish explanatory resources presupposed by this article. They identify dependencies within APS rather than chronological stages, hierarchical levels, or a compulsory reading order.
+The following resources establish concepts and explanatory distinctions relevant to the present article:
 
 - **What Is Life? A Biological Question Revisited**
-
 - **Agency as the Defining Activity of Life**
-
 - **Biological Agency as the Activity of Self-Maintenance**
-
-- **Viability — The Organising Principle of Biological Persistence**
-
 - **Biological Organisation**
-
+- **Viability — The Organising Principle of Biological Persistence**
 - **Constraint Closure — What It Does and Does Not Do**
-
 - **Process — The Dynamics of Living Organisation**
-
 - **Scale — How Life Is Coordinated Across Space and Time**
+
+These relationships identify explanatory dependencies rather than hierarchical levels, chronological stages, or a compulsory reading order.
 
 ### Subsequent Explanatory Developments
 
-The conceptual architecture established here is developed, investigated, or applied in:
-
-- **Temporal Organisation and Organised Persistence**
-
-- **Agency and Organised Persistence**
+The conceptual account established here is developed through:
 
 - **Biological Explanation — What Needs to Be Explained**
-
 - **Biological Explanation and Organised Persistence**
-
+- **Temporal Organisation and Organised Persistence**
+- **Agency and Organised Persistence**
 - **The Developmental Organisation of Life**
-
 - **Developmental Temporality**
-
 - **Ageing and Organisational Persistence**
-
 - **Scale, Time, and Persistence**
-
 - **Physiology and Evolution in APS**
-
 - **Organisational Realism in Biology**
-
 - **APS and Contemporary Explanatory Approaches**
-
 - **APS and the Free Energy Principle: Organisation, Formalism, and Explanatory Comparison**
 
 ### Related Explanatory Questions
 
 - How can living organisation remain continuous despite material turnover?
-
-- Why is organised persistence distinct from static endurance?
-
-- How does organised persistence differ from the APS definition of life?
-
-- How does biological agency contribute to maintaining or re-establishing continuity?
-
-- How does Process clarify continuity through transformation?
-
-- Where are persistence-related dependencies organised across spatial and temporal extents?
-
-- How does organisational continuity contribute to questions of biological identity?
-
-- How can perturbation and failure reveal dependencies relevant to persistence?
-
-- When is organised persistence genuinely part of a biological explanandum?
-
-- How does organismal persistence differ from ecological persistence or evolutionary continuity?
-
-- Under what conditions does an APS analysis of persistence provide explanatory gain?
+- Which organisational dependencies contribute to continuity?
+- How does organised persistence differ from viability and biological agency?
+- What criteria establish the identity of a persisting biological individual?
+- How can developmental transformation contribute to continuity?
+- Which spatial and temporal extents are relevant to a persistence-related explanation?
+- What can perturbation, recovery, and failure reveal about organisational dependencies?
+- How does organismal persistence differ from ecological persistence and evolutionary continuity?
+- Does the investigation of organised persistence require a process ontology?
+- Under what conditions does APS provide explanatory gain relative to established approaches?
 
 ### Position Within APS
 
-Persistence identifies the continuity of living organisation through change. It is not a fourth component alongside Agency, Process, and Scale. Agency, Process, and Scale are complementary analytic projections of one viability-oriented, constraint-closed living organisation: Agency concerns what living systems do, Process concerns how continuity is maintained despite change, and Scale concerns where persistence is organised across spatial and temporal extents.
+Organised persistence identifies the continuity of living organisation through change.
 
-Organised persistence is therefore the biological phenomenon whose organisation these projections can help make intelligible when persistence is the explanandum. It connects the APS definition of life with questions concerning temporal organisation, biological identity, development, repair, resilience, cognition, ecology, evolution, and biological explanation without implying that all such questions reduce to persistence.
+It is neither a fourth component alongside Agency, Process, and Scale nor an alternative definition of life.
 
-### Position Within the APS Corpus
+Agency, Process, and Scale are complementary analytic projections through which the activity, temporal organisation, and spatial and temporal dependencies relevant to living continuity can be investigated.
 
-This Anchor article is the principal APS conceptual treatment of persistence as organised continuity through time. Together with **What Is Life? A Biological Question Revisited**, **Agency as the Defining Activity of Life**, and **Viability — The Organising Principle of Biological Persistence**, it forms part of the conceptual foundation through which APS investigates living organisation.
+The explanatory importance of organised persistence remains relative to the explanandum. Its status as a principal APS explanatory target does not establish its universal priority within biology.
 
-Its downstream role is now explicitly bounded. It supplies the concept of organised persistence used by **Biological Explanation — What Needs to Be Explained**, which establishes persistence as a principal APS explanandum, and by **Biological Explanation and Organised Persistence**, which specifies how that explanandum can be investigated without making persistence the universal target of biological explanation.
+### Integration Within the APS Corpus
 
-Within the **Comparative Explanatory Approaches** programme, the article also supplies the APS account of organised persistence relevant to target-matched comparisons with other approaches. Such comparisons do not establish complementarity, competition, redundancy, or APS explanatory priority in advance. Those relations must be determined relative to a specified explanandum and the dependencies each approach actually explains.
+This article provides the principal conceptual treatment of organised persistence and establishes its relationship to the foundational APS concepts of Life, Biological Organisation, Biological Agency, Viability, Process, Scale, and Constraint Closure.
+
+Its relationship to *Biological Explanation — What Needs to Be Explained* and *Biological Explanation and Organised Persistence* distinguishes conceptual clarification, explanatory status, and investigative methodology.
+
+Within the Comparative Explanatory Approaches programme, the article establishes the APS account relevant to comparisons with biological autonomy, organisational biology, processual philosophy, and mechanistic explanation.
+
+Such comparisons must distinguish intellectual inheritance, differences in explanatory emphasis, and demonstrated explanatory gain. Complementarity, competition, redundancy, and explanatory priority remain outcomes to be investigated rather than conclusions established by the APS architecture itself.

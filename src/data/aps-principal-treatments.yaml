@@ -78,3 +78,18 @@ principalTreatments:
         slug: aps-and-autonomy-theory
       - collection: articles
         slug: persistence-organised-continuity-through-time
+  - concept: organised-persistence
+    principal:
+      collection: articles
+      slug: persistence-organised-continuity-through-time
+    relatedReading:
+      - collection: articles
+        slug: biological-explanation-what-needs-to-be-explained
+      - collection: articles
+        slug: biological-explanation-and-organised-persistence
+      - collection: articles
+        slug: biological-organisation
+      - collection: articles
+        slug: temporal-organisation-and-organised-persistence
+      - collection: articles
+        slug: development-as-organised-persistence

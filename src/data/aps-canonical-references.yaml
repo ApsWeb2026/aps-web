@@ -10428,3 +10428,45 @@ references:
     status: verified
     authority: Cambridge University Press / PubMed
     verifiedDate: 2026-12-07
+- id: difrisco-2018-biological-processes-identity-persistence
+  type: book-chapter
+  authors: DiFrisco, J.
+  year: 2018
+  title: 'Biological Processes: Criteria of Identity and Persistence'
+  editors: Nicholson, D. J., & Dupré, J.
+  book-title: 'Everything Flows: Towards a Processual Philosophy of Biology'
+  pages: '76-95'
+  publisher: Oxford University Press
+  doi: 10.1093/oso/9780198779636.003.0004
+  verification:
+    status: verified
+    authority: Oxford University Press
+    verifiedDate: '2026-12-07'
+- id: nicholson-2018-reconceptualizing-organism
+  type: book-chapter
+  authors: Nicholson, D. J.
+  year: 2018
+  title: 'Reconceptualizing the Organism: From Complex Machine to Flowing Stream'
+  editors: Nicholson, D. J., & Dupré, J.
+  book-title: 'Everything Flows: Towards a Processual Philosophy of Biology'
+  pages: '139-166'
+  publisher: Oxford University Press
+  doi: 10.1093/oso/9780198779636.003.0007
+  verification:
+    status: verified
+    authority: Oxford University Press
+    verifiedDate: '2026-12-07'
+- id: steward-2020-substances-agents-processes
+  type: journal-article
+  authors: Steward, H.
+  year: 2020
+  title: 'Substances, Agents and Processes'
+  journal: Philosophy
+  volume: '95'
+  issue: '1'
+  pages: '41-61'
+  doi: 10.1017/S0031819119000494
+  verification:
+    status: verified
+    authority: Cambridge University Press / White Rose Research Online
+    verifiedDate: '2026-12-07'
