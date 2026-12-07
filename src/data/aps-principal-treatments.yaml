@@ -138,3 +138,18 @@ principalTreatments:
         slug: temporal-organisation-and-organised-persistence
       - collection: articles
         slug: what-does-aps-mean-by-an-analytic-projection
+  - concept: process
+    principal:
+      collection: articles
+      slug: process-the-dynamics-of-living-biological-organisation
+    relatedReading:
+      - collection: articles
+        slug: persistence-organised-continuity-through-time
+      - collection: articles
+        slug: temporal-organisation-and-organised-persistence
+      - collection: articles
+        slug: constraint-closure-what-it-does-and-does-not-do
+      - collection: articles
+        slug: biological-causation-from-mechanism-to-organised-persistence
+      - collection: articles
+        slug: what-does-aps-mean-by-an-analytic-projection

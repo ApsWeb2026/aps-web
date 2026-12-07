@@ -6,7 +6,7 @@ type: glossary
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-22
-revised: 2026-12-03
+revised: 2026-12-07
 cluster: conceptual-foundations
 definition: >
   In APS, Process is the analytic projection concerned with how continuity is
@@ -18,6 +18,7 @@ seeAlso:
   - biological-agency
   - scale
   - persistence
+  - organised-persistence
   - viability
   - viability-orientation
   - adaptation
@@ -40,244 +41,122 @@ relatedArticles:
   - physiology-and-evolution-in-aps-two-temporal-perspectives-on-the-same-biological-organisation
   - biological-causation-from-mechanism-to-organised-persistence
   - reductionism-in-biology-an-aps-clarification
+  - process-the-dynamics-of-living-biological-organisation
+  - persistence-organised-continuity-through-time
+  - constraint-closure-what-it-does-and-what-it-does-not-do
+  - what-does-aps-mean-by-an-analytic-projection
+references:
+  - whitehead-1929-process-reality
+  - bertalanffy-1968-general-system-theory
+  - maturana-varela-1980-autopoiesis-cognition
+  - machamer-darden-craver-2000-mechanisms
+  - moreno-mossio-2015-biological-autonomy
+  - montevil-mossio-2015-closure-constraints
+  - dupre-nicholson-2018-manifesto
+  - difrisco-2018-biological-processes-identity-persistence
+  - steward-2020-substances-agents-processes
+  - bich-bechtel-2021-mechanism-autonomy-explanation
+  - spencer-2026-agency-defining-activity-life
 ---
 
-## Conventional Framing
+## Scholarly Origins and APS Usage
 
-Process is often understood as a sequence of events or changes occurring within or to a system.
+The term process ordinarily identifies an activity, sequence of events, or transformation unfolding through time. In biology, metabolism, development, physiological regulation, repair, and reproduction are familiar examples of materially realised processes.
 
-Under this framing:
+The philosophical significance of process extends beyond this conventional usage. Process philosophy has challenged accounts of reality that assign exclusive ontological priority to enduring substances, emphasising instead becoming, activity, and transformation. Whitehead's *Process and Reality* (1929) represents an influential historical development of this tradition.
 
-- structures may be treated as relatively stable;
+The importance of process in biology also has independent scientific foundations. Von Bertalanffy's general system theory emphasised the dynamic organisation of open systems maintained through continuing exchanges of matter and energy (von Bertalanffy 1968). Autopoietic theory subsequently connected the identity of living systems to networks of processes that participate in producing and maintaining their organisation (Maturana & Varela 1980).
 
-- processes are activities or changes unfolding through time.
+Contemporary biological autonomy and organisational theory have developed these concerns through accounts of self-maintenance, biological function, and the mutual dependence of constraints (Moreno & Mossio 2015; Montévil & Mossio 2015).
 
-This distinction is useful in many contexts. In biology, however, it can obscure the extent to which living organisation itself depends upon ongoing activity, renewal, regulation, and transformation.
+Contemporary processual philosophy of biology has drawn particular attention to the implications of material turnover, dynamic organisation, and biological transformation for understanding the identity and persistence of living systems (Dupré & Nicholson 2018; DiFrisco 2018).
 
-APS therefore uses Process in a specifically organisational and analytic sense.
+APS inherits these explanatory concerns while assigning Process a specific responsibility within its analytic architecture (Spencer 2026).
 
-## The APS Perspective
+**Process concerns how continuity is maintained, reorganised, and transformed despite change.**
 
-In APS, **Process concerns how continuity is maintained despite change**.
+The capitalised APS term identifies an analytic projection rather than an additional biological activity or a commitment to a particular metaphysics.
 
-Living systems undergo continual material turnover, physiological change, development, environmental perturbation, repair, and reorganisation. Their persistence need not therefore be understood simply as the endurance of an unchanged structure.
+## Explanatory Significance
 
-Within APS, Process identifies how materially realised biological organisation maintains, re-establishes, reorganises, and transforms the conditions of its continuity.
+Living systems can remain continuous despite substantial changes in their material constituents, physiological states, structures, activities, and environmental relationships.
 
-Process is consequently concerned with more than temporal succession. Events may occur one after another without constituting the organised continuity characteristic of living systems. The APS concept asks how activities and relations are organised through time in ways that contribute to viability and persistence.
+Membranes are renewed, damaged structures repaired, physiological activities adjusted, and developmental organisation transformed. The continuity of living organisation therefore need not depend upon the invariance of its components or configuration.
 
-## Process and Organised Persistence
+Process directs investigation towards the materially realised activities and relationships through which such continuity is maintained, reorganised, or re-established.
 
-Process is closely related to organised persistence, but the concepts are not identical.
+Its explanatory responsibility extends beyond identifying changes or establishing their temporal sequence. Events may occur successively without contributing to the continuity of the organisation concerned.
 
-**Organised persistence** concerns the continuity of living organisation despite continual change.
+The relevant question is how particular biological activities, constraints, interactions, and transformations participate in maintaining or altering the organisation whose continuity is under investigation.
 
-**Process** concerns how that continuity is dynamically maintained, reorganised, and transformed.
+This distinction also accommodates unsuccessful maintenance. Biological activities may fail to compensate for perturbation, disrupt existing organisation, or contribute to the loss of continued functioning.
 
-Living organisation therefore persists through change rather than through material invariance. Components are replaced, structures are repaired, physiological states vary, development reorganises form, and relations with the environment continually change.
+Process analysis therefore concerns the conditions and material relationships through which continuity is accomplished, transformed, or lost, rather than presuming that ongoing biological activity necessarily sustains persistence.
 
-Process identifies how this materially realised activity and organisation can sustain continuity despite such change.
+## Conceptual Boundaries
 
-## Process within the APS Analytic Architecture
+Process should be distinguished from several closely related scientific and philosophical concepts.
 
-Within the APS analytic architecture, Process is the analytic projection concerned with **how continuity is maintained despite change**.
+- **Biological processes:** Materially realised activities, events, and transformations. Process is the analytic projection through which their contribution to continuity is investigated.
+- **Process ontology:** The philosophical position that processes have fundamental ontological importance or priority. APS recognises the processual character of living organisation without requiring this stronger metaphysical commitment.
+- **Temporal succession:** The occurrence of events through time. Process concerns the organisational relationships through which particular activities and transformations contribute to continuity, not temporal passage alone.
+- **Organised persistence:** The continuity of living organisation through change. Process concerns how that continuity is accomplished.
+- **Mechanism:** The materially realised organisation of entities and activities through which particular phenomena are produced. Mechanistic explanations may already establish the relationships relevant to Process analysis.
+- **Structural organisation:** The materially realised arrangement and relationships of biological constituents. Structural explanation remains legitimate, and relatively stable structures may participate in maintaining dynamic organisation.
 
-It is one of three complementary, target-sensitive analytic projections:
+The relationship between substances, agents, and processes remains a substantive philosophical question (Steward 2020). APS does not require its resolution before investigating the dynamic organisation of living systems.
 
-- **Agency** concerns what living systems do;
+Nor does the importance of biological process establish that mechanistic explanation is intrinsically inadequate. Mechanistic approaches can explain dynamic phenomena through organised entities and activities (Machamer et al. 2000), and mechanistic and organisational explanations can be complementary in investigations of biological autonomy (Bich & Bechtel 2021).
 
-- **Process** concerns how continuity is maintained despite change;
+**APS does not require a process ontology to explain the processual character of living organisation.**
 
-- **Scale** concerns where persistence is organised across spatial and temporal extents.
+Process identifies an explanatory question rather than prescribing a single form that biological explanation must take.
 
-Agency, Process, and Scale are complementary analytic projections of one viability-oriented, constraint-closed organisation. They are not independent components, causes, entities, domains, or hierarchical levels of biological reality, nor are all three assumed to be equally required for every explanatory target.
+## Conceptual Relationships
 
-Calling Process an analytic projection does not mean that biological processes are merely analytical constructions. The distinction is introduced for purposes of investigation and explanation, while the biological activities, processes, constraints, and organisational relations it brings into focus are materially real.
+Process belongs to the complementary explanatory architecture through which APS investigates living organisation.
 
-The distinction is analytic; the organisation and activity it identifies are biologically real.
+- **Life:** Identifies viability-oriented, constraint-closed organisation whose dynamic continuity may require explanation.
+- **Biological Agency:** Identifies viability-oriented organisational activity. Process concerns how materially realised activities and relationships maintain or transform continuity.
+- **Biological Organisation:** Identifies the materially realised relationships through which living systems maintain and re-establish conditions of continued functioning.
+- **Organised Persistence:** Identifies the continuity of living organisation through change. Process directs investigation towards how that continuity is accomplished.
+- **Viability:** Identifies the system-relative conditions under which continued functioning can be maintained or re-established. Process concerns the activities and transformations through which those conditions are maintained, modified, lost, or restored.
+- **Constraint:** Identifies a materially realised organisational relation that selectively alters the possibilities available to ongoing activity without fully determining outcomes.
+- **Constraint Closure:** Identifies mutually dependent constraints that contribute, through ongoing processes, to maintaining or re-establishing their conditions of operation. Process concerns how those relationships are dynamically sustained or reorganised.
+- **Temporal Organisation:** Concerns the timing, duration, recurrence, coordination, and relationships among activities unfolding through time. Such relationships may be consequential for the continuity investigated through Process.
+- **Scale:** Identifies the materially realised spatial and temporal extents, and the relationships among them, relevant to explaining how persistence is organised.
 
-## Process and Viability
+Agency, Process, and Scale are complementary, target-sensitive analytic projections of one viability-oriented, constraint-closed organisation. They are not independent biological components, causes, entities, or hierarchical levels.
 
-Living systems persist only while conditions compatible with their continued organisation are maintained or re-established.
+Their relevance depends upon the explanatory target. Neither their joint relevance nor a particular sequence of investigation is assumed in advance.
 
-Material biological activities relevant to Process analysis may:
+Process also provides a perspective on physiological adaptation, development, repair, regeneration, and evolutionary transformation. These phenomena involve different forms of continuity and change, and their explanatory targets must remain distinguishable.
 
-- regulate internal conditions;
+The historical continuity of an evolutionary lineage, for example, is not equivalent to the physiological self-maintenance of an individual organism.
 
-- repair damage;
+Relationships among these phenomena require material and historical specification rather than inference from their shared temporal character.
 
-- reorganise under perturbation;
+## Evidential Responsibility
 
-- develop;
+Evidence that a biological process occurs must be distinguished from evidence that it contributes to the maintenance, reorganisation, or re-establishment of living organisation.
 
-- recover;
+An explanation of continuity through change should specify:
 
-- adapt;
+- **The continuity concerned:** What organisation, activity, function, or historically extended relationship remains continuous?
+- **The transformation concerned:** What components, activities, structures, or organisational relationships change?
+- **The material relationships:** Through what activities, interactions, constraints, and conditions is continuity accomplished or lost?
+- **The organisational contribution:** What evidence establishes that the processes concerned contribute to the relevant continuity?
+- **The explanatory extent:** Across what spatial and temporal extents must these relationships be investigated?
+- **The comparative contribution:** Does making the Process question explicit improve upon the strongest available explanation?
 
-- renew components;
+These are explanatory and evidential responsibilities rather than universal operational criteria.
 
-- maintain organisational continuity.
+Their implementation depends upon the biological phenomenon, the available investigative methods, and the claims being assessed.
 
-These activities are not individually definitions of Process. They are materially realised biological activities through which viable continuity may be maintained or transformed.
+Mechanistic, organisational, developmental, physiological, evolutionary, and other established explanations may already address these responsibilities adequately. Their explanatory value does not depend upon their reformulation in APS terminology.
 
-Viability specifies conditions under which organised persistence can succeed or fail. Process concerns how living organisation changes through time while those conditions are maintained, lost, or re-established.
-
-## Process and Biological Organisation
-
-Within APS, biological organisation is understood as dynamically maintained.
-
-Membranes are repaired and regenerated. Metabolic activity continually renews material relations. Development reorganises form. Physiological activity compensates for perturbation. Behaviour can modify organism–environment relations.
-
-The persistence of a living system therefore need not require persistence of the same material components or an unchanging configuration.
-
-APS treats biological continuity as organisational rather than as simple material sameness.
-
-Process identifies how materially realised biological organisation enacts this continuity through time.
-
-## Process and Biological Agency
-
-Agency and Process answer different but complementary questions about the same living organisation.
-
-**Agency** concerns the viability-oriented organisational activity of living systems: what they do.
-
-**Process** concerns how continuity is dynamically maintained and reorganised through change.
-
-The activities relevant to Agency and the processes relevant to Process analysis belong to the same integrated living organisation. Agency and Process should not therefore be treated as independent systems that subsequently interact.
-
-This distinction allows APS to analyse the active and temporal aspects of living organisation without reifying them into separate biological entities.
-
-## Process and Mechanism
-
-Process and mechanism should not be conflated.
-
-Mechanistic explanations can identify components, activities, organisation, and causal relations involved in particular biological phenomena. Such explanations may be sufficient for the questions they address.
-
-APS asks a different but potentially complementary question when it examines how particular mechanisms participate in the continuing organisation of living systems.
-
-Where that question is relevant, mechanistic findings can contribute to an APS account of organised persistence. They do not become explanatory only by being incorporated into APS, and APS does not require every mechanistic explanation to be reconstructed in processual terms.
-
-## Process and Constraint Closure
-
-Within APS, Process is closely related to constraint closure.
-
-Constraints shape the possibilities available to biological activity, while organised activities can maintain, modify, or regenerate constraints upon which continued organisation depends.
-
-Constraint closure identifies the organisation through which relevant constraints are mutually sustained within the APS account.
-
-Process draws attention to how such organisation is maintained through continuing activity in which constraints, processes, and material conditions are renewed and reorganised.
-
-The relevant dependency relations must be materially specified rather than inferred merely from their place within the APS conceptual architecture.
-
-## Process Across Scale
-
-Biological processes occur across different spatial and temporal extents.
-
-Molecular interactions may contribute to physiological organisation. Physiological processes participate in organismal activity. Development unfolds across substantial portions of an organism's lifetime. Ecological relations may alter conditions relevant to persistence, while evolutionary change extends across generations.
-
-APS does not treat these as a hierarchy of independently acting levels.
-
-Materially realised biological processes and organisational relations may extend across spatial and temporal extents through interactions and constraints that alter the local conditions under which biological activities occur.
-
-Process and Scale are analytically distinguishable but may be jointly relevant when the explanatory target concerns both how continuity is maintained through change and where the relevant organisation is materially implemented across spatial and temporal extents. Their joint relevance depends on the biological question under investigation rather than on a requirement that both projections be used in every explanation.
-
-## Process, Adaptation, and Evolution
-
-Process allows APS to ask how continuity is maintained or transformed without equating continuity with stasis.
-
-Adaptation may involve reorganisation under changing conditions. Development transforms living organisation across an individual life. Evolution concerns historical transformation across generations.
-
-APS can investigate how these different temporal forms of biological change bear upon organised persistence without treating them as manifestations of a single universal process or requiring established evolutionary, developmental, or adaptive explanations to be reconstructed through APS.
-
-Their relationship to organised persistence must be specified according to the biological question under investigation.
-
-## Process and Temporal Organisation
-
-The phenomena investigated through Process are inherently temporal, but Process is not synonymous with time.
-
-Living systems exist through activities that unfold, recur, reorganise, and sometimes fail. Their continuity therefore depends upon temporal relations among materially realised processes rather than upon temporal passage alone.
-
-APS uses Process to investigate how living organisation is dynamically sustained through such relations.
-
-Temporal organisation is therefore important to Process analysis because continuity itself must be maintained through change.
-
-## Process and Explanatory Perspective
-
-Process directs attention toward dynamic organisation without making static or structural description illegitimate.
-
-Structural, compositional, mechanistic, developmental, mathematical, evolutionary, and other explanations may each answer legitimate biological questions.
-
-Within APS, Process becomes especially relevant when the explanatory target concerns how living organisation continues, reorganises, or transforms through time.
-
-It therefore belongs to the APS analytic architecture without constituting a mandatory category for biological explanation generally.
-
-## Life and Process
-
-APS treats ongoing activity as integral to its account of living organisation.
-
-Living systems depend on continuing activities through which their organisation is maintained and re-established. Life is therefore not characterised within APS as an unchanging material structure.
-
-This does not require the stronger claim that life simply **is** process.
-
-APS instead maintains that viability-oriented, constraint-closed organisation is dynamically enacted and maintained through materially realised biological processes. Process is the analytic projection through which APS asks how that organisation persists despite continual change.
-
-## Summary
-
-In APS, Process concerns **how continuity is maintained despite change**.
-
-It is the analytic projection through which APS investigates how materially realised living organisation maintains, re-establishes, reorganises, and transforms the conditions of its persistence.
-
-Process is:
-
-- concerned with organisation rather than merely temporal succession;
-
-- concerned with dynamic continuity rather than static persistence;
-
-- related to viability without being reducible to any particular regulatory activity;
-
-- applicable where materially realised biological processes and relations across time are relevant to the explanatory target;
-
-- analytically distinguishable from Agency and Scale without constituting an independent component of living organisation.
-
-Within the APS analytic architecture, Process is one of three complementary, target-sensitive analytic projections of one viability-oriented, constraint-closed organisation.
+Process may help identify neglected relationships or clarify how established findings bear upon continuity. Whether it produces an identifiable explanatory improvement remains a matter for comparative assessment.
 
 ## Key Point
 
-**Process is the analytic projection concerned with how continuity is maintained despite change. The distinction is analytic, while the biological activities, processes, constraints, and organisational relations through which continuity is maintained, reorganised, or re-established are materially real.**
-
-## Related APS Articles
-
-### Orientation
-
-- [What Is APS?](/orientation/what-is-aps/)
-
-- [The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/)
-
-- [APS Architecture Map — Navigating the Framework](/orientation/aps-architecture-map/)
-
-### Core Framework
-
-- [The Core Structure of APS — How the Framework Fits Together](/orientation/the-core-structure-of-aps-how-the-framework-fits-together/)
-
-- [The Explanatory Geometry of Biology — How APS Organises Biological Explanation](/articles/explanatory-geometry-of-biology/)
-
-- [APS as Philosophy — A Viability-Oriented Account of Biological Reality](/articles/aps-as-philosophy-biological-intelligibility/)
-
-### Process, Persistence, and Temporality
-
-- [Scale, Time, and Persistence](/articles/scale-time-persistence/)
-
-- [Temporal Organisation and Organised Persistence](/articles/temporal-organisation-and-organised-persistence/)
-
-- [Physiology and Evolution in APS — Two Temporal Perspectives on the Same Biological Organisation](/articles/physiology-and-evolution-in-aps-two-temporal-perspectives-on-the-same-biological-organisation/)
-
-### Mechanism and Organisation
-
-- [Biological Causation — From Mechanism to Organised Persistence](/articles/biological-causation-from-mechanism-to-organised-persistence/)
-
-- [Reductionism in Biology — An APS Clarification](/articles/reductionism-in-biology-an-aps-clarification/)
-
-- [Emergence — An APS Clarification](/articles/emergence-in-biology-an-aps-clarification/)
-
-### Clarification Articles
-
-- [Why APS Is Not Hierarchical](/articles/why-aps-is-not-hierarchical/)
+**Biological processes are materially realised activities and transformations. Process is the analytic projection through which APS investigates how those activities and transformations maintain, reorganise, or re-establish the continuity of living organisation.**
