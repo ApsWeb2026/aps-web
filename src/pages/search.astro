@@ -1,13 +1,147 @@
+
 ---
+import { getCollection } from 'astro:content';
+import { load } from 'js-yaml';
+import principalTreatmentsRaw from '@/data/aps-principal-treatments.yaml?raw';
 import BaseLayout from '@/layouts/BaseLayout.astro';
+
+type NavigationDestination = {
+  collection: 'articles' | 'orientation';
+  slug: string;
+};
+
+type PrincipalTreatmentIndex = {
+  principalTreatments: {
+    concept: string;
+    principal: NavigationDestination;
+    relatedReading?: NavigationDestination[];
+  }[];
+};
+
+type SearchEntry = {
+  title: string;
+  slug: string;
+  url: string;
+  type: string;
+  status: string;
+  cluster: string;
+  role: string;
+  revised: string;
+  excerpt: string;
+};
+
+const glossary = await getCollection('glossary');
+const articles = await getCollection('articles');
+const orientation = await getCollection('orientation');
+
+const navigationIndex = load(
+  principalTreatmentsRaw
+) as PrincipalTreatmentIndex;
+
+function formatDateValue(value: unknown): string {
+  if (value instanceof Date) {
+    return value.toISOString();
+  }
+
+  return typeof value === 'string' ? value : '';
+}
+
+const glossaryEntries: SearchEntry[] = glossary
+  .filter((entry) => entry.data.status !== 'draft')
+  .map((entry) => ({
+    title: entry.data.title,
+    slug: entry.data.slug,
+    url: `/glossary/${entry.data.slug}/`,
+    type: 'Glossary',
+    status: entry.data.status,
+    cluster: entry.data.cluster ?? '',
+    role: '',
+    revised: formatDateValue(entry.data.revised),
+    excerpt: entry.data.inBrief ?? '',
+  }));
+
+const articleEntries: SearchEntry[] = articles
+  .filter((entry) => entry.data.status !== 'draft')
+  .map((entry) => ({
+    title: entry.data.title,
+    slug: entry.data.slug,
+    url: `/articles/${entry.data.slug}/`,
+    type: 'Article',
+    status: entry.data.status,
+    cluster: entry.data.cluster ?? '',
+    role: entry.data.role ?? '',
+    revised: formatDateValue(entry.data.revised),
+    excerpt: entry.data.abstract ?? '',
+  }));
+
+const orientationEntries: SearchEntry[] = orientation
+  .filter((entry) => entry.data.status !== 'draft')
+  .map((entry) => ({
+    title: entry.data.title,
+    slug: entry.data.slug,
+    url: `/orientation/${entry.data.slug}/`,
+    type: 'Orientation',
+    status: entry.data.status,
+    cluster: entry.data.cluster ?? '',
+    role: entry.data.role ?? '',
+    revised: formatDateValue(entry.data.revised),
+    excerpt: '',
+  }));
+
+const searchableTitles = [
+  ...glossaryEntries,
+  ...articleEntries,
+  ...orientationEntries,
+];
+
+const entriesByUrl = new Map(
+  searchableTitles.map((entry) => [entry.url, entry])
+);
+
+function resolveDestination(
+  destination: NavigationDestination
+): SearchEntry {
+  const url =
+    `/${destination.collection}/${destination.slug}/`;
+
+  const entry = entriesByUrl.get(url);
+
+  if (!entry) {
+    throw new Error(
+      `Invalid APS search destination: ${url}`
+    );
+  }
+
+  return entry;
+}
+
+const conceptIndex = navigationIndex.principalTreatments.map(
+  (item) => ({
+    concept: item.concept,
+    principal: resolveDestination(item.principal),
+    relatedReading: (item.relatedReading ?? []).map(
+      resolveDestination
+    ),
+  })
+);
+
+const searchData = {
+  glossaryEntries,
+  searchableTitles,
+  conceptIndex,
+};
 ---
 
-<BaseLayout title="Search" description="Search across all APS content.">
-  <div class="content-wrapper">
+<BaseLayout
+  title="Search"
+  description="Search APS concepts, principal treatments, and scholarly content."
+>
+  <div class="content-wrapper" data-pagefind-ignore>
     <h1>Search</h1>
 
     <p class="search-hint">
-      Full-text search across APS articles, glossary entries, boxes, and orientation pages.
+      Search APS concepts, glossary definitions, principal
+      treatments, articles, and other scholarly content.
     </p>
 
     <input
@@ -15,25 +149,41 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
       class="search-input"
       type="search"
       placeholder="Search APS..."
+      aria-label="Search APS"
       autofocus
     />
 
-    <div id="search-results-count" class="search-results-count" style="display:none;"></div>
-    <div id="search-results" class="search-results"></div>
-    <div id="search-empty" class="search-empty" style="display:none;">
+    <div
+      id="search-results-count"
+      class="search-results-count"
+      role="status"
+      aria-live="polite"
+      style="display:none;"
+    ></div>
+
+    <div
+      id="search-results"
+      class="search-results"
+    ></div>
+
+    <div
+      id="search-empty"
+      class="search-empty"
+      style="display:none;"
+    >
       <p>No results found. Try a different search term.</p>
     </div>
   </div>
 </BaseLayout>
 
-<script is:inline type="module">
-  const pagefind = await import('/pagefind/pagefind.js');
-  await pagefind.init();
-
+<script is:inline type="module" define:vars={{ searchData }}>
   const input = document.getElementById('search-input');
-  const resultsContainer = document.getElementById('search-results');
-  const resultsCount = document.getElementById('search-results-count');
-  const emptyState = document.getElementById('search-empty');
+  const resultsContainer =
+    document.getElementById('search-results');
+  const resultsCount =
+    document.getElementById('search-results-count');
+  const emptyState =
+    document.getElementById('search-empty');
 
   const domainLabels = {
     'conceptual-foundations': 'Foundations',
@@ -46,6 +196,7 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
     'diagnostics-and-empirical-tractability': 'Evidence',
     'methodology-and-explanation': 'Explanation',
     'artificial-systems-and-boundaries': 'Boundaries',
+    'history-of-ideas': 'History of Ideas',
   };
 
   const roleLabels = {
@@ -54,85 +205,360 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
     core: 'Core',
     clarification: 'Clarification',
     extension: 'Extension',
+    research: 'Research',
   };
 
-  const typeOrder = {
-    Glossary: 0,
-    Article: 1,
-    Orientation: 2,
-    Box: 3,
-    Diagram: 4,
-    Stream: 5,
-  };
+  const MAX_FULL_TEXT_RESULTS = 40;
+  const MAX_TITLE_RESULTS = 12;
 
   let debounceTimer;
+  let searchSequence = 0;
 
-  const params = new URLSearchParams(window.location.search);
-  const initialQuery = params.get('q');
+  const pagefindPromise = import('/pagefind/pagefind.js')
+    .then(async (pagefind) => {
+      await pagefind.init();
+      return pagefind;
+    })
+    .catch((error) => {
+      console.error('APS Pagefind initialisation failed:', error);
+      return null;
+    });
 
-  if (initialQuery) {
-    input.value = initialQuery;
-    performSearch();
+  function normalise(value) {
+    return String(value ?? '')
+      .normalize('NFKC')
+      .toLowerCase()
+      .replace(/[‐‑‒–—−-]/g, ' ')
+      .replace(/[^\p{L}\p{N}\s]/gu, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
   }
 
-  input.addEventListener('input', () => {
-    clearTimeout(debounceTimer);
-    debounceTimer = setTimeout(performSearch, 200);
-  });
+  function normaliseUrl(value) {
+    try {
+      const url = new URL(value, window.location.origin);
+
+      if (url.origin !== window.location.origin) {
+        return '';
+      }
+
+      return url.pathname.replace(/\/+$/, '') + '/';
+    } catch {
+      return '';
+    }
+  }
+
+  function titleMatch(title, query) {
+    const t = normalise(title);
+    const q = normalise(query);
+
+    if (!t || !q) return 99;
+
+    if (t === q) return 0;
+
+    const mainTitle = normalise(
+      String(title).split(/\s+[—–]\s+|:\s+/)[0]
+    );
+
+    if (mainTitle === q) return 1;
+
+    const directForms = [
+      `what is ${q}`,
+      `what are ${q}`,
+      `what is biological ${q}`,
+      `what aps means by ${q}`,
+    ];
+
+    if (
+      directForms.includes(t) ||
+      directForms.includes(mainTitle)
+    ) {
+      return 2;
+    }
+
+    if (` ${t} `.includes(` ${q} `)) {
+      return 3;
+    }
+
+    return 99;
+  }
+
+  function statusRank(status) {
+    const ranks = {
+      canonical: 0,
+      evolving: 1,
+      draft: 2,
+    };
+
+    return ranks[String(status).toLowerCase()] ?? 9;
+  }
+
+  function roleRank(role) {
+    const ranks = {
+      anchor: 0,
+      synthesis: 1,
+      core: 2,
+      clarification: 3,
+      extension: 4,
+      research: 5,
+    };
+
+    return ranks[role] ?? 9;
+  }
+
+  function asResult(entry, relevance = '') {
+    return {
+      url: entry.url,
+      meta: {
+        title: entry.title,
+        type: entry.type,
+        status: entry.status,
+        cluster: entry.cluster,
+        role: entry.role,
+        revised: entry.revised,
+      },
+      excerpt: escapeHtml(entry.excerpt || ''),
+      relevance,
+    };
+  }
+
+  function findConceptMatches(query) {
+    const q = normalise(query);
+
+    const glossaryMatches =
+      searchData.glossaryEntries.filter((entry) =>
+        normalise(entry.title) === q ||
+        normalise(entry.slug) === q
+      );
+
+    const conceptSlugs = new Set(
+      glossaryMatches.map((entry) => entry.slug)
+    );
+
+    const treatments =
+      searchData.conceptIndex.filter((item) =>
+        normalise(item.concept) === q ||
+        conceptSlugs.has(item.concept)
+      );
+
+    return {
+      glossaryMatches,
+      treatments,
+    };
+  }
+
+  function findTitleMatches(query) {
+    return searchData.searchableTitles
+      .map((entry) => ({
+        entry,
+        rank: titleMatch(entry.title, query),
+      }))
+      .filter((item) => item.rank !== 99)
+      .sort((a, b) =>
+        a.rank - b.rank ||
+        statusRank(a.entry.status) -
+          statusRank(b.entry.status) ||
+        roleRank(a.entry.role) -
+          roleRank(b.entry.role) ||
+        a.entry.title.localeCompare(b.entry.title)
+      )
+      .slice(0, MAX_TITLE_RESULTS)
+      .map((item) => item.entry);
+  }
 
   async function performSearch() {
+    const sequence = ++searchSequence;
     const query = input.value.trim();
 
-    if (!query) {
+    if (!query || !normalise(query)) {
       resultsContainer.innerHTML = '';
       resultsCount.style.display = 'none';
       emptyState.style.display = 'none';
       return;
     }
 
-    const search = await pagefind.search(query);
+    emptyState.style.display = 'none';
+    resultsCount.style.display = 'block';
+    resultsCount.textContent = 'Searching APS...';
 
-    if (!search.results.length) {
+    const seen = new Set();
+
+    const directResults = [];
+    const relatedResults = [];
+    const titleResults = [];
+    const fullTextResults = [];
+
+    function addResult(target, result) {
+      const url = normaliseUrl(result.url);
+
+      if (!url || seen.has(url)) return;
+
+      seen.add(url);
+
+      target.push({
+        ...result,
+        url,
+      });
+    }
+
+    const {
+      glossaryMatches,
+      treatments,
+    } = findConceptMatches(query);
+
+    for (const entry of glossaryMatches) {
+      addResult(
+        directResults,
+        asResult(entry, 'Exact concept')
+      );
+    }
+
+    for (const treatment of treatments) {
+      addResult(
+        directResults,
+        asResult(
+          treatment.principal,
+          'Principal treatment'
+        )
+      );
+    }
+
+    const matchedTitles = findTitleMatches(query);
+
+    for (const entry of matchedTitles) {
+      if (titleMatch(entry.title, query) <= 2) {
+        addResult(
+          directResults,
+          asResult(entry, 'Direct title match')
+        );
+      }
+    }
+
+    for (const treatment of treatments) {
+      for (const entry of treatment.relatedReading) {
+        addResult(
+          relatedResults,
+          asResult(entry, 'Related reading')
+        );
+      }
+    }
+
+    for (const entry of matchedTitles) {
+      addResult(
+        titleResults,
+        asResult(entry, 'Title match')
+      );
+    }
+
+    let totalFullTextMatches = 0;
+    let fullTextAvailable = false;
+
+    try {
+      const pagefind = await pagefindPromise;
+
+      if (sequence !== searchSequence) return;
+
+      if (pagefind) {
+        const search = await pagefind.search(query);
+
+        totalFullTextMatches = search.results.length;
+        fullTextAvailable = true;
+
+        const results = await Promise.all(
+          search.results
+            .slice(0, MAX_FULL_TEXT_RESULTS)
+            .map((result) => result.data())
+        );
+
+        if (sequence !== searchSequence) return;
+
+        for (const result of results) {
+          addResult(fullTextResults, result);
+        }
+      }
+    } catch (error) {
+      fullTextAvailable = false;
+      console.error('APS full-text search failed:', error);
+    }
+
+    if (sequence !== searchSequence) return;
+
+    const totalDisplayed =
+      directResults.length +
+      relatedResults.length +
+      titleResults.length +
+      fullTextResults.length;
+
+    if (!totalDisplayed) {
       resultsContainer.innerHTML = '';
       resultsCount.style.display = 'none';
       emptyState.style.display = 'block';
+
+      emptyState.textContent = fullTextAvailable
+        ? 'No results found. Try a different search term.'
+        : 'Full-text search is temporarily unavailable.';
+
       return;
     }
 
-    const results = await Promise.all(search.results.slice(0, 40).map((r) => r.data()));
-    const queryLower = query.toLowerCase();
-
-    results.sort((a, b) => {
-      const aTitle = ((a.meta && a.meta.title) || '').toLowerCase();
-      const bTitle = ((b.meta && b.meta.title) || '').toLowerCase();
-
-      const aTitleMatch = aTitle.includes(queryLower) ? 0 : 1;
-      const bTitleMatch = bTitle.includes(queryLower) ? 0 : 1;
-
-      if (aTitleMatch !== bTitleMatch) return aTitleMatch - bTitleMatch;
-
-      const aType = (a.meta && a.meta.type) || '';
-      const bType = (b.meta && b.meta.type) || '';
-
-      return (typeOrder[aType] ?? 9) - (typeOrder[bType] ?? 9);
-    });
-
     emptyState.style.display = 'none';
-    resultsCount.style.display = 'block';
+
     resultsCount.innerHTML =
       'Showing <strong>' +
-      results.length +
+      totalDisplayed +
       '</strong> result' +
-      (results.length !== 1 ? 's' : '') +
+      (totalDisplayed === 1 ? '' : 's') +
       ' for "<strong>' +
       escapeHtml(query) +
       '</strong>"';
 
-    resultsContainer.innerHTML = results.map(renderResult).join('');
+    if (fullTextAvailable) {
+      resultsCount.innerHTML +=
+        ' · ' +
+        totalFullTextMatches +
+        ' full-text match' +
+        (totalFullTextMatches === 1 ? '' : 'es');
+    }
+
+    resultsContainer.innerHTML = [
+      renderGroup(
+        'Direct matches',
+        directResults
+      ),
+      renderGroup(
+        'Related conceptual reading',
+        relatedResults
+      ),
+      renderGroup(
+        'Further title matches',
+        titleResults
+      ),
+      renderGroup(
+        'Full-text search results',
+        fullTextResults
+      ),
+      !fullTextAvailable
+        ? '<p>Full-text search is temporarily unavailable.</p>'
+        : '',
+    ].join('');
+  }
+
+  function renderGroup(title, results) {
+    if (!results.length) return '';
+
+    return `
+      <section class="search-result-group">
+        <h2 class="search-group-heading">
+          ${escapeHtml(title)}
+        </h2>
+        ${results.map(renderResult).join('')}
+      </section>
+    `;
   }
 
   function renderResult(result) {
     const meta = result.meta || {};
+
     const title = meta.title || result.url;
     const type = meta.type || 'Page';
     const cluster = meta.cluster || '';
@@ -148,7 +574,7 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 
     const domainBadge = cluster
       ? `
-        <span class="badge badge-domain badge-domain-${escapeHtml(cluster)}">
+        <span class="badge badge-domain badge-domain-${slugify(cluster)}">
           ${escapeHtml(domainLabels[cluster] || cluster)}
         </span>
       `
@@ -156,20 +582,36 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 
     const roleBadge = role
       ? `
-        <span class="badge badge-type badge-${escapeHtml(role)}">
+        <span class="badge badge-type badge-${slugify(role)}">
           ${escapeHtml(roleLabels[role] || role)}
         </span>
       `
       : '';
 
+    const relevanceMeta = result.relevance
+      ? `
+        <div class="search-result-relevance">
+          ${escapeHtml(result.relevance)}
+        </div>
+      `
+      : '';
+
     const revisedMeta = revised
-      ? `<div class="search-result-meta">Revised: ${escapeHtml(formatDate(revised))}</div>`
+      ? `
+        <div class="search-result-meta">
+          Revised: ${escapeHtml(formatDate(revised))}
+        </div>
+      `
       : '';
 
     return `
       <div class="search-result-item">
+        ${relevanceMeta}
+
         <div class="search-result-title">
-          <a href="${result.url}">${escapeHtml(title)}</a>
+          <a href="${escapeHtml(result.url)}">
+            ${escapeHtml(title)}
+          </a>
         </div>
 
         <div class="search-result-badges">
@@ -178,7 +620,9 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
           ${roleBadge}
         </div>
 
-        ${excerpt ? `<p class="search-result-snippet">${excerpt}</p>` : ''}
+        ${excerpt
+          ? `<p class="search-result-snippet">${excerpt}</p>`
+          : ''}
 
         ${revisedMeta}
 
@@ -192,20 +636,71 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
   function formatDate(value) {
     if (!value) return '';
 
-    return new Date(value).toLocaleDateString('en-AU', {
-      day: 'numeric',
-      month: 'long',
+    const date = new Date(value);
+
+    if (Number.isNaN(date.getTime())) return '';
+
+    return date.toLocaleDateString('en-AU', {
       year: 'numeric',
+      month: 'long',
+      day: 'numeric',
     });
   }
 
   function slugify(value) {
-    return String(value).toLowerCase().replace(/\s+/g, '-');
+    return String(value)
+      .toLowerCase()
+      .replace(/[^a-z0-9-]+/g, '-');
   }
 
-  function escapeHtml(str) {
-    const div = document.createElement('div');
-    div.textContent = str;
-    return div.innerHTML;
+  function escapeHtml(value) {
+    return String(value ?? '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  input.addEventListener('input', () => {
+    clearTimeout(debounceTimer);
+    searchSequence++;
+
+    debounceTimer = setTimeout(
+      performSearch,
+      200
+    );
+  });
+
+  const params = new URLSearchParams(
+    window.location.search
+  );
+
+  const initialQuery = params.get('q');
+
+  if (initialQuery) {
+    input.value = initialQuery;
+    performSearch();
   }
 </script>
+
+<style is:global>
+  .search-result-group {
+    margin-top: 2rem;
+  }
+
+  .search-group-heading {
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.25);
+  }
+
+  .search-result-relevance {
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 0.35rem;
+    opacity: 0.8;
+  }
+</style>
