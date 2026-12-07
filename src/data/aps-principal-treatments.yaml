@@ -169,3 +169,19 @@ principalTreatments:
         slug: meaning
       - collection: articles
         slug: aps-and-biosemiotics
+
+  - concept: normativity
+    principal:
+      collection: articles
+      slug: normativity-in-biology-why-some-things-matter-to-living-systems
+    relatedReading:
+      - collection: articles
+        slug: function-and-normativity-why-biological-organisation-matters
+      - collection: articles
+        slug: what-is-biological-significance
+      - collection: articles
+        slug: viability-the-organising-principle-of-biological-persistence
+      - collection: articles
+        slug: aps-and-autonomy-theory
+      - collection: articles
+        slug: what-is-biological-evaluation

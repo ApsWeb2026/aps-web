@@ -1,39 +1,49 @@
 ---
 date: 2026-05-28
-title: Function and Normativity - Why Biological Organisation Matters
+title: "Biological Function — Attribution, Performance, and Normativity"
 slug: function-and-normativity-why-biological-organisation-matters
 type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-24
-revised: 2026-12-02
+revised: 2026-12-08
 cluster: philosophy-of-biology
 role: core
+
 abstract: >
-  Biological function and normativity are central but contested concepts in
-  philosophy of biology. This article distinguishes causal-role, selected-effects,
-  and organisational accounts of function, and develops the APS interpretation
-  of functions as viability-relative contributions within living organisation.
-  It explains how functional attribution differs from successful performance,
-  how organisational conditions provide standards of success and failure,
-  and how these questions relate to agency, evaluation, semiosis, adaptation,
-  ecological coupling, and diagnosis. APS offers an integrative perspective
-  on these relationships without claiming priority over established organisational
-  theories or demonstrated comparative explanatory superiority.
+  Biological function is a central but contested concept in philosophy
+  of biology. This article examines causal-role, selected-effects, and
+  organisational accounts of function, situating the APS interpretation
+  of function as viability-relative organisational contribution within
+  established scholarship. It distinguishes causal effects from warranted
+  functional attribution, and functional attribution from successful
+  performance. Particular attention is given to malfunction, compensation,
+  adaptation, mechanistic explanation, ecological dependence, and the
+  spatial and temporal extent required for functional explanation.
+  The article distinguishes evidence of functional performance from the
+  philosophical grounding of normative standards and identifies the
+  comparative responsibilities of APS relative to established theories
+  of biological function.
+
 keyPoints:
-  - Biological functions are viability-relative organisational contributions, not simply any effects produced by living systems.
-  - Selected-effects, causal-role, and organisational accounts address overlapping but distinguishable explanatory questions.
-  - Viability-relative normativity concerns real differences between conditions that support or undermine living organisation.
-  - A function can remain attributable when its performance is impaired; malfunction must not be defined out of existence.
-  - APS relates function and normativity to agency, evaluation, semiosis, adaptation, and diagnosis without claiming that these relations establish a new biological law.
+  - Biological function must be distinguished from mere causal activity, incidental effects, and beneficial consequences.
+  - Causal-role, selected-effects, and organisational accounts address overlapping explanatory questions and sometimes competing grounds of functional attribution.
+  - APS interprets biological function as viability-relative organisational contribution.
+  - Having a biological function is not equivalent to performing that function successfully.
+  - Functional attribution requires evidence independent of successful performance on a particular occasion.
+  - Evidence of impaired functional performance must be distinguished from philosophical justification of the relevant normative standard.
+  - The explanatory extent required for functional attribution must be justified by the relevant biological organisation and its dependencies.
+  - Any distinctive APS contribution must be demonstrated against established theories of biological function.
+
 relatedGlossaryTerms:
   - function
   - normativity
   - viability
-  - persistence
+  - organised-persistence
   - biological-organisation
   - biological-agency
-  - evaluation
+  - constraint-closure
+  - biological-evaluation
   - significance
   - semiosis
   - purpose
@@ -46,13 +56,16 @@ relatedGlossaryTerms:
   - scale
   - diagnosis
   - organisational-realism
+
 relatedArticles:
+  - normativity-in-biology-why-some-things-matter-to-living-systems
+  - function-as-operational-organisation
   - biological-organisation
   - viability-the-organising-principle-of-biological-persistence
   - persistence-organised-continuity-through-time
-  - function-as-operational-organisation
-  - biological-agency-as-the-activity-of-self-maintenance
-  - evaluation-how-living-systems-modulate-activity-relative-to-viability
+  - agency-as-the-defining-activity-of-life
+  - what-is-biological-significance
+  - what-is-biological-evaluation
   - semiosis-how-differences-come-to-matter-in-living-systems
   - adaptation-how-living-systems-sustain-themselves-through-change
   - malfunction-breakdown-and-death
@@ -63,6 +76,8 @@ relatedArticles:
   - organisational-realism-in-biology
   - why-life-is-not-a-machine
   - why-aps-is-not-organicism
+  - aps-and-autonomy-theory
+
 references:
   - wright-1973-functions
   - cummins-1975-functional-analysis
@@ -79,326 +94,544 @@ references:
   - spencer-2026-agency-defining-activity-life
 ---
 
-**Where this article fits:**
-*This article addresses the conceptual question of* **what biological function is** *(definition and justification). Its role is to examine the naturalisation of function and normativity within contemporary philosophy of biology, acknowledging that organisational theories have already developed substantial accounts of both. It examines the principal philosophical accounts of function, explains why function is inherently normative, and sets out how APS interprets both within viability-oriented biological organisation without presuming explanatory superiority over established comparators. Readers seeking to understand how functions operate within the wider APS architecture should continue with **Function — How Living Systems Make Persistence Operational** (organisation and operation).*
+**Where This Article Fits**
+
+*This Core article examines the philosophical grounds of biological function. It compares causal-role, selected-effects, and organisational theories, situating the APS interpretation of function as viability-relative organisational contribution within established scholarship. Its particular concern is the distinction between warranted functional attribution and the actual performance of an attributable function.*
+
+*It complements *[Normativity in Biology — The Grounds of Biological Standards](/articles/normativity-in-biology-why-some-things-matter-to-living-systems/)*, which investigates the philosophical grounding of biological standards, and *[Function — How Living Systems Make Persistence Operational](/articles/function-as-operational-organisation/)*, which examines how functional contributions are realised within living organisation.*
+
+**Having a biological function is not equivalent to performing that function successfully.**
 
 ## Introduction
+
 What makes a biological process a function rather than merely something that happens?
 
-Few concepts have been more central—or more contested—in biology than biological function. Biologists routinely describe hearts as pumping blood, kidneys as filtering waste, leaves as capturing light, immune systems as defending organisms, and nervous systems as coordinating behaviour. Yet what distinguishes these activities as functions, rather than simply causal processes, has remained one of the enduring questions of the philosophy of biology.
+Few concepts have been more central, or more contested, in biology than biological function. Biologists routinely describe hearts as pumping blood, kidneys as filtering waste, leaves as capturing light, immune systems as defending organisms, and nervous systems as coordinating behaviour. Yet what distinguishes these activities as functions, rather than simply causal processes, remains an enduring question in the philosophy of biology.
 
-Over the past century, several influential answers have been proposed. Some accounts explain function through evolutionary history, arguing that functions are the effects for which traits were selected. Others understand function as the causal contribution that a component makes within a larger system. More recent organisational approaches locate function within the self-maintaining organisation of living systems. These perspectives address partly different explanatory questions. In particular, established organisational theories already relate biological function to self-maintenance and conditions of persistence; APS must be compared with those accounts rather than presented as supplying a missing organisational insight.
+The problem becomes particularly apparent when biological functioning is impaired. A failing heart can retain the function of pumping blood even when its performance is inadequate. A damaged regulatory mechanism may retain an attributable role despite its inability to maintain the conditions that it ordinarily helps regulate.
 
-APS argues that biological function becomes intelligible as viability-relative organisational contribution within living organisation. A process is functional insofar as its activity makes a viability-relative contribution within the organisation through which a living system maintains and re-establishes the conditions of its own persistence across changing conditions. Functions are therefore not externally assigned purposes, merely historical evolutionary effects, or isolated mechanistic roles. They are present-tense organisational contributions whose functional significance is established relative to viability.
+An adequate account of biological function must therefore explain not only why a particular activity counts as functional, but also why its function can remain attributable when that activity fails.
 
-Understanding function in this way also explains why biological normativity emerges naturally. Because organised persistence can succeed or fail, some organisational contributions preserve viability while others undermine it. Functional organisation therefore establishes intrinsic distinctions between success and failure, maintenance and breakdown, adaptation and dysfunction. These distinctions are not imposed by external observers but emerge from the organisation of living systems themselves.
+Several influential philosophical traditions address these questions. Causal-role accounts examine contributions to system capacities. Selected-effects accounts relate functions to relevant evolutionary or reproductive histories. Organisational accounts investigate contributions to the self-maintaining organisation of living systems.
 
-This account has consequences extending well beyond function alone. By grounding function in viability-oriented organisation and organised persistence, APS provides a framework for investigating the biological significance of mechanisms, the enactment of functional organisation through agency, the modulation of activity relative to viability through evaluation, and the organisational conditions under which differences function as signs. It also clarifies the questions raised by adaptation, malfunction, and biological diagnosis. These relationships require appropriate empirical specification rather than being established by conceptual association alone.
+These traditions address overlapping explanatory questions, but they also differ in what they regard as sufficient grounds for functional attribution.
 
-This article develops that organisational account of function and examines its implications for biological explanation more broadly. Throughout, APS argues that function is not an isolated biological concept but one expression of the viability-oriented organisation through which living systems actively sustain themselves across continual change.
+Within Agency–Process–Scale (APS), biological function is interpreted as viability-relative organisational contribution. This formulation shares substantial intellectual commitments with established organisational theories and must be assessed in relation to them rather than presented as an independently discovered solution to the problem of biological function.
+
+The objective of this article is to clarify what warrants functional attribution, how functional performance can be assessed, and how these questions relate to the organisation and continuity of living systems.
 
 ## Different Senses of Biological Function
 
-The word **function** is used in several different senses in biology, and these uses should not be assumed to identify the same explanatory relation. A causal contribution made by a component, the evolutionary history of a trait, a role in development, an ecological effect, and a contribution to the continuing viability of a living system can all be described as functions, but they answer different biological questions.
+The word *function* is used in several different senses in biology. A causal contribution made by a component, the evolutionary history of a trait, a developmental role, an ecological effect, and a contribution to the continued functioning of a living system may all be described in functional terms.
 
-Distinguishing these senses is important for APS because its account of function is deliberately specific. APS does not treat every effect produced by a biological structure or process as its function, nor does it identify present biological function with the historical reason that a trait arose or was retained. Function concerns the contribution that a structure, process, or activity makes to viable living organisation.
+These uses should not be assumed to identify the same explanatory relationship.
 
-The principal comparators warrant explicit recognition. Cummins (1975) analyses a function as a causal contribution to a system capacity; Wright (1973), Millikan (1984), and Neander (1991) develop historically oriented or selected-effects approaches; and Mossio, Saborido and Moreno (2009) develop an organisational account grounded in self-maintenance. Godfrey-Smith (1993) cautions against assuming a single unified function concept, while Garson (2016, 2019) examines the strengths and limits of competing approaches. The APS account should be assessed as one answer to a specified organisational question, not as a replacement for every other use of function.
+Cummins (1975) analyses function through the causal contribution of a component to a capacity of a system. On this account, functional analysis helps explain how a complex capacity is realised through the organised activities of its constituent components.
+
+The explanatory strength of this approach lies in its capacity to connect component activities with system-level phenomena. However, identifying a contribution to a specified capacity does not necessarily establish why that capacity is biologically important or why the relevant contribution should be regarded as a proper biological function.
+
+Historically oriented accounts address a different aspect of the problem. Wright (1973) connects functional explanation with the consequences that help explain the presence of a trait. Millikan (1984) develops an account of proper functions through reproductive history, while Neander (1991) explicitly relates biological function to natural selection.
+
+These approaches provide grounds for distinguishing a trait's function from the effects it happens to produce on a particular occasion. They are particularly important for explaining why a function can remain attributable during unsuccessful performance.
+
+However, historical attribution does not by itself explain how a trait currently operates, whether its performance remains adequate under changed conditions, or how novel contributions become integrated into living organisation.
+
+Organisational accounts locate biological functions within relationships of self-maintenance. Mossio et al. (2009) develop an account in which functional contributions are related to the organisation that maintains the conditions of existence of the function-bearing components themselves.
+
+This reciprocal organisational dependence provides a more restrictive basis for functional attribution than the mere observation that an activity benefits a living system.
+
+Moreno and Mossio (2015) develop these relationships within a broader theory of biological autonomy, while Mossio and Bich (2017) examine their implications for the naturalisation of teleology.
+
+Godfrey-Smith (1993) and Garson (2016, 2019) illustrate the diversity of explanatory concerns associated with biological function. Their work cautions against assuming that all legitimate uses of functional language can be reduced to one explanatory relationship.
 
 <div class="aps-diagram">
   <a href="/assets/diagrams/philosophy-function.png" target="_blank" rel="noopener">
-    <img src="/assets/diagrams/philosophy-function.png" alt="Comparison of causal-role, selected-effect, organisational, teleonomic, developmental, and ecological senses of biological function and their relationship to the APS account." loading="lazy" />
+    <img src="/assets/diagrams/philosophy-function.png" alt="Comparison of causal-role, selected-effects, organisational, teleonomic, developmental, and ecological senses of biological function and their relationship to the APS account." loading="lazy" />
   </a>
   <p class="aps-diagram-caption">
     <strong>Different Senses of Biological Function.</strong>
-    Biological uses of function answer different explanatory questions. APS distinguishes causal contribution, evolutionary history, developmental role, ecological effect, and goal-directed description from the more specific viability-relative organisational relation that warrants functional attribution within living organisation.
+    Biological uses of function address overlapping but distinguishable explanatory questions. APS distinguishes causal contribution, evolutionary history, developmental role, ecological effect, and goal-directed description from the more specific viability-relative organisational relationship relevant to its interpretation of biological function.
   </p>
 </div>
 
-The distinctions in the table are explanatory rather than hierarchical. They do not arrange biological functions into successive stages or imply that one kind of explanation must replace the others. A selected-effect explanation, for example, can explain why a trait was historically established or retained, while a present-tense organisational explanation can ask what contribution that trait now makes within living organisation. These questions can be compatible without being identical.
+These distinctions are explanatory rather than hierarchical. They do not arrange biological functions into successive stages or imply that one kind of explanation must replace the others.
 
-The same caution applies to causal-role explanation. A structure or process can produce an effect within a biological system without that effect thereby constituting its biological function in the APS sense. Pumping blood is an effect of cardiac activity, but its functional significance depends upon how that activity contributes to the viable organisation of the organism. Mere causal participation is therefore insufficient for functional attribution.
+Nevertheless, the theories are not merely interchangeable descriptions of different phenomena. They can disagree about whether a particular effect warrants functional attribution, what evidence is sufficient to establish a function, and whether functional standards depend principally upon history, present organisation, or a combination of these relationships.
 
-Developmental and ecological uses require similar care. Participation in development does not automatically establish that every developmental effect is a function, and an effect produced by an organism within an ecological system is not automatically a function of the organism producing it. In each case, the relevant explanatory relation must be established rather than inferred from the presence of an effect or role.
+APS must therefore engage with both their complementary explanatory resources and their substantive theoretical disagreements.
 
-APS therefore uses **function** in a restricted organisational sense:
+## From Causal Effect to Functional Attribution
 
-> **A biological function is a viability-relative contribution made by a structure, process, or activity within living organisation.**
+A biological structure or process can produce many effects without all those effects constituting its functions.
 
-Purpose concerns how living activity is organised relative to viability, while function concerns the contribution of a particular structure, process, or activity within that organisation.
+Cardiac activity produces blood movement, changes in pressure, heat, sound, and mechanical vibrations. These effects are causally real, but their occurrence does not establish that each is a biological function of the heart.
 
-This formulation distinguishes function from mere activity or effect while leaving evolutionary, developmental, mechanistic, and ecological explanations available for the different questions they address.
+The relevant question is what warrants attributing a particular organisational contribution as a function.
 
-One way of making the distinction explicit is to separate several increasingly restrictive explanatory questions:
+APS uses function in a restricted organisational sense:
 
-**activity → effect → contribution → viability-relative contribution → function**
+**A biological function is a viability-relative organisational contribution attributable to a structure, process, or activity within living organisation.**
 
-This sequence should not be interpreted as a hierarchy, a temporal progression, or a universal causal pathway. It represents increasingly specific tests for functional attribution. Something may occur without producing the effect under investigation; an effect may occur without contributing to the relevant organisation; and a contribution may be identifiable without establishing that it contributes to viability. In APS, functional attribution is warranted when the relevant contribution is established relative to viable living organisation.
+The qualification *attributable* is essential. It distinguishes an identifiable functional role from its successful performance on every occasion.
 
-This distinction also prevents present function from being collapsed into evolutionary history. A trait may have a present biological function without its function being identical to the historical explanation of how natural selection established or retained it. Conversely, an effect can have evolutionary consequences without that fact alone establishing its present function. APS therefore treats historical and present-tense functional questions as related but distinct explanatory targets.
+This formulation directs attention to several explanatory responsibilities:
 
-## Function Beyond Teleology
+- **Activity:** What structure, process, or activity is being investigated?
+- **Effect:** What consequences does that activity produce?
+- **Contribution:** How do those consequences participate in a specified biological capacity or organisational relationship?
+- **Viability relevance:** How does that contribution relate to the conditions of continued functioning of the living organisation concerned?
+- **Functional attribution:** What evidence warrants identifying the contribution as a function rather than an incidental, temporary, or fortuitously beneficial effect?
 
-If biological functions are not externally assigned purposes, what makes them genuine functions? The retreat from classical teleology did not remove purposive language from biology; it made the grounds of functional attribution a subject of naturalistic explanation. The challenge is to explain why the activity of a biological structure counts as something it is *for*, without assuming an external designer or an irreducible final cause.
+These are distinguishable questions, not stages in a universal causal or developmental sequence.
 
-Several traditions address this challenge from different directions. Selected-effects theories connect functional attribution to the history in which a trait was established or retained, while causal-role approaches examine contributions to a specified system capacity. Organisational theories locate functions within networks of interdependent processes and constraints through which living systems maintain themselves. These traditions need not be mutually exclusive, because they do not always address the same explanandum.
+The final question is particularly important. Evidence that an activity benefits an organism does not necessarily establish that the activity has the biological function of producing that benefit.
 
-Organisational naturalisation of function and teleology is an established achievement, not an APS innovation. Mossio, Saborido and Moreno (2009) explicitly relate function to self-maintaining organisation; Moreno and Mossio (2015) develop the framework of biological autonomy; and Mossio and Bich (2017) examine its implications for teleology. These accounts are especially important comparators because they already address the relationship between organisational maintenance, functional contribution, and biological normativity.
+A fortuitous side effect may temporarily support viable functioning without being sufficiently integrated into the relevant organisation to warrant functional attribution. Conversely, an established function may remain attributable when its performance produces little or no immediate benefit.
 
-Within this tradition, APS interprets a function as a **viability-relative organisational contribution within living organisation**. The contribution is identified through its relationship to the conditions under which a living system maintains or re-establishes its organisation. A process can thereby have a present functional role without its function being identical to the evolutionary explanation of its origin. Historical evidence may nonetheless be important when deciding whether a role remains attributable through impaired performance.
+APS must therefore distinguish evidence of viability-relative contribution from the additional evidence required to warrant functional attribution.
 
-This interpretation does not exclude mechanistic analysis, historical explanation, or other legitimate uses of function. Its proposed value lies in making the relationship among viability, agency, ongoing process, and explanatory extent explicit. Whether doing so improves a particular explanation over established organisational accounts is a question for controlled comparison, not a conclusion established by the definition itself.
+Established organisational theories provide important resources for making this distinction through their treatment of reciprocal dependence, organisational closure, and the maintenance of function-bearing constraints (Mossio et al. 2009; Moreno and Mossio 2015).
 
-[[box:aps-box-function-is-contribution-to-viability]]
+Whether the APS formulation improves upon those resources, or provides a more general explanatory articulation of them, remains a comparative question.
 
-## Function and Organised Persistence
+## Function and Naturalised Teleology
 
-How do biological functions contribute to continuity when the organisation of a living system is constantly changing? Living systems undergo material turnover, energetic fluctuation, development, ecological perturbation, injury, repair, and reorganisation. The persistence of an organism does not consist in retaining an unchanging inventory of parts. It depends upon the continuing coordination and reconstruction of the processes and constraints that support viability.
+Functional language often describes biological structures and processes in terms of what they are *for*. The philosophical challenge is to explain such descriptions without assuming an external designer, conscious intention, or an independently operating final cause.
 
-This temporal setting makes functional contributions particularly significant. Metabolic pathways can sustain the energetic and material conditions required for activity; repair can restore damaged structures or relations; immune responses can help contain threats to viable organisation; and perception can guide activity in relation to environmental circumstances. These examples are not interchangeable, and each requires evidence that the proposed contribution is relevant to the organism under investigation. A response that appears protective may also impose costs or fail under altered conditions.
+Selected-effects accounts address this challenge through the histories that warrant attribution of proper functions. Organisational theories investigate how functional contributions participate in the maintenance of the living organisation within which they occur.
 
-APS describes the continuity achieved through such changing activity as *organised persistence*. The phrase draws attention to the fact that persistence is maintained through organisation rather than secured by material constancy. It does not designate a separate mechanism or establish persistence as the universal explanatory target of biology. Questions about evolutionary history, ecological relations, developmental patterning, and molecular causation remain distinct even where they contribute to understanding how an organism continues to live.
+The naturalisation of biological function and teleology is therefore an established philosophical achievement, not an innovation introduced by APS.
 
-Functions can be investigated as contributions to this organised continuity, but attribution must not depend solely on observing a favourable outcome. A process may have an identifiable role while temporarily failing to perform it, and some effects of a process may be incidental or damaging. Organisational evidence, adverse cases, and relevant comparisons are needed to determine which contribution is properly described as functional.
+Mossio et al. (2009), Moreno and Mossio (2015), and Mossio and Bich (2017) provide particularly important comparators because their accounts explicitly relate biological function to organisational self-maintenance, autonomy, and teleology.
 
-The connection between function and persistence is thus useful when it makes the organisation of a particular biological case more intelligible. Its explanatory merit must be tested against the strongest available mechanistic or organisational account, including the possibility that APS provides an equivalent redescription. Within that constraint, viability-relative differences between sustaining and undermining conditions provide a basis for investigating biological normativity.
+APS situates its interpretation within this established field of inquiry. Purpose concerns the viability orientation of living activity, while function concerns an attributable organisational contribution made by a particular structure, process, or activity.
 
+These concerns are related without being interchangeable.
 
-<div class="aps-diagram aps-diagram-large">
-  <a href="/assets/diagrams/philosophy-endogenous-normativity.png"
-     target="_blank" rel="noopener">
-    <img
-      src="/assets/diagrams/philosophy-endogenous-normativity.png"
-      alt="Endogenous normativity as an organisationally grounded distinction between conditions and activities that support or undermine biological viability"
-      loading="lazy"
-    />
-  </a>
-  <p class="aps-diagram-caption">
-    <strong>Endogenous Normativity in Biological Organisation.</strong>
-    Living organisation establishes real differences between
-    conditions and activities that support or undermine viability.
-    Biological significance concerns the relevance of such
-    conditions, while evaluation concerns the modulation of
-    activity relative to viability. The relationships illustrated
-    are conceptual rather than a universal causal or temporal
-    sequence. Biological normativity does not presuppose conscious
-    assessment, intention, or moral judgement.
-  </p>
-</div>
+A description of an activity as purposive does not automatically establish the functions of the structures and processes through which it occurs. Conversely, identifying a functional contribution does not establish that its performance involves conscious intention, representation, or deliberation.
 
+Historical and present-tense functional explanations must likewise be distinguished.
+
+A trait may make a current organisational contribution that differs from the contribution relevant to its evolutionary origin. Establishing the history of a trait does not necessarily explain its current performance, while identifying a current beneficial contribution does not establish that natural selection favoured the trait because of that contribution.
+
+Historical evidence may nevertheless be indispensable when assessing whether a role remains attributable despite impaired performance.
+
+**The mechanism that produces an effect, the organisational contribution of that effect, and the historical grounds of its functional attribution are distinguishable explanatory concerns.**
+
+APS does not propose that one of these concerns should universally replace the others. Their relevance depends upon the biological question being investigated.
 
 ## Function and Mechanism
 
-Mechanistic explanation is indispensable to modern biology. Metabolic pathways, gene regulatory networks, immune responses, developmental systems, neural circuits, and behavioural processes are investigated by identifying the entities, activities, and organisation through which particular phenomena occur. Such work does not merely catalogue isolated parts: well-developed mechanistic accounts can also reveal constraints, feedback, and dependencies among components (Craver 2007).
+Mechanistic explanation is indispensable to modern biology. Metabolic pathways, gene regulatory networks, immune responses, developmental systems, neural circuits, and behavioural processes are investigated by identifying the entities, activities, and organisation through which particular phenomena occur.
 
-The philosophical question is therefore not whether mechanism can explain biological organisation, but what warrants the attribution of a *function* to an identified mechanism or component. Consider a metabolic pathway that produces several effects. Mechanistic analysis may establish which reactions occur, how they are regulated, and how they contribute to a system-level capacity. A viability-relative account then asks which of those contributions supports the conditions required for the organism's continued functioning. The two questions may be answered within one investigation.
+Well-developed mechanistic accounts do not merely catalogue isolated components. They can establish relationships of coordination, regulation, feedback, and dependence within complex biological systems (Craver 2007).
 
-Within APS, a mechanism is not rendered functional merely by being present in a living system. Its relevant organisational role is established in relation to viability. This does not mean that every effect of the mechanism is functional or that viability is the only legitimate target of mechanistic investigation. The explanatory target determines which contributions matter and what evidence is needed.
+The philosophical question is therefore not whether mechanisms can explain biological organisation, but what warrants attributing a function to an identified mechanism or component.
 
-In some investigations, explicitly connecting a mechanism to the conditions of viable organisation may clarify why a particular capacity matters, how several mechanisms compensate for one another, or why a disturbance constitutes a malfunction. In others, a strong mechanistic or systems-biology explanation may already make those relationships clear. APS therefore proposes an organisational question to be asked where relevant, not a categorical deficiency in mechanistic biology.
+Consider a metabolic pathway that produces several effects. Mechanistic analysis may establish which reactions occur, how they are regulated, and how they contribute to a system capacity. A viability-relative investigation can additionally examine how those contributions relate to the conditions of continued functioning of the organism.
 
-[[box:aps-box-mechanism-and-organisational-context]]
+These questions may be answered within the same biological investigation.
 
-<div class="aps-diagram"> <a href="/assets/diagrams/philosophy-mechanism.png" target="_blank" rel="noopener"> <img src="/assets/diagrams/philosophy-mechanism.png" alt="Mechanism within organised persistence" loading="lazy" /> </a> <<p class="aps-diagram-caption">
-  <strong>Mechanism Within Organised Persistence.</strong>
-  Mechanisms explain how biological processes operate. APS additionally examines how their effects contribute to, maintain, or disrupt viability-oriented living organisation, without presuming that mechanistic explanations are otherwise incomplete.
-</p> </div>
+A mechanism is not rendered functional merely by being present in a living system. Its relevant contribution must be established, and the grounds of its functional attribution must be justified.
 
-## Function and Temporal Organisation
+This does not mean that viability is the only legitimate target of mechanistic investigation. A mechanistic explanation may address developmental patterning, molecular transformation, neural activity, or another phenomenon without needing to establish the contribution of that phenomenon to organised persistence.
 
-Biological functions are realised within living systems that undergo continual material turnover, energetic exchange, developmental transformation, ecological interaction, and adaptive reorganisation. Functional continuity therefore cannot be understood simply as the persistence of unchanged structures or as the effects produced at isolated moments. It depends upon the organisation of processes whose contributions may be maintained, interrupted, restored, or redistributed through time.
+The explanatory target determines which relationships matter and what evidence is required.
 
-A functional role or capacity can remain attributable even during unsuccessful performance. Temporary failure of circulation does not, by itself, abolish the heart's pumping function. The attribution may be supported by evidence concerning causal and organisational relationships, developmental or evolutionary history, and the conditions under which performance could be restored. Temporal continuity is relevant to this assessment, but duration alone does not establish that a process has a biological function.
-
-APS interprets this temporal dimension through viability-oriented organised persistence. A process has functional significance insofar as its organisational role contributes to maintaining or re-establishing the conditions of viability across changing circumstances. Such contributions may involve regulation, repair, developmental reconstruction, physiological compensation, or continuing interaction with environmental conditions. Their significance depends upon the particular biological organisation under investigation rather than upon their duration or apparent contribution to persistence alone.
-
-This interpretation helps explain how functional organisation can remain identifiable despite substantial changes in its material realisation. It does not require functions to remain continuously effective, nor does it establish that every continuity-preserving process is functional. Rather, it directs attention to the temporally extended relationships through which warranted functional roles are maintained, impaired, or reconstructed.
-
-## Normativity and Viability
-
-Biological functions are associated with standards of success and failure. Hearts may pump effectively or inadequately, immune responses may protect an organism or fail to contain a threat, and regulatory processes may maintain viable conditions or contribute to their deterioration. Such differences are not merely alternative descriptions of biological activity. They concern the consequences of that activity for the continuing organisation of living systems.
-
-The philosophical challenge is to explain these standards without appealing to externally imposed purposes or conscious judgement. Established organisational theories, particularly those developed by Mossio, Saborido and Moreno (2009) and Moreno and Mossio (2015), locate biological normativity within the conditions of organisational self-maintenance. APS adopts a related viability-oriented interpretation rather than claiming to have discovered this connection independently.
-
-Within APS, normativity concerns the asymmetry between organisational conditions that support viability and those that undermine it. Living systems depend upon processes and constraints whose disruption may impair regulation, compromise repair, destabilise coordination, or threaten continued existence. These differences provide a naturalistic basis for distinguishing successful from unsuccessful functional performance without requiring conscious evaluation, symbolic representation, or an external designer.
-
-Nevertheless, the existence of a viability-relevant difference does not automatically identify the function of a particular component or establish the cause of malfunction. Functional attribution requires evidence of an organisational role, while assessments of performance require appropriate reference conditions and an understanding of the circumstances in which that role is realised. A response may also be beneficial in one respect while imposing costs elsewhere.
-
-APS therefore treats biological normativity as an objective but context-dependent feature of living organisation. Its explanatory value lies in relating functional standards to the conditions of viability while leaving the identification of particular functions, failures, and trade-offs open to empirical investigation.
-
-[[box:aps-box-normativity-is-endogenous]]
-
-[[box:aps-box-viability-grounds-evaluation]]
-
-## Function and Biological Agency
-
-Biological functions are realised through activity that must often be regulated, coordinated, and restored as conditions change. Metabolic processes require adjustment to available resources; damaged tissues may initiate repair; behavioural responses can alter exposure to environmental threats. These activities raise a question that goes beyond listing functional capacities: how does the living system sustain and modify the organisation in which those capacities have a role?
-
-APS addresses this question through *biological agency*, understood as viability-oriented organisational activity sustaining the conditions of persistence (Spencer 2026). Function identifies a warranted contribution within that organisation, whereas agency describes its active regulation and maintenance. These are complementary ways of examining living organisation, not separate substances or stages in a universal causal sequence.
-
-The distinction matters when functions are redistributed or compensated for. A change in behaviour may reduce a physiological demand; a regulatory adjustment may partly compensate for impairment; developmental reorganisation may establish a different route to a similar capacity. Such cases can be examined in terms of both the functions at issue and the activity through which the organism modifies their performance. Neither description alone supplies all the evidence needed to explain the change.
-
-Agency also connects functional organisation with biological normativity. Regulation can be assessed in relation to the conditions it maintains, threatens, or restores, without attributing conscious intentions to the organism. APS therefore uses Agency, Process, and Scale as complementary projections of one viability-oriented organisation: the activity undertaken, its changing causal organisation, and the spatial or temporal extent required to explain it. Their conceptual relationship does not establish that agency precedes function or that every act of regulation constitutes cognition or semiosis.
-
-## Function and Evaluation
-
-A living system's functional organisation must often respond differently to conditions with different implications for its viability. Changes in nutrient availability, tissue damage, temperature, or chemical gradients may alter regulation and behaviour. In APS, *evaluation* names viability-relevant modulation of activity through which such differences become operationally significant to the organism.
-
-This use of evaluation does not presuppose conscious judgement, symbolic representation, or cognition. Nor is every response to a stimulus thereby evaluative in the intended sense. The investigator must establish that the difference has biological significance for the system and that the resulting modulation is integrated into its activity. Otherwise, the terminology risks redescribing an ordinary causal response without explanatory gain.
-
-The relation between evaluation and function is consequently close but not sequential. A functional contribution may be adjusted in response to changed conditions; evaluative modulation may alter which processes are recruited or how strongly they operate. Conversely, a response may be maladaptive, poorly integrated, or insufficient to preserve viability. Such outcomes are important evidence, because the account must accommodate failure rather than treat every change as successful self-maintenance.
-
-For example, a regulatory response to a threat may restore a viable range of activity, but a similar response under different conditions may overshoot or impose substantial costs. Describing both cases in terms of evaluation directs attention to the biological significance of the difference and to the adequacy of the resulting modulation. Whether that description improves on an established regulatory or mechanistic explanation remains open to comparison.
-
-[[box:aps-box-viability-grounds-evaluation]]
-
-## Function and Semiosis
-
-Living systems encounter differences in their surroundings and internal states, including chemical gradients, mechanical disturbances, signals from other organisms, and changes in available resources. Some of these differences affect viability and modulate activity. It does not follow, however, that every causally effective difference is a sign or that every viability-sensitive response is an instance of semiosis.
-
-APS distinguishes *biological significance*, *evaluation*, *semiosis*, and *cognition* because they answer different questions. A difference is biologically significant when it matters to the conditions of viable organisation; evaluation concerns modulation of activity relative to such differences. Semiosis requires a further account of sign-related organisation and use, while cognition, under APS's guarded formulation, requires integrated significance to modulate activity across a temporal field of viability-relevant possibilities. Neither semiosis nor cognition can be inferred simply from a favourable response.
-
-Biosemiotic approaches offer substantive accounts of signs and interpretation, and APS must be compared with them rather than treating its own terminology as sufficient evidence. Its contribution here is a proposed connection: when sign-related processes are established, their biological significance can be investigated in relation to the functions and constraints of the living organisation in which they occur. This is compatible with recognising that not all functions are semiotic and that some meaningful relations may require explanatory resources beyond the APS formulation.
-
-Consider a chemical cue that influences an organism's behaviour. Demonstrating that the cue changes activity establishes a causal relation; demonstrating that the change affects viability establishes an additional biological relation. Whether the cue is used as a sign requires further evidence concerning the organisation of the response. Distinguishing these questions prevents function, significance, and meaning from becoming interchangeable labels.
-
-APS thus situates semiosis among the possible forms of viability-relevant organisation without claiming that all biological meaning follows deductively from function or that the proposed connection has demonstrated explanatory superiority.
-
-[[box:aps-box-semiosis-is-operational]]
-
-[[box:aps-box-meaning-develops-from-evaluative-significance]]
-
-
-<div class="aps-diagram aps-diagram-large">
-  <a href="/assets/diagrams/philosophy-semiosis.png"
-     target="_blank" rel="noopener">
-    <img
-      src="/assets/diagrams/philosophy-semiosis.png"
-      alt="Significance, evaluation, semiosis, and meaning as distinct but potentially interrelated explanatory responsibilities within living organisation"
-      loading="lazy"
-    />
+<div class="aps-diagram">
+  <a href="/assets/diagrams/philosophy-mechanism.png" target="_blank" rel="noopener">
+    <img src="/assets/diagrams/philosophy-mechanism.png" alt="Mechanistic explanation and the organisational relationships relevant to continued biological functioning." loading="lazy" />
   </a>
   <p class="aps-diagram-caption">
-    <strong>Significance, Evaluation, Semiosis, and Meaning in APS.</strong>
-    Significance concerns what matters relative to viability;
-    evaluation concerns the modulation of activity relative to
-    viability; semiosis concerns the organisation through which
-    differences function as signs; and meaning concerns the
-    interpretive organisation of significance. These concepts
-    address distinct but potentially interrelated explanatory
-    questions. Their relationships require appropriate evidence
-    and do not constitute a universal causal, developmental,
-    or evolutionary sequence.
+    <strong>Mechanism Within Organised Persistence.</strong>
+    Mechanistic explanations establish how biological phenomena occur. Where relevant, functional investigation examines how the effects of mechanisms contribute to viable living organisation and what warrants their functional attribution. These questions may be addressed within a single mechanistic or organisational explanation.
   </p>
 </div>
 
+Explicitly connecting a mechanism to the conditions of viability may clarify why a particular capacity matters, how mechanisms compensate for one another, or why a disturbance constitutes a malfunction.
+
+In other cases, an established mechanistic or systems-biology explanation may already make these relationships sufficiently clear.
+
+APS therefore identifies an organisational question to be investigated where relevant, rather than asserting a categorical deficiency in mechanistic biology.
+
+## Function, Organised Persistence, and Temporal Organisation
+
+Living systems undergo continual material turnover, energetic exchange, developmental transformation, environmental interaction, injury, repair, and reorganisation.
+
+Their persistence does not consist in retaining an unchanging inventory of parts. It concerns the continuity of living organisation through change.
+
+Processual approaches to biology provide important resources for understanding the activities and transformations through which biological continuity is accomplished (Nicholson and Dupré 2018).
+
+Functional contributions must be understood within this changing organisational context.
+
+Metabolic pathways can sustain energetic and material conditions required for biological activity. Repair processes can restore damaged structures or relationships. Immune responses can help contain threats to viable organisation. Behavioural activities can alter exposure to environmental conditions.
+
+Each contribution must be established relative to the organisation under investigation. A response that appears protective may impose substantial costs, become inadequate under altered circumstances, or contribute to impairment elsewhere.
+
+Functional continuity also differs from continuity of material realisation.
+
+A biological capacity may remain identifiable while the structures and processes through which it is realised undergo substantial change. Compensation, developmental reconstruction, and regulatory reorganisation may establish different routes to maintaining a capacity.
+
+Conversely, a structure may remain materially present while its functional performance deteriorates.
+
+Temporal organisation is therefore important to both functional attribution and performance assessment. It concerns the materially realised ordering of biological activity, including the relationships through which contributions are maintained, interrupted, restored, or redistributed.
+
+However, duration alone does not establish a biological function, and continuity alone does not establish that every process involved in maintaining it is functional.
+
+**Organised persistence identifies the continuity to be explained; functional investigation examines the attributable contributions through which that continuity may be maintained or re-established.**
+
+This distinction prevents organised persistence from being treated as an additional mechanism or as a substitute for evidence of particular functional contributions.
+
+## Functional Performance and Normative Standards
+
+Biological functions are associated with distinctions between successful and unsuccessful performance.
+
+A heart may pump adequately or inadequately. A regulatory mechanism may maintain physiological conditions within a viable range or fail to do so. A repair process may restore an impaired capacity or leave the organisation vulnerable to further disturbance.
+
+These differences concern materially realised relationships between biological activity and the conditions of continued functioning.
+
+However, the assessment of functional performance requires more than identifying a favourable or unfavourable outcome.
+
+The relevant function must first be warranted by appropriate evidence. The conditions under which its performance is assessed must also be specified. An activity may perform its attributable role successfully while the wider organisation nevertheless experiences impairment for unrelated reasons.
+
+Conversely, a system may remain viable despite inadequate performance of a particular function because other processes compensate.
+
+Organisational theories investigate the grounds of functional standards through relationships of self-maintenance and organisational dependence (Mossio et al. 2009; Moreno and Mossio 2015).
+
+APS adopts a related viability-oriented interpretation while preserving the distinction between empirical consequences and philosophical grounding.
+
+**Evidence of impaired functional performance must be distinguished from philosophical justification of the standard relative to which that performance is assessed.**
+
+Viability-relative asymmetries are materially real and empirically investigable. Whether and in what sense they constitute intrinsic normative standards is a further philosophical question.
+
+That question is examined in *[Normativity in Biology — The Grounds of Biological Standards](/articles/normativity-in-biology-why-some-things-matter-to-living-systems/)*.
+
+The concern here is how functional attribution and performance can be investigated without presuming that every philosophical problem concerning biological normativity has already been resolved.
 
 ## Function, Malfunction, and Breakdown
 
-The possibility of malfunction presents a demanding test for any account of biological function. Hearts may pump inadequately, regulatory systems may become unstable, developmental processes may be disrupted, and repair mechanisms may fail to restore organisational integrity. Yet these failures do not necessarily remove the functions attributable to the affected structures or processes. An adequate account must explain how a function can remain identifiable when its performance is impaired.
+The possibility of malfunction presents a demanding test for any account of biological function.
 
-The essential distinction is between having a function and performing that function successfully. A failing heart can retain the function of pumping blood even when it no longer pumps effectively. If function were identified exclusively with successful contribution at a particular moment, malfunction would disappear from the theory by definition. APS therefore understands functional attribution as a warranted judgement about a viability-relative organisational role or capacity, while success, impairment, and failure concern the performance of that role under specified conditions.
+Hearts may pump inadequately, regulatory systems may become unstable, developmental processes may be disrupted, and repair mechanisms may fail to restore organisational integrity. Yet these failures do not necessarily remove the functions attributable to the affected structures or processes.
 
-Establishing such an attribution requires evidence independent of the immediate outcome. Relevant evidence may include causal organisation, developmental or evolutionary history, compensatory relationships, and comparisons between normal and adverse conditions. Selected-effects accounts (Neander 1991; Garson 2019) and organisational accounts (Mossio, Saborido and Moreno 2009) provide important comparators because they also address the persistence of functional attribution through unsuccessful performance.
+An adequate account must explain how a function can remain identifiable when its performance is impaired.
 
-Malfunction, on the APS interpretation, occurs when the performance of an attributable organisational role becomes inadequate relative to the conditions of viability. Its causes may include structural degradation, failed repair, disrupted regulation, developmental disturbance, or loss of coordination among otherwise functioning components. The resulting impairment may remain local, be partly compensated for, or contribute to wider organisational breakdown.
+**Having a biological function is not equivalent to performing that function successfully.**
 
-These possibilities reveal why malfunction is neither merely an observer's judgement nor simply the absence of a successful outcome. It concerns a demonstrable relationship between an attributable functional role, its actual performance, and the organisational conditions under which that performance matters. APS makes this relationship explicit, while recognising that identifying the relevant mechanism and determining the extent of impairment require case-specific evidence.
+A failing heart can retain the function of pumping blood even when it no longer pumps effectively.
 
-Malfunction consequently provides an important setting in which biological normativity can be investigated. The distinction between sustaining and undermining conditions becomes especially evident when regulation or repair fails, but the explanatory adequacy of an APS account must still be assessed against established functional, mechanistic, and organisational explanations.
+If function were identified exclusively with successful contribution at a particular moment, malfunction would disappear from the theory by definition. Every unsuccessful performance would simply cease to count as functional activity, leaving the concept of functional failure unexplained.
+
+APS therefore distinguishes a warranted viability-relative organisational role or capacity from the actual performance of that role under specified conditions.
+
+Establishing such an attribution requires evidence independent of the immediate outcome. Relevant evidence may include:
+
+- The causal organisation through which the capacity is ordinarily realised.
+- The developmental relationships through which the relevant structures and activities are established.
+- The evolutionary or reproductive history supporting functional attribution.
+- The organisational dependencies through which the contribution is integrated into living organisation.
+- Comparative evidence concerning successful, impaired, and restored performance.
+
+The relevance of these forms of evidence depends upon the function under investigation and the grounds upon which it is attributed.
+
+Selected-effects accounts provide important resources for explaining the persistence of functional attribution despite unsuccessful performance (Neander 1991; Garson 2019). Organisational accounts likewise address the relationship between attributable functions and the conditions of organisational maintenance (Mossio et al. 2009).
+
+APS cannot claim to have discovered the distinction between function and malfunction independently of these traditions.
+
+Malfunction, on the APS interpretation, concerns inadequate performance of an attributable organisational role relative to relevant conditions of functioning and viability.
+
+Its causes may include structural degradation, failed repair, disrupted regulation, developmental disturbance, or loss of coordination among otherwise functioning components.
+
+The resulting impairment may remain local, be partly compensated for, or contribute to wider organisational breakdown.
+
+These possibilities distinguish malfunction from a merely adverse outcome. An organism may experience impairment even when particular components perform their functions adequately. Conversely, a component may malfunction without producing an immediately observable decline in organismal viability.
+
+Compensation is especially informative because it can reveal the difference between local functional performance and the maintenance of a wider biological capacity.
+
+The relationship between function, malfunction, and breakdown must therefore be investigated through the relevant organisational dependencies rather than inferred from survival or failure alone.
+
+## Function and Biological Agency
+
+Biological functions are realised through activities that must often be regulated, coordinated, and restored as conditions change.
+
+Metabolic processes require adjustment to resource availability. Damaged tissues may initiate repair. Behavioural responses may alter physiological demands or exposure to environmental threats.
+
+APS defines biological agency as viability-oriented organisational activity (Spencer 2026).
+
+Function identifies an attributable organisational contribution, whereas agency identifies the viability-oriented activity through which living organisation is enacted and sustained.
+
+These are complementary explanatory concerns, not separate substances or successive causal stages.
+
+Their distinction becomes particularly useful when functional performance is modified or compensated for.
+
+A change in behaviour may reduce the demands placed upon an impaired physiological capacity. Regulatory activity may partly compensate for a local disturbance. Developmental reorganisation may establish an alternative route to maintaining a biological capacity.
+
+Such cases can be investigated in terms of both the functional contributions involved and the activity through which their performance is modified.
+
+Neither description supplies all the evidence required to explain the change.
+
+Nor does every component that contributes to the viability of an organism thereby constitute an independent biological agent. Functional contribution and agency attribution require distinguishable forms of organisational evidence.
+
+The relationship between function and agency consequently helps clarify how living systems sustain and modify their functional organisation without identifying every functional component as an agent.
+
+## Function, Evaluation, and Sign-Related Organisation
+
+Functional performance frequently depends upon the modulation of biological activity under changing conditions.
+
+A regulatory response may alter the recruitment, intensity, or coordination of processes in relation to nutrient availability, tissue damage, temperature, or another viability-relevant difference.
+
+In APS, biological evaluation concerns the modulation of biological activity according to viability-relevant differences.
+
+This formulation does not presuppose conscious judgement, representation, or cognition. Nor does every causal response to a stimulus thereby qualify as biological evaluation.
+
+The relevant difference, its significance for the living organisation, and the relationship between that difference and the modulation of activity must be established.
+
+Functional assessment then introduces a further question: how does the modulated activity perform an attributable organisational role?
+
+A regulatory response may restore viable conditions, remain inadequate, or overshoot and produce additional impairment. These possibilities distinguish the occurrence of evaluative modulation from the success of its functional performance.
+
+Sign-related organisation introduces additional explanatory requirements.
+
+A chemical cue may influence biological activity, and the resulting activity may make a viability-relative contribution. Neither finding alone establishes that the cue functions as a sign.
+
+Where semiosis is established, its functional contributions can be investigated in relation to the organisation within which the sign-related processes occur. Where meaning or cognition is attributed, further explanatory and evidential requirements apply.
+
+The distinction matters because a function can be performed without the system interpreting the conditions of its performance.
+
+Biological significance, evaluation, semiosis, meaning, and cognition therefore remain distinguishable explanatory concerns. Their detailed treatment belongs to the corresponding specialised APS resources.
+
+Their relevance here lies in clarifying the organisation through which particular functional contributions may be regulated, modified, or realised.
 
 ## Function and Adaptation
 
-Living systems can preserve functional organisation while altering how it is realised. A physiological adjustment may compensate for a changed resource supply; developmental plasticity may produce different structures under different conditions; behavioural flexibility may reduce exposure to a threat. Such cases show how continuity of a functional role can coexist with change in the processes that perform it.
+Living systems can preserve functional organisation while altering how it is realised.
 
-These examples must be distinguished from *evolutionary adaptation*. A present response that helps maintain viability has not thereby been shown to result from natural selection. Establishing an evolutionary adaptation requires appropriate historical and population-level evidence, and evolutionary explanations do not have to follow a universal causal sequence from organismal adjustment to selection. Conversely, the historical origin of a trait does not determine whether its current performance remains adequate under changed conditions.
+A physiological adjustment may compensate for a changed resource supply. Developmental plasticity may produce different structures under different circumstances. Behavioural flexibility may reduce exposure to a threat.
 
-APS therefore uses organisational continuity to investigate how functions may be maintained, redistributed, or reconstructed during physiological, behavioural, and developmental change. The same process can involve costs and trade-offs: compensation in one activity may undermine another, and a response beneficial in one environment may become damaging in another. These adverse possibilities are not exceptions to be explained away; they help establish what the functional contribution actually is.
+Such cases illustrate how continuity of a functional role can coexist with changes in the processes through which it is performed.
 
-The value of the APS perspective is consequently conditional. It may make explicit how changing processes sustain a warranted functional role, but it does not replace evolutionary explanation or demonstrate that every adjustment is adaptive. The relevant biological case determines whether a continuity-based account adds precision beyond existing explanations.
+However, physiological adjustment, developmental plasticity, behavioural modification, and evolutionary adaptation must not be treated as equivalent explanatory categories.
+
+A present response that helps maintain viability has not thereby been shown to result from natural selection for that response. Establishing evolutionary adaptation requires appropriate historical and population-level evidence.
+
+Conversely, evidence concerning the evolutionary origin of a trait does not establish that its current performance remains adequate under changed conditions.
+
+The distinction between functional attribution and performance is therefore important to both present-tense and evolutionary explanations.
+
+A historically established function may become difficult to perform under novel environmental circumstances. A newly realised contribution may become important to current viable functioning without its historical status as an adaptation being established.
+
+The same process can involve costs and trade-offs. Compensation in one activity may undermine another, and a response that is beneficial under one set of circumstances may become damaging under another.
+
+These adverse possibilities are not exceptions to be explained away. They provide evidence concerning the limits, dependencies, and circumstances of functional performance.
+
+APS uses organised persistence to investigate how attributable functional roles may be maintained, redistributed, or reconstructed during biological change.
+
+This does not replace evolutionary explanation or establish that every adjustment is adaptive. The relevant biological case determines whether an explicit continuity-based interpretation adds precision beyond existing accounts.
 
 ## Function and Ecological Coupling
 
-Biological functions are often described in relation to an organism's internal structures, yet their performance depends on continuing exchanges with the environment. Metabolism requires resources; development occurs under environmental constraints; behaviour responds to changing surroundings; and some organisms rely on interactions with other species. An account that ignores these dependencies may fail to explain how a functional contribution is maintained.
+Biological functions are often attributed to structures and processes within organisms, yet their performance can depend upon continuing exchanges with the environment.
 
-Dependence, however, must be distinguished from *constitution*. The fact that an organism requires a nutrient, a habitat, or an ecological partner does not by itself establish that the resource or partner belongs to the function-bearing organisation. The explanatory boundary must be justified by the target phenomenon and by evidence concerning the relevant constraints and causal relations.
+Metabolism requires resources. Development occurs under environmental constraints. Behaviour responds to changing surroundings. Some organisms depend upon continuing interactions with other species.
 
-APS treats the organism as a central locus of biological agency while recognising that functional explanation may extend beyond its physical boundary. In some cases, an environmental condition is best understood as an enabling circumstance; in others, a continuing interaction may be indispensable to explaining how the relevant capacity is realised. Neither classification follows from the mere fact that an interaction occurs.
+An explanation that ignores these dependencies may fail to establish how a functional contribution is realised.
 
-Ecological coupling therefore presents a question about explanatory extent rather than a general licence to dissolve organismal boundaries. The contribution of APS would lie in helping identify which relations matter to viability and how they should be represented in a particular explanation. That contribution must be compared with ecological and systems approaches that already investigate organism–environment dependence.
+However, dependence must be distinguished from constitution.
+
+The fact that an organism requires a nutrient, a habitat, or an ecological partner does not by itself establish that the resource or partner belongs to the function-bearing organisation.
+
+An environmental condition may provide an enabling circumstance for functional performance. A continuing interaction may be indispensable to explaining how a capacity is realised. In some cases, evidence may warrant treating an external relationship as constitutive of the relevant functional organisation.
+
+These interpretations require different forms of evidence. None follows automatically from the occurrence of an interaction or from the observation that the organism benefits from it.
+
+Ecological dependence also raises questions concerning the beneficiary of a functional contribution.
+
+An activity may support the functioning of one organism while impairing another. An interaction may contribute to the maintenance of a symbiotic relationship without establishing that the partners constitute a single biological individual.
+
+The relevant organisational beneficiary and the explanatory extent required to investigate the contribution must therefore be justified independently.
+
+APS treats the organism as a central locus of biological agency while recognising that functional explanation may extend beyond its physical boundary.
+
+This does not establish organismal boundaries as universally sufficient, nor does it provide a general licence to dissolve them.
+
+The potential contribution of APS lies in clarifying which relationships are relevant to the functional question and how those relationships should be represented in a particular explanation.
+
+That contribution must be assessed against ecological, physiological, and systems approaches that already investigate organism–environment dependence.
 
 ## Function Across Spatial and Temporal Extents
 
-Across what spatial and temporal extent must organisation be tracked to establish a functional contribution?
+Across what spatial and temporal extents must biological organisation be investigated to establish a functional contribution?
 
-Biological functions are materially realised through particular structures, processes, and activities, but the contribution relevant to functional attribution need not be identifiable from an isolated component considered alone. A molecular interaction may contribute through cellular organisation, cellular activity may contribute through organismal organisation, and organismal activity may depend upon continuing relations with environmental conditions. The spatial and temporal extent relevant to functional explanation must therefore be established for the biological case concerned.
+Biological functions are materially realised through particular structures, processes, and activities. However, the contribution relevant to functional attribution may not be identifiable from an isolated component considered alone.
 
-Scale in APS does not impose a fixed hierarchy or a requirement that every function be traced across all levels. The investigator should extend spatial or temporal analysis only as far as the target explanation requires, while preserving the independence of developmental, physiological, ecological, and evolutionary questions where appropriate.
+A molecular interaction may contribute through cellular organisation. Cellular activity may contribute through tissue or organismal organisation. Organismal functioning may depend upon continuing environmental relationships.
 
-APS treats Scale as an analytic projection of viability-oriented organisation rather than as a hierarchy of biological levels. Functional explanation does not require molecular, cellular, organismal, ecological, developmental, and evolutionary phenomena to be arranged as successive scales. These terms identify different kinds of organisation, relation, process, or historical dependency, and their relevance depends upon the explanatory question being asked.
+The spatial and temporal extents relevant to functional explanation must therefore be established for the biological case concerned.
 
-The same principle applies temporally. Some functional contributions can be established over relatively short periods of activity, whereas others become intelligible only through extended regulation, development, repair, recurrent organism–environment interaction, or other temporally organised processes. Evolutionary history may explain how a trait or functional organisation arose or was retained without thereby becoming a more encompassing temporal level of its present function.
+In APS, Scale is the analytic projection that asks across what materially realised spatial and temporal extents, and through what relations among them, persistence is organised.
 
-Scale therefore asks how far across space and time the relevant organisation must be followed to establish the contribution under investigation. The warranted explanatory extent may include relations among components, cells, tissues, organisms, and environmental conditions without assigning any of them universal explanatory priority. Functional attribution depends upon the organisation relevant to viability in the case concerned, not upon locating the function at a predetermined biological level.
+Scale does not prescribe a fixed hierarchy of biological levels or require every function to be investigated across all possible organisational extents.
 
-Function consequently cannot be reduced to an isolated mechanism or localised component when its viability-relative contribution depends upon relations extending beyond that component. Equally, extending the explanatory field is warranted only where those additional relations contribute to establishing the function. APS therefore treats the spatial and temporal extent of functional explanation as an empirical and explanatory question rather than as a fixed architecture of biological levels.
+Molecular, cellular, organismal, ecological, developmental, and evolutionary phenomena identify different kinds of organisation, relationship, process, or historical dependency. Their relevance depends upon the explanatory target.
+
+Some functional contributions can be established over relatively short periods of activity. Others become intelligible only through extended regulation, development, repair, recurrent organism–environment interaction, or other temporally organised processes.
+
+Evolutionary history may warrant an account of how a functional role arose or was retained without thereby becoming a more encompassing temporal level of its current performance.
+
+Physical extents and the materially realised relationships among them belong to the biological organisation being investigated. Scale identifies the extents and relationships relevant to its explanation.
+
+Scales themselves do not perform biological functions.
+
+The investigator should extend spatial or temporal analysis only where additional relationships contribute to establishing the functional role, explaining its performance, or identifying the relevant organisational dependencies.
+
+**A wider explanatory extent is not necessarily a better functional explanation.**
+
+Functional attribution depends upon evidence concerning the organisation relevant to the case, not upon locating the function at a predetermined biological level.
 
 ## Function and Diagnosis
 
-A philosophical account of function has practical relevance when it helps distinguish a component's warranted role from the reasons that its performance is impaired. Biological diagnosis commonly identifies structural defects, altered mechanisms, regulatory disturbances, and failures of coordination. An organisational interpretation can ask how these disturbances affect the conditions required for continued viability and whether compensation or repair has preserved some functions despite local damage.
+A philosophical account of function has practical relevance when it helps distinguish an attributable role from the reasons that its performance is impaired.
 
-For example, an impaired component may produce a measurable deficit without immediately compromising the organism's viability because other processes compensate. Conversely, several individually modest disturbances may combine to destabilise a system-level capacity. Such possibilities make the relationship between local mechanism, functional performance, and wider organisation a legitimate target of investigation. They do not establish that APS identifies the disturbance more accurately than existing mechanistic or systems approaches.
+Biological diagnosis commonly identifies structural defects, altered mechanisms, regulatory disturbances, and failures of coordination.
 
-Diagnosis also depends on reference conditions. A change cannot be classified as malfunction merely because it differs from an average, and an adverse outcome does not by itself identify the responsible process. A warranted functional role, evidence of impaired performance, and the conditions under which that impairment matters must be distinguished. This is especially important where development, age, environment, and compensation alter the relevant range of viable functioning.
+An organisational investigation can examine how these disturbances affect conditions of continued functioning and whether compensation or repair preserves biological capacities despite local impairment.
 
-APS may be useful if its viability-relative vocabulary makes these relationships easier to specify and assess. That possibility requires target-matched tests against strong diagnostic comparators, with explicit criteria and admissible equivalent, null, and adverse outcomes. Until such tests establish a gain, diagnostic usefulness remains a research hypothesis rather than a demonstrated achievement.
+An impaired component may produce a measurable deficit without immediately compromising organismal viability because other processes compensate. Conversely, several individually modest disturbances may combine to destabilise a wider biological capacity.
 
-## Why Function and Normativity Matter
+These possibilities make the relationships among local mechanisms, functional performance, and wider organisation legitimate targets of investigation.
 
-The debate over biological function is not merely terminological. It affects how biologists and philosophers distinguish an effect from a role, explain the historical retention of traits, interpret apparent purposiveness, and identify malfunction. It also bears on how regulation, adaptation, organism–environment relations, and biological significance are described. These questions are connected, but a satisfactory explanation need not reduce them to one kind of cause or one theoretical vocabulary.
+Diagnosis also requires appropriate reference conditions.
 
-APS offers a way of making some of those connections explicit. A function is attributed in relation to a warranted viability-relevant organisational contribution; normativity concerns differences between conditions that sustain and undermine living organisation; agency concerns the activity through which that organisation is maintained and modified. Evaluation, semiosis, adaptation, and diagnosis raise further questions, each with its own evidential requirements. Treating these concepts as related does not make them interchangeable or establish a necessary sequence among them.
+A change cannot be classified as malfunction merely because it differs from a population average. An adverse outcome does not by itself identify the responsible structure or process.
 
-The most demanding test arises when a process fails. An account that identifies function solely with present success cannot explain why the failing process still has a function. The distinction between functional attribution and successful performance therefore provides a point at which competing theories can be compared using actual biological cases. Similarly, mechanistic and ecological examples can test whether an explicit viability-relative formulation adds clarity or simply restates relationships already recognised by established explanations.
+A warranted functional role, evidence of impaired performance, the mechanisms responsible for that impairment, and the organisational conditions under which it matters must be distinguished.
 
-APS's proposed contribution is thus integrative and methodological rather than a claim to have discovered organisational function or normativity. It may help make relationships among biological concepts more precise, assessable, and usable across domains. Whether it does so better than its strongest comparators remains an open scientific and philosophical question.
+Development, age, environmental circumstances, and compensatory capacities can alter the range of conditions compatible with continued functioning.
 
-<div class="aps-diagram"> <a href="/assets/diagrams/philosophy-clarification-map.png" target="_blank" rel="noopener"> <img src="/assets/diagrams/philosophy-clarification-map.png" alt="APS clarification map" loading="lazy" /> </a> 
-<p class="aps-diagram-caption">
-  <strong>APS Clarification Map.</strong>
-  APS examines how biological function and viability-relative normativity relate to agency, process, and scale within living organisation. These relationships are analytically distinguishable rather than stages in a universal causal sequence, and claims of distinctive explanatory gain require comparison with established alternatives.
-</p>
-   </div>
+A useful functional diagnosis must therefore establish more than the occurrence of a deviation. It must investigate what has changed, which attributable contribution is affected, and how the change relates to the functioning of the organisation concerned.
+
+APS may contribute by making these evidential responsibilities more explicit.
+
+However, established mechanistic, physiological, clinical, and systems approaches already investigate many of these relationships.
+
+Claims that APS improves diagnosis require target-matched comparisons using explicit criteria and allowing positive, equivalent, null, and adverse outcomes.
+
+Until such comparisons establish a gain, distinctive diagnostic usefulness remains a research hypothesis rather than a demonstrated achievement.
+
+## The APS Contribution and Its Limits
+
+The philosophy of biological function contains substantial established resources for distinguishing causal effects, historical roles, organisational contributions, and standards of performance.
+
+APS does not claim to have discovered these distinctions or to have superseded the principal philosophical theories of function.
+
+Its proposed contribution lies in articulating functional questions within an explanatory grammar that distinguishes biological organisation, viability, significance, normativity, agency, evaluation, organised persistence, Process, and Scale.
+
+Within that grammar, function identifies a particular organisational relationship rather than a universal explanation of biological activity.
+
+Viability identifies the conditions compatible with continued functioning. Significance concerns what matters relative to those conditions. Normativity concerns viability-relative asymmetries and their interpretation as biological standards. Function concerns an attributable organisational contribution.
+
+Agency identifies viability-oriented organisational activity. Organised persistence identifies the continuity of living organisation through change.
+
+Process and Scale direct attention to how that continuity is accomplished and to the materially realised spatial and temporal extents, and relationships among them, relevant to explanation.
+
+These distinctions may help clarify functional attribution, the assessment of performance, the identification of malfunction, and the explanation of compensatory reorganisation.
+
+However, a coherent vocabulary does not establish that the underlying philosophical problems have been resolved.
+
+Three responsibilities remain particularly important.
+
+- **Functional attribution:** APS must distinguish a warranted function from an incidental or fortuitously beneficial contribution.
+- **Normative assessment:** APS must distinguish empirical evidence of performance and impairment from the philosophical grounding of the relevant standards.
+- **Comparative accountability:** APS must demonstrate any additional explanatory gain against the strongest established theories addressing the same question.
+
+Organisational accounts are especially important comparators because they already investigate the relationship between functional contributions, organisational dependence, self-maintenance, and normativity.
+
+Selected-effects accounts remain important because they provide grounds for functional attribution that do not depend upon successful performance at a particular moment.
+
+Causal-role accounts and mechanistic explanations provide substantial resources for investigating how functional capacities are realised.
+
+The relationship between the APS explanatory grammar and biological investigation is reciprocal. APS may help clarify functional questions and evidential responsibilities, while biological investigation may reveal limitations in its formulations or establish the need for conceptual refinement.
+
+Where an established explanation already discharges the relevant responsibilities equally well, an equivalent redescription is an acceptable outcome. Where APS introduces a useful distinction or improves an investigation, that gain must be demonstrated. Where its formulations prove inadequate, they must remain open to revision or replacement.
 
 ## Conclusion
 
-Biological function is not exhausted by the effects a structure or process happens to produce. APS interprets function as a viability-relative organisational contribution, while recognising that causal-role, selected-effects, and established organisational theories address important and sometimes different explanatory questions. Its account is therefore best understood as a bounded interpretation within an existing field of philosophical inquiry.
+Biological function is not exhausted by the effects that a structure, process, or activity happens to produce.
 
-The distinction between functional attribution and performance is central. A function may remain attributable during impairment, provided the role is supported by appropriate organisational, causal, or historical evidence. This permits malfunction to be investigated without defining it away. Normativity is likewise grounded in real differences between conditions that sustain or undermine viable organisation, although identifying those differences does not automatically reveal which component has failed or which explanation is best.
+Causal-role, selected-effects, and organisational theories provide substantial but sometimes competing resources for explaining what warrants functional attribution. APS situates its interpretation of function as viability-relative organisational contribution within this established philosophical field.
 
-These distinctions help organise questions about biological agency, temporal regulation, evaluation, semiosis, adaptation, ecological coupling, and diagnosis. They do not establish that every relation follows from one principle or that APS offers superior explanations in every domain. Where the APS formulation makes a specific biological relationship more precise or useful, that gain should be demonstrated against the strongest relevant comparator. Where it does not, an equivalent redescription is an acceptable result.
+Evidence of beneficial consequences does not automatically warrant functional attribution. The relevant contribution, organisational relationships, historical grounds, and explanatory circumstances must be investigated.
 
-The philosophical value of the APS account therefore lies in a disciplined proposal: to examine functional contributions as part of viability-oriented living organisation, while keeping the evidential and explanatory demands of the different biological questions in view.
+Equally, the failure of a structure or process to perform successfully does not necessarily remove its attributable function.
 
-## Key Point
-Biological functions are viability-relative organisational contributions within living organisation. They matter because such contributions participate in the activity through which living systems maintain, regulate, and reconstruct the conditions of their own persistence.
+This distinction makes malfunction intelligible without defining it out of existence. It also clarifies the relationships among functional performance, compensation, adaptation, mechanistic explanation, ecological dependence, and organised persistence.
+
+Normative assessment introduces a further responsibility. Evidence that performance is impaired must be distinguished from philosophical justification of the standard relative to which that performance is assessed.
+
+The proposed APS contribution lies in coordinating these explanatory responsibilities without reducing them to a single kind of explanation or presuming that established theories are deficient.
+
+Its distinctive comparative usefulness remains open to investigation.
+
+**Having a biological function is not equivalent to performing that function successfully.**
 
 ## Explanatory Architecture
 
-### Central Question
-What warrants attribution of a biological function, and how can its performance be assessed as successful, impaired, or defective without externally imposed purposes?
+### Central Explanatory Question
 
-### Architectural Role
-This article situates APS’s viability-relative interpretation of function and normativity among causal-role, selected-effects, and organisational theories, with special attention to the distinction between functional attribution and performance.
+What warrants the attribution of a biological function, and how can the performance of an attributable function be assessed as successful, impaired, or defective?
+
+### Explanatory Role
+
+This article situates the APS interpretation of biological function within established philosophical scholarship on causal-role, selected-effects, and organisational theories.
+
+Its distinctive responsibility is to distinguish causal effects, organisational contributions, warranted functional attribution, and actual functional performance.
+
+It examines the implications of these distinctions for malfunction, compensation, mechanistic explanation, adaptation, ecological dependence, and diagnosis.
 
 ### Preceding Explanatory Dependencies
-Living organisation, constraint closure, viability, organised persistence, and the explanatory differences among historical, mechanistic, and organisational accounts provide the conceptual setting. These are analytic dependencies, not successive causal stages.
+
+The APS interpretation of function requires an account of the living organisation concerned, the conditions compatible with its continued functioning, and the relationships through which particular structures, processes, or activities make relevant contributions.
+
+Biological organisation, viability, constraint closure, and organised persistence provide conceptual resources for investigating these relationships.
+
+Causal, developmental, evolutionary, and organisational evidence may provide different grounds of functional attribution.
+
+These explanatory dependencies do not constitute a universal causal sequence or establish that every legitimate use of biological function depends upon the APS interpretation.
 
 ### Subsequent Explanatory Developments
-Questions of agency, evaluation, biological significance, semiosis, malfunction, adaptation, ecological coupling, and diagnosis can be investigated in relation to function. No necessary causal sequence among these categories is presumed.
+
+Warranted functional attribution provides a basis for investigating successful performance, impairment, malfunction, compensation, and the reconstruction of functional organisation.
+
+It also informs investigations of regulation, adaptation, biological evaluation, ecological dependence, and diagnosis.
+
+These developments require additional evidence appropriate to the phenomena concerned. Establishing a function does not automatically establish its mechanism, successful performance, evolutionary origin, or relationship to cognition.
 
 ### Related Explanatory Questions
-What evidence establishes a role despite failed performance? When does ecological dependence amount to constitutive organisation? What spatial or temporal extent is required? Does the APS articulation improve a target-matched explanation over its strongest comparator?
+
+What distinguishes an attributable function from an incidental beneficial effect? What evidence warrants continued functional attribution during unsuccessful performance? How do evolutionary history and present organisational contribution relate? When does ecological dependence become constitutive of functional organisation?
+
+What warrants the normative standards used to assess functional performance? Across what spatial and temporal extents must the relevant organisation be investigated?
+
+Does the APS interpretation improve functional explanation beyond the resources of established organisational, selected-effects, and causal-role theories?
 
 ### Position Within APS
-Function and normativity concern viability-relative relationships within living organisation. Agency, Process, and Scale are complementary projections of that organisation, not independent substances or a hierarchy. Any claim of distinctive scientific gain remains conditional on comparative testing.
+
+Function concerns an attributable viability-relative organisational contribution within living organisation.
+
+It is distinguished from biological agency, which concerns viability-oriented organisational activity, and organised persistence, which identifies the continuity of living organisation through change.
+
+Agency, Process, and Scale provide complementary analytic projections through which functional contributions and their organisational dependencies can be investigated.
+
+Function is not an additional causal component alongside these projections, and its conceptual relationship to viability does not establish comparative explanatory superiority.
+
+### Integration Within APS Corpus
+
+This article provides the specialised philosophical treatment of functional attribution, performance, and malfunction.
+
+It complements *Normativity in Biology — The Grounds of Biological Standards*, which investigates the philosophical grounding of biological standards, and *Function — How Living Systems Make Persistence Operational*, which examines how functional contributions are realised within living organisation.
+
+The principal treatments of Viability, Biological Organisation, Biological Agency, Organised Persistence, Significance, Process, and Scale establish related explanatory responsibilities.
+
+The articles on malfunction, adaptation, evaluation, ecological coupling, and diagnosis develop more specialised investigations of functional organisation and its transformation.
+
+Together, these resources distinguish related biological questions without imposing a universal explanatory hierarchy. Any distinctive contribution of the APS interpretation remains subject to strongest-comparator assessment and reciprocal empirical accountability.

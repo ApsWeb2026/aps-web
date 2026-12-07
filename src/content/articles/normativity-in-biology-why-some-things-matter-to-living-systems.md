@@ -1,250 +1,455 @@
 ---
 date: 2026-04-08
-title: "Normativity in Biology — Why Some Things Matter to Living Systems"
+title: "Normativity in Biology — The Grounds of Biological Standards"
 slug: "normativity-in-biology-why-some-things-matter-to-living-systems"
 type: article
 abstract: >
-  This article introduces biological normativity in APS as the viability-relative
-  significance of conditions and activities that sustain, restore, impair, or
-  undermine living organisation. It explains why vulnerability, regulation,
-  and the possibility of breakdown make biological functioning amenable to
-  objective assessment without presupposing conscious judgement or externally
-  assigned purposes. The article distinguishes empirically identifiable
-  consequences for viability from the contested philosophical grounding of
-  intrinsic normative standards. It situates the APS interpretation alongside
-  established organisational and adaptivity accounts, clarifies its relation
-  to agency, evaluation, and semiosis, and identifies outstanding questions
-  concerning normative grounding and the relevant biological individual.
+  Biological normativity concerns the grounds upon which distinctions between
+  successful and unsuccessful functioning, adequacy and impairment, and better
+  and worse biological conditions can be warranted. This article examines the
+  historical and philosophical foundations of biological normativity, from
+  Aristotelian natural teleology to contemporary accounts of autonomy,
+  adaptivity, and organisational function. APS interprets biological
+  normativity through viability-relative asymmetries within living
+  organisation, while distinguishing empirically identifiable consequences
+  for viability from their philosophical interpretation as intrinsic normative
+  standards. The article examines vulnerability, pathology, biological
+  individuality, and the evidential requirements of normative assessment.
+  It preserves the unresolved questions identified by APS–PHIL–01 and
+  distinguishes the proposed explanatory contribution of APS from the
+  established achievements of its strongest theoretical comparators.
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-28
-revised: 2026-11-09
+revised: 2026-12-08
 cluster: conceptual-foundations
 role: core
+
 keyPoints:
-  - APS interprets biological normativity through viability-relative differences within living organisation.
-  - Conditions and activities can sustain, restore, impair, or undermine viable functioning.
-  - Vulnerability, perturbation, and the possibility of breakdown make these differences biologically consequential.
-  - Biological normativity does not require conscious judgement or externally assigned purposes.
-  - Empirical evidence of viability-related consequences does not alone settle the grounding of intrinsic normative standards.
-  - Attribution of normativity requires justification of the relevant biological individual or organisational unit.
-  - APS provides a qualified conceptual synthesis whose additional explanatory gain must be demonstrated against established alternatives.
+  - Biological normativity concerns viability-relative asymmetries and the grounds upon which they warrant biological standards.
+  - Statistical normality, biological adequacy, functional performance, and conscious judgement are distinguishable concerns.
+  - Vulnerability, impairment, compensation, and recovery make viability-relative consequences empirically investigable.
+  - Significance concerns what matters to a living system, whereas normativity concerns the asymmetries that provide a basis for distinguishing better and worse biological functioning.
+  - Evidence of viability-relative consequences does not by itself establish their status as intrinsic normative standards.
+  - Normative assessment requires justification of the relevant biological individual or organisational beneficiary.
+  - APS must demonstrate any distinctive explanatory gain against established accounts of autonomy, adaptivity, and biological function.
+
 relatedGlossaryTerms:
   - normativity
   - viability
-  - persistence
+  - viability-orientation
+  - significance
+  - biological-organisation
+  - organised-persistence
   - biological-agency
+  - constraint-closure
   - function
   - perturbation
   - malfunction
-  - evaluation
+  - biological-evaluation
   - semiosis
+  - meaning
+  - cognition
   - temporal-organisation
   - adaptation
   - mechanism
+  - process
+  - scale
+  - values
+  - morality
+
 relatedArticles:
-  - function-as-operational-organisation
+  - what-is-biological-significance
   - function-and-normativity-why-biological-organisation-matters
-  - biological-agency-as-the-activity-of-self-maintenance
+  - function-as-operational-organisation
+  - agency-as-the-defining-activity-of-life
   - viability-the-organising-principle-of-biological-persistence
   - persistence-organised-continuity-through-time
+  - biological-organisation
+  - constraint-closure-what-it-does-and-does-not-do
   - malfunction-breakdown-and-death
-  - evaluation-how-living-systems-modulate-activity-relative-to-viability
+  - what-is-biological-evaluation
   - semiosis-how-differences-come-to-matter-in-living-systems
   - biological-causation-from-mechanism-to-organised-persistence
   - description-explanation-and-definition-in-biology
+  - aps-and-autonomy-theory
+  - explanatory-grammar
+  - how-to-diagnose-a-biological-system
+
 researchStreams: []
+
 references:
-  - id: jonas1966
-    authors: "Jonas, H."
-    year: 1966
-    title: "The Phenomenon of Life"
-    publisher: "Harper & Row"
-  - id: canguilhem1991
-    authors: "Canguilhem, G."
-    year: 1991
-    title: "The Normal and the Pathological"
-    publisher: "Zone Books"
-  - id: varela-1991-organism-meshwork-selfless-selves
-    authors: "Varela, F. J."
-    year: 1991
-    title: "Organism: A Meshwork of Selfless Selves"
-    book-title: "Organism and the Origins of Self"
-    editors: "Tauber, A. I."
-    publisher: "Kluwer Academic Publishers"
-    pages: "79–107"
-    doi: "10.1007/978-94-011-3406-4_5"
-  - id: thompson2007
-    authors: "Thompson, E."
-    year: 2007
-    title: "Mind in Life"
-    publisher: "Harvard University Press"
-  - id: morenomossio2015
-    authors: "Moreno, A.; Mossio, M."
-    year: 2015
-    title: "Biological Autonomy: A Philosophical and Theoretical Enquiry"
-    publisher: "Springer"
-  - id: dipaolo2005
-    authors: "Di Paolo, E."
-    year: 2005
-    title: "Autopoiesis, Adaptivity, Teleology, Agency"
-    journal: "Phenomenology and the Cognitive Sciences"
-    volume: "4"
-    pages: "429–452"
-  - id: spencer-2026-agency
-    authors: "Spencer, R. D."
-    year: 2026
-    title: "Agency as the Defining Activity of Life"
-    journal: "Biological Theory"
-    doi: "10.1007/s13752-026-00547-6"
+  - aristotle-1937-parts-animals
+  - jonas-1966-phenomenon-life
+  - varela-1979-principles-biological-autonomy
+  - millikan-1984-language-thought
+  - gotthelf-1987-aristotle-final-causality
+  - canguilhem-1991-normal-pathological
+  - varela-1991-organism-meshwork-selfless-selves
+  - lennox-2001-aristotle-philosophy-biology
+  - weber-varela-2002-life-after-kant
+  - di-paolo-2005-autopoiesis-adaptivity
+  - thompson-2007-mind-in-life
+  - barandiaran-di-paolo-rohde-2009-defining-agency
+  - mossio-saborido-moreno-2009-functions
+  - deacon-2011-incomplete-nature
+  - moreno-mossio-2015-biological-autonomy
+  - mossio-bich-2017-biological-organisation-teleological
+  - nicholson-dupre-2018-everything-flows
+  - spencer-2026-agency-defining-activity-life
 ---
 
- **Where this article fits:** 
- 
- *This Core article introduces the APS interpretation of biological normativity: the viability-relative significance of conditions and activities for living organisation. It develops the conceptual relationship between vulnerability, regulation, and organised persistence, while leaving the more detailed attribution of biological function to *Function and Normativity — Why Biological Organisation Matters*. It also identifies philosophical questions that remain open.*
+**Where This Article Fits**
 
-## Introduction - Normativity in Biology — Why Some Things Matter to Living Systems
+*This Core article is the Principal Treatment of biological normativity within APS. It investigates the grounds upon which distinctions between successful and unsuccessful biological functioning can be warranted, situating the APS interpretation within historical and contemporary scholarship on natural teleology, vulnerability, autonomy, adaptivity, and organisational function.*
 
-Living systems are not indifferent to the conditions in which they exist. Changes in temperature, nutrient supply, membrane integrity, or ecological circumstances can support continued functioning, disrupt it, or make recovery necessary. Such differences are materially consequential even where no organism consciously judges them. Biological normativity concerns how these differences can be understood as standards of better and worse functioning, success and failure, or functional adequacy and impairment.
+*It complements *[What Is Biological Significance?](/articles/what-is-biological-significance/)*, which examines what matters relative to viability, and *[Biological Function — Attribution, Performance, and Normativity](/articles/function-and-normativity-why-biological-organisation-matters/)*, *which examines the grounds of functional attribution and the assessment of functional performance.*
 
-Within Agency–Process–Scale (APS), the starting point is viability-oriented, constraint-closed organisation. A living system persists not simply by remaining present, but through activities and organisational relations that maintain or restore conditions compatible with its continued functioning. APS interprets the asymmetry between sustaining and undermining conditions as the basis for understanding biological significance. This interpretation does not require an observer to assign purposes or an organism to formulate judgements. Nevertheless, the existence of objective consequences for viability must be distinguished from the further philosophical claim that those consequences constitute intrinsic normative standards. The latter claim remains open to argument.
+**Viability-relative asymmetries are materially real and empirically investigable. Whether and in what sense they constitute intrinsic normative standards is a further philosophical question.**
 
-## Why Normativity Appears Problematic
+## Introduction
 
-The language of normativity is familiar in human affairs, where standards may be expressed as moral obligations, social expectations, explicit rules, or considered judgements. Applied to biology, similar language can seem puzzling. Physical and chemical descriptions specify what occurs under given conditions; they do not ordinarily describe a reaction as having made a mistake. Yet biological explanation routinely distinguishes functioning from malfunction, successful repair from failed repair, and conditions compatible with continued life from those that lead to breakdown.
+A living cell can maintain its membrane integrity or lose it. A plant can compensate for declining water availability or undergo irreversible physiological impairment. An organism can repair damaged tissue, accommodate a disturbance, or experience a progressive loss of functioning. Biological explanation routinely distinguishes these outcomes, not simply as different physical events, but as differences that matter to the living organisation concerned.
 
-These distinctions are not all equivalent. A physiological measurement can establish that a process has changed, whereas identifying that change as a malfunction requires a relevant standard of performance and a justified account of the system to which it applies. A change may be detrimental to one biological unit while beneficial to another. The philosophical problem is therefore not resolved by observing that organisms can survive or perish. It concerns how standards of biological functioning can be warranted by the organisation, history, and circumstances of living systems rather than simply projected onto them by investigators.
+Such distinctions introduce the problem of biological normativity. What warrants describing one condition as better or worse for a living system than another? Why can a biological process be described as successful, inadequate, impaired, or defective? Are these descriptions grounded in the organisation of living systems themselves, in their evolutionary histories, in the explanatory interests of investigators, or in some combination of these considerations?
 
-## Human Normativity Is Not the Starting Point
+Within Agency–Process–Scale (APS), the starting point is viability-oriented, constraint-closed organisation (Spencer 2026). Living systems depend upon conditions compatible with their continued functioning, and their activities can contribute to maintaining or re-establishing those conditions. Changes in those conditions are therefore not equivalent in their consequences for the organisation concerned.
 
-Human normative practices involve language, deliberation, social coordination, cultural inheritance, and historically developed institutions. These capacities make human normativity distinctive, but they should not be assumed to be prerequisites for every biologically relevant distinction between successful and unsuccessful functioning. A bacterium need not possess a moral vocabulary to regulate its activity in response to changing environmental conditions, and a plant need not deliberate in order to adjust growth or physiological activity in ways that affect its continued functioning.
+However, establishing that a change has consequences for viability is not identical to establishing that those consequences constitute an intrinsic normative standard. The former concerns materially realised biological relationships; the latter introduces a further philosophical question.
 
-APS therefore examines the biological conditions of evaluation before turning to reflective judgement. This does not mean that moral, epistemic, or social norms can be deduced from the requirements of biological persistence. Their historical and institutional development introduces forms of justification and obligation that cannot be reduced to physiological viability. The more limited claim is that living systems exhibit material asymmetries that can support an account of biological significance without first invoking human cognition.
+This distinction is central to the APS interpretation of biological normativity. It allows the empirical investigation of biological standards to proceed without treating their philosophical grounding as already resolved.
 
-## Norms Without Minds
+## The Problem of Biological Normativity
 
-Consider a living cell whose continued functioning depends on the integrity of its membrane, the coordination of metabolism, and the regulation of exchanges with its surroundings. Under some conditions these relations are maintained; under others they deteriorate, triggering compensatory responses or, if disruption becomes sufficiently severe, loss of viable organisation. The difference between these trajectories is not invented by an observer. It is reflected in the cell's material dependencies and in the consequences of perturbation.
+Normativity is familiar in human affairs, where standards may take the form of obligations, rules, expectations, or considered judgements. An action may be described as unjust, a belief as inadequately justified, or a decision as contrary to an accepted standard.
 
-Neither reflective awareness nor symbolic representation is needed for such dependencies to exist. What requires explanation is the additional step from describing them to judging that one trajectory counts as better *for the cell*. Organisational accounts, including those developed in biological autonomy and adaptivity research, address this step by relating performance to the maintenance of the organisation that makes the activity possible (Moreno and Mossio 2015; Di Paolo 2005). APS adopts a viability-oriented interpretation of this relationship, while recognising that the full philosophical grounding of intrinsic normativity remains contested.
+The application of normative language to biology raises a different problem. Physical and chemical explanations ordinarily specify the conditions under which events occur. A chemical reaction is not generally described as having made a mistake simply because its products differ from those anticipated by an investigator. Yet biological explanation routinely distinguishes functioning from malfunction, successful repair from failed repair, and physiological adequacy from impairment.
 
-## Viability, Vulnerability, and Failure
+The question is not whether biological events obey physical and chemical principles. They do. It is whether the organisation of living systems provides grounds for distinctions that are not exhausted by descriptions of what happens.
 
-Viability refers to conditions under which a specified living organisation can continue functioning. It is not identical to mere duration or persistence: a system may remain materially present after losing the organisation that previously sustained its life. Conversely, a living system may undergo extensive material turnover, temporary impairment, or reorganisation while maintaining continuity of its biological organisation. The distinction between persistence and viable persistence therefore requires attention to the processes and constraints that make continued functioning possible.
+A damaged membrane may permit exchanges that undermine cellular functioning. The physical explanation of those exchanges can be entirely correct without establishing why they constitute a biological impairment. That assessment requires reference to the organisation whose functioning is affected and to the role of membrane integrity within that organisation.
 
-Vulnerability is central to this account. Regulation matters because relevant conditions can vary; repair matters because organisation can be damaged; and compensatory activity matters because disturbances can place continued functioning at risk. The possibility of failure gives practical explanatory significance to differences between sustaining, destabilising, and restorative changes. Yet vulnerability alone cannot define life or establish normativity. Nonliving systems can also deteriorate or recover stable states. The biological interpretation depends on evidence of the particular viability-oriented, constraint-closed organisation under investigation, rather than on the mere occurrence of change or breakdown.
+Similarly, a physiological measurement may establish that a process has changed, but identifying that change as a malfunction requires a warranted account of its functional role and the conditions under which its performance is assessed.
 
-[[box:failure-reveals-organisation]]
+The problem of biological normativity therefore concerns the relationship between descriptive explanation and standards of biological functioning. It cannot be resolved merely by observing that organisms survive or perish, nor by assuming that every consequence favourable to survival constitutes an intrinsic biological good.
 
-## Normativity Beyond Teleology
+## From Natural Teleology to Biological Norms
 
-Historical accounts of living systems have often explained biological parts and activities by reference to purposes. Philosophical and scientific treatments of biological teleology have taken diverse forms, however, and should not be equated indiscriminately with conscious design or supernatural intention. The challenge for a naturalistic account is to explain why biological functions and failures are not merely convenient descriptions imposed from outside the system.
+The historical foundations of biological normativity extend to Aristotle's investigations of living beings. In *Parts of Animals*, the explanation of biological structures involves understanding their contributions to the characteristic activities and organisation of the organism (Aristotle 1937).
 
-Mechanistic analysis can identify the components, interactions, and conditions responsible for a biological outcome. It is indispensable for explaining how regulation, repair, or breakdown occurs. Nevertheless, an account of the mechanism alone may leave open the question of which outcome counts as successful functioning and why. Different theories address this issue in different ways. Selected-effects approaches appeal to relevant histories of selection, while organisational and adaptivity accounts emphasise relations between activities and the maintenance of living organisation. APS approaches the question through viability-oriented organised persistence, in substantial continuity with the latter traditions (Moreno and Mossio 2015; Di Paolo 2005).
+Aristotelian natural teleology did not simply explain biological structures by reference to externally imposed purposes. It examined the relationship between the organisation of living beings and the activities characteristic of their forms of life. The explanatory importance of final causality in this tradition has been developed extensively in contemporary scholarship (Gotthelf 1987; Lennox 2001).
 
-On this interpretation, a process has biological significance insofar as its consequences bear on the conditions of continued functioning of a specified living system. This supplies an intelligible organisational framework for investigating malfunction and repair, but it does not, by itself, resolve every philosophical dispute about the origin or authority of intrinsic biological standards. In particular, it does not establish that viability orientation is a novel or superior solution relative to the strongest existing accounts.
+Modern biological explanation has transformed the conceptual and empirical foundations of these questions. Evolutionary theory, physiology, developmental biology, and molecular biology provide explanatory resources unavailable to Aristotle. Nevertheless, the historical problem remains recognisable: how can biological activities and structures be understood relative to standards of functioning without treating those standards as merely arbitrary assignments?
 
-## Mattering as Viability-Asymmetry
+Kant's account of natural purposes introduced another influential formulation of this problem by drawing attention to the reciprocal relationships between parts and wholes in organised beings. Contemporary autonomy theorists have reconsidered these relationships through materially realised processes of self-production and organisational dependence (Weber and Varela 2002).
 
-The expression *biological mattering* can be made precise by asking what difference a condition or process makes to the viability of a particular system. Nutrients may support metabolic organisation; toxins may disrupt it; damage may compromise an essential relation; and repair may restore conditions required for continued functioning. Such consequences are objective and open to investigation. Their significance, however, is relative to the organisation whose continued functioning is being assessed, not an unqualified property of a substance or event.
+Evolutionary accounts of proper function provide a different explanatory route. They relate the functions of biological traits to relevant histories of selection or reproduction, thereby offering grounds for distinguishing a trait's function from the effects it happens to produce on a particular occasion (Millikan 1984).
 
-This qualification matters because biological consequences are frequently mixed. A compound harmful to a host may benefit a parasite; the proliferation of a cancer cell lineage may be detrimental to the organism containing it. A description of what sustains or undermines viability must therefore identify its subject and the relevant temporal and organisational extent. APS uses the contrast between sustaining, restoring, impairing, and undermining conditions as an explanatory guide, while requiring independent justification of the biological unit to which the contrast is applied.
+Organisational accounts instead emphasise the contributions of biological structures and processes to the maintenance of the organisation within which they operate (Mossio et al. 2009; Moreno and Mossio 2015). Their relationship to naturalised teleology has been examined explicitly by Mossio and Bich (2017).
 
-## Normativity and Biological Agency
+These traditions address overlapping but distinguishable questions. Historical explanations can establish why a trait has been retained, mechanistic explanations can establish how it operates, and organisational explanations can establish how its activity contributes to the functioning of a living system.
 
-APS defines biological agency as viability-oriented organisational activity. In a living system, metabolism, development, physiological regulation, repair, behaviour, and ecological interaction can contribute to maintaining or re-establishing viable conditions. Normativity and agency are thus related descriptions of the same materially realised organisation: normativity concerns the significance of differences for viability, whereas agency concerns the organised activity through which those differences are encountered and, in some circumstances, regulated.
+APS does not treat these explanatory resources as mutually exclusive or claim that viability-oriented organisation renders their differences unimportant. The more specialised comparison of functional theories is developed in the companion article on biological function.
 
-Agency should not be described as a separate mechanism that first receives normative standards and then converts them into action. Nor does every component contributing to an organism's viability thereby become an independent agent. Attribution of agency depends on the relevant organisational unity and on evidence of viability-oriented activity. This distinction is developed in the canonical Agency Anchor and helps prevent the explanatory language of agency from multiplying biological individuals without justification (Spencer 2026).
+The concern here is the broader philosophical question of what warrants standards of biological functioning.
 
-[[box:aps-box-purpose-normativity-function]]
+## Normality, Pathology, and Vulnerability
 
-## Normativity and Evaluation
+Canguilhem's *The Normal and the Pathological* provides a particularly important contribution to the philosophy of biological normativity (Canguilhem 1991). His account challenges the identification of biological normality with statistical regularity.
 
-Biological evaluation, in the APS sense, refers to organised differentiation and modulation of activity in relation to conditions affecting viability. A microorganism may alter movement in response to a chemical gradient, while a plant may modify physiological or developmental activity in response to water availability. In such cases the explanatory question is not whether the system consciously judges its circumstances, but how the relevant conditions affect its activity and continued functioning.
+A condition is not necessarily pathological because it is unusual, and a condition is not necessarily healthy because it is common. Biological adequacy must be understood in relation to the organism, its capacities, and the circumstances in which it lives.
 
-This use of *evaluation* is deliberately narrower than reflective assessment. It describes material regulation in relation to viability, not an automatic attribution of cognition, representation, or experience. Some theories treat adaptive regulation as central to minimal sense-making, but the presence of regulation alone does not settle whether cognition should be attributed. APS can therefore recognise biological evaluation without identifying every regulatory response as a cognitive act (Di Paolo 2005; Thompson 2007).
+This distinction has substantial consequences for biological explanation. A physiological measurement may fall outside a population reference range without indicating impairment in the particular organism concerned. Conversely, a widespread physiological condition may reflect environmental stress or disease rather than successful functioning.
 
-## Normativity and Semiosis
+Canguilhem's account also emphasises the capacity of living beings to establish new ways of functioning under altered circumstances. Health cannot always be understood as conformity to a fixed state. It may involve the capacity to accommodate change and establish viable relationships with new conditions.
 
-The relationship between normativity and semiosis introduces a further interpretive question. Environmental cues, chemical gradients, and signals may influence biological activity because their effects are relevant to the system's organisation and prospects of continued functioning. In a suitable explanatory context, such relations can be analysed as biologically significant rather than as arbitrary correlations observed from outside.
+This perspective is especially relevant to APS because viability-oriented organisation is not characterised by the preservation of an invariant material or physiological configuration. Living systems undergo development, material turnover, environmental interaction, and compensatory reorganisation. Their continued functioning may depend upon transformation rather than the restoration of a previous state.
 
-Nevertheless, material sensitivity to a difference is not by itself sufficient to establish semiosis in every theoretical sense of that term. Accounts of signs, interpretation, and meaning impose additional explanatory requirements, and those requirements differ across traditions. APS locates the possibility of biological significance within viability-oriented organisation, while leaving the stronger attribution of sign processes to the relevant specialised account. This preserves the relationship between normativity and semiosis without collapsing one concept into the other.
+Jonas (1966) approached related questions through the distinctive vulnerability of living beings. Metabolic organisation depends upon continuing exchanges with the surroundings and the ongoing activity through which its conditions of existence are maintained. The possibility of failure is therefore closely connected to the character of living organisation itself.
+
+Vulnerability helps explain why conditions and activities have asymmetrical consequences for living systems. Regulation matters because relevant conditions can vary; repair matters because organisation can be damaged; and compensation matters because disturbances can threaten continued functioning.
+
+Nevertheless, vulnerability alone is insufficient to establish biological normativity. Nonliving systems can also deteriorate, undergo disturbance, or recover stable configurations. The biological significance of vulnerability depends upon the particular organisation concerned and the relationships through which its functioning is maintained.
+
+The relevant question is not simply whether a system can fail, but what kind of organisation is at issue, what constitutes its continued functioning, and what warrants the assessment of particular changes as impairments.
+
+## Autonomy, Adaptivity, and Normative Organisation
+
+Contemporary theories of biological autonomy provide some of the strongest philosophical and theoretical resources for investigating the grounding of biological normativity.
+
+Varela (1979) developed an account of biological autonomy centred on organisational relationships through which living systems constitute and maintain their identities. His subsequent treatment of organisms as networks of interdependent processes further challenged the idea that biological individuality must be understood through a single central controlling entity (Varela 1991).
+
+These approaches direct attention to the relationships through which living organisation establishes and maintains the conditions of its own activity.
+
+Weber and Varela (2002) explicitly connected autopoietic organisation with philosophical questions concerning natural purposes and biological individuality. Their account illustrates how contemporary organisational biology can engage with the historical problem of purposiveness without simply restoring traditional teleological metaphysics.
+
+Di Paolo (2005) developed the concept of adaptivity to address the relationship between autonomous organisation and the regulation of activity relative to conditions of viability. The distinction between maintaining an organisation and regulating activity in relation to tendencies that threaten or sustain it is especially important for understanding the relationship between biological normativity and agency.
+
+Thompson (2007) extended these concerns through an account of living organisation, embodiment, and sense-making. Barandiaran et al. (2009) explicitly examined individuality, normativity, and asymmetry as central dimensions of biological agency.
+
+Organisational theories of function have likewise investigated the grounds upon which the contributions of biological components can be understood relative to the organisation that sustains them (Mossio et al. 2009). Moreno and Mossio (2015) provide a particularly comprehensive account of the relationships among autonomy, organisational closure, function, and normativity.
+
+Other philosophical approaches have explored related questions through the role of constraints and the organisation of processes. Deacon (2011), for example, investigates how organised constraints contribute to the emergence of purposive and normative phenomena. Processual philosophy emphasises the ongoing activity and transformation through which biological entities maintain their identities (Nicholson and Dupré 2018).
+
+APS shares substantial intellectual commitments with these traditions. Its characterisation of biological agency as viability-oriented organisational activity and its emphasis on organised persistence are not independent discoveries of problems previously neglected by autonomy theory.
+
+The distinctive proposal of APS concerns the articulation of these relationships within an explanatory grammar that distinguishes the questions addressed by viability, significance, normativity, agency, function, evaluation, Process, and Scale.
+
+Whether this articulation improves biological explanation remains a comparative question. The coherence of the APS formulation cannot substitute for engagement with the explanatory resources already available in established theories.
+
+## Viability, Significance, and Normativity
+
+Viability identifies the conditions compatible with the continued functioning of living organisation. It is not equivalent to survival, material duration, or the mechanisms through which continued functioning is maintained.
+
+Organised persistence identifies the continuity of living organisation through change. Biological agency identifies the viability-oriented organisational activity through which that organisation is enacted and sustained.
+
+Significance and normativity introduce further explanatory concerns.
+
+Biological significance concerns the relevance of conditions, events, activities, or possibilities relative to viability. A nutrient, an environmental disturbance, a physiological condition, or an available opportunity for interaction may be significant because of its relationship to the continued functioning of a living system.
+
+Normativity concerns the asymmetrical consequences of such conditions and activities and the grounds upon which these consequences may warrant standards of biological functioning.
+
+**Significance concerns what matters to a living system; normativity concerns the asymmetries that provide a basis for distinguishing better and worse biological functioning.**
+
+The distinction can be illustrated through water availability in plants. Water availability is significant because of its relationship to physiological functioning. Different conditions of water availability may sustain, impair, or permit the recovery of that functioning. These differences provide a material basis for assessing the adequacy of the plant's water relations.
+
+However, identifying water availability as significant does not establish the precise consequences of every change in availability. Nor does identifying those consequences automatically establish a complete account of the normative standards appropriate to the plant.
+
+Such assessments depend upon the plant's developmental condition, physiological organisation, environmental circumstances, and capacities for compensation and recovery.
+
+Normativity is therefore relational and context-sensitive. It is not an intrinsic property of a substance, event, or physiological state considered independently of the organisation concerned.
+
+A condition that supports functioning in one context may undermine it in another. Biological standards cannot consequently be reduced to a universal inventory of favourable conditions.
+
+## From Material Asymmetry to Normative Standards
+
+Consider a living cell whose continued functioning depends upon membrane integrity, metabolic coordination, and regulated exchanges with its surroundings.
+
+Under some conditions these relationships are maintained. Under others they deteriorate, producing impairment, compensatory activity, or irreversible loss of viable organisation.
+
+The difference between these trajectories is materially real. It can be investigated through physiological measurements, perturbation experiments, mechanistic analysis, and observations of recovery or breakdown.
+
+Neither reflective awareness nor symbolic representation is required for these relationships to exist. Their occurrence does not depend upon the cell recognising them or an investigator assigning an external purpose to the cell.
+
+The further philosophical question concerns what warrants describing one trajectory as better for the cell than another.
+
+Organisational accounts address this question by relating biological performance to the maintenance of the organisation that makes the activity possible. Adaptivity accounts examine how activity is regulated relative to conditions of continued functioning. Evolutionary accounts investigate how relevant histories can warrant functional standards.
+
+APS adopts a viability-oriented interpretation of the material relationships involved while recognising that the philosophical grounding of intrinsic normativity remains contested.
+
+Two claims must therefore be distinguished:
+
+- **Material asymmetry:** Conditions and activities can have objectively different consequences for the continued functioning of a specified living organisation.
+- **Intrinsic normative standards:** Those consequences may warrant standards of biological adequacy that are grounded in the organisation itself rather than merely assigned by an observer.
+
+The second claim is not simply another description of the first. It introduces a philosophical commitment concerning the grounds and status of biological standards.
+
+An account that defines living organisation as inherently normative and subsequently invokes living organisation to explain normativity risks circularity unless it independently establishes the relationships that warrant the normative interpretation.
+
+Similarly, defining viability through continued functioning and then treating continued functioning as intrinsically good requires clarification of the sense in which biological goodness is being asserted.
+
+APS does not deny that intrinsic biological normativity can be philosophically defended. It distinguishes that defence from the empirical establishment of viability-relative asymmetries.
+
+**Viability-relative asymmetries are materially real and empirically investigable. Whether and in what sense they constitute intrinsic normative standards is a further philosophical question.**
+
+This distinction preserves the biological basis of normative assessment without presenting an unresolved philosophical problem as an established scientific result.
+
+## Normativity and the Organisation of Biological Activity
+
+The relationship between normativity and biological agency is particularly important within APS.
+
+Biological agency is viability-oriented organisational activity (Spencer 2026). Metabolism, physiological regulation, development, repair, behaviour, and ecological interaction can contribute to maintaining or re-establishing conditions compatible with continued functioning.
+
+Normativity concerns the asymmetrical consequences of conditions and activities and the grounds upon which they warrant biological standards. Agency concerns the organised activity through which living organisation is enacted.
+
+These are related explanatory concerns, not separate components of living systems. Agency should not be described as a mechanism that first receives normative standards and then converts them into biological action.
+
+Nor does every component contributing to viable functioning thereby constitute an independent biological agent. Agency attribution requires evidence of the relevant organisation and its viability-oriented activity.
+
+Biological evaluation introduces a further distinction. In APS, evaluation concerns the modulation of biological activity according to viability-relevant differences. Establishing that a condition has consequences for viability does not establish that the system modulates its activity according to that condition.
+
+For example, a microorganism may encounter a chemical gradient that has consequences for its continued functioning. Whether it detects the gradient, whether its activity is modulated in relation to it, and whether the modulation contributes to viability are distinguishable empirical questions.
+
+Di Paolo's account of adaptivity provides an important theoretical comparator for investigating these relationships (Di Paolo 2005). APS must distinguish its formulation of evaluation from established accounts of adaptive regulation rather than assume that a change in terminology establishes a new explanatory achievement.
+
+Related considerations apply to semiosis, meaning, and cognition. A difference may matter to a living system without functioning as a sign, being interpreted, or participating in the temporally extended organisation of biological significance.
+
+The presence of viability-relative asymmetry does not establish these further organisational relationships. Each requires its own explanatory and evidential warrant.
+
+The APS explanatory grammar therefore distinguishes normativity, agency, evaluation, semiosis, meaning, and cognition without requiring them to form a universal causal or developmental sequence.
+
+## Whose Viability? The Problem of Biological Individuation
+
+Viability-relative assessment requires identification of the organisation whose functioning is being considered.
+
+This requirement becomes particularly important when biological activities have different consequences for different organisational units.
+
+The proliferation of a cancer cell lineage may contribute to the continued activity of that lineage while impairing the organism within which it occurs. A parasite may benefit from processes that undermine its host. Symbiotic relationships may involve mutually sustaining activities alongside competing organisational requirements.
+
+These cases show why a description of a process as beneficial or detrimental cannot remain biologically unqualified. The relevant beneficiary must be identified.
+
+Contemporary theories of autonomy and biological agency have addressed related questions through accounts of organisational closure, individuality, and the relationships among interdependent biological processes (Varela 1991; Barandiaran et al. 2009; Moreno and Mossio 2015).
+
+APS approaches these questions through evidence of material integration, organisational dependence, viability-oriented activity, and continuity.
+
+However, identifying relationships among biological units does not automatically establish that they constitute a single normative organisation. The occurrence of ecological dependence, coordinated activity, or reciprocal benefit may support further investigation without settling the question of biological individuality.
+
+Scale is relevant because normative assessment may require attention to materially realised relationships across different spatial and temporal extents. A process may have immediate benefits and longer-term costs, or local benefits and wider organisational consequences.
+
+Nevertheless, selecting a wider explanatory extent does not by itself identify the biological individual whose viability supplies the relevant standard.
+
+**The explanatory extent of a normative assessment and the identity of its normative beneficiary are distinguishable questions.**
+
+The investigator must justify both.
+
+This is particularly important for proposed extensions of biological normativity beyond individual organisms. Claims concerning the viability, agency, or normative organisation of collectives require evidence appropriate to the organisation concerned. They cannot be established merely by transferring organismal terminology to larger systems.
 
 ## Making Normativity Empirically Tractable
 
-A viability-oriented interpretation becomes scientifically useful when its claims can be connected to independently identifiable features of living organisation. Investigators can examine physiological limits, perturbation responses, compensatory regulation, repair, adaptive reorganisation, and thresholds beyond which viable functioning cannot be restored. Such evidence can distinguish the conditions under which an organisation is maintained from those under which it is impaired or lost.
+The scientific usefulness of a viability-oriented interpretation depends upon its connection to independently identifiable features of living organisation.
 
-The evidential task is more demanding than observing that a system persists. It requires specifying the relevant biological unit, identifying the organisational relations at issue, and establishing how particular changes affect its functioning. Comparisons across normal and perturbed conditions, together with mechanistic, developmental, ecological, or evolutionary evidence, can strengthen the assessment. They can also show why a component may retain an attributed function even when it fails to perform it on a particular occasion. These investigations make viability-related consequences empirically tractable, but do not automatically settle the philosophical question of intrinsic normative authority.
+Investigators can examine physiological limits, perturbation responses, compensatory regulation, repair, developmental reorganisation, and the conditions beyond which viable functioning cannot be restored.
 
-## Philosophical Scope and Outstanding Questions
+Such investigations can establish differences between sustaining, impairing, restorative, and destructive changes.
 
-The distinction between empirical consequences and normative standards is the first unresolved issue. Demonstrating that a change supports or undermines the continued functioning of a living system establishes an objective causal relationship. Explaining why that relationship constitutes a standard intrinsic to the system requires further argument. The concepts of life, viability, and agency are mutually connected within APS, but conceptual interdependence cannot replace an independent account of why a particular standard is warranted. The possibility of circular explanation must therefore remain visible rather than being hidden by the language of biological mattering.
+The evidential task involves several distinguishable responsibilities:
 
-A second issue concerns the individuation of the normative beneficiary. Viability is system-relative, and the boundaries of the relevant system cannot always be taken for granted. Cancer cells, symbiotic associations, and other multiscale organisations may contain units whose conditions of continued functioning conflict. Identifying which organisation supplies the standard of assessment calls for evidence of material integration, organisational dependence, continuity, and the explanatory question being asked. A choice of explanatory scale cannot, by itself, establish biological individuality.
+- **Organisational identification:** Establish the biological organisation whose functioning is being assessed.
+- **Reference conditions:** Specify the developmental, physiological, environmental, and temporal circumstances relevant to the assessment.
+- **Material consequences:** Establish how particular conditions or activities affect continued functioning.
+- **Causal explanation:** Identify the mechanisms and organisational relationships responsible for those consequences.
+- **Functional attribution:** Where relevant, establish the role of the structure or process whose performance is being assessed.
+- **Normative interpretation:** Justify the standards relative to which the consequences or performance are described as successful, inadequate, or defective.
 
-These questions are not unique to APS. Organisational accounts of autonomy and function, theories of adaptivity, and evolutionary approaches to proper function already offer substantial resources for addressing them. APS must be compared with those accounts in their strongest relevant forms, rather than assuming that its conceptual vocabulary provides an independent solution. Its integration of Agency, Process, and Scale may help clarify the relationship between viability, activity, continuity, and explanatory extent, but additional explanatory gain must be demonstrated in particular cases.
+These responsibilities need not be discharged in a fixed sequence. Their relative importance depends upon the explanatory question and the available evidence.
 
-A six-stage critical investigation completed in November 2026, APS–PHIL–01, retained the existing APS conceptual architecture with qualifications. It identified the grounding of intrinsic biological normativity and the individuation of the organisational bearer of that normativity as open questions. This finding is a constraint on future claims, not evidence that the APS interpretation is incoherent or that competing theories have definitively settled the issues.
+Perturbation experiments are particularly informative because they can reveal dependencies that are less apparent during undisturbed functioning. However, perturbation does not automatically identify a normative standard.
 
-## From Biological to Human Normativity
+An adverse outcome may establish that an organisation is vulnerable to a particular disturbance without identifying which component has failed. Successful recovery may reveal compensatory capacities without establishing the functional contribution of every process involved.
 
-Human forms of evaluation are historically and evolutionarily continuous with the capacities of living organisms, but their distinctive features require separate explanation. Language, shared practices, institutions, and reflective justification make moral, epistemic, and social norms different from the physiological conditions under which an organism remains viable. Biological vulnerability may be part of the background against which human practices develop, yet it does not determine the content or authority of those practices.
+Likewise, the departure of a physiological variable from a population average is not sufficient evidence of malfunction. The consequences of that departure must be assessed relative to the organisation and circumstances concerned.
 
-APS therefore distinguishes the biological significance of sustaining or undermining living organisation from the reasons people give for what they ought to believe or do. The relation between these domains is a subject for historical, psychological, and philosophical investigation, not a straightforward derivation of moral or epistemic norms from biological survival. Recognising this distinction allows biological normativity to be examined without either reducing human normative life to physiology or projecting human deliberation onto organisms that do not exhibit it.
+The distinction between functional attribution and successful performance is especially important here. A structure may retain an attributable function even when its performance is impaired. The companion article on biological function examines this problem in greater detail.
 
-## Normativity in APS
+These distinctions help make biological normativity empirically tractable without suggesting that every aspect of normative grounding can be settled through physiological measurement alone.
 
-The APS account begins from a material fact: living organisation is maintained under conditions in which its functioning can be supported, disrupted, restored, or irreversibly lost. The framework interprets these viability-relative differences as the basis of biological significance and relates them to the activity of agency and the temporal continuity of organised persistence. It does not require an external designer or conscious judgement to identify the underlying causal asymmetries.
+APS may contribute by making the relevant evidential responsibilities more explicit. Whether this improves diagnosis, experimental design, or biological explanation must be established through comparison with existing approaches.
 
-Its philosophical interpretation remains qualified. Empirical evidence can establish that a condition matters to the continued functioning of a specified system, but does not by itself prove that the resulting standard is intrinsic in the full philosophical sense. Nor does conceptual integration demonstrate explanatory superiority over established organisational, adaptivity, or evolutionary accounts. APS contributes a way of coordinating these questions while preserving the need for independent evidence, justified attribution, and strongest-comparator assessment.
+## Biological and Human Normativity
 
-## Key Point
+Human normative practices involve language, reflective judgement, social coordination, cultural inheritance, and historically developed institutions.
 
-Within APS, biological normativity is understood through the viability-relative differences by which living systems maintain, restore, impair, or lose organised continuity. These differences are materially real and empirically investigable. Their interpretation as intrinsic normative standards remains a philosophical proposal to be evaluated alongside established alternatives, particularly where the grounding of normativity and the identification of its organisational bearer are disputed.
+These capacities make moral, epistemic, and social normativity distinctive. They should not, however, be assumed to be prerequisites for every biological distinction between successful and unsuccessful functioning.
+
+A bacterium need not possess a moral vocabulary to regulate its activity in relation to environmental conditions. A plant need not deliberate in order to alter its physiological activity in ways that affect continued functioning.
+
+Conversely, the existence of viability-relative biological asymmetries does not establish the content or authority of human normative standards.
+
+Human beings may act according to ethical commitments that conflict with their immediate interests or physiological welfare. Epistemic standards concern the justification of beliefs and claims. Social obligations depend upon historically constituted practices and relationships.
+
+These forms of normativity cannot be derived directly from the requirements of biological persistence.
+
+The biological capacities through which human normative practices become possible are legitimate subjects of evolutionary, developmental, psychological, and social investigation. Their biological foundations do not eliminate the distinctive forms of justification involved.
+
+APS therefore distinguishes the biological significance of conditions and activities from the reasons people give for what they ought to believe or do.
+
+This distinction allows biological normativity to be investigated without reducing human normative life to physiology or projecting human deliberation onto organisms that do not exhibit it.
+
+## The APS Contribution and Its Limits
+
+The APS interpretation of biological normativity is situated within a substantial body of established scholarship. Aristotelian natural teleology, Canguilhem's philosophy of biological norms, Jonas's account of vulnerability, and contemporary theories of autonomy, adaptivity, and organisational function have already developed many of the questions addressed here.
+
+APS does not claim priority for recognising that living systems exhibit viability-relative asymmetries or that biological standards can be investigated without presupposing conscious judgement.
+
+Its proposed contribution lies in articulating these relationships within a broader explanatory grammar.
+
+Viability identifies the conditions of continued functioning. Significance identifies what matters relative to those conditions. Normativity concerns their asymmetrical consequences and their interpretation as standards. Agency concerns viability-oriented organisational activity, while evaluation concerns the modulation of activity according to viability-relevant differences.
+
+Organised persistence identifies the continuity of living organisation through change. Process and Scale direct attention to how that continuity is accomplished and to the spatial and temporal extents, and relations among them, relevant to its explanation.
+
+These distinctions may help prevent the conflation of biological relevance, normative assessment, functional contribution, and cognitive interpretation.
+
+Their usefulness, however, must be demonstrated rather than inferred from their conceptual coherence.
+
+The six-stage critical investigation APS–PHIL–01, completed in November 2026, retained the existing APS conceptual architecture with qualifications. It identified two unresolved philosophical questions of particular importance:
+
+- **Normative grounding:** What warrants interpreting viability-relative material asymmetries as intrinsic normative standards?
+- **Normative individuation:** What establishes the biological individual or organisational unit whose viability supplies the relevant standard?
+
+These findings remain controlling qualifications on the APS interpretation. They do not establish that competing theories have definitively resolved these problems, nor do they imply that the APS conceptual architecture must be abandoned.
+
+They establish responsibilities for further philosophical and empirical investigation.
+
+The relationship between the APS explanatory grammar and biological investigation is reciprocal. APS provides conceptual resources through which questions, dependencies, and evidential responsibilities can be clarified. Biological investigation provides a continuing source of correction, refinement, and conceptual innovation.
+
+If established autonomy, adaptivity, or functional theories already discharge the relevant explanatory responsibilities equally well, an equivalent redescription is an acceptable comparative outcome. Where APS introduces a distinction that improves explanation or investigation, that improvement should be demonstrated in a specified case. Where its formulations prove inadequate, they must remain open to revision or replacement.
+
+## Conclusion
+
+Biological normativity concerns the grounds upon which distinctions between successful and unsuccessful functioning, adequacy and impairment, and better and worse biological conditions can be warranted.
+
+The problem has a substantial intellectual history. Aristotle's account of natural teleology, Canguilhem's distinction between biological and statistical normality, Jonas's analysis of vulnerability, and contemporary theories of autonomy, adaptivity, and organisational function provide important resources for its investigation.
+
+APS interprets biological normativity through viability-relative asymmetries within living organisation. Conditions and activities can sustain, restore, impair, or undermine continued functioning. These differences are materially realised, context-dependent, and open to empirical investigation.
+
+Significance concerns what matters to a living system. Normativity concerns the asymmetries that provide a basis for distinguishing better and worse biological functioning. Neither requires conscious judgement, and neither automatically establishes the occurrence of evaluation, semiosis, meaning, or cognition.
+
+The philosophical interpretation of these relationships remains qualified. Establishing viability-relative consequences does not, by itself, establish their status as intrinsic normative standards. Normative assessment also requires justification of the biological individual or organisational beneficiary to which those standards apply.
+
+The APS contribution is therefore a proposal for explanatory clarification and integration rather than a claim to have resolved the philosophical grounding of biological normativity.
+
+Its comparative usefulness remains open to investigation.
+
+**Viability-relative asymmetries are materially real and empirically investigable. Whether and in what sense they constitute intrinsic normative standards is a further philosophical question.**
 
 ## Explanatory Architecture
 
-### Central Question
+### Central Explanatory Question
 
-How can biological systems possess objective standards of successful and unsuccessful functioning without presupposing conscious judgement, externally imposed purposes, or an independently established theory of value?
+What warrants distinctions between successful and unsuccessful biological functioning, and how can viability-relative consequences be understood as biological standards without presupposing conscious judgement or externally imposed purposes?
 
-### Architectural Role
+### Explanatory Role
 
-This article is a Core article within the Conceptual Foundations cluster.
+This article establishes the scholarly foundations and explanatory responsibilities of biological normativity within APS.
 
-Its purpose is to introduce biological normativity as the viability-relative significance of organisational conditions and activities, while distinguishing objectively identifiable consequences for continued functioning from the philosophical question of whether those consequences establish intrinsic normative standards.
+It distinguishes materially identifiable viability-relative asymmetries from their philosophical interpretation as intrinsic normative standards, while situating the APS account alongside established theories of autonomy, adaptivity, natural teleology, and organisational function.
 
-### Relationship to the Canonical Agency Anchor
+### Preceding Explanatory Dependencies
 
-*Biological Agency as the Activity of Self-Maintenance* is the canonical Agency Anchor. It establishes the meaning and conditions of biological agency, its relationship to viability-oriented organisation, and the evidential requirements governing agency attribution.
+Normative assessment requires identification of the living organisation concerned, the conditions compatible with its continued functioning, and the relationships through which particular conditions or activities affect that functioning.
 
-The present article does not redefine biological agency. It examines the normative significance of the conditions towards which viability-oriented organisational activity is directed.
+Biological organisation, viability, and organised persistence provide relevant conceptual resources. Constraint closure and biological agency help explain the organisational relationships and activities involved.
 
-### Relationship to Related Articles
+These dependencies do not establish a universal causal sequence or imply that every philosophical question concerning normativity can be resolved through the definition of living organisation.
 
-*Viability — The Organising Principle of Biological Persistence* develops the conditions governing continued viable functioning.
+### Subsequent Explanatory Developments
 
-*Constraint Closure — What It Does and What It Does Not Do* clarifies the organisational dependencies relevant to living systems.
+The investigation of biological normativity informs questions concerning functional performance, malfunction, physiological regulation, evaluation, adaptation, recovery, and diagnosis.
 
-*Function and Normativity — Why Biological Organisation Matters* provides the more specialised examination of biological function, malfunction, and normative attribution.
+It also provides a biological context for investigating more specialised forms of evaluation, meaning, cognition, and human normative practice.
 
-The present article introduces biological normativity without duplicating these articles' principal explanatory responsibilities.
+These developments introduce additional explanatory and evidential responsibilities. They do not follow automatically from the establishment of viability-relative asymmetry.
 
-### APS Interpretation and Existing Explanations
+### Related Explanatory Questions
 
-APS interprets biological normativity through viability-oriented, constraint-closed organisation. Agency, Process, and Scale provide complementary perspectives on the activity, continuity, and explanatory extent of that organisation.
+What distinguishes biological adequacy from statistical normality? What warrants the attribution of a function despite impaired performance? How does a living system modulate its activity according to viability-relevant differences? Which biological individual or organisational unit supplies the relevant standard? What explanatory extent is required for normative assessment?
 
-This interpretation overlaps substantially with established accounts of biological autonomy, organisational functions, and adaptivity. APS does not claim that viability orientation alone resolves the philosophical grounding of intrinsic normativity or demonstrates superiority over these alternatives.
+How does the APS interpretation compare with established organisational, adaptivity, evolutionary, and philosophical accounts of biological normativity?
 
-### Evidence and Explanatory Limits
+### Position Within APS
 
-Viability-related differences can be investigated through perturbation, regulation, repair, physiological failure, and recovery.
+Normativity identifies a distinctive explanatory and philosophical concern within viability-oriented living organisation.
 
-Such evidence establishes material consequences for specified biological organisations, but does not automatically establish intrinsic normativity or identify the appropriate organisational beneficiary. These questions require independent philosophical and empirical justification.
+Agency, Process, and Scale provide complementary analytic projections through which the relevant activities, continuity, and explanatory extents can be investigated. Normativity is not an additional causal component or an independent organising principle alongside these projections.
 
-### Contribution and Outstanding Questions
+The grounding of intrinsic normative standards and the individuation of their organisational bearer remain open questions, as established by APS–PHIL–01.
 
-The article clarifies the place of biological normativity within APS and its relationships to agency, organised persistence, function, and explanatory scale.
+### Integration Within APS Corpus
 
-It preserves two unresolved questions identified by APS–PHIL–01: the grounding of intrinsic biological normativity and the individuation of the system whose viability provides the relevant standard.
+This article is the Principal Treatment of the Normativity glossary entry.
 
-Any additional explanatory contribution must be demonstrated against the strongest relevant alternatives rather than inferred from conceptual integration.
+It complements the principal treatments of Viability, Significance, Biological Agency, Biological Organisation, and Organised Persistence.
+
+The companion article on biological function develops the comparative philosophical investigation of functional attribution, performance, and malfunction. The treatments of biological evaluation, semiosis, meaning, and cognition investigate the additional organisational relationships required for those concepts.
+
+Together, these resources distinguish related explanatory responsibilities without imposing a universal hierarchy or causal sequence. Claims of distinctive APS explanatory gain remain subject to strongest-comparator assessment and reciprocal empirical accountability.
