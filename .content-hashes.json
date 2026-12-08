@@ -286,7 +286,7 @@
   },
   "articles/biological-agency-as-the-activity-of-self-maintenance": {
     "hash": "6829193db34dbe4b",
-    "revised": "2026-11-24",
+    "revised": "2026-12-08",
     "lockedSince": "2026-06-14"
   },
   "articles/biological-causation-from-mechanism-to-organised-persistence": {
@@ -351,7 +351,7 @@
   },
   "articles/consciousness-an-aps-clarification": {
     "hash": "abf97228d5b5bbeb",
-    "revised": "2026-12-06",
+    "revised": "2026-12-08",
     "lockedSince": "2026-05-15"
   },
   "articles/constraint-closure-what-it-does-and-does-not-do": {
@@ -581,12 +581,12 @@
   },
   "articles/how-to-diagnose-a-biological-system": {
     "hash": "e0d805610f9684e5",
-    "revised": "2026-12-04",
+    "revised": "2026-12-08",
     "lockedSince": "2026-05-15"
   },
   "articles/information-in-biology-an-aps-clarification": {
     "hash": "96cd72f7a90abe2e",
-    "revised": "2026-12-02",
+    "revised": "2026-12-08",
     "lockedSince": "2026-05-29"
   },
   "articles/inheritance-and-continuity-in-aps": {
@@ -620,8 +620,8 @@
     "lockedSince": "2026-05-07"
   },
   "articles/meaning-in-biology-an-aps-clarification": {
-    "hash": "e7a24759e286315c",
-    "revised": "2026-12-02",
+    "hash": "33d281649fa34d23",
+    "revised": "2026-12-08",
     "lockedSince": "2026-05-29"
   },
   "articles/morphogenesis": {
@@ -726,7 +726,7 @@
   },
   "articles/representation-when-and-whether-it-arises-in-biological-systems": {
     "hash": "e6f5195c7bfb5c9a",
-    "revised": "2026-12-02",
+    "revised": "2026-12-08",
     "lockedSince": "2026-05-29"
   },
   "articles/resilience-ecology-and-continuity": {
@@ -746,7 +746,7 @@
   },
   "articles/semiosis-how-differences-come-to-matter-in-living-systems": {
     "hash": "7f8c3184d7336157",
-    "revised": "2026-12-02",
+    "revised": "2026-12-08",
     "lockedSince": "2026-05-29"
   },
   "articles/social-organisation": {
@@ -871,7 +871,7 @@
   },
   "articles/why-ai-is-not-biological-agency": {
     "hash": "a2c6ee52afd1f26b",
-    "revised": "2026-12-02",
+    "revised": "2026-12-08",
     "lockedSince": "2026-05-29"
   },
   "articles/why-aps-is-not-hierarchical": {
@@ -906,7 +906,7 @@
   },
   "articles/why-life-is-not-active-inference": {
     "hash": "a12a3a1abf199b2b",
-    "revised": "2026-10-17",
+    "revised": "2026-12-08",
     "lockedSince": "2026-05-29"
   },
   "articles/why-life-is-not-computation-an-aps-clarification": {
@@ -921,7 +921,7 @@
   },
   "articles/why-life-is-not-information-processing": {
     "hash": "a98efd019442249a",
-    "revised": "2026-10-17",
+    "revised": "2026-12-08",
     "lockedSince": "2026-05-28"
   },
   "articles/why-life-is-not-intelligence-an-aps-clarification": {
@@ -1060,8 +1060,8 @@
     "lockedSince": "2026-05-18"
   },
   "glossary/evaluation": {
-    "hash": "f7c13d3bd2ca6011",
-    "revised": "2026-07-05",
+    "hash": "fc9bee45b3621740",
+    "revised": "2026-12-08",
     "lockedSince": "2026-07-04"
   },
   "glossary/evolutionary-organisation": {
@@ -1101,7 +1101,7 @@
   },
   "glossary/information": {
     "hash": "7ed3008f7c92185d",
-    "revised": "2026-12-03",
+    "revised": "2026-12-08",
     "lockedSince": "2026-05-17"
   },
   "glossary/inheritance": {
@@ -1136,7 +1136,7 @@
   },
   "glossary/meaning": {
     "hash": "7f3820cb4b4a821d",
-    "revised": "2026-12-01",
+    "revised": "2026-12-08",
     "lockedSince": "2026-05-17"
   },
   "glossary/mechanism": {
@@ -1236,7 +1236,7 @@
   },
   "glossary/representation": {
     "hash": "aefa2021eedcba6d",
-    "revised": "2026-12-03",
+    "revised": "2026-12-08",
     "lockedSince": "2026-05-17"
   },
   "glossary/resilience": {
@@ -1256,7 +1256,7 @@
   },
   "glossary/semiosis": {
     "hash": "4ed815a67333d545",
-    "revised": "2026-12-01",
+    "revised": "2026-12-08",
     "lockedSince": "2026-05-17"
   },
   "glossary/social-norm": {
@@ -1335,8 +1335,8 @@
     "lockedSince": "2026-05-22"
   },
   "orientation/aps-architecture-map": {
-    "hash": "480a80dea8d85787",
-    "revised": "2026-12-06",
+    "hash": "6927949f6da54315",
+    "revised": "2026-12-08",
     "lockedSince": "2026-05-22"
   },
   "orientation/aps-challenges-limitations-and-future-directions": {
@@ -1370,8 +1370,8 @@
     "lockedSince": "2026-05-17"
   },
   "orientation/the-core-structure-of-aps-how-the-framework-fits-together": {
-    "hash": "98832d9fc5818e72",
-    "revised": "2026-12-06",
+    "hash": "1b8e46ddbf4a5e11",
+    "revised": "2026-12-08",
     "lockedSince": "2026-07-10"
   },
   "orientation/understanding-aps-the-structure-of-the-framework": {
@@ -1530,8 +1530,8 @@
     "lockedSince": "2026-07-02"
   },
   "articles/what-is-biological-evaluation": {
-    "hash": "52afe75468d3215a",
-    "revised": "2026-12-05",
+    "hash": "70e563bad0fb58c6",
+    "revised": "2026-12-08",
     "lockedSince": "2026-07-04"
   },
   "glossary/biological-value": {
@@ -1550,8 +1550,8 @@
     "lockedSince": "2026-07-03"
   },
   "glossary/biological-evaluation": {
-    "hash": "0e44f62c92fa6225",
-    "revised": "2026-12-01",
+    "hash": "17359564763e8aae",
+    "revised": "2026-12-08",
     "lockedSince": "2026-07-04"
   },
   "glossary/biological-imperative": {
@@ -1866,7 +1866,7 @@
   },
   "articles/aps-and-biosemiotics": {
     "hash": "df0102ce5c767b15",
-    "revised": "2026-12-05",
+    "revised": "2026-12-08",
     "lockedSince": "2026-08-07"
   },
   "articles/comparative-explanatory-methodology-theoretical-biology": {

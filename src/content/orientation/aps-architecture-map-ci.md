@@ -6,7 +6,7 @@ type: orientation
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-22
-revised: 2026-12-06
+revised: 2026-12-08
 cluster: conceptual-foundations
 
 abstract: >
@@ -316,7 +316,7 @@ Questions concerning mind, selfhood, reflective agency, and meaning therefore re
 #### Recommended Reading
 
 - [What Is Biological Significance?](/articles/what-is-biological-significance/)
-- [Evaluation — How Living Systems Modulate Activity Relative to Viability](/articles/evaluation-how-living-systems-modulate-activity-relative-to-viability/)
+- [Biological Evaluation — How Living Systems Regulate What Matters](/articles/what-is-biological-evaluation/)
 - [What Is Meaning?](/articles/meaning/)
 - [Meaning in Biology — An APS Clarification](/articles/meaning-in-biology-an-aps-clarification/)
 - [Cognition — Where Does It Belong in Biology?](/articles/cognition-where-does-it-belong-in-biology/)

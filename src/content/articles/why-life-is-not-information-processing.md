@@ -6,7 +6,7 @@ slug: why-life-is-not-information-processing
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-28
-revised: 2026-10-17
+revised: 2026-12-08
 cluster: philosophy-of-biology
 role: clarification
 
@@ -52,7 +52,7 @@ relatedArticles:
   - information-in-biology-an-aps-clarification
   - meaning-in-biology-an-aps-clarification
   - semiosis-how-differences-come-to-matter-in-living-systems
-  - evaluation-how-living-systems-modulate-activity-relative-to-viability
+  - what-is-biological-evaluation
   - function-and-normativity-why-biological-organisation-matters
   - purpose-the-organisation-of-viability-oriented-activity
   - biological-causation-from-mechanism-to-organised-persistence

@@ -6,7 +6,7 @@ type: glossary
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-17
-revised: 2026-12-01
+revised: 2026-12-08
 cluster: cognition-and-mind
 
 definition: >
@@ -44,7 +44,7 @@ relatedArticles:
   - what-is-biological-significance
   - meaning-in-biology-an-aps-clarification
   - semiosis-how-differences-come-to-matter-in-living-systems
-  - evaluation-how-living-systems-modulate-activity-relative-to-viability
+  - what-is-biological-evaluation
   - information-in-biology-an-aps-clarification
   - representation-when-and-whether-it-arises-in-biological-systems
   - cognition-where-does-it-belong-in-biology

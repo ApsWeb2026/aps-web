@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-29
-revised: 2026-12-02
+revised: 2026-12-08
 cluster: philosophy-of-biology
 role: core
 abstract: >
@@ -50,7 +50,7 @@ relatedGlossaryTerms:
   - process
   - scale
 relatedArticles:
-  - evaluation-how-living-systems-modulate-activity-relative-to-viability
+  - what-is-biological-evaluation
   - function-and-normativity-why-biological-organisation-matters
   - function-as-operational-organisation
   - meaning-in-biology-an-aps-clarification

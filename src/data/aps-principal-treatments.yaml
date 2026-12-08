@@ -185,3 +185,29 @@ principalTreatments:
         slug: aps-and-autonomy-theory
       - collection: articles
         slug: what-is-biological-evaluation
+
+  - concept: biological-evaluation
+    principal:
+      collection: articles
+      slug: what-is-biological-evaluation
+    relatedReading:
+      - collection: articles
+        slug: what-is-biological-significance
+      - collection: articles
+        slug: aps-and-autonomy-theory
+      - collection: articles
+        slug: function-and-normativity-why-biological-organisation-matters
+      - collection: articles
+        slug: normativity-in-biology-why-some-things-matter-to-living-systems
+      - collection: articles
+        slug: cognition-where-does-it-belong-in-biology
+
+  - concept: evaluation
+    principal:
+      collection: articles
+      slug: what-is-biological-evaluation
+    relatedReading:
+      - collection: articles
+        slug: what-is-biological-significance
+      - collection: articles
+        slug: explanatory-grammar

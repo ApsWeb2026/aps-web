@@ -6,7 +6,7 @@ status: canonical
 canonical: true
 canonicalLockDate: 2026-06-14
 date: 2026-06-14
-revised: 2026-11-24
+revised: 2026-12-08
 cluster: conceptual-foundations
 role: anchor
 
@@ -61,7 +61,7 @@ relatedArticles:
   - function-as-operational-organisation
   - process-the-dynamics-of-living-biological-organisation
   - scale-how-life-is-coordinated-across-space-and-time
-  - evaluation-how-living-systems-modulate-activity-relative-to-viability
+  - what-is-biological-evaluation
   - biological-explanation-and-organised-persistence
   - what-does-aps-mean-by-an-analytic-projection
 

@@ -15,3 +15,7 @@ redirects:
   - from: "/variation-fitness-and-natural-selection/"
     to: "/variation-adaptation-fitness-selection/"
     status: 301
+
+  - from: "/articles/evaluation-how-living-systems-modulate-activity-relative-to-viability/"
+    to: "/articles/what-is-biological-evaluation/"
+    status: 301

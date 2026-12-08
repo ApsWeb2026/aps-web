@@ -19,7 +19,7 @@ abstract: >
   universality or its restriction to particular forms of biological
   organisation.
 status: canonical
-revised: 2026-12-04
+revised: 2026-12-08
 cluster: cognition-and-mind
 role: clarification
 
@@ -46,7 +46,7 @@ relatedArticles:
   - cognition-where-does-it-belong-in-biology
   - biological-agency-without-intentions
   - what-is-biological-significance
-  - evaluation-how-living-systems-modulate-activity-relative-to-viability
+  - what-is-biological-evaluation
   - multiple-realization-and-biological-organisation
   - plant-cognition-aps-interpretation
   - explanatory-grammar

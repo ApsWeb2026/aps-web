@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-15
-revised: 2026-12-04
+revised: 2026-12-08
 cluster: diagnostics-and-empirical-tractability
 role: anchor
 abstract: >
@@ -38,7 +38,7 @@ relatedArticles:
   - life-detection-in-aps-biosignatures-organisation-and-evidence
   - aps-and-the-edges-of-life-why-borderline-cases-are-expected-not-problematic
   - what-is-a-biological-system
-  - evaluation-how-living-systems-modulate-activity-relative-to-viability
+  - what-is-biological-evaluation
   - why-ai-is-not-biological-agency
   - malfunction-breakdown-and-death
 references:

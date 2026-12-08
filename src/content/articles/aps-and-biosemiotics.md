@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-08-07
-revised: 2026-12-05
+revised: 2026-12-08
 cluster: philosophy-of-biology
 role: synthesis
 
@@ -46,7 +46,7 @@ relatedArticles:
   - what-is-life-a-biological-question-revisited
   - biological-agency-as-the-activity-of-self-maintenance
   - persistence-organised-continuity-through-time
-  - evaluation-how-living-systems-modulate-activity-relative-to-viability
+  - what-is-biological-evaluation
   - what-is-biological-significance
   - information-in-biology-an-aps-clarification
   - communication-and-coordination

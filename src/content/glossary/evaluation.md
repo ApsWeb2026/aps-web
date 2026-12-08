@@ -3,76 +3,70 @@ date: 2026-07-04
 title: Evaluation
 slug: evaluation
 type: glossary
-
-definition: >
-  Evaluation is the process by which conditions, states, actions, or
-  possibilities are distinguished according to their significance relative to
-  some criterion, norm, goal, or standard.
-
-inBrief: >
-  Evaluation is the process of distinguishing what matters relative to a
-  particular criterion, norm, goal, or standard.
-
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-04
-revised: 2026-07-05
-
+revised: 2026-12-08
 cluster: cognition-and-mind
 role: clarification
 
-relatedTerms:
+definition: >-
+  Evaluation concerns the differentiation or assessment of
+  conditions, activities, outcomes, or possibilities relative
+  to relevant criteria, objectives, or standards. Its meaning
+  and explanatory requirements vary according to the domain
+  in which it is applied.
+
+inBrief: >-
+  Evaluation concerns differentiation or assessment relative
+  to relevant criteria or standards.
+
+seeAlso:
   - biological-evaluation
-  - biological-agency
+  - significance
+  - normativity
+  - biological-value
   - meaning
   - cognition
-  - mind
-  - selfhood
   - reflective-agency
+
+relatedArticles:
+  - what-is-biological-evaluation
+  - what-is-biological-significance
+  - normativity-in-biology-why-some-things-matter-to-living-systems
+  - explanatory-grammar
 ---
 
-Evaluation is the process by which conditions, states, actions, or possibilities are distinguished according to their significance relative to some criterion, norm, goal, or standard.
+## Conventional Usage
 
-The term is used across many fields. Scientific evaluation assesses evidence relative to explanatory standards. Moral evaluation assesses actions relative to ethical standards. Economic evaluation assesses outcomes relative to preferences or objectives. Cognitive evaluation concerns the assessment of information, situations, or possibilities.
+Evaluation is a widely used concept whose meaning varies across intellectual and practical contexts. Scientific evaluation assesses evidence and explanations against methodological and evidential standards. Moral evaluation concerns the justification of actions and judgements relative to ethical considerations. Economic evaluation may compare outcomes according to costs, benefits, preferences, or objectives.
 
-Although these forms differ greatly, they share a common structure: some distinction is made between alternatives according to what matters within a particular context.
+Although these activities share a concern with differentiation or assessment relative to relevant criteria, they need not involve equivalent mechanisms, standards, or forms of organisation. The use of a common term does not establish the existence of a common underlying biological or cognitive process.
 
-Evaluation therefore concerns significance. It identifies what is relevant, important, beneficial, harmful, preferable, or worthy of attention relative to a given frame of reference.
+## Evaluation in Biology
 
-Evaluation in APS
+The application of evaluation to living systems requires particular care because its ordinary usage often implies conscious judgement, deliberate comparison, or an explicit understanding of standards.
 
-APS treats evaluation as a broad concept that applies across many domains. However, the framework is primarily concerned with one particular form:
+APS distinguishes these familiar forms of evaluation from a more specific biological concern: the organisation through which living activity is modulated according to differences relevant to viability.
 
-Biological evaluation.
+**Biological evaluation is the modulation of biological activity according to viability-relevant differences.**
 
-Living systems must continuously distinguish conditions according to their significance for viability, functional integrity, and adaptive persistence. Through this process, organisms identify conditions that support continued functioning, conditions that threaten it, and conditions that are irrelevant.
+Such modulation may be realised through biochemical, physiological, developmental, or behavioural processes without requiring conscious assessment, representation, or interpretation.
 
-APS refers to this process as biological evaluation.
+The biological use of evaluation therefore identifies an explanatory relationship rather than attributing a psychological capacity to all living systems.
 
-Biological evaluation is therefore a specific form of evaluation grounded in living organization. It provides the foundation from which biological significance, meaning, cognition, and increasingly complex forms of agency emerge.
+For the specialised scholarly account, see [Biological Evaluation](/glossary/biological-evaluation/).
 
-Evaluation and Significance
+## Evaluation and Significance
 
-All forms of evaluation involve significance.
+Evaluation and significance are closely related but should not be conflated.
 
-Evaluation distinguishes among alternatives according to what matters relative to a particular criterion or standard. The criterion may be biological, cognitive, social, moral, economic, scientific, or cultural, but the underlying process remains the same: evaluation differentiates conditions according to significance.
+In some contexts, evaluative practices help establish or transform what is considered significant. Scientific investigation, for example, may reveal the importance of previously neglected evidence. Reflective deliberation may alter the importance a person attaches to particular outcomes.
 
-From an APS perspective, significance is what evaluation generates.
+Biological significance, however, does not necessarily depend upon evaluation. A condition may affect the viability of a living system without being detected or participating in the modulation of its activity.
 
-Biological evaluation generates biological significance. Reflective evaluation generates values and moral significance. Scientific evaluation generates evidential significance. Different forms of evaluation therefore operate within different domains while sharing a common logical structure.
+The relationship between significance and evaluation must therefore be established within the domain under investigation rather than assumed from the general meaning of either term.
 
-Evaluation and Biological Evaluation
+## Key Point
 
-APS distinguishes between evaluation in general and biological evaluation in particular.
-
-Evaluation is the broader category.
-
-Biological evaluation is the process through which living systems distinguish conditions according to their significance for viability, functional integrity, and adaptive persistence.
-
-Biological evaluation occupies a central position within APS because it explains how significance emerges within living systems. Through biological evaluation, agency acquires direction, meaning becomes possible, cognition develops, and increasingly sophisticated forms of significance emerge.
-
-For this reason, readers seeking the APS theory of significance, meaning, cognition, mind, selfhood, values, and morality should consult Biological Evaluation, which serves as the primary integrative concept within this part of the framework.
-
-APS Summary
-
-Evaluation is the process of distinguishing conditions according to their significance relative to some criterion, norm, goal, or standard. In APS, the most fundamental form is biological evaluation, through which living systems distinguish conditions according to their significance for viability, functional integrity, and adaptive persistence.
+**Evaluation is a general concept with domain-specific explanatory requirements. Biological evaluation concerns the organisation of living activity relative to viability-relevant differences and need not involve conscious judgement or reflective assessment.**

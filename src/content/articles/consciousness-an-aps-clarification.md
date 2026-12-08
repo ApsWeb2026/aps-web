@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-15
-revised: 2026-12-06
+revised: 2026-12-08
 cluster: cognition-and-mind
 role: clarification
 
@@ -47,7 +47,7 @@ relatedArticles:
   - aps-and-contemporary-theories
   - why-life-is-not-intelligence-an-aps-clarification
   - semiosis-how-differences-come-to-matter-in-living-systems
-  - evaluation-how-living-systems-modulate-activity-relative-to-viability
+  - what-is-biological-evaluation
   - cognition-where-does-it-belong-in-biology
   - representation-when-and-whether-it-arises-in-biological-systems
   - can-ai-be-alive-an-aps-clarification

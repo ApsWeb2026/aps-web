@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-29
-revised: 2026-12-02
+revised: 2026-12-08
 cluster: philosophy-of-biology
 role: clarification
 
@@ -57,7 +57,7 @@ relatedArticles:
   - meaning
   - what-is-biological-significance
   - semiosis-how-differences-come-to-matter-in-living-systems
-  - evaluation-how-living-systems-modulate-activity-relative-to-viability
+  - what-is-biological-evaluation
   - function-and-normativity-why-biological-organisation-matters
   - information-in-biology-an-aps-clarification
   - representation-when-and-whether-it-arises-in-biological-systems
@@ -93,7 +93,7 @@ references:
 
 *Its companion, [What Is Meaning?](/articles/meaning/), develops the positive APS account of meaning as the interpretive organisation of significance, situating that account within biological, philosophical, linguistic, and human contexts. The present article examines the corresponding scientific responsibility: determining what warrants an interpretive attribution, what organisation supports it, and how it relates to alternative biological explanations.*
 
-*The discussion draws upon [What Is Biological Significance?](/articles/what-is-biological-significance/), [Evaluation: How Living Systems Modulate Activity Relative to Viability](/articles/evaluation-how-living-systems-modulate-activity-relative-to-viability/), and [Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/). Its distinctive contribution is to make the evidential responsibilities associated with biological meaning explicit without prejudging their empirical resolution.*
+*The discussion draws upon [What Is Biological Significance?](/articles/what-is-biological-significance/), [Biological Evaluation — How Living Systems Regulate What Matters](/articles/what-is-biological-evaluation/), and [Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/). Its distinctive contribution is to make the evidential responsibilities associated with biological meaning explicit without prejudging their empirical resolution.*
 
 ## Introduction
 
@@ -473,7 +473,7 @@ The article draws upon the APS accounts of living organisation, viability, biolo
 
 [What Is Biological Significance?](/articles/what-is-biological-significance/) develops the organisational grounding of biological relevance.
 
-[Evaluation: How Living Systems Modulate Activity Relative to Viability](/articles/evaluation-how-living-systems-modulate-activity-relative-to-viability/) distinguishes biological evaluation from the conditions relative to which activity is modulated.
+[Biological Evaluation — How Living Systems Regulate What Matters](/articles/what-is-biological-evaluation/) distinguishes biological evaluation from the conditions relative to which activity is modulated.
 
 [Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/) investigates the organisation through which differences function as signs.
 

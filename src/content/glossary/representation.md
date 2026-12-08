@@ -6,7 +6,7 @@ type: glossary
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-17
-revised: 2026-12-03
+revised: 2026-12-08
 cluster: cognition-and-mind
 
 definition: >
@@ -44,7 +44,7 @@ relatedArticles:
   - meaning-in-biology-an-aps-clarification
   - information-in-biology-an-aps-clarification
   - semiosis-how-differences-come-to-matter-in-living-systems
-  - evaluation-how-living-systems-modulate-activity-relative-to-viability
+  - what-is-biological-evaluation
   - why-life-is-not-information-processing
   - why-life-is-not-active-inference
   - why-life-is-not-intelligence-an-aps-clarification

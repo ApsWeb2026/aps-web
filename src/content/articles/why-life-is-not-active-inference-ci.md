@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-29
-revised: 2026-10-17
+revised: 2026-12-08
 cluster: philosophy-of-biology
 role: clarification
 
@@ -41,7 +41,7 @@ relatedGlossaryTerms:
   - scale
 
 relatedArticles:
-  - evaluation-how-living-systems-modulate-activity-relative-to-viability
+  - what-is-biological-evaluation
   - semiosis-how-differences-come-to-matter-in-living-systems
   - meaning-in-biology-an-aps-clarification
   - information-in-biology-an-aps-clarification

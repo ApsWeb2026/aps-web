@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-29
-revised: 2026-12-02
+revised: 2026-12-08
 cluster: philosophy-of-biology
 role: clarification
 
@@ -51,7 +51,7 @@ relatedArticles:
   - meaning-in-biology-an-aps-clarification
   - information-in-biology-an-aps-clarification
   - semiosis-how-differences-come-to-matter-in-living-systems
-  - evaluation-how-living-systems-modulate-activity-relative-to-viability
+  - what-is-biological-evaluation
   - cognition-where-does-it-belong-in-biology
   - why-life-is-not-information-processing
   - why-life-is-not-active-inference

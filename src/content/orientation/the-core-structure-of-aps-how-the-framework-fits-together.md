@@ -6,7 +6,7 @@ type: orientation
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-10
-revised: 2026-12-06
+revised: 2026-12-08
 cluster: conceptual-foundations
 
 abstract: >
@@ -84,7 +84,7 @@ relatedArticles:
   - evolution
   - diagnosis-as-continuity-analysis
   - organisational-realism-in-biology
-  - evaluation-how-living-systems-modulate-activity-relative-to-viability
+  - what-is-biological-evaluation
   - what-is-biological-significance
   - what-is-integration
   - cognition-where-does-it-belong-in-biology
@@ -645,7 +645,7 @@ The APS corpus can be approached through several complementary explanatory inter
 
 - **Explanatory method:** [The Explanatory Geometry of Biology](/articles/explanatory-geometry-of-biology/) and [Living Reality and Biological Explanation — What Does APS Mean by an Analytic Projection?](/articles/what-does-aps-mean-by-an-analytic-projection/).
 
-- **Significance and evaluation:** [What Is Biological Significance?](/articles/what-is-biological-significance/) and [Evaluation — How Living Systems Modulate Activity Relative to Viability](/articles/evaluation-how-living-systems-modulate-activity-relative-to-viability/).
+- **Significance and evaluation:** [What Is Biological Significance?](/articles/what-is-biological-significance/) and [Biological Evaluation — How Living Systems Regulate What Matters](/articles/what-is-biological-evaluation/).
 
 - **Interpretation and meaning:** [What Is Meaning?](/articles/meaning/) and [Meaning in Biology — An APS Clarification](/articles/meaning-in-biology-an-aps-clarification/).
 
@@ -679,7 +679,7 @@ These articles provide theoretical foundations for the present explanatory archi
 
 [**The Explanatory Geometry of Biology**](/articles/explanatory-geometry-of-biology/) develops the application of the APS analytic projections to particular explanatory targets.
 
-[**What Is Biological Significance?**](/articles/what-is-biological-significance/), [**Evaluation — How Living Systems Modulate Activity Relative to Viability**](/articles/evaluation-how-living-systems-modulate-activity-relative-to-viability/), and [**What Is Meaning?**](/articles/meaning/) investigate related but distinct explanatory responsibilities within the wider grammar.
+[**What Is Biological Significance?**](/articles/what-is-biological-significance/), [**Biological Evaluation — How Living Systems Regulate What Matters**](/articles/what-is-biological-evaluation/), and [**What Is Meaning?**](/articles/meaning/) investigate related but distinct explanatory responsibilities within the wider grammar.
 
 [**How Did Matter Become Aware of Itself?**](/articles/how-did-matter-become-aware-of-itself/) investigates possible relationships among biological organisation, cognitive capacities, mind, and awareness. Those relationships require independent conceptual and empirical assessment.
 
