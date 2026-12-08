@@ -6,18 +6,17 @@ type: glossary
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-17
-revised: 2026-12-08
+revised: 2026-12-09
 cluster: cognition-and-mind
 
 definition: >
   Meaning is the interpretive organisation of significance.
-  It concerns how significant conditions, differences, events,
-  or possibilities are interpreted within broader organisational
-  relationships. Meaning is distinct from significance alone and
-  is not a definitional requirement of life or biological agency.
-  Different forms of meaning may involve semiosis, cognition,
-  representation, language, or reflective understanding without
-  constituting a compulsory organisational sequence.
+  It concerns the relationships through which significant
+  conditions, differences, events, or possibilities are
+  interpreted within biological, cognitive, linguistic,
+  or other contexts. Significance alone does not establish
+  meaning, and different forms of interpretation may require
+  different organisational capacities.
 
 inBrief: >
   Meaning is the interpretive organisation of significance.
@@ -64,129 +63,67 @@ references:
   - anderson-et-al-2027-leiden-declaration
 ---
 
-## Conventional Framing
+## Scholarly Origins and APS Usage
 
-Meaning is frequently associated with language, symbolic
-representation, conceptual interpretation, and conscious
-understanding.
+Meaning is commonly associated with the understanding of words, symbols, actions, and experiences. Its extension into biology raises a more fundamental question: whether interpretation can occur independently of language, conceptual thought, and reflective consciousness.
 
-Semiotics extends the investigation of meaning through the
-relationships among signs, objects, and interpretation
-(Houser & Kloesel 1992).
+Peircean semiotics provides an important intellectual foundation for this investigation by examining the relationships among signs, objects, and interpretants (Houser & Kloesel 1992). Uexküll's account of organism-relative worlds directs attention towards the organisation through which environmental differences acquire roles within living activity (Uexküll 2010). Contemporary biosemiotics develops these concerns through the investigation of signs, codes, and meaning-making across biological organisation (Barbieri 2008; Hoffmeyer 2008; Anderson et al. 2027).
 
-Biological approaches investigate whether forms of meaning
-can occur independently of language and reflective consciousness
-(von Uexküll 2010; Barbieri 2008; Hoffmeyer 2008).
+Organisational autonomy theory and enactivism provide complementary resources for understanding how biological relevance and meaningful engagement arise through the organisation and activity of living systems (Thompson 2007; Moreno & Mossio 2015).
 
-Contemporary biosemiotics places these questions within a broader
-investigation of meaning-making across living organisation
-(Anderson et al. 2027).
+APS draws upon these traditions while distinguishing the existence of significance from the organisation through which significance is interpreted. This distinction does not presume that significance and interpretation are realised through separate biological mechanisms, nor that established accounts of sense-making or semiosis necessarily fail to explain meaning.
 
-## The APS Reframing
+## Explanatory Significance
 
-Within APS, meaning is the interpretive organisation of significance.
+A condition can matter to a living system without being detected, evaluated, or interpreted. An undetected toxin, for example, may compromise the viability of an organism irrespective of whether the organism possesses the capacities required to recognise or respond to it.
 
-Biological significance concerns the relevance of conditions
-relative to the viability of a living system.
+Biological significance concerns the relevance of such conditions to living organisation. Meaning concerns the interpretive organisation of that relevance.
 
-Meaning concerns how significance is interpreted within broader
-relationships and contexts.
+The distinction becomes especially important when the role of a difference depends upon wider relationships involving context, previous activity, or conditions that are not immediately present. Deacon's (2011) investigation of constraints and the explanatory importance of absent or unrealised conditions provides resources for understanding how such relationships may be materially organised.
 
-**Something can matter to a living system without being meaningful
-to it. Meaning concerns how what matters is interpreted.**
+Nevertheless, contextual dependence and sensitivity to previous activity do not independently establish interpretation. The explanatory responsibility is to identify the organisation through which significance is interpreted and to establish the evidence supporting that attribution.
 
-Living organisation provides a biological basis for significance
-and normativity. Organisational autonomy theory and enactivism
-provide substantial intellectual resources for investigating
-these foundations and their relationship to sense-making
-(Thompson 2007; Moreno & Mossio 2015).
+## Conceptual Boundaries
 
-However, establishing the significance of a condition does not
-establish that the condition is interpreted.
+Meaning is not synonymous with biological significance, regulatory responsiveness, or information. Nor does it necessarily require symbolic representation, language, or conscious understanding.
 
-Meaning therefore introduces an additional explanatory question.
+Interpretation is already central to influential accounts of semiosis and sense-making. Consequently, an adequate semiotic or enactive explanation may establish the relationships that APS investigates as meaning. Distinguishable explanatory responsibilities do not necessarily imply separable biological processes.
 
-The relevant interpretation need not be linguistic, symbolic,
-representational, or consciously reflective.
+Meaning-making may contribute substantially to particular forms of living organisation without being a definitional requirement of life or biological agency.
 
-Its existence and organisation must nevertheless be established
-rather than assumed from viability-oriented activity alone.
+## Conceptual Relationships
 
-## Why Meaning Matters
+- **Significance:** Concerns what matters to a living system relative to its viability. Significance alone does not establish interpretation.
+- **Biological evaluation:** Concerns the modulation of biological activity according to viability-relevant differences. Evaluative activity may involve interpretation, but its presence does not independently establish meaning.
+- **Normativity:** Concerns viability-relative asymmetries and their interpretation as biological standards. The material grounding of these asymmetries does not, by itself, establish interpretive organisation.
+- **Semiosis:** Concerns the organisation through which differences function as signs. Sign relations may involve interpretive organisation, depending upon their character and the evidence supporting their attribution.
+- **Information:** Concerns relationships among differences, states, or signals. Informational relationships may participate in meaningful organisation without independently establishing it.
+- **Representation:** May participate in forms of interpretation involving absent, anticipated, or otherwise non-immediate conditions. Meaning need not require representation.
+- **Cognition:** Concerns the organisation of biological significance across time. Cognitive and interpretive organisation may be closely integrated, but their relationship requires investigation.
+- **Biological agency and adaptation:** May involve meaningful relationships without requiring meaning in every instance.
 
-Meaning distinguishes interpretation from biological significance,
-regulation, and informational relationships.
+These relationships distinguish explanatory responsibilities rather than establishing a universal causal, developmental, or evolutionary sequence.
 
-Its explanatory relationships include the following:
+## Meaning Across Biological and Human Contexts
 
-- **Viability and normativity** provide biological grounds for
-  distinguishing conditions according to their consequences for
-  living organisation.
-- **Biological evaluation** concerns the modulation of activity
-  relative to viability.
-- **Semiosis** concerns the organisation through which differences
-  function as signs.
-- **Information** concerns relationships among differences,
-  states, or signals that need not themselves establish meaning.
-- **Representation** may participate in forms of interpretation
-  involving absent, anticipated, or otherwise non-immediate
-  conditions.
-- **Cognition** may provide additional capacities for flexible,
-  integrated, and temporally extended interpretation.
-- **Biological agency and adaptation** may involve meaningful
-  relationships without requiring meaning in every instance.
+The investigation of meaning may extend across molecular organisation, physiological activity, organism–environment interaction, cognition, language, and social communication. Different forms of interpretation can involve different material, spatial, temporal, and organisational dependencies.
 
-The investigation of meaning can therefore involve questions
-concerning material organisation, constraints, context, and
-relationships extending beyond immediately present conditions
-(Deacon 2011).
+Human meaning may additionally depend upon linguistic conventions, memory, identity, values, purposes, cultural practices, and historically situated understanding. Existential meaningfulness introduces further questions concerning the relationships between experience, commitment, and the organisation of a person's life.
 
-These relationships do not constitute a universal hierarchy or
-developmental sequence.
+Although these capacities have biological foundations, their explanatory requirements cannot be satisfied through an account of biological viability alone.
 
-Meaning-making may contribute substantially to particular forms
-of biological organisation without being a constitutive requirement
-of life or biological agency.
+Meaning is therefore neither restricted to reflective human understanding nor the compulsory culmination of a universal Matter-to-Mind pathway.
 
-## Meaning Across Scale
+## Evidential Responsibility
 
-Different forms of meaning may involve molecular signalling,
-physiological organisation, behavioural interaction, cognition,
-language, and social communication.
+The definition of meaning identifies the phenomenon to be explained; it does not independently establish the organisational criteria by which interpretation can be recognised.
 
-These contexts introduce different organisational and evidential
-requirements.
+A warranted attribution requires specification of the proposed interpretive relationship, investigation of its material and organisational dependencies, and assessment of the evidence in relation to relevant alternative explanations.
 
-Minimal biological interpretation need not involve the capacities
-associated with linguistic understanding, reflective selfhood,
-or existential meaning.
+Evidence that interpretive organisation is present must also be distinguished from evidence that identifying it provides additional explanatory gain. An established semiotic, cognitive, or mechanistic account may already explain the relevant relationships.
 
-Human meaning may additionally depend upon memory, identity,
-values, purposes, cultural practices, and social relationships.
+The comparative usefulness of the APS distinction remains open to investigation.
 
-These further dimensions cannot be explained through biological
-viability alone.
+## Key Point
 
-## Where This Concept Fits
-
-Meaning connects the APS accounts of significance, evaluation,
-semiosis, and information with the investigation of cognition,
-mind, selfhood, reflective agency, and human understanding.
-
-Its distinctive explanatory responsibility is to establish how
-significance becomes interpreted.
-
-Life establishes the organisational conditions under which
-things matter. Agency concerns viability-oriented organisational
-activity. Meaning concerns how what matters is interpreted.
-
-Meaning is therefore a distinct explanatory consideration,
-not the compulsory culmination of a universal Matter-to-Mind
-pathway.
-
-For the principal conceptual account, see
-[What Is Meaning?](/articles/meaning/).
-
-For the biological grounds and evidential requirements of
-attributing meaning, see
-[Meaning in Biology — An APS Clarification](/articles/meaning-in-biology-an-aps-clarification/).
+**Something can matter to a living system without being meaningful to it. Meaning concerns how what matters is interpreted.**

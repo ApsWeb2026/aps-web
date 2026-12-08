@@ -227,3 +227,19 @@ principalTreatments:
         slug: information-in-biology-an-aps-clarification
       - collection: articles
         slug: representation-when-and-whether-it-arises-in-biological-systems
+
+  - concept: meaning
+    principal:
+      collection: articles
+      slug: meaning
+    relatedReading:
+      - collection: articles
+        slug: meaning-in-biology-an-aps-clarification
+      - collection: articles
+        slug: what-is-biological-significance
+      - collection: articles
+        slug: semiosis-how-differences-come-to-matter-in-living-systems
+      - collection: articles
+        slug: what-is-biological-evaluation
+      - collection: articles
+        slug: aps-and-biosemiotics

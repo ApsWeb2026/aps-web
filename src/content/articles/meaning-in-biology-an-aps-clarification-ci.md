@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-29
-revised: 2026-12-08
+revised: 2026-12-09
 cluster: philosophy-of-biology
 role: clarification
 
@@ -95,6 +95,8 @@ references:
 
 *The discussion draws upon [What Is Biological Significance?](/articles/what-is-biological-significance/), [Biological Evaluation — How Living Systems Regulate What Matters](/articles/what-is-biological-evaluation/), and [Semiosis — How Differences Function as Signs in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/). Its distinctive contribution is to make the evidential responsibilities associated with biological meaning explicit without prejudging their empirical resolution.*
 
+**Evidence that something matters to a living system is not, by itself, evidence that the system interprets what matters.**
+
 ## Introduction
 
 The attribution of meaning to living systems has become an increasingly important feature of theoretical biology. Organisms are described as interpreting environmental signals, assigning significance to differences, responding to meaningful circumstances, and inhabiting worlds constituted through their own activities. Such descriptions challenge the assumption that meaning belongs exclusively to linguistic or reflectively conscious beings. They also raise a difficult scientific question: what distinguishes an established instance of biological interpretation from an activity that can be adequately characterised through causal, regulatory, informational, or functional relationships?
@@ -121,7 +123,7 @@ APS defines biological significance as:
 
 This characterisation locates significance within a real organisational relationship. An undetected toxin may be biologically significant because it compromises viability, irrespective of whether the organism possesses a mechanism capable of detecting it. The distinction between significance and detection is therefore not simply terminological. It permits the investigation of conditions that matter biologically even when those conditions do not enter into the regulatory or interpretive activity of the system.
 
-Biological evaluation concerns a related but different explanatory relationship: the modulation of activity relative to viability. Regulatory responses can change the organisation of a living system, alter its surroundings, or modify the consequences of subsequent conditions. Evaluation can therefore transform significance without being a universal prerequisite for it. A condition may matter before any compensatory activity occurs, and the failure of regulation may be biologically significant precisely because the condition to which regulation should be responsive remains consequential.
+Biological evaluation concerns a related but different explanatory relationship: the modulation of biological activity according to viability-relevant differences. Regulatory responses can change the organisation of a living system, alter its surroundings, or modify the consequences of subsequent conditions. Evaluation can therefore transform the significance of particular conditions without being a universal prerequisite for significance itself. A condition may matter before any compensatory activity occurs, and unsuccessful regulation does not remove the biological relevance of the condition to which activity is directed.
 
 Meaning introduces a different question concerning these relationships. The canonical APS formulation is:
 
@@ -137,7 +139,7 @@ The fundamental problem for biological inquiry is therefore to determine what or
 
 Organisational autonomy theory provides one of the strongest intellectual resources for understanding the biological foundations of meaning. Its account of living organisation explains how biological norms can arise from the relationships through which a system maintains the conditions of its own existence. Moreno and Mossio (2015) develop this perspective through the mutual dependence of organisational constraints, locating biological function and normativity within the organisation of autonomous systems rather than in purposes externally assigned to them.
 
-The APS account of biological agency as viability-oriented organisational activity occupies substantially overlapping intellectual territory (Spencer 2026). Both approaches recognise that the activities of living systems cannot be fully characterised by identifying their physical effects without attending to the organisation relative to which those effects become biologically consequential. The maintenance, disruption, or transformation of living organisation provides a basis for distinguishing activities according to their relationships with viability.
+The APS account of biological agency as viability-oriented organisational activity occupies substantially overlapping intellectual territory (Spencer 2026). Both approaches recognise that the activities of living systems cannot be fully characterised by identifying their physical effects without attending to the organisation relative to which those effects become biologically consequential. The asymmetries between conditions and activities that support, restore, impair, or undermine living organisation are materially real and empirically investigable. Whether and in what sense these asymmetries constitute intrinsic normative standards is a further philosophical question. Distinguishing these responsibilities allows the biological foundations of normativity to be investigated without assuming that every philosophical question concerning biological standards has thereby been resolved.
 
 The relevance of this organisational account to meaning becomes especially apparent through enactivism. The investigation of embodied cognition developed by Varela, Thompson, and Rosch (1991) challenges the idea that meaningful engagement can be adequately explained as the passive reception and internal reconstruction of an independently specified world. Thompson (2007) develops the relationship between autonomy, sense-making, embodiment, and experience, providing resources for investigating how living activity participates in the constitution of an organism's meaningful world.
 
@@ -151,7 +153,7 @@ The Leiden Declaration illustrates the continuing importance of this issue. In t
 
 APS does not deny that normativity and interpretation may be closely integrated within living activity. Its more limited commitment is that evidence for the organisational grounding of biological relevance should not automatically be treated as evidence for every stronger attribution associated with meaning-making. Whether an adequate account of biological autonomy also provides an adequate account of interpretation must be decided through examination of the particular theoretical claims and biological organisation involved.
 
-Endogenous normativity thus establishes an important explanatory foundation, but the relationship between that foundation and meaning remains a subject for inquiry rather than an inference secured by terminology.
+The organisational grounding of biological relevance thus provides an important foundation for investigating both normativity and meaning. Neither the attribution of intrinsic normative standards nor the attribution of interpretation follows from that grounding alone. Their relationship remains a subject for inquiry rather than an inference secured by terminology.
 
 <div class="aps-diagram aps-diagram-large">
   <a href="/assets/diagrams/philosophy-endogenous-normativity.png"
@@ -281,20 +283,18 @@ The same distinction applies to meaning. Interpretive organisation may be presen
 
 These issues are developed further in [Representation — When and Whether It Arises in Biological Systems](/articles/representation-when-and-whether-it-arises-in-biological-systems/).
 
-The following table summarises the explanatory responsibilities relevant to this comparison.
+The explanatory responsibilities relevant to this comparison can be distinguished through the questions they address:
 
-| Concept | Principal explanatory question |
-|---|---|
-| Life | What constitutes living organisation? |
-| Biological agency | What is distinctive about the activity of living systems? |
-| Organised persistence | How is continuity maintained through change? |
-| Significance | What matters relative to viability, and why? |
-| Evaluation | How is activity modulated relative to viability? |
-| Information | What informational relationships are present? |
-| Semiosis | When and how does a difference function as a sign? |
-| Meaning | How is significance interpretively organised? |
-| Cognition | What additional capacities support flexible and integrated activity? |
-| Representation | What organisation warrants the attribution of representational relations? |
+- **Life:** What constitutes living organisation?
+- **Biological agency:** What is distinctive about the activity of living systems?
+- **Organised persistence:** How is continuity maintained through change?
+- **Significance:** What matters relative to viability, and why?
+- **Biological evaluation:** How is biological activity modulated according to viability-relevant differences?
+- **Information:** What informational relationships are present?
+- **Semiosis:** When and how does a difference function as a sign?
+- **Meaning:** How is significance interpretively organised?
+- **Cognition:** How is biological significance organised across time?
+- **Representation:** What organisation warrants the attribution of representational relations?
 
 These questions distinguish explanatory responsibilities rather than establishing a hierarchy of biological phenomena. A single biological process may participate in several of the relationships identified here, and different theoretical approaches may explain those relationships through overlapping resources.
 
@@ -327,6 +327,15 @@ The following considerations provide a provisional framework for organising such
   </p>
 </div>
 
+The seven investigative responsibilities are:
+
+1. **Specify the biological system:** Identify the organisation, activity, and circumstances under investigation.
+2. **Establish biological significance:** Determine what matters relative to the viability of the system and why.
+3. **Specify the proposed interpretive relationship:** Identify what is claimed to be interpreted and the organisational relationship that would constitute interpretation.
+4. **Investigate organisational dependence:** Establish the material processes and dependencies through which the proposed relationship is realised.
+5. **Examine context and history:** Determine whether and how previous activity, physiological circumstances, or environmental relationships contribute to the proposed interpretation.
+6. **Assess alternative explanations:** Examine whether established regulatory, informational, learning-based, semiotic, or other accounts already explain the relevant organisation.
+7. **State the evidential verdict:** Distinguish evidence supporting interpretive attribution from evidence demonstrating additional comparative explanatory gain, making unresolved questions explicit.
 
 These considerations are not presented as validated necessary and sufficient conditions for meaning. They do not establish universal operational thresholds, and they are not an APS-specific diagnostic test. Their purpose is to clarify the relationship between the attribution being proposed, the organisation required by that attribution, and the evidence available to support it.
 
@@ -429,7 +438,15 @@ For example, an enactive explanation may investigate how a sensory difference ac
 
 The same discipline applies to comparison with the Free Energy Principle and related formal approaches. Their resources for modelling adaptive activity and organism–environment relationships should not be dismissed merely because their explanatory vocabulary differs from that of APS. The question is whether the strongest relevant account establishes the relationships required by the particular explanatory target, and whether APS identifies an additional dependency or consequential distinction.
 
-A defensible comparison therefore requires the specification of a biological target, identification of the strongest relevant comparator, neutral translation of the competing claims, and assessment of whether an additional material dependency or discriminating consequence has been established. The appropriate outcome may be complementarity, explanatory equivalence, target difference, unresolved comparison, or additional explanatory gain.
+A defensible comparison requires the specification of a biological target, identification of the strongest relevant comparator, neutral translation of the competing claims, and assessment of their explanatory commitments against the available evidence. Complementarity, explanatory equivalence, differences in explanatory target, and unresolved empirical questions may all emerge during this assessment.
+
+Where a sufficiently developed comparison permits a verdict, the APS comparative research programme distinguishes three possible outcomes:
+
+- **Positive outcome:** APS demonstrates an identifiable additional explanatory contribution relative to the strongest relevant alternative.
+- **Transfer outcome:** The proposed contribution is already available within, or can be adequately accommodated by, an established explanatory framework.
+- **Null outcome:** The investigation establishes no additional APS explanatory gain.
+
+An unresolved comparison should be recorded as unresolved rather than prematurely assigned a definitive outcome. The objective is a defensible evidential verdict, not the demonstration of APS superiority.
 
 The absence of demonstrated gain does not establish the inferiority of APS. Equally, the recognition of a distinctive conceptual formulation does not establish its superiority.
 
