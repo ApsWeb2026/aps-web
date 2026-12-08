@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-08-07
-revised: 2026-12-08
+revised: 2026-12-09
 cluster: philosophy-of-biology
 role: synthesis
 
@@ -81,6 +81,7 @@ references:
   - markos-2024-biosemiosis-agency
   - anderson-et-al-2027-leiden-declaration
   - marder-garagalza-2026-vegetality-symbol
+  - melkikh-sukhoverkhov-2026-intelligence-within
 ---
 
 **Where This Article Fits**
@@ -130,6 +131,8 @@ Maran (2017), for example, examines mimicry through the relations between organi
 Markoš (2024) explicitly examines biosemiosis as a life-specific form of agency, bringing interpretation, memory, and living activity into a common explanatory perspective.
 
 A more explicitly hermeneutic approach to biological meaning is developed by Marder and Garagalza (2026), who characterise vegetal life as inherently symbolic and extend interpretation to living existence more generally. Their account illustrates the philosophical reach of meaning-centred approaches to life. APS shares their recognition of the dynamic, relational, and environmentally situated character of vegetal life but distinguishes these organisational properties from the attribution of symbolic meaning. Developmental plasticity, environmental responsiveness, and viability-oriented activity do not, in themselves, establish that a living system interprets or symbolises its circumstances. Whether such concepts contribute to biological explanation remains a distinct question requiring independent justification.
+
+Melkikh and Sukhoverkhov (2026) extend biosemiotic inquiry into the internal organisation of living systems, interpreting molecular recognition, intracellular transport, and distributed immune activity through the concept of endosemiosis. Their account raises an important question concerning the explanatory status of molecular specificity: under what conditions does a selective molecular interaction constitute a sign relation rather than a materially organised regulatory dependency? APS recognises that molecular interactions may participate in semiotic organisation but distinguishes evidence of functional specificity, regulatory coordination, and viability relevance from evidence that a difference functions as a sign. Participation in a semiotically organised system does not, by itself, establish that every constituent interaction is semiotic. The authors' further hypothesis concerning quantum control constitutes a separate physical explanatory proposal whose adequacy must be assessed independently of the attribution of semiosis.
 
 These contributions illustrate the breadth of biosemiotics. They also demonstrate why it should not be treated as a single, homogeneous theory. Different biosemiotic approaches assign different explanatory roles to codes, signs, interpretation, agency, organisation, and cognition.
 
