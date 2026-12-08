@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-04-27
-revised: 2026-12-01
+revised: 2026-12-08
 cluster: philosophy-of-biology
 role: clarification
 abstract: |
@@ -176,7 +176,7 @@ APS distinguishes the viability-relative consequences of conditions, the evaluat
 
 These distinctions identify explanatory questions rather than establish explanatory superiority. Whether they provide additional explanatory gain depends upon what they enable investigators to establish beyond the strongest relevant organisational or biosemiotic account.
 
-The comparative relationship with biosemiotics is developed in [APS and Biosemiotics: Meaning, Significance, and Biological Organisation](/articles/aps-and-biosemiotics/). The evidential considerations for attributing semiotic organisation are examined in [Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/).
+The comparative relationship with biosemiotics is developed in [APS and Biosemiotics: Meaning, Significance, and Biological Organisation](/articles/aps-and-biosemiotics/). The evidential considerations for attributing semiotic organisation are examined in [Semiosis — How Differences Function as Signs in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/).
 
 ## The APS Perspective
 
@@ -220,7 +220,7 @@ This clarification reconstructs the organisational comparator through its accoun
 
 [**Agency and Organised Persistence**](/articles/agency-and-organised-persistence/) develops questions about maintenance, compensation, and recovery. [**Biological Agency, Evolution, and the Architecture of Biological Explanation**](/articles/biological-agency-evolution-and-the-architecture-of-biological-explanation/) examines how present activity can contribute to evolutionary outcomes. The [**three-case dependency audit**](/research/auditing-dependency-claims-biological-explanation/#7-comparative-result) shows how a comparison can yield a positive, transfer, or null result.
 
-[**APS and Biosemiotics**](/articles/aps-and-biosemiotics/) examines the convergence and divergence of organisational and semiotic approaches to biological explanation. [**Semiosis — How Differences Come to Matter in Living Systems**](/articles/semiosis-how-differences-come-to-matter-in-living-systems/) develops diagnostic considerations for distinguishing biological significance from semiotic organisation.
+[**APS and Biosemiotics**](/articles/aps-and-biosemiotics/) examines the convergence and divergence of organisational and semiotic approaches to biological explanation. [**Semiosis — How Differences Function as Signs in Living Systems**](/articles/semiosis-how-differences-come-to-matter-in-living-systems/) develops diagnostic considerations for distinguishing biological significance from semiotic organisation.
 
 ### Related Explanatory Questions
 

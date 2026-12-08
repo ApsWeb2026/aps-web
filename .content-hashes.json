@@ -520,8 +520,8 @@
     "lockedSince": "2026-05-15"
   },
   "articles/ecology-as-organised-persistence-across-scales": {
-    "hash": "14636c814a0fdae2",
-    "revised": "2026-12-06",
+    "hash": "5204340b76c50d47",
+    "revised": "2026-12-08",
     "lockedSince": "2026-05-28"
   },
   "articles/emergence-in-biology-an-aps-clarification": {
@@ -585,7 +585,7 @@
     "lockedSince": "2026-05-15"
   },
   "articles/information-in-biology-an-aps-clarification": {
-    "hash": "96cd72f7a90abe2e",
+    "hash": "b745285602b64db1",
     "revised": "2026-12-08",
     "lockedSince": "2026-05-29"
   },
@@ -620,7 +620,7 @@
     "lockedSince": "2026-05-07"
   },
   "articles/meaning-in-biology-an-aps-clarification": {
-    "hash": "33d281649fa34d23",
+    "hash": "4013f19069839ad6",
     "revised": "2026-12-08",
     "lockedSince": "2026-05-29"
   },
@@ -665,8 +665,8 @@
     "lockedSince": "2026-05-29"
   },
   "articles/organism-environment-coupling": {
-    "hash": "c489b79af31ce010",
-    "revised": "2026-12-04",
+    "hash": "85924c7822883726",
+    "revised": "2026-12-08",
     "lockedSince": "2026-05-28"
   },
   "articles/organism-individual-agent-distinction": {
@@ -725,7 +725,7 @@
     "lockedSince": "2026-05-26"
   },
   "articles/representation-when-and-whether-it-arises-in-biological-systems": {
-    "hash": "e6f5195c7bfb5c9a",
+    "hash": "9e9059d8840b6762",
     "revised": "2026-12-08",
     "lockedSince": "2026-05-29"
   },
@@ -745,7 +745,7 @@
     "lockedSince": "2026-04-11"
   },
   "articles/semiosis-how-differences-come-to-matter-in-living-systems": {
-    "hash": "7f8c3184d7336157",
+    "hash": "1b72c70a8f6dbe3d",
     "revised": "2026-12-08",
     "lockedSince": "2026-05-29"
   },
@@ -1100,7 +1100,7 @@
     "lockedSince": "2026-05-15"
   },
   "glossary/information": {
-    "hash": "7ed3008f7c92185d",
+    "hash": "04d2dc689168ca3c",
     "revised": "2026-12-08",
     "lockedSince": "2026-05-17"
   },
@@ -1235,7 +1235,7 @@
     "lockedSince": "2026-05-27"
   },
   "glossary/representation": {
-    "hash": "aefa2021eedcba6d",
+    "hash": "6f711126adc05b26",
     "revised": "2026-12-08",
     "lockedSince": "2026-05-17"
   },
@@ -1255,7 +1255,7 @@
     "lockedSince": "2026-05-06"
   },
   "glossary/semiosis": {
-    "hash": "4ed815a67333d545",
+    "hash": "1009d3b070942d4c",
     "revised": "2026-12-08",
     "lockedSince": "2026-05-17"
   },
@@ -1385,8 +1385,8 @@
     "lockedSince": "2026-04-27"
   },
   "articles/aps-and-autonomy-theory": {
-    "hash": "b598dd408fd278a0",
-    "revised": "2026-12-01",
+    "hash": "50ff70ddbe3ef00c",
+    "revised": "2026-12-08",
     "lockedSince": "2026-04-27"
   },
   "articles/why-life-is-not-autopoiesis": {
@@ -1580,7 +1580,7 @@
     "lockedSince": "2026-07-05"
   },
   "articles/what-is-biological-significance": {
-    "hash": "ecfadeb85b663941",
+    "hash": "ed83e6277063a29e",
     "revised": "2026-12-08",
     "lockedSince": "2026-07-05"
   },
@@ -1625,8 +1625,8 @@
     "lockedSince": "2026-07-06"
   },
   "articles/meaning": {
-    "hash": "12f489e7e4f89a3a",
-    "revised": "2026-12-02",
+    "hash": "fa4e79fc5825e9da",
+    "revised": "2026-12-08",
     "lockedSince": "2026-07-08"
   },
   "articles/naturalising-life": {
@@ -1865,7 +1865,7 @@
     "lockedSince": "2026-08-04"
   },
   "articles/aps-and-biosemiotics": {
-    "hash": "df0102ce5c767b15",
+    "hash": "a6fdb6e2e4260f37",
     "revised": "2026-12-08",
     "lockedSince": "2026-08-07"
   },
@@ -1920,8 +1920,8 @@
     "lockedSince": "2026-04-27"
   },
   "articles/agency-as-the-defining-activity-of-life": {
-    "hash": "f1f587d85519192f",
-    "revised": "2026-12-01",
+    "hash": "670d92fc6d4f16b5",
+    "revised": "2026-12-08",
     "lockedSince": "2026-04-08"
   },
   "articles/what-is-biology-trying-to-explain": {
@@ -2100,8 +2100,8 @@
     "lockedSince": "2026-10-31"
   },
   "articles/five-perspectives-on-biological-explanation": {
-    "hash": "6976397cf65c3e5e",
-    "revised": "2026-12-01",
+    "hash": "aa89874c6bdf670d",
+    "revised": "2026-12-08",
     "lockedSince": "2026-11-12"
   },
   "articles/what-is-an-affordance": {

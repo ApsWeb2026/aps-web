@@ -81,7 +81,7 @@ This article clarifies the explanatory responsibilities of information within bi
 
 Its principal concern is the distinction between identifying an informational relationship and explaining its biological significance or functional contribution.
 
-The companion articles [What Is Biological Significance?](/articles/what-is-biological-significance/), [Meaning in Biology — An APS Clarification](/articles/meaning-in-biology-an-aps-clarification/), and [Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/) examine related but distinguishable explanatory questions.
+The companion articles [What Is Biological Significance?](/articles/what-is-biological-significance/), [Meaning in Biology — An APS Clarification](/articles/meaning-in-biology-an-aps-clarification/), and [Semiosis — How Differences Function as Signs in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/) examine related but distinguishable explanatory questions.
 
 The present article does not attempt to replace information-theoretic explanations with organisational terminology. It asks what informational accounts explain, which additional biological dependencies may be relevant, and what evidence would establish the explanatory contribution of an organisational account.
 
@@ -755,7 +755,7 @@ The distinctions examined here are developed or investigated further in:
 
 - What Is Biological Significance?
 - Evaluation: How Living Systems Modulate Activity Relative to Viability
-- Semiosis — How Differences Come to Matter in Living Systems
+- Semiosis — How Differences Function as Signs in Living Systems
 - What Is Meaning?
 - Meaning in Biology — An APS Clarification
 - Representation — When and Whether It Arises in Biological Systems

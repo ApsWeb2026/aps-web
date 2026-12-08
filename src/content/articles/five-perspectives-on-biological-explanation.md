@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonicalLockDate: 2026-11-12
 canonical: true
-revised: 2026-12-01
+revised: 2026-12-08
 cluster: methodology-and-explanation
 role: synthesis
 
@@ -602,7 +602,7 @@ The relationship between biological significance and meaning-making provides ano
 
 APS distinguishes the viability-relative significance of conditions from the further question of whether those conditions function within semiotic relations. Organisational approaches to biosemiotics may share much of the underlying account of self-maintenance while assigning a different explanatory status to interpretation and meaning.
 
-Determining whether these differences concern terminology, constitutive commitments, or empirically distinguishable biological claims requires further analysis. The distinction between evidence for semiotic organisation and evidence for additional explanatory gain is developed in [Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/).
+Determining whether these differences concern terminology, constitutive commitments, or empirically distinguishable biological claims requires further analysis. The distinction between evidence for semiotic organisation and evidence for additional explanatory gain is developed in [Semiosis — How Differences Function as Signs in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/).
 
 ### Empirical Disagreements
 

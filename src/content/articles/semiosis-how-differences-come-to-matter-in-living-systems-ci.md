@@ -1,6 +1,6 @@
 ---
 date: 2026-05-06
-title: "Semiosis — How Differences Come to Matter in Living Systems"
+title: "Semiosis — How Differences Function as Signs in Living Systems"
 slug: semiosis-how-differences-come-to-matter-in-living-systems
 type: article
 status: canonical
@@ -9,46 +9,45 @@ canonicalLockDate: 2026-05-29
 revised: 2026-12-08
 cluster: philosophy-of-biology
 role: core
+
 abstract: >
-  Semiosis concerns sign relations within living organisation. APS
-  distinguishes the biological significance of conditions relative to
-  viability from the evaluative activity through which living systems
-  respond to those conditions, and from the further possibility that
-  significant differences function as signs. Drawing upon classical
-  semiotics, contemporary biosemiotics, and the Leiden Declaration,
-  this article develops diagnostic considerations for attributing
-  semiotic organisation without presupposing representation, cognition,
-  or conscious interpretation. It distinguishes evidence for the
-  existence of semiotic relations from evidence that semiotic explanation
-  provides additional explanatory gain. Semiosis thereby becomes an
-  assessable biological phenomenon rather than a definitional requirement
-  of life or biological agency.
+  Living systems encounter differences that affect their viability,
+  regulate their activity, and sometimes function as signs. This
+  article investigates what distinguishes semiotic organisation
+  from other forms of causal and regulatory organisation. Drawing
+  upon classical semiotics, contemporary biosemiotics, autonomy
+  theory, and the Leiden Declaration, it examines the material
+  realisation of sign relations, the evidential importance of
+  misleading cues and semiotic failure, and the relationships
+  among significance, evaluation, information, meaning,
+  representation, and cognition. Six diagnostic considerations
+  provide resources for investigating semiotic attribution
+  without imposing universal defining criteria. APS distinguishes
+  evidence for the existence of semiotic organisation from
+  evidence that identifying a relation as semiotic provides
+  additional explanatory gain.
+
 keyPoints:
-  - Biological significance does not, by itself, establish semiotic interpretation.
-  - Semiosis concerns the organisation of differences that function as signs within living systems.
-  - Semiotic attribution requires evidence beyond causal sensitivity or information-bearing correlation alone.
-  - Semiosis does not necessarily entail representation, cognition, or conscious interpretation.
-  - Contemporary biosemiotics contains diverse accounts of regulation, interpretation, and meaning-making.
+  - Biological significance does not, by itself, establish semiosis.
+  - Semiosis concerns the organisation through which differences function as signs.
+  - Semiotic attribution requires evidence beyond causal responsiveness or information-bearing correlation alone.
+  - Sign relations must be materially realised within the organisation of activity.
+  - Semiosis need not entail representation, cognition, or conscious interpretation.
+  - Contextual dependence and semiotic failure can inform investigation of sign relations.
+  - Distinguishable explanatory responsibilities do not necessarily imply separable biological processes.
   - Evidence for semiotic organisation is distinct from evidence for additional explanatory gain.
-  - Agency, Process, and Scale organise investigation of semiotic dependencies without establishing their existence in advance.
+
 relatedGlossaryTerms:
+  - biological-agency
+  - biological-evaluation
+  - significance
   - semiosis
-  - evaluation
   - meaning
   - information
-  - representation
+  - communication
   - cognition
-  - normativity
-  - viability
-  - persistence
-  - biological-agency
-  - function
-  - adaptation
   - biological-organisation
-  - continuity
-  - temporality
-  - process
-  - scale
+
 relatedArticles:
   - what-is-biological-evaluation
   - function-and-normativity-why-biological-organisation-matters
@@ -69,7 +68,9 @@ relatedArticles:
   - aps-and-the-free-energy-principle
   - aps-and-biosemiotics
   - what-is-biological-significance
+  - semiosis-how-differences-come-to-matter-in-living-systems
   - comparative-explanatory-methodology-theoretical-biology
+
 references:
   - houser-kloesel-1992-essential-peirce-volume-1
   - uexkull-2010-foray-worlds-animals-humans
@@ -86,268 +87,238 @@ references:
   - anderson-et-al-2027-leiden-declaration
 ---
 
-**Where This Article Fits**
+***Where This Article Fits**
 
-*This Core article belongs to the *Philosophy of Biology* cluster and provides the principal conceptual and methodological treatment of semiosis within APS.*
+*This Core article belongs to the Philosophy of Biology cluster and provides the principal scholarly treatment of semiosis within APS. It investigates what distinguishes biological sign relations from other forms of causal and regulatory organisation, drawing upon classical semiotics, contemporary biosemiotics, and organisational approaches to living systems.*
 
-*Where the articles on Biological Evaluation and Biological Significance examine how conditions come to matter to living systems, this article asks when a biologically significant difference functions as a sign and what explanatory work is gained by identifying that relation as semiotic.*
+*It complements the articles on Biological Significance and Biological Evaluation by examining a distinct explanatory question: when does a difference function as a sign within living organisation? Its broader theoretical context is developed in [APS and Biosemiotics: Meaning, Significance, and Biological Organisation](/articles/aps-and-biosemiotics/).*
 
-*Where *APS and Biosemiotics: Meaning, Significance, and Biological Organisation* compares explanatory frameworks, the present article develops diagnostic considerations for assessing particular claims of semiotic organisation.*
-
-*It thereby establishes the conceptual distinctions required by the companion articles on information, communication, meaning, representation, and cognition.*
+**What matters to a living system need not function as a sign within it.**
 
 ## Introduction
 
-Living systems encounter innumerable differences in their surroundings and within their own organisation. Some have little consequence for their activity. Others alter conditions of continued functioning. Still others may function as signs through which activity is organised in relation to conditions beyond their immediate occurrence.
+A high temperature may damage living tissue. A rise in temperature may initiate protective physiological activity. An environmental cue associated with an approaching period of heat may induce protective activity before damaging temperatures occur. All three situations concern relationships between environmental conditions and living organisation, but they invite different kinds of explanation.
 
-What distinguishes these relations?
+In the first, the principal question concerns the consequences of temperature for biological viability. In the second, it concerns the organisation through which physiological activity is modulated in response to changing conditions. In the third, a further possibility arises: a difference may function within living organisation in relation to a condition other than its own immediate occurrence.
 
-The philosophical foundations of semiotics are particularly associated with Charles Sanders Peirce, whose account of signs emphasised relations among a sign, its object, and its interpretant (Houser & Kloesel 1992). Jakob von Uexküll's account of the *Umwelt* subsequently illuminated how environmental features acquire distinctive roles within the perceptual and practical worlds of organisms (von Uexküll 2010).
+When does such a relationship constitute semiosis?
 
-Contemporary biosemiotics extends these questions throughout biology, investigating how sign relations participate in cellular organisation, development, physiological regulation, communication, and behaviour (Hoffmeyer 1996, 2008; Barbieri 2008; Kull et al. 2009). Favareau (2010) provides a historical account of the development of this research tradition.
+This question lies at the intersection of semiotics, physiology, developmental biology, behavioural ecology, and philosophy of biology. It is particularly important because the language of signs, signals, information, interpretation, and meaning has become pervasive throughout the biological sciences. Molecular interactions are described as signalling, organisms as interpreting environmental cues, and developmental systems as responding to information. Such descriptions can illuminate important features of biological organisation, but they can also obscure differences between the phenomena being investigated.
 
-This extension presents an important explanatory problem. If semiosis is restricted to language, symbolic thought, or conscious interpretation, potentially important biological sign relations may be excluded in advance. If it is broadened until every biological response, causal dependency, or informational correlation counts as semiotic, its capacity to distinguish different forms of organisation becomes less clear.
+The challenge is to recognise the biological importance of sign relations without assuming that every causal interaction, regulatory response, or informational dependency is necessarily semiotic.
 
-APS approaches this problem by distinguishing biological significance from semiotic organisation.
+The Agency–Process–Scale (APS) framework approaches this problem by distinguishing the conditions that matter to living systems, the organisation through which living activity is modulated in relation to those conditions, and the possibility that differences function as signs. These distinctions are not intended to divide living activity into separate domains or successive stages. They identify explanatory questions that may concern closely integrated aspects of the same biological organisation.
+
+The resulting account treats semiosis as a phenomenon to be investigated rather than a property attributed to living systems by definition.
+
+## From Causal Relations to Sign Relations
+
+The philosophical foundations of semiotics are particularly associated with Charles Sanders Peirce. His account of signs emphasises a relationship among a sign, its object, and its interpretant (Houser & Kloesel 1992). The significance of this conception lies in its recognition that something does not function as a sign solely because of its intrinsic physical properties or its immediate causal effects. Its semiotic character depends upon the relation through which it signifies.
+
+A physical event can produce another event without either functioning as a sign. Heating a substance may alter its chemical properties, and a mechanical force may deform a structure. Such interactions can be investigated through their causal organisation without necessarily introducing semiotic concepts.
+
+Sign relations introduce a different explanatory concern. Something functions in relation to an object, condition, or possibility through an organisation in which that relationship has consequences. The sign is materially realised, but its role cannot be established merely by identifying its physical constitution.
+
+This distinction becomes particularly interesting in biology because living systems are not indifferent participants in physical interactions. Their organisation establishes conditions under which particular differences affect their continued functioning. Environmental and internal conditions can consequently acquire distinctive roles within physiological regulation, development, and behaviour.
+
+Jakob von Uexküll's account of the *Umwelt* illuminated this organism-relative character of biological relations (von Uexküll 2010). Organisms inhabiting the same physical surroundings may encounter very different practical and perceptual worlds because of differences in their organisation and capacities for activity. A feature that is consequential for one organism may be irrelevant to another.
+
+The concept of the *Umwelt* therefore provides an important bridge between the study of physical environments and the investigation of biologically organised relationships. It also raises a question that remains central to contemporary semiotic biology: does the organism-relative relevance of an environmental feature establish its semiotic character, or must further aspects of the relationship be demonstrated?
+
+APS distinguishes these questions. The biological relevance of a condition concerns its relationship to living organisation and viability. Whether that condition functions as a sign concerns the particular organisation through which it participates in activity in relation to something else.
+
+The distinction is not between physical causation and a separate, immaterial domain of signs. Biological sign relations must themselves be materially realised. The explanatory challenge is to identify the organisation through which causal interactions acquire sign-related roles.
+
+## The Biological Extension of Semiotics
+
+The extension of semiotic inquiry beyond human language represents one of the most consequential developments in the study of biological meaning. Biosemiotics investigates how sign relations participate in living activity, from molecular and cellular organisation to ecological interactions and human symbolic practices.
+
+Hoffmeyer (1996, 2008) develops an account in which sign processes occupy a central position in the organisation of life. Barbieri (2008) advances the stronger proposition that life is semiosis, while Kull et al. (2009) articulate a series of principles connecting semiotic inquiry with theoretical biology. Favareau (2010) situates these developments within the wider intellectual history of biosemiotics.
+
+These contributions challenge the assumption that signs and interpretation belong exclusively to language, conscious thought, or human culture. They invite investigation of the relational organisation of living activity without requiring that organisms possess human-like mental capacities.
+
+The biological extension of semiotics nevertheless introduces a difficulty concerning its explanatory scope. If semiosis is defined too narrowly, potentially important biological sign relations may be excluded in advance. If it is defined so broadly that every consequential biological interaction qualifies, the distinction between semiotic and other forms of organisation becomes less informative.
+
+This difficulty is not unique to biosemiotics. Similar questions arise when concepts such as cognition, information, agency, and representation are extended across the living world. The scientific usefulness of such extensions depends partly upon whether they clarify the organisation being investigated and partly upon whether their evidential requirements can be specified.
+
+Contemporary biosemiotics contains substantial resources for addressing these problems. Its different traditions assign varying explanatory roles to signs, codes, interpretation, organisation, and cognition. It would therefore be misleading to treat biosemiotics as a single theory committed to an undifferentiated conception of biological meaning.
+
+The question is not whether biological explanation should recognise signs. It is how particular sign relations are to be identified, how their organisation is to be explained, and what their identification contributes to understanding living activity.
+
+## Biological Significance and Semiotic Organisation
+
+Organisational approaches to biology provide a particularly useful context for investigating these questions. Autonomy theory examines how living systems establish and maintain the conditions of their own existence, thereby providing an organisational basis for distinguishing conditions that support or undermine their continued functioning (Moreno & Mossio 2015).
+
+APS shares this organisational emphasis. Its account of biological agency begins with the activity through which living organisation is maintained and re-established.
 
 **Biological agency is viability-oriented organisational activity** (Spencer 2026).
 
-Conditions matter biologically because they bear differently upon the viability of living systems. Biological Evaluation concerns the activity through which living systems modulate their organisation in relation to such conditions. Neither viability-relative significance nor evaluative activity alone establishes that a difference functions as a sign.
+The viability-relative consequences of environmental and internal conditions provide a material basis for biological significance. Nutrient availability, oxygen concentration, water potential, temperature, and tissue integrity can matter to living systems because of their consequences for continued functioning.
 
-Semiosis introduces a further explanatory question:
+Such significance does not depend upon the organism detecting, evaluating, or interpreting the relevant condition. A toxic substance can threaten an organism before its presence is detected, just as an internal deficiency can impair physiological activity before a compensatory response occurs.
 
-> **When does a biologically significant difference function as a sign within living organisation, and what explanatory work is gained by identifying that relation as semiotic?**
+Biological evaluation concerns the modulation of biological activity according to viability-relevant differences. It directs attention to the organisation through which living activity changes in relation to conditions that matter. Semiosis introduces the further question of whether a difference functions as a sign within that organisation.
 
-These are related but distinguishable questions. Establishing that a semiotic relation exists is not the same as demonstrating that a semiotic account provides additional explanatory gain.
+The three explanatory responsibilities can therefore be distinguished:
 
-[[box:aps-box-semiosis-is-operational]]
+- **Biological significance:** What matters to the living system relative to its viability?
+- **Biological evaluation:** How is biological activity modulated according to viability-relevant differences?
+- **Semiosis:** Whether and how does a difference function as a sign within living organisation?
 
-## Biological Significance Before Semiotic Commitment
+These distinctions do not imply that the corresponding phenomena occur independently or in a fixed order. The same biological activity may exhibit significance, evaluation, and semiotic organisation simultaneously. What differs is the explanatory question being asked and the evidence required to answer it.
 
-The APS account of biological significance begins with the organisation of living systems rather than with a prior commitment to semiosis.
+Consider a nutrient that contributes directly to cellular metabolism. Its biological significance can be established through its metabolic consequences. Regulatory activity associated with nutrient availability may establish biological evaluation. A semiotic interpretation would additionally investigate whether a particular difference functions within cellular organisation in relation to another condition, such as the availability of a resource or the prospect of its acquisition.
 
-Living systems maintain conditions of continued functioning through activities whose consequences differ according to their circumstances. Nutrient availability, temperature, water potential, oxygen concentration, and tissue integrity can all matter because of their consequences for viability.
+The presence of such a relation cannot be inferred merely from the fact that the nutrient matters or that cellular activity changes in response to it.
 
-The organisational grounding of such biological norms is also central to autonomy theory, which investigates how living systems establish and maintain the conditions of their own existence (Moreno & Mossio 2015).
+**Distinguishable explanatory responsibilities do not necessarily imply separable biological processes.**
 
-APS distinguishes three explanatory questions.
+This principle is essential to understanding the APS account. Its distinctions concern the intellectual and evidential work of biological explanation, not a proposed division of living organisation into independent components.
 
-- **Biological significance:** What consequences does a condition have for the viability of living organisation?
-- **Biological Evaluation:** How does the living system modulate activity in relation to conditions that bear upon its viability?
-- **Semiosis:** Does a difference function within living organisation as a sign in relation to another condition, object, possibility, or state of affairs?
+## How Sign Relations Are Materially Realised
 
-The distinction between significance and evaluation separates the consequences of conditions from the activity through which living systems respond to them. Biological Evaluation makes viability-relative differences operational within biological agency.
+A biological sign relation must be realised through the organisation and activity of the system concerned. Receptors, molecular interactions, physiological pathways, neural processes, and developmental structures may all contribute to such realisation. The presence of these mechanisms, however, does not independently establish their semiotic character.
 
-Neither question requires the prior attribution of semiotic interpretation.
+Suppose an environmental cue regularly accompanies a condition relevant to an organism's viability. The cue may initiate activity through an identifiable sensory and regulatory pathway. A semiotic account proposes that this pathway participates in an organised relationship through which the cue functions in relation to the associated condition.
 
-A nutrient concentration may influence microbial metabolism. Temperature may alter physiological regulation. A developmental condition may modify a cellular trajectory. These differences can be biologically significant because of their consequences for living organisation.
+Three aspects of the proposed relationship require consideration:
 
-Whether they also function as signs requires further investigation.
+- A materially identifiable sign-bearing state, event, or difference.
+- The condition, object, relationship, or possibility in relation to which it functions.
+- The organisation through which that relationship participates in biological activity.
 
-This is an explanatory distinction, not a proposed chronological sequence. Significance, evaluation, and semiosis may be realised together within the same biological activity. Their coexistence does not make their explanatory roles identical.
+This formulation draws upon the relational character of classical semiotics without claiming that every biological sign relation must realise an identical formal structure.
 
-[[box:aps-box-viability-grounds-evaluation]]
+The third aspect is especially important. A correlation between a cue and another condition may be statistically reliable, yet the relationship may have no demonstrated role within the organisation of the organism. Conversely, a cue may retain an established role even when its usual association with the relevant condition is temporarily disrupted.
 
+Deacon's (2011) investigation of constraints and absent conditions provides a wider philosophical context for understanding why biological organisation cannot always be adequately characterised by descriptions of immediately present physical properties. Living activity may depend upon relationships involving conditions that are absent, possible, or not yet realised.
 
-<div class="aps-diagram aps-diagram-large">
-  <a href="/assets/diagrams/philosophy-endogenous-normativity.png"
-     target="_blank" rel="noopener">
-    <img
-      src="/assets/diagrams/philosophy-endogenous-normativity.png"
-      alt="Endogenous normativity as an organisationally grounded distinction between conditions and activities that support or undermine biological viability"
-      loading="lazy"
-    />
-  </a>
-  <p class="aps-diagram-caption">
-    <strong>Endogenous Normativity in Biological Organisation.</strong>
-    Living organisation establishes real differences between
-    conditions and activities that support or undermine viability.
-    Biological significance concerns the relevance of such
-    conditions, while evaluation concerns the modulation of
-    activity relative to viability. The relationships illustrated
-    are conceptual rather than a universal causal or temporal
-    sequence. Biological normativity does not presuppose conscious
-    assessment, intention, or moral judgement.
-  </p>
-</div>
+This does not imply that absent conditions exercise physical causation independently of materially realised processes. Rather, the organisation of present activity may be intelligible only through relationships involving the conditions under which that activity has been established, maintained, or transformed.
 
+The same qualification applies to semiosis. A sign relation is not an alternative to physical causation. It identifies a relational feature of materially realised organisation whose explanatory importance must be established.
 
-## What Makes a Relation Semiotic?
+An additional distinction concerns the perspective of the scientific observer. A molecular concentration may provide a reliable indicator of disease to a researcher without functioning as a sign of disease within the organism. The investigator's ability to interpret a biological measurement does not establish that the biological system itself realises the corresponding sign relation.
 
-A sign is not adequately characterised simply as a difference that causes another difference.
+The task of semiotic investigation is therefore to distinguish relationships that are attributed by observers from those that are demonstrably organised within the activity of the system.
 
-Physical systems contain innumerable causal relations. Temperature alters pressure, light initiates chemical reactions, and molecular interactions change the states of other molecules. Such relations may also carry information in a statistical or causal sense.
+## Mimicry, Misleading Cues, and Semiotic Failure
 
-The semiotic question arises when a difference functions within an organised system in relation to something beyond its immediate occurrence.
+Biological mimicry offers an especially instructive context in which to investigate sign relations.
 
-Consider a biological signal whose occurrence is associated with a particular environmental condition. Its immediate effects may be explained through receptor activation and subsequent molecular interactions. A semiotic interpretation proposes that these interactions participate in an organised relation through which the system responds to what the signal indicates.
+In a familiar form of Batesian mimicry, a relatively harmless organism resembles another organism whose characteristics make it undesirable or dangerous to potential predators. The effectiveness of the resemblance depends not simply upon similarities between the organisms but upon the perceptual and behavioural organisation of the organisms encountering them.
 
-The proposed sign relation therefore involves three distinguishable elements:
+A predator may respond to a visible characteristic in a manner ordinarily appropriate to an unprofitable prey item, even when that characteristic is exhibited by a profitable one. The perceptible difference and the condition with which it is normally associated can therefore be distinguished.
 
-- a materially realised sign-bearing state or event;
-- the condition, object, relation, or possibility in relation to which it functions;
-- the organisation through which that relation influences biological activity.
+Maran (2017) examines mimicry through relationships among organisms, signs, and their interpreters. This approach directs attention towards the organisation of the interaction rather than treating resemblance as an isolated physical property. A resemblance becomes biologically consequential through the capacities and activities of the organisms for which it makes a difference.
 
-This formulation draws upon the relational character of classical semiotics without assuming that all biological sign relations must realise the same formal structure.
+The example is particularly valuable because it brings the possibility of semiotic failure into view. A difference may participate in activity that is ordinarily appropriate to one condition even when that condition is absent. The activity may be inappropriate relative to the circumstances without the sensory or physiological mechanisms themselves malfunctioning.
 
-It also does not imply that semiotic relations operate independently of physical causation. A biological sign relation must be materially implemented through the organisation and activity of the system.
+This distinguishes two forms of failure. A mechanism may fail because its components are damaged or because its operating conditions have been exceeded. A proposed sign relation may fail because activity is organised in relation to a condition that is not realised, even though the mechanisms implementing the response operate normally.
 
-The relevant distinction is between identifying the immediate causal effects of a state and identifying the wider organised relation through which those effects acquire a sign-related role.
+The distinction does not require attributing conscious deception, belief, or misrepresentation to the organisms involved. The evolutionary establishment of a resemblance need not involve an intention to deceive, and a predator's response need not depend upon a consciously entertained judgement about its prey.
 
-Neither should semiosis be inferred merely from the description supplied by a scientific observer. A molecular concentration may provide a researcher with a reliable indicator of disease without functioning as a sign of disease within the organism itself.
+Nor does the presence of mimicry automatically establish a particular semiotic explanation. Perceptual discrimination, learned associations, evolved response mechanisms, and other forms of regulatory organisation may account for the relevant activity. A semiotic interpretation must establish how the proposed sign relation is realised within these dependencies.
 
-The explanatory task is to establish whether the proposed sign relation is realised within the organisation of the biological system.
+This is why experimentally dissociated cues can be especially informative. In a hypothetical investigation, a cue ordinarily associated with a biologically relevant condition could be presented independently of that condition. The responses of the organism could then be examined alongside the organisation through which the cue acquires its role.
+
+Such an investigation might help distinguish direct responses to the relevant condition from activity mediated by a difference associated with it. Nevertheless, an inappropriate response would not, by itself, establish semiosis. The wider relational organisation would still require investigation.
+
+Semiotic failure is consequently a valuable diagnostic resource, not a universal defining property of signs. Its importance lies in helping investigators distinguish the operation of a proposed sign relation from the immediate causal consequences of the condition with which it is associated.
+
+## Investigating Semiotic Organisation
+
+The preceding discussion suggests that semiotic attribution requires more than the identification of responsiveness, biological relevance, or informational correlation. It requires an account of the organisation through which a difference functions as a sign.
+
+APS does not presently propose universal necessary and sufficient conditions for biological semiosis. Different semiotic theories disagree about the nature and scope of sign relations, and different biological systems may realise such relations through markedly different mechanisms.
+
+Nevertheless, six diagnostic considerations can help make semiotic claims more explicit and empirically assessable.
+
+### Material realisation
+
+A proposed sign must be materially identifiable within the organisation of the system. It may involve a molecular state, a perceptible characteristic, a physiological event, or a more distributed organisational relationship.
+
+The investigation should establish how the proposed sign participates in biological activity rather than merely identifying a feature that a scientific observer can interpret.
+
+### Relational specification
+
+The condition, object, possibility, or relationship in relation to which a proposed sign functions should be specified.
+
+It is insufficient to establish only that one event produces another. The semiotic claim concerns the organised relationship through which a difference acquires a sign-related role.
+
+### Organisational dependence
+
+The proposed sign relation should be investigated through the organisation that establishes, maintains, and modifies its role in activity.
+
+This includes identifying relevant sensory, physiological, developmental, behavioural, or other dependencies. Where a sign relation is proposed to contribute to biological regulation or agency, its contribution should be demonstrated rather than inferred from its designation as a sign.
+
+### Distinction from covariance alone
+
+Statistical dependence and causal correlation may provide important evidence concerning a proposed sign relation. They do not independently establish its semiotic character.
+
+The investigation must address how the association participates in the organisation of activity. A correlation that is informative to an observer may have no demonstrated sign-related role within the system.
+
+### Contextual dependence
+
+The role of a sign may depend upon physiological condition, developmental history, previous experience, environmental circumstances, or other aspects of organisation.
+
+Investigating these dependencies can reveal how the same material difference acquires different roles within differently organised systems or under changing conditions. Context sensitivity is informative, although it is not sufficient evidence of semiosis.
+
+### Successful and failed sign use
+
+Where applicable, investigators should examine whether successful and failed sign use can be distinguished relative to the condition or relationship concerned.
+
+Responses to misleading cues, experimentally dissociated signals, or altered contextual relationships may help identify the organisation through which a difference functions as a sign.
+
+The possibility of such failure does not establish representation or cognition, nor must every form of semiosis exhibit failure in an experimentally accessible form.
+
+These six considerations are complementary investigative resources. They are not a scoring system, a validated diagnostic instrument, or a compulsory checklist of defining properties.
+
+Their purpose is to clarify what is being attributed when a biological relation is described as semiotic and to identify evidence that could strengthen, qualify, or undermine that attribution.
 
 ## Contemporary Biosemiotics and the Leiden Declaration
 
-The Leiden Declaration places meaning-making at the centre of a contemporary programme for theoretical biology (Anderson et al. 2027).
+The Leiden Declaration provides a particularly valuable context for evaluating these diagnostic considerations. Its contributors place meaning-making at the centre of a proposed renewal of theoretical biology while drawing upon a wide range of intellectual traditions (Anderson et al. 2027).
 
-Its contributors investigate the relationships among biological organisation, semiosis, interpretation, agency, purpose, and cognition. Their shared commitment to the importance of meaning-making does not, however, imply agreement on every aspect of semiotic organisation.
+Several contributions illustrate why contemporary biosemiotics cannot be adequately characterised through a single conception of semiosis.
 
-Several contributions are particularly relevant to the present article.
+Favareau emphasises the relational and embodied character of meaning-making, connecting biological sign activity with the continuing interactions through which organisms negotiate their surroundings. Meling and Beyköylü ground sense-making in the self-producing organisation of living systems, bringing biosemiotic inquiry into close relationship with autonomy theory and enactivism.
 
-Favareau emphasises the relational character of biological sign activity, extending semiotic inquiry beyond linguistic and consciously interpretive phenomena.
+These contributions demonstrate that the organisational grounding of biological significance is not a distinctive achievement of APS alone. Some of the strongest contemporary formulations of biosemiotics already recognise the importance of self-maintaining organisation in establishing the conditions under which differences matter.
 
-Meling and Beyköylü ground sense-making in the self-producing organisation of living systems. Their account demonstrates the substantial conceptual proximity between some contemporary biosemiotic approaches and organisational theories of life.
+Sharov's distinction between elementary regulatory capacities and more developed forms of semiosis and cognition is similarly important. It demonstrates that biosemiotics contains its own resources for distinguishing different forms of organised activity rather than necessarily treating regulation, interpretation, and cognition as equivalent.
 
-Sharov distinguishes elementary forms of sign activity from more elaborate semiotic and cognitive organisation. Such distinctions illustrate that biosemiotics itself contains resources for differentiating regulation, sign relations, and representation.
+The more precise question separating APS from broader meaning-centred approaches concerns the evidential status of semiotic attribution. Does establishing the viability-relative organisation of activity also establish semiosis, or does the identification of a sign relation require further investigation?
 
-The relevant comparison is therefore not between an organisational APS framework and a biosemiotics that neglects organisation. Some biosemiotic accounts already make self-maintaining organisation central to their explanations of meaning-making.
+Different theoretical answers may reflect differences in terminology, explanatory objectives, or substantive commitments concerning biological organisation. These possibilities must be distinguished before competing accounts can be evaluated.
 
-Nor is the distinction between semiosis and cognition unique to APS.
+The wider comparison is developed in [APS and Biosemiotics: Meaning, Significance, and Biological Organisation](/articles/aps-and-biosemiotics/). Its importance here lies in demonstrating that the investigation of semiotic organisation should proceed through engagement with the strongest available scholarly alternatives.
 
-The more specific APS question is whether viability-relative significance necessarily warrants a semiotic interpretation, or whether semiotic organisation identifies a further relation whose presence must be established in particular biological cases.
+## Semiosis, Meaning, and Information
 
-Biosemiotic theories may employ broader concepts of signs, interpretation, and meaning than those adopted here. Such differences should be recognised explicitly rather than treated as evidence that one approach has already established explanatory superiority.
+The relationships among signs, information, and meaning are central to semiotic inquiry. Their close association is understandable because a sign-bearing difference may convey information, participate in interpretation, and contribute to the organisation of meaningful activity.
 
-The broader comparison is developed in [APS and Biosemiotics: Meaning, Significance, and Biological Organisation](/articles/aps-and-biosemiotics/).
+Nevertheless, these concepts do not necessarily perform identical explanatory work.
 
-The present article concentrates on the evidential considerations through which claims of semiotic organisation can be investigated.
+Information can concern statistical dependence, uncertainty reduction, causal covariance, coding structure, or signal transmission. Such relationships may be identified without establishing that the relevant differences function as signs within a living system.
 
-## Diagnostic Considerations for Semiosis
+A molecular state may provide information about another condition because the two are reliably correlated. Whether that state also functions as a sign depends upon the organisation through which the relationship participates in biological activity. The informational and semiotic descriptions may concern the same material dependency while identifying different aspects of its organisation.
 
-APS does not presently propose universal necessary and sufficient conditions for biological semiosis. Different semiotic theories disagree about the scope and structure of sign relations, and different biological systems may realise them in different ways.
+Meaning introduces a further difficulty because its relationship with semiosis varies among theoretical traditions. In many biosemiotic accounts, meaning is intrinsic to sign activity. Hoffmeyer's (1996, 2008) treatment of biological signs and Thompson's (2007) enactive account of sense-making illustrate the close relationships that can be established among living organisation, significance, interpretation, and meaning.
 
-Nevertheless, several diagnostic considerations can strengthen or weaken a proposed semiotic attribution.
+APS uses meaning in a differentiated explanatory sense: the interpretive organisation of biological significance.
 
-### 1. Material realisation
+This formulation should not be understood as a claim that classical or contemporary semiotics neglects interpretation. Peircean semiosis already involves an interpretant, and many biosemiotic accounts understand interpretation as constitutive of sign relations.
 
-A materially identifiable sign-bearing state, event, or relation can be specified.
+The APS distinction instead directs attention to the explanatory commitments involved in particular attributions of meaning. Identifying a sign relation does not automatically establish every richer form of interpretive organisation that might be associated with it.
 
-The proposed sign must participate in the organisation of the biological system rather than existing only as an interpretive device employed by an observer.
+The extent to which semiosis and meaning coincide therefore depends partly upon how interpretation is understood and partly upon the organisation being investigated.
 
-### 2. Relational specification
+Biological significance concerns what matters relative to viability. Biological evaluation concerns the modulation of activity according to viability-relevant differences. Semiosis concerns the organisation through which differences function as signs. Meaning concerns the interpretive organisation of significance.
 
-The sign functions in relation to an identifiable condition, object, possibility, or state of affairs.
-
-It is insufficient merely to show that one physical event causes another. The proposed relation must specify what the sign functions in relation to within the organisation of the system.
-
-### 3. Organisational dependence
-
-The proposed sign relation makes a difference to the activity of the biological system.
-
-Evidence should establish how the relation is realised through the organisation of the system and how it contributes to the modulation of activity.
-
-### 4. Distinction from covariance alone
-
-The evidence supports more than a statistical association or causal correlation between the proposed sign and another condition.
-
-Correlation may contribute to the establishment of a sign relation, but correlation alone does not establish how that relation functions within living organisation.
-
-### 5. Contextual dependence
-
-The role of the proposed sign can depend upon physiological condition, developmental history, environmental context, learning, or other aspects of biological organisation.
-
-Context sensitivity is not sufficient evidence of semiosis. It can nevertheless help establish how the role of a sign depends upon the organisation in which it participates.
-
-### 6. Successful and failed sign-use
-
-Where applicable, successful and failed sign-use can be distinguished relative to the condition or relation in question.
-
-A system may respond to a cue when the condition normally associated with that cue is absent. Such cases can help distinguish the operation of a proposed sign relation from the direct effects of the condition itself.
-
-These six considerations are diagnostic resources rather than a scoring system or a fixed checklist of defining properties.
-
-No single consideration automatically establishes semiosis, and APS does not claim that every biological sign relation must exhibit all six in the same form.
-
-Their purpose is to make semiotic attributions explicit, materially grounded, and open to empirical assessment.
-
-A proposed semiotic relation should identify what functions as a sign, what it functions in relation to, how that relation is materially implemented, and what evidence establishes its role within living organisation.
-
-## Semiotic Failure and Misinterpretation
-
-Failure can provide particularly informative evidence about the organisation of sign relations.
-
-A causal mechanism can fail because its components are damaged or because conditions fall outside its operating range. Semiotic failure raises a further possibility: activity may be organised inappropriately relative to the condition that a sign normally indicates.
-
-Consider an environmental cue that ordinarily accompanies a biologically important condition. If the cue occurs when that condition is absent, a living system may nevertheless initiate activity normally appropriate to it.
-
-The cue and the indicated condition can then be investigated separately.
-
-Biological mimicry provides a particularly instructive domain for examining such relations. The responses of organisms to mimetic features can depend upon relations between perceptible characteristics, the conditions with which those characteristics are ordinarily associated, and the organisation of the responding system (Maran 2017).
-
-However, neither mimicry nor an inappropriate response automatically establishes semiosis. Alternative explanations may identify the relevant dependencies through perceptual discrimination, learned associations, evolved response mechanisms, or other forms of regulation.
-
-The question is whether the evidence supports an identifiable sign relation within that organisation.
-
-Semiotic failure should also be distinguished from misrepresentation in the stronger cognitive sense. A sign relation may fail without the system possessing a content-bearing model or representation of the condition concerned.
-
-The possibility of failure is therefore an informative diagnostic consideration, not a universal defining requirement of semiosis.
-
-## Semiosis and Explanatory Gain
-
-The preceding considerations concern evidence for semiotic organisation.
-
-A further question concerns the explanatory contribution of identifying a relation as semiotic.
-
-**Evidence that a biological relation is semiotic and evidence that semiotic explanation provides additional explanatory gain are distinct evidential achievements.**
-
-A genuine sign relation may already be adequately explained within a comprehensive mechanistic, developmental, behavioural, evolutionary, or organisational account.
-
-Conversely, a semiotic analysis may identify a dependency, distinction, or consequence that an existing explanation has not adequately captured.
-
-Neither outcome can be inferred from the presence of semiotic terminology alone.
-
-Comparative assessment therefore requires:
-
-- specification of the biological phenomenon to be explained;
-- identification of the proposed semiotic dependency;
-- selection of the strongest relevant alternative explanation;
-- comparison of the material dependencies identified by the respective accounts;
-- and assessment of whether the semiotic account identifies an additional explanatory contribution or a discriminating consequence.
-
-The comparison must be made against a strong alternative rather than against an artificially restricted description of local causal interactions.
-
-Mechanistic explanations can incorporate contextual dependence, feedback, historical influences, relational organisation, and dependencies distributed across spatial and temporal extents. Their explanatory resources should not be underestimated merely because they do not employ semiotic terminology.
-
-Several outcomes are possible. A semiotic account may identify an additional dependency, complement an existing explanation, reorganise established knowledge without adding a dependency, or provide no demonstrated explanatory gain for the specified phenomenon.
-
-A finding of no additional explanatory gain does not establish that the relation is non-semiotic, nor does it establish the general inferiority of semiotic explanation.
-
-The distinction is methodological: the existence of a relation and the comparative value of a way of explaining it must be assessed separately.
-
-This approach follows the principles developed in [Comparative Explanatory Methodology in Theoretical Biology](/articles/comparative-explanatory-methodology-theoretical-biology/).
-
-## Semiosis and Biological Significance
-
-Semiosis, where it occurs within living organisation, participates in relations that matter to the activity of the system.
-
-This does not mean that semiosis is the universal source of biological significance.
-
-A condition can have consequences for viability without functioning as a sign. A living system can also modulate activity in relation to that condition without the available evidence establishing a specifically semiotic dependency.
-
-Where semiosis is present, however, a significant difference can organise activity in relation to another condition or possibility.
-
-The same physical difference may consequently participate in different sign relations according to the organisation of the system. Its role may change with physiological state, developmental history, environmental circumstances, or previous activity.
-
-The relational character of biological significance and semiosis should not obscure their distinction.
-
-Biological significance concerns what matters relative to viability. Semiosis concerns whether and how a difference functions as a sign within that organisation.
-
+These formulations identify distinguishable questions without implying that biological activity must pass through a succession of stages from significance to evaluation, semiosis, and meaning.
 
 <div class="aps-diagram aps-diagram-large">
-  <a href="/assets/diagrams/philosophy-semiosis.png"
-     target="_blank" rel="noopener">
+  <a href="/assets/diagrams/philosophy-semiosis.png" target="_blank" rel="noopener">
     <img
       src="/assets/diagrams/philosophy-semiosis.png"
       alt="Significance, evaluation, semiosis, and meaning as distinct but potentially interrelated explanatory responsibilities within living organisation"
@@ -356,277 +327,172 @@ Biological significance concerns what matters relative to viability. Semiosis co
   </a>
   <p class="aps-diagram-caption">
     <strong>Significance, Evaluation, Semiosis, and Meaning in APS.</strong>
-    Significance concerns what matters relative to viability;
-    evaluation concerns the modulation of activity relative to
-    viability; semiosis concerns the organisation through which
-    differences function as signs; and meaning concerns the
-    interpretive organisation of significance. These concepts
-    address distinct but potentially interrelated explanatory
-    questions. Their relationships require appropriate evidence
-    and do not constitute a universal causal, developmental,
-    or evolutionary sequence.
+    These concepts identify distinguishable explanatory responsibilities
+    that may concern closely integrated aspects of living organisation.
+    Their relationships require appropriate evidence and do not constitute
+    a universal causal, developmental, or evolutionary sequence.
+    Click image to enlarge.
   </p>
 </div>
 
+## Representation and the Boundaries of Cognition
 
-## Semiosis, Meaning, and Information
+The biological extension of semiotics becomes especially consequential when sign relations are treated as evidence of representation or cognition.
 
-The relationships among semiosis, meaning, and information have been central to semiotic and biosemiotic inquiry.
+A sign may function in relation to a condition that is absent, distant, or anticipated. Such a relationship can organise activity in ways that are not adequately characterised solely through the immediate occurrence of the sign-bearing difference.
 
-Hoffmeyer (1996, 2008) investigates the significance of sign processes and meaning within living systems, while Deacon (2011) develops an account of how constraint, absence, and purposive organisation contribute to the emergence of phenomena that cannot be characterised solely through their immediate physical properties.
+It does not follow, however, that the system possesses a representation of the relevant condition.
 
-APS distinguishes the explanatory responsibilities of these concepts without denying their possible integration.
+Representation introduces more specific explanatory commitments concerning whether a materially realised state or organisation functions as a content-bearing stand-in or model. These commitments require evidence appropriate to the particular conception of representation being employed.
 
-### Meaning
+The distinction is especially important in cases of misleading cues. As the discussion of mimicry illustrates, a sign-related response may be inappropriate relative to the circumstances without the responding organism necessarily possessing a representation that can be characterised as false.
 
-Many biosemiotic accounts understand meaning as intrinsic to sign activity. Enactive approaches similarly investigate the emergence of sense-making through the organisation of living systems (Thompson 2007).
+Semiotic failure and misrepresentation are therefore not interchangeable concepts.
 
-APS uses meaning in a more differentiated explanatory sense.
+Similar considerations apply to cognition. Enactive approaches investigate cognition through the organisation of living activity rather than restricting it to internal symbolic computation (Thompson 2007). Such approaches have significantly broadened the investigation of cognitive phenomena, but they also raise questions concerning the relationship between elementary living activity and more differentiated cognitive capacities.
 
-Biological significance concerns what matters to living organisation. Semiosis concerns sign-relational organisation. Meaning concerns the interpretive organisation of what matters.
+APS distinguishes biological agency from cognition. Its account of cognition concerns the organisation of biological significance across time, with the attribution of cognition requiring further evidence concerning the integration and flexible modulation of activity across viability-relevant possibilities.
 
-These relations may overlap substantially. Their distinction does not imply that meaning is restricted to language, conscious reflection, or human cognition.
+Semiotic relations may contribute to this organisation. A cue associated with previous circumstances, for example, may participate in activity that is sensitive to changing possibilities. Nevertheless, the identification of a sign relation does not independently establish the wider temporal and organisational dependencies relevant to cognition.
 
-It does, however, prevent the attribution of biological significance or semiosis from automatically establishing the richer forms of interpretive organisation investigated in the APS treatments of meaning and cognition.
+Nor should the converse dependency be assumed. Cognitive activity may involve learned dispositions, integrated sensorimotor organisation, or other forms of flexible activity whose explanation does not necessarily require a distinct semiotic account.
 
-The differences between these formulations and broader biosemiotic uses of meaning should be made explicit when comparing explanations.
+The relationships among semiosis, representation, and cognition must therefore be investigated rather than derived from an assumed hierarchy of increasingly complex biological capacities.
 
-[[box:aps-box-meaning-develops-from-evaluative-significance]]
+This approach preserves the possibility of substantial overlap among these phenomena while maintaining the evidential distinctions necessary for their scientific investigation.
 
-### Information
+## Semiotic Organisation Across Biological Scales
 
-Informational relations can be established through statistical dependence, causal covariance, coding structure, signal transmission, or uncertainty reduction.
+Sign relations may participate in living organisation across diverse spatial and temporal extents. Molecular recognition, physiological coordination, developmental activity, behavioural interaction, and ecological relationships can all provide contexts for semiotic investigation.
 
-Such relations do not automatically constitute semiosis.
+The diversity of these contexts makes it particularly important to specify the organisation within which a proposed sign relation functions. A molecular signal may contribute to coordination among cells, while an environmental cue may organise the behaviour of an organism in relation to another organism or a changing environmental condition.
 
-An information-bearing state may participate in a sign relation where its role within living organisation depends upon the condition or relation it indicates. Alternatively, an informational description may adequately characterise the relevant phenomenon without semiotic commitment.
+The existence of these relationships does not automatically establish that every organisational entity involved is itself a semiotic agent.
 
-The presence of a sign relation also does not require that every aspect of its organisation be best explained through informational concepts.
+An environmental feature may function as a sign for an organism without the ecosystem thereby becoming a sign-interpreting system. Evolutionary history may help explain how a sign relation became established without requiring that an evolutionary lineage itself engage in semiosis.
 
-Information and semiosis may therefore describe different aspects of the same materially realised dependency.
+Such distinctions are consistent with the wider APS treatment of Scale. The explanatory extent required by an investigation depends upon the phenomenon and its materially realised dependencies, not upon a presumption that explanation must proceed through a universal hierarchy of biological levels.
 
-Their explanatory relationship must be established for the phenomenon under investigation rather than derived from a universal conceptual sequence.
+The APS projections of Agency, Process, and Scale provide complementary perspectives on these dependencies.
 
-## Semiosis, Representation, and Cognition
+Agency directs attention to the activity in which a proposed sign relation participates and its consequences for living organisation. Process concerns how the relationship is established, maintained, modified, or lost through time. Scale concerns the spatial and temporal extents across which the relevant dependencies are materially organised.
 
-Semiosis does not automatically establish either representation or cognition.
+Together, these projections help clarify the organisation of semiotic activity without establishing its existence in advance.
 
-### Representation
+Their importance becomes especially apparent when semiosis is investigated in relation to organised persistence. A cue may initiate activity appropriate to an impending environmental condition; a developmental signal may contribute to coordination during a transition; a behavioural sign may organise interactions that affect continued functioning.
 
-A semiotic attribution identifies a difference that functions as a sign in relation to another condition, object, or possibility.
+Where such relationships are materially realised and contribute to maintaining or re-establishing the conditions of living organisation, semiosis can form part of an explanation of organised persistence.
 
-A representational attribution introduces a more specific question: whether a materially realised state or organisation functions as a content-bearing stand-in or model in a way that contributes to the explanation of biological activity.
+This is a conditional explanatory claim. It does not establish that organised persistence universally depends upon semiosis or that every dependency contributing to persistence is semiotic.
 
-Some sign relations may satisfy stronger representational criteria. Others may be adequately characterised through signalling, regulation, or sign-relational organisation without requiring representational commitment.
+The contribution of a particular sign relation must be investigated through the organisation of the system concerned.
 
-The distinction is particularly important when a sign relation concerns conditions that are absent, distant, or anticipated. Responsiveness to a cue associated with such conditions does not by itself establish that the system possesses a representation of them.
+## Biological and Artificial Semiosis
 
-The relevant criteria are developed in *Representation — When and Whether It Arises in Biological Systems*.
+Artificial systems provide a useful context for examining the scope of semiotic concepts.
 
-### Cognition
+Machines can detect differences, transmit signals, classify inputs, manipulate symbols, and modify their activity according to internal and external conditions. Depending upon the conception of semiosis being employed, some artificial systems may satisfy criteria for sign-related organisation.
 
-APS distinguishes biological agency from cognition.
+The possibility of artificial semiosis should not be excluded merely because the systems concerned are artificial. Nor should it be established solely through the presence of information processing, symbol manipulation, or interpretation supplied by human observers.
 
-The organisation of biological significance across time is relevant to cognition, but temporal organisation alone is insufficient to establish it. The APS cognition boundary requires further evidence concerning the integration and flexible modulation of activity across viability-relevant possibilities.
+The APS account distinguishes the general question of whether a system realises sign relations from the more specific question of whether those relations participate in viability-oriented living organisation.
 
-Semiotic relations may contribute to this organisation through the use of cues associated with remembered conditions, anticipated possibilities, or changing environmental circumstances.
+This distinction is important because the attribution of a particular organisational capacity does not necessarily establish the presence of biological agency. A system may exhibit sophisticated signal processing or representational activity without satisfying the organisational conditions associated with life.
 
-Nevertheless, semiosis is not sufficient evidence of cognition.
+Conversely, the artificial origin of a system would not, by itself, establish that it cannot realise living organisation. The relevant questions concern its materially realised organisation and activity.
 
-Nor does APS assume that every cognitive phenomenon requires a distinct semiotic explanation. Learned dispositions, integrated sensorimotor organisation, and other forms of flexible activity may be investigated without presupposing sign-relational organisation.
+The investigation of artificial systems therefore reinforces a more general methodological principle: the attribution of semiosis should depend upon evidence for the proposed sign relation, while its characterisation as biological requires additional attention to the organisation within which that relation occurs.
 
-The relationship between semiosis and cognition is consequently an empirical and explanatory question rather than a definitional necessity.
+## When Does Semiotic Explanation Add Value?
 
-<div class="aps-diagram">
+Establishing the existence of a sign relation is an important scientific achievement. It does not, however, independently establish that a semiotic explanation provides additional explanatory gain relative to another account of the same phenomenon.
 
-  <a href="/assets/diagrams/cognition-visual.png" target="_blank" rel="noopener">
-    <img
-      src="/assets/diagrams/cognition-visual.png"
-      alt="Semiosis and cognition within APS"
-      loading="lazy"
-    />
-  </a>
+This distinction is particularly important when evaluating the contributions of biosemiotics to contemporary biology.
 
-  <p class="aps-diagram-caption">
-    <strong>Semiosis and Cognition.</strong>
-    Semiotic relations may contribute to the temporal integration and flexible modulation of biological activity. Their presence does not, by itself, establish cognition, and APS does not assume that every cognitive phenomenon requires semiotic explanation.
-  </p>
+A mechanistic explanation may already identify the sensory, physiological, developmental, and behavioural dependencies through which a proposed sign relation operates. An evolutionary explanation may account for the establishment and maintenance of the relationship, while an organisational account may explain its role in the continued functioning of the system.
 
-</div>
+The fact that these explanations do not employ semiotic terminology does not establish that they overlook the relevant dependencies.
 
-## Semiosis Within Agency, Process, and Scale
+Conversely, a semiotic investigation may identify a relational feature that has not been adequately recognised within an existing account. It may clarify how the role of a difference depends upon its relationship to another condition, identify previously neglected forms of contextual dependence, or reveal consequences associated with the disruption of an established sign relation.
 
-Agency, Process, and Scale are analytic projections of one living organisation. They provide complementary questions through which proposed semiotic dependencies can be investigated.
+The scientific contribution must be assessed in relation to the particular phenomenon and the strongest relevant alternative explanation.
 
-They do not establish the presence of semiosis in advance.
+**Evidence that a biological relation is semiotic and evidence that semiotic explanation provides additional explanatory gain are distinct evidential achievements.**
 
-### Agency: What Difference Does the Sign Relation Make?
+Comparative investigation should therefore specify the phenomenon to be explained, identify the proposed semiotic dependency, and establish what is already accounted for by the strongest relevant comparator. The investigation can then assess whether the semiotic account identifies an additional dependency, distinction, or discriminating consequence.
 
-Biological agency is viability-oriented organisational activity.
+The comparison must not be made against an artificially restricted conception of mechanistic explanation. Contemporary mechanistic accounts can incorporate contextual dependence, feedback, developmental history, relational organisation, and dependencies distributed across spatial and temporal extents.
 
-Where semiosis occurs, a sign relation may contribute to agency by organising activity in relation to conditions beyond the immediate occurrence of the sign.
+The same standard applies to APS. Identifying a phenomenon through the language of Agency, Process, and Scale does not establish that APS contributes explanatory resources absent from existing biological theory.
 
-The Agency projection directs attention to the activity in which the relation participates, its consequences for the organisation of the system, and its relationship to conditions of viability.
+Three broad comparative outcomes are possible. An investigation may establish an additional explanatory contribution; it may identify complementarity, conceptual transfer, or a difference in explanatory target; or it may conclude that no additional explanatory gain has been demonstrated.
 
-It does not imply that agency requires semiosis, conscious interpretation, or represented goals.
+The last outcome does not establish that the proposed relation is non-semiotic. Nor does it establish the general inferiority of semiotic explanation. It provides a bounded conclusion concerning the explanatory target and alternatives examined.
 
-### Process: How Is the Relation Maintained and Transformed?
+This comparative discipline is developed more fully in [Comparative Explanatory Methodology in Theoretical Biology](/articles/comparative-explanatory-methodology-theoretical-biology/).
 
-Semiotic relations, where present, are dynamically realised.
-
-The role of a sign may change with development, learning, physiological condition, environmental circumstances, or previous activity. A state that functions as a sign under one condition may cease to do so under another.
-
-The Process projection directs attention to how such relations are established, maintained, modified, and lost through time.
-
-Developmental and behavioural context sensitivity can help identify the organisation through which a proposed sign relation functions. Such sensitivity is not, by itself, evidence of semiosis.
-
-### Scale: Where Is the Relation Materially Organised?
-
-Semiotic dependencies may involve relations distributed across different spatial and temporal extents.
-
-A proposed sign relation may participate in cellular signalling, physiological coordination, developmental organisation, behaviour, or organism–environment interaction.
-
-The Scale projection asks where the relevant dependencies are materially implemented and how relations across different extents contribute to their operation.
-
-It does not assume a universal hierarchy of semiotic levels.
-
-An environmental condition may function as a sign for an organism without the ecosystem itself thereby becoming a semiotic agent. Evolutionary history may help explain the establishment of a sign relation without making an evolutionary lineage a sign-interpreting system.
-
-Such broader attributions require their own organisational and empirical justification.
-
-Together, the three APS projections help organise investigation of semiotic dependencies without substituting conceptual architecture for evidence.
-
-## Semiosis and Organised Persistence
-
-Organised persistence concerns continuity through change.
-
-Living systems maintain such continuity through viability-oriented, constraint-closed organisation. Some of the dependencies contributing to that continuity may involve sign relations.
-
-A cue may initiate activity appropriate to an impending condition. A developmental signal may coordinate a transition. A behavioural sign may organise activity in relation to another organism.
-
-Where these relations are materially implemented and contribute to maintaining or re-establishing conditions of continued functioning, semiosis can form part of an explanation of organised persistence.
-
-This is a conditional dependency claim.
-
-It does not establish that all organised persistence requires semiosis, nor that every relation contributing to persistence is semiotic.
-
-Many dependencies relevant to persistence may be adequately explained through physiological, developmental, ecological, evolutionary, or other accounts without requiring a distinct semiotic description.
-
-The contribution of semiosis to organised persistence must therefore be established through investigation of the particular biological organisation concerned.
-
-## Semiosis and Artificial Systems
-
-Artificial systems help clarify the distinction between sign processing and biological semiosis.
-
-Machines can detect differences, transmit signals, classify inputs, manipulate symbols, and maintain internal states. Some may also satisfy particular criteria for representation or artificial semiosis.
-
-None of these capacities alone establishes biological semiosis.
-
-The relevant APS question is whether a proposed sign relation participates in viability-oriented living organisation.
-
-This distinguishes biological semiosis from broader questions about the possibility of semiotic organisation in artificial systems.
-
-APS does not rule out artificial semiosis merely because a system is artificial. Nor does it infer semiosis solely from information processing, symbol manipulation, or the interpretation supplied by a human observer.
-
-Such attributions require appropriate organisational criteria and evidence.
-
-## Why Semiosis Matters
-
-Semiotic inquiry directs attention to relations through which biological activity may be organised in relation to conditions beyond the immediate occurrence of a signal, cue, or other significant difference.
-
-Its value lies in making these relations available for investigation.
-
-Biosemiotics has developed substantial conceptual resources for investigating sign activity, biological interpretation, communication, contextual dependence, and meaning-making. The Leiden Declaration demonstrates the continuing importance of these questions within contemporary theoretical biology.
-
-APS engages this research by distinguishing the organisational conditions through which differences matter from the particular relations through which some differences may function as signs.
-
-The distinction enables several questions to remain open.
-
-Is the proposed sign relation materially realised? Does it contribute to regulation, development, behaviour, or organised persistence? Does it involve representation or cognition? Does identifying the relation as semiotic add explanatory work beyond the strongest relevant alternative?
-
-These questions cannot be answered by conceptual architecture alone.
-
-<div class="aps-diagram">
-
-  <a href="/assets/diagrams/philosophy-clarification-map.png" target="_blank" rel="noopener">
-    <img
-      src="/assets/diagrams/philosophy-clarification-map.png"
-      alt="APS clarification map"
-      loading="lazy"
-    />
-  </a>
-
-  <p class="aps-diagram-caption">
-    <strong>Semiosis Within APS.</strong>
-    Biological significance, evaluation, semiosis, information, meaning, representation, and cognition identify distinguishable explanatory relations. Their connections must be established through investigation rather than inferred from a compulsory conceptual sequence.
-  </p>
-
-</div>
+Its importance for semiotic biology lies in preserving the distinction between recognising an aspect of biological organisation and demonstrating the scientific contribution of a particular way of explaining it.
 
 ## Conclusion
 
-Biological significance does not, by itself, establish semiotic interpretation.
+The investigation of semiosis directs attention towards relationships through which living activity may be organised in relation to conditions, objects, or possibilities beyond the immediate occurrence of a difference.
 
-Conditions matter to living systems because they bear differently upon viability. Biological Evaluation makes these differences operational within biological agency.
+Classical semiotics, Uexküll's investigation of organism-relative worlds, and contemporary biosemiotics have established substantial intellectual resources for understanding these relationships. Their contributions are particularly important because they challenge the restriction of signs and interpretation to language, conscious experience, and human symbolic activity.
 
-Semiosis concerns the further possibility that a significant difference functions within living organisation as a sign in relation to another condition, object, possibility, or state of affairs.
+The biological extension of semiotics nevertheless requires care. The viability-relative consequences of a condition, the modulation of biological activity in relation to it, and the organisation through which a difference functions as a sign identify distinguishable explanatory responsibilities.
 
-Establishing such a relation requires evidence beyond causal sensitivity, information-bearing correlation, or viability-relative significance alone. It does not necessarily require representation, cognition, or conscious interpretation.
+Their distinction does not deny their possible integration within living organisation. It clarifies what must be established when particular biological capacities or relationships are attributed.
 
-The existence of semiotic organisation must also be distinguished from the comparative explanatory contribution of identifying it as semiotic. A genuine sign relation may already be adequately explained within another explanatory framework.
+The APS account consequently treats semiosis neither as an indispensable definitional property of life nor as a phenomenon that can be eliminated from biological explanation. Sign relations may contribute substantially to regulation, development, communication, cognition, and organised persistence. Their presence and explanatory contribution must be established through investigation.
 
-APS therefore neither universalises nor eliminates semiosis. It treats semiotic organisation as an assessable biological phenomenon whose presence, material implementation, and explanatory contribution must be established through investigation.
+The diagnostic considerations developed here provide resources for that investigation. They direct attention towards material realisation, relational organisation, contextual dependence, and the possibility of semiotic failure without imposing a universal model of sign activity.
 
-This provides a basis for constructive engagement with contemporary biosemiotics while preserving the distinct explanatory responsibilities of biological significance, evaluation, information, meaning, representation, and cognition.
+The wider scientific challenge is to determine when semiotic inquiry identifies organisational dependencies that would otherwise remain inadequately understood. Meeting that challenge requires constructive engagement with existing biological explanations and a willingness to recognise both additional contributions and findings of explanatory equivalence.
+
+**What matters to a living system need not function as a sign within it.**
+
+Recognising this distinction allows the biological significance of conditions and the semiotic organisation of activity to be investigated in their own right, while leaving their relationships open to empirical and theoretical discovery.
 
 ## Explanatory Architecture
 
 ### Central Question
 
-When does a biologically significant difference function as a sign within living organisation, and under what conditions does semiotic explanation provide additional explanatory gain?
+When does a difference function as a sign within living organisation, and what explanatory contribution is established by identifying that relationship as semiotic?
 
 ### Architectural Role
 
-This Core article establishes the APS account of semiosis as a possible form of sign-relational organisation within living systems.
-
-It distinguishes the viability-relative significance of conditions, the evaluative activity through which living systems respond to those conditions, and the further possibility that significant differences function as signs.
-
-It also distinguishes evidence for the existence of semiotic organisation from evidence for its additional explanatory contribution.
+This Core article provides the principal APS treatment of semiosis. It distinguishes sign-relational organisation from biological significance, biological evaluation, causal responsiveness, and informational correlation while examining the evidential requirements of semiotic attribution.
 
 ### Preceding Explanatory Dependencies
 
-The account developed here draws upon the APS treatments of life, biological agency, viability, biological evaluation, biological significance, function, normativity, and organised persistence.
+The account draws upon the APS treatments of life, biological agency, viability, biological organisation, significance, biological evaluation, function, normativity, and organised persistence.
 
-These provide the organisational context within which semiotic relations can be investigated. They do not constitute a compulsory temporal, evolutionary, or conceptual sequence.
+These concepts provide resources for investigating the organisation within which biological sign relations may occur. Their explanatory relationships do not establish a compulsory temporal, developmental, or evolutionary sequence.
+
+The article also draws upon classical semiotics, biosemiotics, autonomy theory, and enactive approaches to living organisation.
 
 ### Subsequent and Related Explanatory Developments
 
-The distinctions established here inform the APS treatments of information, communication, meaning, representation, cognition, and anticipation.
+The distinctions developed here inform the investigation of information, communication, meaning, representation, cognition, and anticipation.
 
-The comparative implications are developed in *APS and Biosemiotics: Meaning, Significance, and Biological Organisation*, which examines the explanatory commitments of contemporary biosemiotics, including those articulated in the Leiden Declaration.
+The broader comparative implications are developed in *APS and Biosemiotics: Meaning, Significance, and Biological Organisation*, particularly through its examination of the Leiden Declaration and contemporary meaning-centred theoretical biology.
 
 ### Related Explanatory Questions
 
-- What distinguishes a sign relation from causal sensitivity or information-bearing correlation?
-- What evidence establishes that a difference functions as a sign within living organisation?
-- How do context, developmental history, and semiotic failure inform such an attribution?
-- Under what conditions does semiotic explanation identify an additional dependency relative to the strongest relevant alternative?
-- How do semiotic relations contribute to biological agency, cognition, and organised persistence?
+What distinguishes sign relations from other forms of causal and regulatory organisation? How are sign relations materially realised? What can contextual dependence, misleading cues, and semiotic failure establish about their organisation?
+
+Under what conditions do semiotic relations contribute to representation, cognition, or organised persistence? When does identifying a relation as semiotic provide additional explanatory gain relative to the strongest relevant alternative?
 
 ### Position Within APS
 
-Semiosis is neither a definitional requirement of biological agency nor the necessary source of biological significance.
+Semiosis is a possible form of sign-relational organisation within living systems. It is not a definitional requirement of life or biological agency, nor is it the necessary source of biological significance.
 
-Agency, Process, and Scale provide analytic projections through which proposed semiotic relations can be investigated: what viability-oriented activity they contribute to, how they are maintained and transformed through time, and where their material dependencies are organised.
-
-The presence of semiotic organisation and its comparative explanatory contribution remain distinct questions requiring appropriate evidence.
+Agency, Process, and Scale provide complementary analytic projections through which proposed semiotic dependencies can be investigated. They do not establish the presence or explanatory contribution of semiosis in advance.
 
 ### Integration Within the APS Corpus
 
-This Core article establishes the explanatory position of semiosis between the foundational account of viability-oriented organisation and the investigation of more differentiated forms of biological activity.
+This article connects the investigation of viability-oriented living organisation with the study of signs, interpretation, and more differentiated forms of biological activity.
 
-Its distinctive contribution is to separate three explanatory questions: what matters to a living system, whether a significant difference functions as a sign, and whether identifying that relation as semiotic provides additional explanatory gain.
+Its distinctive contribution is to distinguish the biological significance of conditions, the modulation of activity according to viability-relevant differences, the organisation through which differences function as signs, and the comparative explanatory contribution of identifying such relationships.
 
-These distinctions provide a common conceptual basis for the APS treatments of information, communication, meaning, representation, and cognition, and for comparative engagement with biosemiotics.
-
-Their relationship is one of explanatory dependence and possible organisational integration, not a compulsory hierarchy or temporal sequence.
+These distinctions provide a common conceptual basis for related APS investigations without imposing a universal hierarchy or compulsory sequence upon biological organisation.

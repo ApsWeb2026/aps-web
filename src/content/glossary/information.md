@@ -332,7 +332,7 @@ within the organisation of viability-oriented living systems.
 
 - *Information in Biology — An APS Clarification*
 - *Meaning in Biology — An APS Clarification*
-- *Semiosis — How Differences Come to Matter in Living Systems*
+- *Semiosis — How Differences Function as Signs in Living Systems*
 - *Evaluation — How Living Systems Modulate Activity Relative to Viability*
 - *Representation — When and Whether It Arises in Biological Systems*
 - *Cognition — Where Does It Belong in Biology?*

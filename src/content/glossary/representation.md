@@ -372,7 +372,7 @@ Representation therefore extends and stabilises cognition, meaning, and informat
 - *Representation — When and Whether It Arises in Biological Systems*
 - *Meaning in Biology — An APS Clarification*
 - *Information in Biology — An APS Clarification*
-- *Semiosis — How Differences Come to Matter in Living Systems*
+- *Semiosis — How Differences Function as Signs in Living Systems*
 - *Evaluation — How Living Systems Modulate Activity Relative to Viability*
 - *Cognition — Where Does It Belong in Biology?*
 

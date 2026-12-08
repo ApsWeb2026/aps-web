@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-08
-revised: 2026-12-02
+revised: 2026-12-08
 cluster: cognition-and-mind
 role: core
 
@@ -98,7 +98,7 @@ references:
 
 *Where [What Is Biological Significance?](/articles/what-is-biological-significance/) investigates what matters to living systems and why, and [Biological Evaluation](/articles/what-is-biological-evaluation/) examines how living systems modulate activity relative to viability, the present article considers what distinguishes the interpretive organisation of significance from significance alone.*
 
-*Its companion, [Meaning in Biology — An APS Clarification](/articles/meaning-in-biology-an-aps-clarification/), examines the evidential grounds for attributing meaning to biological systems. [Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/) and [APS and Biosemiotics](/articles/aps-and-biosemiotics/) develop the related questions of sign-mediated organisation and the relationship between organisational and semiotic approaches to biology.*
+*Its companion, [Meaning in Biology — An APS Clarification](/articles/meaning-in-biology-an-aps-clarification/), examines the evidential grounds for attributing meaning to biological systems. [Semiosis — How Differences Function as Signs in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/) and [APS and Biosemiotics](/articles/aps-and-biosemiotics/) develop the related questions of sign-mediated organisation and the relationship between organisational and semiotic approaches to biology.*
 
 ## Introduction
 
@@ -433,7 +433,7 @@ Its distinctive responsibility is to clarify the phenomenon of meaning and the d
 
 [Biological Evaluation](/articles/what-is-biological-evaluation/) examines the modulation of activity relative to viability.
 
-[Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/) investigates the organisation through which differences function as signs.
+[Semiosis — How Differences Function as Signs in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/) investigates the organisation through which differences function as signs.
 
 These accounts provide conceptual resources for distinguishing relevance, responsiveness, sign-mediated organisation, and interpretation. Their relationship to the present article identifies explanatory dependencies rather than a universal causal, developmental, or evolutionary sequence.
 

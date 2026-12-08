@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-04-08
-revised: 2026-12-01
+revised: 2026-12-08
 cluster: conceptual-foundations
 role: clarification
 
@@ -90,7 +90,7 @@ references:
 
 *[What Is Life? — A Biological Question Revisited](/articles/what-is-life-a-biological-question-revisited/) establishes the organisational definition of life. [Biological Agency as the Activity of Self-Maintenance](/articles/biological-agency-as-the-activity-of-self-maintenance/) establishes the definition of biological agency and the grounds for its attribution. [Agency and Organised Persistence](/articles/agency-and-organised-persistence/) investigates how viability-oriented activity contributes to continuity through change.*
 
-*[Biological Agency Without Intentions](/articles/biological-agency-without-intentions/) distinguishes biological agency from intention, representation, and cognition. [What Is Biological Significance?](/articles/what-is-biological-significance/) and [Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/) distinguish the conditions that matter to living systems from the further question of whether those conditions are interpreted.*
+*[Biological Agency Without Intentions](/articles/biological-agency-without-intentions/) distinguishes biological agency from intention, representation, and cognition. [What Is Biological Significance?](/articles/what-is-biological-significance/) and [Semiosis — How Differences Function as Signs in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/) distinguish the conditions that matter to living systems from the further question of whether those conditions are interpreted.*
 
 *The present article brings these distinctions together while preserving the historical integrity of the published thesis. Its wider theoretical context is developed in [APS and Autonomy Theory](/articles/aps-and-autonomy-theory/) and [APS and Biosemiotics](/articles/aps-and-biosemiotics/).*
 
@@ -223,7 +223,7 @@ The defining-activity thesis concerns viability-oriented organisational activity
 
 Whether this distinction produces additional explanatory gain over an established organisational or biosemiotic account remains a matter for comparative assessment.
 
-The wider theoretical relationship is examined in [APS and Biosemiotics](/articles/aps-and-biosemiotics/), while the evidential requirements for attributing semiotic organisation are developed in [Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/).
+The wider theoretical relationship is examined in [APS and Biosemiotics](/articles/aps-and-biosemiotics/), while the evidential requirements for attributing semiotic organisation are developed in [Semiosis — How Differences Function as Signs in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/).
 
 ## Agency and Organised Persistence
 
@@ -349,7 +349,7 @@ The published *Biological Theory* paper supplies the historical thesis being cla
 
 [What Is Biological Significance?](/articles/what-is-biological-significance/) and [Biological Evaluation](/articles/what-is-biological-evaluation/) distinguish viability-relative relevance from the activity through which living systems respond to relevant conditions.
 
-[Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/) examines the additional evidential requirements for attributing semiotic organisation.
+[Semiosis — How Differences Function as Signs in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/) examines the additional evidential requirements for attributing semiotic organisation.
 
 [APS and Autonomy Theory](/articles/aps-and-autonomy-theory/) and [APS and Biosemiotics](/articles/aps-and-biosemiotics/) establish the wider comparative context.
 

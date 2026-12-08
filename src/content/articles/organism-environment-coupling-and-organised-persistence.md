@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-28
-revised: 2026-12-04
+revised: 2026-12-08
 cluster: ecological-organisation
 role: core
 
@@ -319,7 +319,7 @@ This article establishes the place of organism–environment coupling within APS
 ### Develops Into
 
 - Organism–World Coupling — Why Agency Is Not Control
-- Semiosis — How Differences Come to Matter in Living Systems
+- Semiosis — How Differences Function as Signs in Living Systems
 - Cognition — Where Does It Belong in Biology?
 - Development as Organised Persistence
 - Adaptation — How Living Systems Sustain Themselves Through Change
@@ -350,7 +350,7 @@ This article provides the principal APS account of organism–environment coupli
 - *[Biological Agency as the Activity of Self-Maintenance](/articles/biological-agency-as-the-activity-of-self-maintenance/)*
 - *[Temporal Organisation and Organised Persistence](/articles/temporal-organisation-and-organised-persistence/)*
 - *[Adaptation — How Living Systems Sustain Themselves Through Change](/articles/adaptation-how-living-systems-sustain-themselves-through-change/)*
-- *[Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/)*
+- *[Semiosis — How Differences Function as Signs in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/)*
 - *[Cognition — Where Does It Belong in Biology?](/articles/cognition-where-does-it-belong-in-biology/)*
 - *[Development as Organised Persistence](/articles/development-as-organised-persistence/)*
 - *[Multiscale Evolution and Organised Persistence](/articles/multiscale-evolution-and-organised-persistence/)*

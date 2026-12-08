@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-28
-revised: 2026-12-06
+revised: 2026-12-08
 cluster: ecological-organisation
 role: anchor
 
@@ -485,7 +485,7 @@ Ecology therefore becomes an important test case for APS comparative explanatory
 - **Ecological Resilience**
 - **Niche Construction**
 - **Adaptation — How Living Systems Sustain Themselves Through Change**
-- **Semiosis — How Differences Come to Matter in Living Systems**
+- **Semiosis — How Differences Function as Signs in Living Systems**
 - **Cognition — Where Does It Belong in Biology?**
 - **Constraint — How Organisation Becomes Persistence**
 - **Biological Agency — The Activity of Organised Persistence**

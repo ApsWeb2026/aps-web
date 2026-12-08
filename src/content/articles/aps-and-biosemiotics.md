@@ -36,6 +36,7 @@ relatedGlossaryTerms:
   - biological-agency
   - biological-evaluation
   - significance
+  - semiosis
   - meaning
   - information
   - communication
@@ -48,6 +49,7 @@ relatedArticles:
   - persistence-organised-continuity-through-time
   - what-is-biological-evaluation
   - what-is-biological-significance
+  - semiosis-how-differences-come-to-matter-in-living-systems
   - information-in-biology-an-aps-clarification
   - communication-and-coordination
   - cognition-where-does-it-belong-in-biology
@@ -85,7 +87,9 @@ references:
 
 *This Synthesis article belongs to the Philosophy of Biology cluster. It compares biosemiotics and the Agency–Process–Scale (APS) framework as approaches to biological meaning, with particular attention to the contemporary research agenda articulated in the Leiden Declaration (Anderson et al. 2027).*
 
-*It builds upon the APS accounts of life, biological agency, evaluation, significance, and information. Its purpose is to clarify the relationship between viability-oriented organisation and semiotic interpretation, identify their respective explanatory commitments, and establish how their contributions might be assessed without presuming the superiority of either approach.*
+*It builds upon the APS accounts of life, biological agency, significance, evaluation, and semiosis. Where [Semiosis — How Differences Function as Signs in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/) investigates the nature and evidential requirements of sign relations, this article examines the broader explanatory commitments of contemporary biosemiotics and APS.*
+
+**Biological significance is not, by itself, sufficient evidence of semiotic interpretation.**
 
 ## Introduction
 
@@ -251,25 +255,21 @@ Biological agency is viability-oriented organisational activity.
 
 Agency is not an additional property superimposed upon living organisation. It is the activity through which that organisation is enacted, maintained, and re-established. Biological agency does not, by definition, require conscious intention, representation, or cognition.
 
-Biological evaluation concerns the modulation of activity relative to viability. Through materially implemented regulatory processes, living systems respond differentially to changing internal and external conditions.
+Biological significance is the relevance of conditions, events, activities, or possibilities relative to the viability of a living system. A condition may therefore be biologically significant whether or not the organism detects, evaluates, or interprets it.
 
-Biological significance concerns what those conditions mean for the continued organisation of the living system in the sense of their consequences for viability.
+Biological evaluation is the modulation of biological activity according to viability-relevant differences. It concerns the organisation through which living activity changes in relation to conditions that matter.
 
-These concepts identify related but distinguishable explanatory aspects of living activity.
+Semiosis is the organisation through which differences function as signs. Its attribution requires evidence concerning how a difference functions in relation to another condition, object, or possibility within the organisation of activity.
 
-A condition may have consequences for an organism's viability whether or not the organism detects it. Biological evaluation concerns the activity through which the organism responds to relevant conditions. Semiotic interpretation concerns the further question of whether a condition functions as a sign within an organised relation.
+These concepts identify distinguishable explanatory responsibilities that may concern closely integrated aspects of living organisation. Their distinction does not imply that the corresponding biological processes are materially independent or that they constitute a necessary temporal, developmental, or evolutionary sequence.
 
-The distinction is important because biological significance need not depend upon conscious awareness, successful regulation, or demonstrated interpretation.
+A toxic substance may threaten an organism's viability before the organism detects it. A nutrient may support metabolism without necessarily functioning as a sign of another condition. A regulatory response may contribute to self-maintenance without thereby establishing representation or cognition. These examples illustrate why APS distinguishes the relationships that make conditions biologically significant from the organisation through which living systems detect, evaluate, communicate, or interpret them.
 
-A toxic substance may threaten an organism's viability before the organism detects it. A nutrient may support metabolism without functioning as a sign of another condition. A regulatory response may contribute to self-maintenance without thereby establishing representation or cognition.
+Semiosis is entirely compatible with this organisational account. Sign relations may contribute substantially to the regulation, coordination, and transformation of living activity, thereby influencing the conditions of biological significance itself. APS does not, however, make semiosis a definitional requirement of life or biological agency.
 
-APS therefore distinguishes the organisation that makes conditions biologically significant from the processes through which living systems detect, evaluate, communicate, or interpret those conditions.
+This is a distinction between explanatory commitments, not a conclusion about the empirical prevalence of semiosis. It leaves open the possibility that semiosis is pervasive throughout living organisation while maintaining that its attribution requires evidence and argument rather than following directly from the definition of life.
 
-Semiosis is entirely compatible with this organisational architecture. It may contribute to the generation, coordination, stabilisation, and elaboration of biologically significant relations.
-
-However, APS does not make semiotic interpretation a definitional requirement of life or biological agency.
-
-This does not establish that some living systems are necessarily non-semiotic. It establishes that the attribution of semiosis is an explanatory question requiring investigation rather than a consequence of the definition of biological agency.
+**What matters to a living system and whether what matters functions as a sign are distinct explanatory questions.**
 
 ## Comparing Explanatory Architectures
 
@@ -320,13 +320,13 @@ Establishing biological significance does not necessarily establish that the org
 
 ### Biological Evaluation
 
-How does the living system modulate its activity in relation to that condition?
+How does the living system modulate its activity according to viability-relevant differences?
 
-This question concerns the regulatory and organisational processes through which living activity changes under relevant circumstances.
+This question concerns the materially realised organisation through which living activity is modified in relation to conditions that bear upon viability.
 
-Evidence may include selective responsiveness, feedback regulation, changes in resource allocation, physiological compensation, or adaptive modulation of activity.
+Relevant evidence may include selective responsiveness, feedback regulation, changes in resource allocation, physiological compensation, or adaptive modulation of activity. Such evidence must establish the relationship between the modulation of activity and the viability-relevant differences concerned.
 
-Establishing biological evaluation does not necessarily establish that the relevant condition functions as a sign.
+Responsiveness alone is not sufficient evidence of biological evaluation. Similarly, establishing biological evaluation does not necessarily establish that a difference functions as a sign.
 
 ### Semiotic Interpretation
 
@@ -449,7 +449,7 @@ Their most consequential difference concerns whether viability-relative signific
 
 APS does not deny that living systems engage in meaning-making. It distinguishes the organisation that makes conditions biologically significant from the processes through which those conditions may function as signs.
 
-Biological significance is therefore not, by itself, sufficient evidence of semiotic interpretation.
+**Biological significance is not, by itself, sufficient evidence of semiotic interpretation.**
 
 The value of this distinction lies in its capacity to clarify explanatory commitments and evidential requirements. Whether it establishes additional scientific explanatory gain must be assessed against the strongest relevant alternatives.
 

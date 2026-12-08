@@ -279,7 +279,7 @@ The distinction is not intended to deny that living organisation may be semiotic
 
 Whether this differentiation provides explanatory gain over an established organisational or biosemiotic account requires comparison against the strongest relevant alternative.
 
-The wider theoretical comparison is developed in [APS and Biosemiotics](/articles/aps-and-biosemiotics/), while the evidential considerations for semiotic attribution are examined in [Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/).
+The wider theoretical comparison is developed in [APS and Biosemiotics](/articles/aps-and-biosemiotics/), while the evidential considerations for semiotic attribution are examined in [Semiosis — How Differences Function as Signs in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/).
 
 ## Investigating Biological Significance
 
@@ -436,7 +436,7 @@ These relationships identify dependencies of the present explanatory argument ra
 
 ### Subsequent Explanatory Developments
 
-[Semiosis — How Differences Come to Matter in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/) examines when significant differences function as signs.
+[Semiosis — How Differences Function as Signs in Living Systems](/articles/semiosis-how-differences-come-to-matter-in-living-systems/) examines when significant differences function as signs.
 
 [Meaning in Biology](/articles/meaning-in-biology-an-aps-clarification/) and [Information in Biology](/articles/information-in-biology-an-aps-clarification/) investigate further distinctions concerning the organisation and interpretation of biological differences.
 
