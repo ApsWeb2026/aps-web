@@ -259,3 +259,19 @@ principalTreatments:
         slug: what-is-biological-regulation
       - collection: articles
         slug: what-is-mind
+
+  - concept: goal
+    principal:
+      collection: articles
+      slug: biological-goals-without-mentalism
+    relatedReading:
+      - collection: articles
+        slug: biological-agency-without-intentions
+      - collection: articles
+        slug: purpose-the-organisation-of-viability-oriented-activity
+      - collection: articles
+        slug: what-is-biological-significance
+      - collection: articles
+        slug: what-is-biological-evaluation
+      - collection: articles
+        slug: cognition-where-does-it-belong-in-biology

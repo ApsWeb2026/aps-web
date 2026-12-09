@@ -36,6 +36,7 @@ keyPoints:
   - Establishing a biological goal and demonstrating additional APS explanatory gain are distinct evidential achievements.
 
 relatedGlossaryTerms:
+  - goal
   - biological-agency
   - viability
   - normativity

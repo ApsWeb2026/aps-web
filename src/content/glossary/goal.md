@@ -24,26 +24,45 @@ inBrief: >
 
 seeAlso:
   - biological-agency
-  - regulation
   - viability
   - normativity
-  - organised-persistence
-  - continuity
-  - purpose
   - function
-  - significance
-  - evaluation
+  - purpose
+  - teleonomy
   - cognition
+  - process
   - constraint-closure
+  - organism-environment-coupling
+
+relatedArticles:
+  - biological-goals-without-mentalism
+  - biological-agency-without-intentions
+  - purpose-the-organisation-of-viability-oriented-activity
+  - what-is-biological-significance
+  - what-is-biological-evaluation
+  - cognition-where-does-it-belong-in-biology
+  - normativity-in-biology-why-some-things-matter-to-living-systems
+  - function-as-operational-organisation
+  - cognition-from-life-to-mind-continuity-without-mentalism
+  - biological-explanation-and-organised-persistence
+
+references:
+  - mayr-1974-teleological-teleonomic
+  - allen-neal-2026-teleological-notions-biology
+  - moreno-mossio-2015-biological-autonomy
+  - desmond-2026-organismic-agency
+  - spencer-2026-agency-defining-activity-life
 ---
 
 ## Scholarly Origins and APS Usage
 
 In ordinary language, goals are commonly associated with conscious intention, planning, and deliberate action. This interpretation is appropriate for many forms of human activity but is too restrictive for biology. Cells repair damage, physiological systems restore viable conditions after perturbation, and developmental processes can converge on organised outcomes despite variation in starting conditions. Such activity can be directed towards particular outcomes without those outcomes being mentally represented.
 
-Biological accounts of teleology, teleonomy, natural selection, regulation, and autonomous organisation have provided different ways of explaining directed activity without invoking conscious foresight. These approaches address related but distinguishable questions concerning the historical establishment of biological capacities, their material realisation, and their contribution to living organisation.
+The scientific legitimacy of goal language has long been a subject of debate in biology. Mayr's (1974) distinction between teleological and teleonomic processes helped clarify how directed biological activity could be understood without invoking conscious foresight or future events as causes of present activity. Contemporary philosophical treatments of biological teleology distinguish several ways in which purposive and functional language can acquire explanatory legitimacy (Allen and Neal 2026).
 
-APS uses the concept of a biological goal to identify a state or trajectory privileged within viability-oriented organisation. The term "privileged" refers to a feature of materially realised organisation rather than a psychological preference or an externally assigned value.
+Organisational approaches to biological autonomy place particular emphasis on the mutually dependent processes and constraints through which living systems constitute and maintain themselves (Moreno and Mossio 2015). Such approaches provide resources for investigating how directed activity can be grounded in the organisation of the living system rather than in an externally specified objective.
+
+APS develops its account of biological goals within a framework that characterises biological agency as viability-oriented organisational activity (Spencer 2026). A biological goal is a state or trajectory privileged within that organisation. The term "privileged" refers to a feature of materially realised organisation rather than a psychological preference or an externally assigned value.
 
 A biological goal need not be a future endpoint. Maintaining physiological conditions within a viable range can be goal-directed, just as restoring damaged organisation, approaching a resource, or avoiding a harmful condition can be.
 
@@ -79,7 +98,9 @@ Biological significance is necessary to the grounding of a biological goal, but 
 
 Not every outcome preferred or selected by a living agent constitutes a biological goal in the restricted APS sense.
 
-Learned, affective, social, aesthetic, and other preferences may be realised within viability-oriented organisation without their particular content being directly specified by viability.
+Desmond (2026) treats goal-directedness as a phenomenon requiring explanation, investigating whether particular instances of directed activity require an account of organism-level selection among alternatives. This approach helps distinguish the observation of preferential behaviour from the explanatory relationships proposed to account for it.
+
+APS distinguishes preferential behaviour from the viability-relative grounding of a biological goal. Learned, affective, social, aesthetic, and other preferences may be realised within viability-oriented organisation without their particular content being directly specified by viability.
 
 Attributing a particular preference as a biological goal requires evidence connecting its privileged status to the viability-oriented organisation of the system.
 
