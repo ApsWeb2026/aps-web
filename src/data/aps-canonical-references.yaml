@@ -10523,3 +10523,39 @@ references:
     status: verified
     authority: Published Springer article / Washington University
     verifiedDate: 2026-12-07
+- id: huebner-schulkin-2022-biological-cognition
+  type: book
+  authors: Huebner, B., & Schulkin, J.
+  year: 2022
+  title: Biological Cognition
+  publisher: Cambridge University Press
+  doi: 10.1017/9781108982191
+  verification:
+    status: verified
+    authority: Cambridge University Press
+    verifiedDate: 2026-12-10
+- id: lyon-2025-fundamental-principles-cognitive-biology
+  type: journal-article
+  authors: Lyon, P.
+  year: 2025
+  title: Fundamental Principles of Cognitive Biology 2.0
+  journal: Biological Theory
+  doi: 10.1007/s13752-025-00497-5
+  verification:
+    status: verified
+    authority: Springer Nature
+    verifiedDate: 2026-12-10
+- id: dodig-crnkovic-2025-sensing-feeling-cognition
+  type: journal-article
+  authors: Dodig-Crnkovic, G.
+  year: 2025
+  title: Sensing, Feeling, and Origins of Cognition
+  journal: Encyclopedia
+  volume: '5'
+  issue: '4'
+  article-number: '160'
+  doi: 10.3390/encyclopedia5040160
+  verification:
+    status: verified
+    authority: MDPI and Chalmers University of Technology
+    verifiedDate: 2026-12-10
