@@ -10,13 +10,13 @@ revised: 2026-12-09
 cluster: methodology-and-explanation
 role: extension
 abstract: >
-  A worked application of comparative explanatory methodology tests three APS propositions against their strongest relevant comparators. The recorded results differ by proposition and target: minimal cognition retains a non-redundant boundary-classificatory role without demonstrated additional substantive biological gain; the APS function proposition encounters comparator advantage; and the APS analytic interface provides coherent redescription without demonstrated additional methodological gain. These findings concern the propositions and explanatory targets specified at the time of assessment. Subsequent theoretical revisions, including the revised APS cognitive organisational hypothesis, do not retrospectively alter the findings or establish their applicability to revised propositions. The comparison supports proposition-specific, comparator-relative assessment rather than a framework-wide verdict.
+  Three APS propositions are assessed against their strongest relevant comparators through worked investigations of minimal cognition, biological function, and analytic transfer. The historical minimal-cognition proposition retains a boundary-classificatory role without demonstrated additional substantive biological explanatory gain. Contemporary organisational accounts possess a target-specific advantage in explaining coronary malfunction, while the APS analytic interface coherently reorganises established explanatory distinctions in KaiABC research without demonstrating additional methodological gain. These findings support proposition-specific comparative assessment and do not establish a framework-wide verdict. Subsequent theoretical revisions require separate assessment.
 keyPoints:
-  - "Scientific frameworks should be tested proposition by proposition against the strongest relevant comparator on a specified explanatory target."
-  - "Minimal cognition in Caenorhabditis elegans yields complementarity: APS retains a boundary-classificatory role, but additional substantive biological explanatory gain is not demonstrated."
-  - "Coronary-artery malfunction yields comparator advantage: contemporary organisational accounts already perform the relevant present-tense viability-relative discrimination."
-  - "The APS interface applied to the KaiABC oscillator yields redescription with possible heuristic utility, not demonstrated additional methodological gain."
-  - "The three local results do not warrant a framework-wide APS success or failure verdict or reopening of the prior scientific-status determination."
+  - "Comparative explanatory assessment relates a specified proposition to an explanatory target, the strongest relevant comparator, and the available evidence."
+  - "The historical minimal-cognition proposition retains a boundary-classificatory role without demonstrated additional substantive biological explanatory gain."
+  - "Contemporary organisational accounts possess a target-specific comparative advantage in explaining coronary malfunction."
+  - "The APS analytic interface provides coherent redescription of KaiABC explanatory practice without demonstrated additional methodological gain."
+  - "Comparative findings remain specific to the propositions assessed; subsequent theoretical revisions require separate investigation."
 relatedGlossaryTerms:
   - biological-explanation
   - explanandum
@@ -37,104 +37,64 @@ references:
   - johnson-stewart-egli-2011-cyanobacterial-circadian-system
 ---
 
-**Where This Article Fits**
+**Where This Article Fits:**
 
-*The preceding articles in this series developed the comparative methodology required for fair framework assessment. In particular, How Should the Strongest Comparator Be Chosen? established that comparator selection should proceed from a specified explanandum, contrast, and explanatory operation rather than from the identity or terminology of the candidate framework.*
+*The assessment of a scientific framework requires more than an examination of its internal coherence or its capacity to accommodate established biological knowledge. [How Should the Strongest Comparator Be Chosen?](/articles/how-should-the-strongest-comparator-be-chosen/) develops a comparative methodology in which the selection of alternative explanations is governed by the phenomenon to be explained, the explanatory question being asked, and the operation the candidate explanation claims to perform.*
 
-*The present article takes the next step.*
+*The present article applies that methodology to three APS propositions concerning minimal cognition, biological function, and the organisation of explanatory inquiry. These investigations place different kinds of APS claims under comparative pressure and illustrate why their scientific standing must be assessed individually.*
 
-*The comparator article established how the strongest relevant comparator should be chosen. PA-12 asks what happens when that controlled procedure is actually applied to selected APS propositions.*
-
-*The purpose is not to defend APS, confirm APS, compare APS with one rival framework, restate APS theory, or reopen the prior scientific-status adjudication. It is a worked application in which selected APS propositions are exposed to target-matched strongest-comparator tests under conditions that permit positive, null, adverse, complementary, and unresolved results.*
-
-*The unit of assessment is therefore not APS as a whole. It is a bounded proposition applied to a specified explanatory target.*
-
-### Status of the Comparative Findings
-
-This article records comparative assessments conducted under the APS formulations operative at the time of investigation. The tested propositions, explanatory targets, comparator configurations, and resulting verdicts are retained as part of the evidential record.
-
-Subsequent conceptual developments within APS have refined several of the relationships relevant to these investigations, particularly the account of cognition and the distinction between cognitive attribution and comparative explanatory gain.
-
-The recorded findings should therefore be interpreted relative to the propositions actually tested. Their applicability to revised theoretical formulations requires explicit reassessment rather than retrospective substitution.
-
-**Revising a theoretical hypothesis does not retrospectively change the evidence obtained under its previous formulation.**
+**The principal contribution of this article is to demonstrate how controlled comparison can distinguish explanatory complementarity, comparator advantage, and coherent redescription without reducing the assessment of a scientific framework to a single verdict.**
 
 ## Introduction
-A scientific framework should not be assessed by asking whether it sounds plausible, whether its concepts fit together, or whether it can redescribe familiar phenomena in its own terms. Nor should it be judged by comparing it with a conveniently weak rival. A stronger test asks what a specific framework claim enables us to explain, discriminate, constrain, or infer that the strongest relevant alternative does not already enable us to do.
 
-That requirement creates a difficulty for frameworks such as Agency–Process–Scale (APS). APS contains different kinds of propositions. Some concern biological boundaries, some concern function or organisation, and some concern how explanatory problems should be analysed. It would therefore be misleading to ask whether APS as a whole simply “passes” or “fails.”
+The development of a scientific framework and the demonstration of its explanatory usefulness are distinct intellectual achievements. A framework may introduce a coherent vocabulary, clarify relationships between established concepts, and provide a systematic account of phenomena previously discussed in different theoretical traditions. These accomplishments can justify further investigation, but they do not independently establish that the framework improves upon existing explanations. Demonstrating such an improvement requires identifying what the framework enables investigators to explain, discriminate, constrain, or infer that would otherwise remain unavailable.
 
-This article applies a controlled comparative method to three deliberately different APS propositions. The cases were chosen before comparative outcomes were known, and the strongest relevant comparators were specified before APS was adjudicated against them. Positive, null, adverse, complementary, and unresolved outcomes were all permitted.
+This requirement is particularly important for Agency–Process–Scale (APS), whose propositions address several different aspects of biological explanation. Some concern the organisational characteristics of living systems, others propose distinctions between biological phenomena, and others concern the analysis of explanatory problems themselves. Because these propositions make different kinds of claims, they cannot all be assessed against the same evidential requirements. An improvement in conceptual classification does not necessarily constitute an improvement in causal explanation, just as an effective method of organising explanatory questions does not establish the truth of a substantive biological hypothesis.
 
-The three tests do not produce the same result.
+The present investigation examines three APS propositions through comparisons with the strongest relevant alternatives. The cases concern food–odour associative learning in *Caenorhabditis elegans*, coronary-artery stress-response malfunction, and the KaiABC cyanobacterial circadian oscillator. They were selected to expose APS to different kinds of explanatory pressure rather than to assemble a representative collection of favourable applications.
 
-A minimal-cognition proposition retains a non-redundant boundary-classificatory role but does not demonstrate additional substantive biological explanatory capacity. A present-tense function proposition encounters a stronger target-matched organisational comparator. The APS analytic interface provides a coherent reorganisation of an established explanatory problem but does not demonstrate additional methodological gain.
+The resulting assessments differ substantially. The minimal-cognition proposition retains a distinctive classificatory responsibility without demonstrating additional substantive biological explanatory capacity. The function proposition encounters an organisational comparator with more developed resources for addressing the specified problem. The APS analytic interface provides a coherent organisation of explanatory questions whose underlying distinctions are already recoverable from established scientific practice.
 
-These different outcomes are not a defect in the test. They are what propositional testing is designed to reveal.
+These findings are reported relative to the APS propositions operative at the time of investigation. Subsequent theoretical developments, particularly those concerning cognition, have refined the relationships between conceptual definition, organisational hypothesis, empirical attribution, and comparative explanatory gain. The original propositions and their comparative verdicts are therefore retained as part of the evidential record rather than retrospectively replaced by more recent formulations.
 
-## What Is Being Tested?
+## The Logic of Comparative Explanatory Assessment
 
-A fair comparative test must identify exactly what is at stake before asking which explanation performs better.
+Comparative assessment begins by establishing what an explanation is expected to accomplish. Without a sufficiently specified explanatory target, differences between theoretical approaches can easily be mistaken for differences in explanatory performance. Two accounts may employ different concepts while explaining substantially the same phenomenon, or they may appear to compete while addressing different questions about it.
 
-For each worked test, six elements are fixed: an APS proposition, a specified explanandum, a claimed explanatory operation, a bounded biological or analytic case, a strongest relevant comparator or comparator configuration, and an evidential record against which the comparison is made.
+The appropriate unit of comparison is consequently not an entire theoretical framework but a proposition considered in relation to a specified explanatory responsibility. Each investigation reported here identifies six elements:
 
-The general form is:
+- **Candidate proposition:** the APS claim subjected to assessment.
+- **Explanandum:** the phenomenon, relationship, or explanatory problem under investigation.
+- **Explanatory operation:** the discrimination, explanation, constraint, or inference the proposition claims to provide.
+- **Bounded case:** the biological or analytical circumstances in which that claim is examined.
+- **Strongest comparator:** the most relevant existing explanatory resources available for addressing the specified target.
+- **Evidential record:** the observations, experimental findings, theoretical analyses, or methodological considerations against which the comparison is assessed.
 
-**APS proposition × explanatory target × claimed explanatory operation × case × strongest comparator × evidence.**
+These elements establish the conditions under which a comparative finding can be interpreted. A proposition concerning the boundary of cognition, for example, may be assessed partly through its ability to distinguish cognitive from non-cognitive organisation. A proposition concerning biological function may instead be assessed through its capacity to discriminate adequate contribution from malfunction. An analytical framework introduces a different responsibility again: its usefulness depends on whether it improves the identification, organisation, or investigation of explanatory problems.
 
-This matters because a framework can contain propositions with very different evidential burdens.
+The controlling question throughout is whether the candidate proposition provides an additional explanatory capacity relative to the strongest relevant comparator. Conceptual elegance, terminological novelty, compatibility with existing knowledge, and the integration of previously dispersed distinctions may all be valuable. None, however, establishes additional explanatory gain unless its contribution to the specified target can be identified.
 
-A claim about the boundary of cognition is not tested in the same way as a claim about biological function. An analytic interface is not assessed in the same way as a substantive biological hypothesis. A framework-wide conclusion cannot therefore be inferred simply by counting favourable and unfavourable local results.
+This approach also allows explanatory complementarity to be distinguished from explanatory superiority. A candidate framework may retain a legitimate intellectual responsibility that the comparator does not undertake without thereby providing a better explanation of the biological phenomenon itself. Recognising this possibility prevents comparative assessment from forcing heterogeneous contributions into an artificial competition.
 
-The controlling comparative question is:
+## The Selection and Control of Comparative Tests
 
-> **What does the candidate explanation enable us to explain, discriminate, constrain, or infer that the strongest relevant comparator does not already enable us to do?**
+The three investigations were selected to examine materially different APS claims. The minimal-cognition proposition concerns the discrimination of a proposed biological boundary. The function proposition concerns the explanatory distinctiveness of a present-tense organisational account. The analytic-interface proposition concerns the transfer of an explanatory method to a biological problem that was not used in constructing the framework.
 
-A difference in terminology is not enough. Neither are conceptual elegance, integration, compatibility, broader vocabulary, novelty of presentation, or the fact that the candidate asks a question the comparator does not formulate in the same language.
+The small number of cases reflects the purpose of the investigation. Rather than attempting a comprehensive evaluation of APS, the comparison examines whether a controlled procedure can distinguish different kinds of explanatory contribution and different kinds of comparative limitation. Previously investigated cases were not reopened to obtain more favourable outcomes, and earlier null findings remained part of the evidential record.
 
-Explanatory gain requires additional capacity relative to the specified target.
+Four methodological controls governed the investigations. The explanatory target was established before comparator selection, ensuring that alternatives were identified according to their relevance to the problem rather than their proximity to APS terminology. The strongest available explanatory resources were then reconstructed, including contributions distributed across several research traditions where these collectively addressed the target more adequately than any single named theory.
 
-## Why These Three Tests?
+The comparator configuration was specified before the comparative outcome was determined. This prevented an unfavourable finding from being accommodated through the subsequent selection of a weaker alternative. Finally, the procedure permitted outcomes other than candidate superiority, including complementarity, comparator advantage, redescription, absence of demonstrated additional gain, non-comparability, and unresolved status.
 
-The portfolio was deliberately kept small.
-
-The aim was not to test every APS proposition, nor to maximise conceptual coverage. It was to select the minimum heterogeneous set capable of exposing APS to materially different kinds of comparative pressure.
-
-The first proposition concerns **minimal cognition**. At the time of the assessment, APS proposed a boundary discriminator intended to distinguish minimal cognition from sophisticated but non-cognitive regulation. The selected case was food–odour associative learning in *Caenorhabditis elegans*. The formulation tested is retained below to preserve the identity of the original comparative investigation.
-
-The second concerns **biological function**. APS proposes a present-tense viability-relative criterion for distinguishing functional contribution from mere causal effect and malfunction. The selected case is coronary-artery stress-response malfunction.
-
-The third concerns the **APS analytic interface** itself. The question is whether Agency, Process, and Scale improve explanatory problem decomposition when transferred to a complex case not used to construct the framework. The selected problem is explanation of the KaiABC cyanobacterial circadian oscillator.
-
-The three cases therefore test different things.
-
-The first tests boundary discrimination.
-
-The second tests substantive explanatory distinctiveness under unusually close comparator pressure.
-
-The third tests analytic transfer.
-
-Previously examined APS cases were not reopened simply to search for a more favourable outcome. Earlier null results remained untouched.
-
-## How the Comparisons Were Controlled
-
-Four controls govern all three tests.
-
-First, the **target was fixed before comparator selection**. The comparator field was constructed from the explanandum outward rather than from APS outward.
-
-Second, the **strongest relevant comparator** was reconstructed. Where explanatory resources were genuinely distributed across several established approaches, those resources were credited together rather than forcing the comparison into an artificial one-theory-versus-one-theory form.
-
-Third, the comparator configuration was **specified before outcome adjudication**. It could not later be weakened or replaced because APS performed poorly.
-
-Fourth, **adverse outcomes were treated as legitimate results**. Complementarity, comparator advantage, redescription, no additional gain, non-comparability, and unresolved status were all permissible.
+These controls are important because a framework may otherwise appear explanatorily distinctive simply through the way its alternatives have been characterised. Comparing an organisational account of cognition with an impoverished description of stimulus–response behaviour, for example, would neglect the explanatory resources already available in contemporary research on learning, memory, neural organisation, and behavioural control. A defensible comparison must acknowledge those resources before identifying any remaining explanatory responsibility.
 
 <div class="aps-box">
 
 ### A Fair Test Must Permit Different Outcomes
 
-A fair test must allow the candidate framework to succeed, but it must also permit the strongest comparator to succeed, permit both to contribute differently, or permit no additional gain to be found.
+A comparative method must allow the candidate framework to demonstrate an additional contribution, but it must also permit the strongest comparator to possess greater explanatory resources, permit different approaches to contribute in complementary ways, and permit no additional gain to be demonstrated.
 
-A method that cannot return those outcomes is not a genuine test.
+The possibility of an adverse or null finding is a condition of meaningful comparative assessment.
 
 </div>
 
@@ -150,276 +110,146 @@ A method that cannot return those outcomes is not a genuine test.
 
 <p class="aps-diagram-caption">
   <strong>From APS Proposition to Bounded Comparative Result.</strong>
-  A propositional test begins with a specified APS claim and locked explanatory target, identifies the strongest relevant comparator before outcome adjudication, asks whether APS adds explanatory capacity, and limits the resulting conclusion to the evidence actually obtained. No single local result establishes APS-wide success or failure.
+  Comparative assessment relates a specified proposition to an explanatory target, the strongest relevant comparator, and the available evidence. The resulting verdict concerns the explanatory responsibility investigated and does not independently establish framework-wide success or failure.
 </p>
 
 </div>
 
 ## Test One — Minimal Cognition in *C. elegans*
 
-### The APS proposition
+### The historical proposition and explanatory target
 
-The APS account operative at the time of this investigation distinguished biological agency from cognition through a proposed minimal-cognition discriminator. Its purpose was to identify when biological regulation becomes cognitive without treating every form of responsiveness, learning, memory, or adaptive control as cognition.
+The APS account operative at the time of this investigation sought to distinguish biological agency from cognition through a proposed minimal-cognition discriminator. Its purpose was to identify circumstances in which biological regulation could appropriately be characterised as cognitive without treating responsiveness, learning, memory, or adaptive control as individually sufficient conditions for cognitive attribution.
 
-The operative proposition was that cognition begins when temporally integrated biological significance modulates activity among materially available viability-relevant possibilities in ways not exhausted by immediate or fixed regulation.
+The proposition assessed was that cognition begins when temporally integrated biological significance modulates activity among materially available viability-relevant possibilities in ways not exhausted by immediate or fixed regulation.
 
-For this test, the principal explanatory burden was discriminatory. Demonstrating that an organism learns was not sufficient to establish the additional contribution claimed for APS. The comparison examined whether the proposed discriminator performed boundary-classificatory work that could not already be recovered from established accounts of learning, memory, regulation, and behavioural control.
+Food–odour associative learning in *Caenorhabditis elegans* provided an appropriate case because the organisation of behaviour depends upon more than the immediate presence of an environmental cue. Previous encounters with food alter subsequent responses to odours, creating an opportunity to examine the relationship between retained experience, present circumstances, and behavioural organisation.
 
-This is the historical proposition assessed in the following comparison, not the current APS cognitive organisational hypothesis.
+The explanatory responsibility of the historical APS proposition was primarily classificatory. Demonstrating that the organism learns, retains information, or modifies its behaviour would not independently establish the additional contribution claimed for APS. The relevant question was whether the proposed discriminator identified an organisational distinction that could not already be recovered from established explanations of learning, memory, and behavioural control.
 
-### The strongest comparator
+### The explanatory resources of the comparator
 
-The strongest comparator is not one named theory of learning.
+The strongest comparator in this investigation was not a single theory of cognition or learning. It comprised the complementary explanatory resources developed through empirical research on associative learning, memory and retention, sensory plasticity, neural-circuit modulation, molecular implementation, and learned navigation.
 
-It is the distributed contemporary explanatory repertoire comprising associative learning, memory and retention, sensory plasticity, neural-circuit modulation, molecular implementation, and learned sensorimotor navigation.
+Nuttley, Atkinson-Leadbeater, and van der Kooy (2002) and Torayama, Ishihara, and Katsura (2007) investigate relationships between food and odour-guided behaviour, establishing the relevance of associative history to subsequent activity. These investigations provide resources for understanding why an environmental cue need not elicit the same behavioural response under different experiential conditions.
 
-The empirical literature establishes complementary aspects of this explanatory repertoire. Nuttley, Atkinson-Leadbeater, and van der Kooy (2002) and Torayama, Ishihara, and Katsura (2007) investigate the associative relationships between food and odour-guided behaviour. Kauffman et al. (2010) examine learning and memory in relation to ageing and dietary conditions, while Cho et al. (2016) distinguish neural processes associated with sensory history and behavioural preference. Chen et al. (2025) extend this explanatory account to the organisation of learned navigation. Together, these studies provide complementary resources for explaining how previous nutritional conditions alter later behavioural organisation.
+The temporal organisation of learned behaviour introduces further explanatory questions. Kauffman et al. (2010) examine learning and memory in relation to ageing and dietary conditions, while Cho et al. (2016) distinguish neural processes associated with sensory history and behavioural preference. These contributions extend the explanatory account beyond the identification of an association by investigating conditions affecting its retention and behavioural expression. Chen et al. (2025), in turn, examine the organisation of learned navigation, connecting the consequences of previous experience with the coordination of whole-animal activity.
 
-They therefore constitute a much stronger comparator than a thin description such as “stimulus–response learning.”
+Taken together, these studies provide complementary resources for explaining the acquisition, retention, implementation, and behavioural expression of learned relationships. Their collective explanatory capacity is therefore considerably greater than that of an account restricted to immediate stimulus–response behaviour.
 
-### What APS would need to add
+The comparative question for APS was whether its proposed minimal-cognition discriminator added an organisational distinction to this established repertoire. Describing retained associations, altered behavioural preferences, or context-sensitive navigation in terms of biological significance would not, by itself, establish such a contribution. The proposed criterion needed to identify a further explanatory or classificatory responsibility.
 
-APS would have to do more than redescribe learned valence, retained association, or altered action selection as biological significance.
+### Comparative findings
 
-It would need to show that its boundary criterion yields an additional discrimination.
+The available evidence supports the presence of the general behavioural pattern to which the historical APS proposition was directed. Behaviour is temporally extended and context-sensitive, previous consequences influence subsequent activity, and the organisation of a response cannot be understood solely through the immediate environmental cue.
 
-The strongest version of the APS question is therefore:
+However, these characteristics are already addressed by the distributed learning, memory, and behavioural-control literature. The established explanatory resources account for why cues acquire different behavioural consequences under different experiential histories, how those changes are implemented and retained, and how learned relationships influence navigation. The historical APS proposition did not establish an additional mechanism, dependency, intervention consequence, or prediction beyond those resources.
 
-**Does temporally integrated biological significance across viability-relevant possibilities distinguish something biologically important that the established learning–memory–circuit account leaves unresolved?**
+A distinct classificatory responsibility nevertheless remained. The mechanistic explanation of learned behaviour does not independently settle the broader conceptual question of when temporally extended, consequence-sensitive regulation should count as cognition. The historical APS discriminator explicitly addressed that question by proposing a boundary between minimal cognition and sophisticated non-cognitive regulation.
 
-### Comparative result
+This distinction between explaining a biological phenomenon and determining its appropriate conceptual classification is central to interpreting the result. The comparator provides resources for explaining the production and expression of learned behaviour, whereas APS directs attention to the conditions under which such organisation warrants cognitive attribution. These are related but not identical explanatory responsibilities.
 
-The evidence supports two conclusions that must remain separate.
+**Recorded comparative verdict — Complementarity: APS retains a non-redundant boundary-classificatory role, but additional substantive biological explanatory gain is not demonstrated.**
 
-First, the empirical pattern to which the APS discriminator applies is present: the behaviour is temporally extended and context-sensitive, previous consequences alter later activity, and the organism does not simply react in a fixed way to the same cue.
+The finding does not establish that the proposed discriminator is a universally adequate criterion of cognition. Nor does it justify presenting associative learning in *C. elegans* as a positive demonstration of APS-specific biological explanatory superiority. It identifies the narrower contribution retained by the historical proposition under the conditions of the comparison.
 
-Second, however, the strongest comparator already explains the production, retention, and behavioural expression of those changes.
+### Subsequent theoretical development
 
-The established learning literature explains why the cue is treated differently after different histories. Neural and molecular work explains how that change is implemented. Navigation work explains how learning reorganises whole-animal behaviour.
+The APS account of cognition has subsequently distinguished more explicitly between conceptual definition, organisational hypothesis, empirical attribution, and comparative explanatory gain. The canonical definition identifies cognition as the organisation of biological significance across time.
 
-APS therefore does not presently establish an additional mechanism, dependency, intervention consequence, or prediction.
+The current provisional cognitive organisational hypothesis develops this definition by proposing that:
 
-What it does retain is an explicit classificatory question:
+> Biological cognition involves the integration and context-sensitive reorganisation of biological significance across time, through which retained, present, and possible conditions jointly influence the organisation of activity.
 
-**At what point should such temporally extended, consequence-sensitive regulation count as cognition rather than sophisticated non-cognitive control?**
+This formulation identifies candidate organisational relationships for empirical investigation rather than supplying an established attribution criterion. Its adequacy depends upon whether those relationships can be demonstrated and whether they support a defensible distinction between cognitive and non-cognitive organisation.
 
-The distributed mechanistic comparator does not itself supply one general answer to that boundary question.
+An important consequence of this development is that regulatory mechanisms may materially realise cognitive organisation. An adequate mechanistic explanation of learning or behavioural control does not independently exclude cognition, just as the inadequacy of a particular regulatory explanation does not establish its presence. Cognitive attribution and comparative explanatory gain must therefore remain distinct questions.
 
-### What survives
+The empirical literature examined in the *C. elegans* investigation remains relevant to the revised hypothesis, particularly because it addresses relationships between previous experience, present circumstances, and subsequent activity. However, the investigation did not explicitly assess the revised organisational hypothesis or establish the discriminatory usefulness of its proposed relationships.
 
-> **Complementarity: APS retains a non-redundant boundary-classificatory role, but additional substantive biological explanatory gain is not demonstrated.**
+The recorded complementarity verdict consequently remains a finding concerning the historical proposition. Establishing the adequacy and comparative usefulness of the revised hypothesis requires a separate assessment. The current APS account is developed in [Cognition — Where Does It Belong in Biology?](/articles/cognition-where-does-it-belong-in-biology/).
 
-The comparator explains how the learned organisation is produced.
+## Test Two — Biological Function and Coronary Malfunction
 
-APS supplies a criterion for asking whether that organisation should count as minimal cognition.
+### The proposition and explanatory target
 
-That is genuine non-redundancy, but it is narrower than substantive biological explanatory superiority.
+APS characterises biological function in terms of present-tense viability-relative organisational contribution. This formulation distinguishes the causal activity of a component or process from its contribution to the continued organisation of the living system. The distinction is particularly important in cases of malfunction, where a component may remain causally active while failing to contribute adequately to the conditions required for persistence.
 
-The result also means that *C. elegans* should not be presented simply as a positive demonstration of APS-specific explanatory gain.
+Coronary-artery stress-response malfunction provides a case in which these relationships become especially apparent. Under increased physiological demand, an artery may continue operating while failing to dilate sufficiently to provide the blood flow required by the changed circumstances of the organism. The explanatory problem is therefore not simply to identify what a coronary artery does or to assign it a biological function. It is to account for the discrepancy between continued causal activity and inadequate functional contribution.
 
-### Subsequent Theoretical Development
+The case places the APS proposition under demanding comparative conditions because the distinction between operation and contribution is already central to contemporary organisational accounts of biological function. The relevant question is whether the APS formulation provides additional resources for discriminating malfunction, identifying its organisational basis, or investigating its consequences.
 
-The APS account of cognition has subsequently distinguished more explicitly between conceptual definition, organisational hypothesis, empirical attribution, and comparative explanatory gain.
+### Organisational accounts of function and malfunction
 
-The canonical definition remains:
+Mossio, Saborido, and Moreno (2009) ground biological function in organisational closure. Their account relates the contribution of a functional trait to organisational maintenance to the production or maintenance of that trait within the organisation itself. Function is therefore not simply beneficial causal activity but a relationship grounded in the mutually dependent organisation of a self-maintaining system. This provides an established basis for distinguishing functional contribution from causal activity considered independently of its organisational relationships.
 
-**Cognition is the organisation of biological significance across time.**
+Moreno and Mossio (2015) develop these commitments within a broader theory of biological autonomy. Their account situates functional relationships within the mutually dependent organisation through which living systems constitute and maintain themselves. Function is consequently not exhausted by the identification of a causal effect but concerns the role that activity plays within the organisation of the living system.
 
-The current provisional cognitive organisational hypothesis proposes that:
+The problem of malfunction requires these relationships to be examined under circumstances in which an activity persists but its contribution becomes inadequate. Barandiaran (2026) addresses this problem through a reconstruction of dual-order organisational approaches and a viability-based normative-field alternative. The coronary example is examined directly within this literature, making it especially relevant to the comparative target.
 
-> **Biological cognition involves the integration and context-sensitive reorganisation of biological significance across time, through which retained, present, and possible conditions jointly influence the organisation of activity.**
+The significance of these developments for APS is that the strongest comparator already possesses resources for relating functional contribution to the requirements of living organisation. Barandiaran's normative-field approach develops this relationship further by distinguishing contributions that are appropriately directed but quantitatively insufficient, activities whose effects are not appropriately directed, and activities that make no relevant contribution. Grounding these distinctions in viability theory provides a more differentiated theoretical account of dysfunction than the general distinction between causal operation and viability-relative contribution. This constitutes a comparative theoretical advantage without independently establishing empirically validated diagnostic thresholds.
 
-This hypothesis identifies candidate organisational relationships for empirical investigation rather than an established attribution criterion. Its adequacy depends upon whether those relationships can be demonstrated and whether they distinguish cognitive from non-cognitive organisation.
+A comparison restricted to historically selected effects or generic causal-role accounts would therefore underestimate the explanatory resources available within the relevant literature. The appropriate comparator is the contemporary organisational treatment of the particular problem that APS claims to address.
 
-The revised formulation also recognises that regulatory mechanisms may materially realise cognitive organisation. An adequate mechanistic account of learning or behavioural control does not independently exclude cognition, just as the inadequacy of a particular regulatory explanation does not establish it.
+### Comparative findings
 
-The evidence examined in the *C. elegans* comparison remains relevant to the revised hypothesis. However, the investigation reported here did not explicitly assess that hypothesis or establish the discriminatory usefulness of its proposed organisational relationships.
+Although APS can characterise coronary malfunction as a failure of adequate organisational contribution despite continued causal activity, this distinction is already available within contemporary organisational accounts of biological function. The APS proposition assessed here does not provide a more developed criterion for identifying malfunction thresholds, discriminating degrees of impairment, or establishing intervention-relevant dependencies.
 
-The recorded complementarity verdict therefore remains a finding concerning the earlier proposition. Whether the revised hypothesis provides a defensible organisational distinction or additional explanatory gain requires separate assessment.
+The viability-based normative-field formulation is particularly significant because it offers a more developed account of how malfunction may vary with the physiological requirements and viability-related circumstances of the system. The explanatory responsibility at issue is therefore not exhausted by recognising that a component continues operating while its contribution becomes inadequate. It also concerns how that inadequacy is characterised relative to changing organisational requirements.
 
-The revised APS account is developed in [Cognition — Where Does It Belong in Biology?](/articles/cognition-where-does-it-belong-in-biology/).
+On this target, the strongest comparator possesses explanatory resources that extend beyond those supplied by the APS proposition. The comparative result consequently goes further than an absence of demonstrated additional gain: it identifies a target-specific advantage for the alternative account.
 
-## Test Two — Function and Coronary Malfunction
+**Recorded comparative verdict — Comparator advantage: the strongest organisational comparator already performs the relevant explanatory discrimination and presently provides more developed resources for addressing the specified target.**
 
-### The APS proposition
+This finding does not establish that the APS account of biological function is generally false or that its organisational commitments lack value. It establishes that the coronary-malfunction case cannot presently support a claim of distinctive APS explanatory capacity beyond the strongest contemporary organisational alternatives.
 
-APS treats biological function as a present-tense viability-relative organisational contribution.
+The conceptual proximity between these accounts remains informative because it identifies an area in which APS shares substantial commitments with existing organisational theory. Such convergence, however, must not be substituted for a demonstration of comparative gain. The scientific significance of the investigation lies partly in identifying where an apparently distinctive proposition is already substantially anticipated by a more developed alternative.
 
-The proposition is designed to distinguish what a component merely does from what it contributes to the continued organisation of the living system.
+## Test Three — Analytic Transfer and the KaiABC Oscillator
 
-This distinction should be especially important in malfunction.
+### The proposition and explanatory target
 
-A component may continue operating while no longer contributing adequately to the conditions under which the system persists.
+The third investigation concerns the APS analytic interface rather than a substantive biological proposition. Agency, Process, and Scale are understood within APS as complementary analytic projections of living organisation, not as independent biological components or successive organisational levels. Their proposed methodological value lies in distinguishing questions about activity, continuity through change, and spatial or temporal extent.
 
-### The case and target
+The comparative responsibility of this proposition differs from those examined in the preceding investigations. The analytic interface need not introduce a new biological mechanism to be useful. It must, however, demonstrate some improvement in the identification, separation, organisation, or investigation of explanatory questions if additional methodological capacity is claimed.
 
-The selected case is coronary-artery stress-response malfunction.
+The KaiABC cyanobacterial circadian oscillator provides a demanding transfer case because its investigation already draws upon several complementary explanatory approaches. The question is not whether the oscillator can be described in APS terms, but whether the tripartite interface improves the organisation of an established scientific problem relative to competent existing explanatory practice.
 
-The artery remains causally active. It is not inert. Yet under increased physiological demand it fails to dilate sufficiently to provide the blood flow required by the changed conditions of the system.
+### The established explanatory repertoire
 
-The target is therefore not simply:
+Nakajima et al. (2005) demonstrated that the core KaiC phosphorylation rhythm could be reconstituted in vitro using KaiA, KaiB, KaiC, and ATP. This finding provides an experimental basis for investigating the organisation of biochemical rhythmicity independently of many features of the wider cellular environment.
 
-**What is the function of a coronary artery?**
+Subsequent research has addressed the relationships between molecular interactions, biochemical mechanisms, oscillator dynamics, and the organisation of rhythmic behaviour. Qin et al. (2010) connect intermolecular associations with oscillator dynamics through experimental investigation and modelling. Johnson, Stewart, and Egli (2011) examine the cyanobacterial circadian system across structural, biochemical, biophysical, and modelling perspectives.
 
-The target is:
+These contributions illustrate why the explanatory problem cannot be reduced to the identification of a single mechanism considered independently of its explanatory target. Questions about molecular interaction differ from questions about the maintenance of oscillation, the synchronisation of molecular populations, the robustness of rhythmic behaviour, or the relationship between a reconstituted oscillator and wider cellular organisation.
 
-**How should we characterise a case in which causal operation continues but adequate functional contribution does not?**
+The strongest comparator is therefore the distributed repertoire of explanatory analysis already employed within KaiABC research. It includes mechanistic decomposition, dynamical and mathematical modelling, the use of different models for different explanatory targets, and the investigation of relationships across spatial and temporal extents.
 
-This is a strong test because activity and function can come apart.
+The methodological significance of this repertoire is that established scientific practice already distinguishes several kinds of explanatory question. A model adequate for investigating a particular dynamical property need not provide a complete account of the molecular mechanisms through which that property is realised. Conversely, a detailed account of molecular interaction need not independently resolve questions concerning synchronisation or wider cellular coordination.
 
-### The strongest comparators
+### Applying the APS analytic interface
 
-The comparator environment is unusually close to APS.
+The APS interface can organise these explanatory responsibilities in a coherent manner. Agency directs attention to relevant living-system activity where such activity forms part of the explanatory target. Process directs attention to the temporal organisation through which rhythmic continuity is maintained, while Scale directs attention to the spatial and temporal extents across which molecular interactions, ensemble behaviour, and wider cellular coupling become explanatorily relevant.
 
-Mossio, Saborido, and Moreno (2009) already developed an organisational account in which biological function is grounded in present contribution to the maintenance of an organised system.
+The application does not require the three projections to receive equal explanatory emphasis. In particular, the biochemical oscillator should not be attributed biological agency merely because the Agency projection forms part of the APS interface. The relevance of an analytic projection depends upon the explanatory problem being investigated.
 
-Moreno and Mossio (2015) developed this organisational framework further within a general theory of biological autonomy.
+The potential methodological value of APS lies in providing a compact and transferable means of distinguishing these questions. Such an interface may assist investigators in recognising that an explanation of molecular interaction, an explanation of rhythmic continuity, and an explanation of coordination across organisational extents have different responsibilities.
 
-More recently, Barandiaran (2026) reconstructs both a dual-order approach to organisational malfunction and a viability-based normative-field alternative. The coronary example is addressed directly within this literature.
+Nevertheless, demonstrating that APS can organise these distinctions does not establish that it improves upon the explanatory practice from which they are already recoverable. The comparative question is whether the interface identifies a dependency, separates explanatory responsibilities, or improves analytical performance in a way that competent existing practice does not.
 
-The strongest comparator therefore does not merely say that functions are historically selected effects or that components play causal roles.
+### Comparative findings
 
-It already possesses resources for distinguishing continued operation, required contribution, insufficient contribution, physiological regime, viability, and graded malfunction.
+The available evidence does not demonstrate such an improvement. Established KaiABC research already distinguishes biochemical mechanism from dynamical organisation, model-specific targets from broader system-level questions, and microscopic processes from ensemble behaviour and wider cellular relationships.
 
-### What APS would need to add
+APS provides a coherent reorganisation of these distinctions and may offer a useful means of communicating or navigating them. However, no independent-user comparison has established that the interface reduces explanatory conflation, improves transfer between problems, increases consistency between investigators, identifies otherwise overlooked dependencies, or enhances analytical reliability.
 
-APS would need to discriminate the case in a way that those organisational accounts do not.
+The distinction between plausible heuristic usefulness and demonstrated methodological gain is important here. A framework may provide an accessible or systematic representation of established explanatory distinctions without improving the underlying capacity to investigate them. Whether such a representation produces measurable benefits for investigators remains an empirical and methodological question.
 
-The key question is therefore:
+**Recorded comparative verdict — Redescription with possible heuristic utility: APS provides coherent analytic reorganisation, but the relevant distinctions are already recoverable from established explanatory practice, and additional methodological gain is not demonstrated.**
 
-**Does present-tense viability-relative organisational contribution identify an additional functional or malfunction distinction, prediction, dependency, or intervention consequence beyond what the strongest organisational comparator already provides?**
+The result does not establish that the interface is useless. It identifies the evidential requirements that remain to be satisfied before an improvement in analytical performance can be claimed. Furthermore, even a successful demonstration of methodological usefulness would not independently establish the truth of a substantive APS biological proposition.
 
-### Comparative result
-
-On this target, the answer is no.
-
-The central APS distinction is substantially anticipated.
-
-The strongest contemporary organisational comparator already distinguishes operation from adequate contribution and locates malfunction relative to the requirements of the living system.
-
-The normative-field formulation goes further by offering a more developed account of degrees and regimes of malfunction in relation to viability.
-
-APS can describe the coronary case clearly:
-
-the artery remains active, but its activity no longer contributes adequately to viable organisation under increased demand.
-
-But that description does not add a new classification.
-
-Nor does the frozen APS proposition presently provide a more developed threshold, intervention criterion, dependency structure, or graded account than the strongest comparator.
-
-The result is therefore stronger than simple no-additional-gain.
-
-The comparative asymmetry favours the comparator.
-
-### What survives
-
-> **Comparator advantage: the strongest organisational comparator already performs the relevant explanatory discrimination and presently has the target-specific advantage.**
-
-This does not establish that APS accounts of function are generally false.
-
-It establishes something much narrower and more important:
-
-**the coronary-malfunction case cannot presently be used as evidence that APS provides a distinctive explanatory account of function beyond the strongest contemporary organisational alternatives.**
-
-The result should not be softened into a claim of convergence.
-
-Convergence may describe similarity.
-
-It does not establish explanatory gain.
-
-## Test Three — APS and the KaiABC Oscillator
-
-### The APS proposition
-
-The third test differs from the first two.
-
-It does not concern a substantive biological claim.
-
-It tests the APS interface as an analytic device.
-
-Agency, Process, and Scale are complementary analytic projections of one living organisation rather than independent components or biological levels.
-
-The methodological claim is that separating questions about activity, continuity through change, and spatial or temporal extent may improve the decomposition of complex biological explanatory problems.
-
-The burden is therefore practical and analytic.
-
-A–P–S must do more than provide alternative labels for distinctions that competent scientific practice already makes.
-
-### The case and target
-
-The selected problem is explanation of the KaiABC cyanobacterial circadian oscillator.
-
-Nakajima et al. (2005) demonstrated that the core KaiC phosphorylation rhythm can be reconstituted in vitro using KaiA, KaiB, KaiC, and ATP.
-
-The system subsequently became a major target for biochemical, structural, dynamical, and modelling research.
-
-Qin et al. (2010) connected intermolecular associations with oscillator dynamics and linked experimental measurements with modelling. Johnson, Stewart, and Egli (2011) reviewed the system across structural, biochemical, biophysical, and modelling perspectives.
-
-KaiABC is therefore an appropriate transfer case because its explanatory structure is already rich.
-
-Researchers distinguish questions concerning molecular interaction, phosphorylation and dephosphorylation, biochemical mechanism, oscillator dynamics, synchronisation, robustness, model-specific targets, and the relation between the minimal in-vitro oscillator and broader cellular organisation.
-
-The target is not:
-
-**Can KaiABC be described in APS language?**
-
-It is:
-
-**Does the A–P–S interface improve the organisation of this established explanatory problem relative to competent existing practice?**
-
-### The strongest comparator
-
-The strongest comparator is the distributed explanatory-analysis repertoire already used in KaiABC research: mechanistic decomposition, dynamical and mathematical modelling, target-sensitive model plurality, and cross-extent systems analysis.
-
-This matters because KaiABC researchers do not generally treat “the explanation” as one undifferentiated object.
-
-Different models and experiments answer different questions.
-
-Changing the explanandum changes what counts as sufficient explanation.
-
-### What APS would need to add
-
-APS could plausibly organise the case.
-
-Agency can direct attention to relevant living-system activity where an agent-level activity is genuinely part of the target.
-
-Process can direct attention to the maintenance and temporal organisation of rhythmic continuity.
-
-Scale can direct attention to the spatial and temporal extents across which molecular interactions, ensemble synchronisation, and wider cellular coupling matter.
-
-The framework does not require all three projections to receive equal explanatory priority.
-
-The comparative question, however, is stricter:
-
-**Does the tripartite interface separate explanatory questions that established KaiABC practice otherwise conflates or fails to identify?**
-
-### Comparative result
-
-The present evidence does not demonstrate that it does.
-
-Established KaiABC practice already distinguishes mechanism from dynamics, model-specific targets from system-level questions, and microscopic processes from broader temporal and ensemble behaviour.
-
-APS can reorganise these distinctions coherently.
-
-It can provide a compact way of asking what activity matters, how continuity is maintained, and over what extent the relevant organisation must be analysed.
-
-But the underlying distinctions are already recoverable from established scientific practice.
-
-No independent-user comparison has shown that A–P–S reduces conflation, improves transfer, increases inter-analyst consistency, exposes a dependency otherwise missed, or increases analytic reliability.
-
-### What survives
-
-> **Redescription with possible heuristic utility: APS provides coherent analytic reorganisation, but the relevant distinctions are already recoverable from established explanatory practice.**
-
-This does not mean the interface is useless.
-
-It means that usefulness has not crossed the threshold into demonstrated additional methodological explanatory capacity.
-
-That result must also remain separate from substantive biological evidence for APS.
-
-A successful analytic interface would not by itself show that an APS biological proposition is true.
-
-## What the Three Tests Show
+## Comparative Findings and Their Scientific Significance
 
 <div class="aps-diagram">
 
@@ -433,120 +263,66 @@ A successful analytic interface would not by itself show that an APS biological 
 
 </div>
 
-The table should not be read as a scorecard.
+The three comparative findings cannot be aggregated into a framework-wide score because the propositions address different explanatory responsibilities. Boundary classification, substantive biological explanation, and the organisation of explanatory inquiry require different forms of assessment. Their comparative standing must therefore be interpreted in relation to the particular contribution each proposition claims to make.
 
-There is no meaningful arithmetic in which complementarity receives one point, comparator advantage subtracts one, and redescription receives half a point.
+The results also have different consequences for theoretical development. The retained classificatory responsibility of the historical cognition proposition invites investigation of the adequacy and usefulness of the proposed distinction. Comparator advantage in the function investigation invites closer engagement with contemporary organisational theory and reconsideration of claims to APS distinctiveness. The KaiABC result identifies a methodological responsibility: establishing whether a coherent reorganisation of explanatory questions produces identifiable benefits for scientific practice.
 
-The propositions make different kinds of claims.
+The methodological achievement of the comparisons lies in distinguishing these investigative responsibilities rather than accommodating them within a general claim of framework success.
 
-Their outcomes therefore have different scientific meanings.
+## The Evidential Limits of Comparative Assessment
 
-## Why the Results Differ
+The findings concern three specified propositions examined against particular explanatory targets and comparator configurations. They neither establish the comparative standing of untested propositions nor identify a single alternative framework that outperforms APS across all explanatory responsibilities. Their scope is determined by the claims, cases, and evidence involved in each investigation.
 
-A framework need not succeed or fail uniformly because its propositions need not carry the same explanatory burden.
+The implications of the three verdicts for the existing scientific-status assessment of APS were considered after the comparisons were completed. The investigations did not establish the kind of additional substantive biological result required to justify a separate reconsideration of that assessment. The existing determination therefore remained unchanged, rather than being confirmed or reassigned by the present comparisons.
 
-The minimal-cognition proposition tested here was primarily a boundary claim. It asked where cognition begins and whether APS supplied a distinctive way of addressing that question.
+Subsequent theoretical development introduces a further evidential responsibility. A revised proposition may address weaknesses identified through earlier investigation, introduce a more defensible distinction, or specify a clearer empirical hypothesis. Such developments can justify further assessment, but they do not retrospectively alter findings obtained under an earlier formulation. Maintaining the distinction between historical results and revised claims allows a framework to develop without inadvertently converting theoretical refinement into retrospective empirical support.
 
-The strongest learning and neural comparator explained the *C. elegans* behaviour without thereby supplying one general account of the cognition boundary. Under the formulation tested, APS therefore retained a classificatory role without demonstrating an additional biological mechanism.
+## Conclusion
 
-The adequacy and comparative usefulness of the subsequently revised cognitive organisational hypothesis remain separate questions.
+The comparative assessment of a scientific framework is most informative when it reveals the different explanatory responsibilities and evidential standing of its constituent propositions. The investigations reported here distinguish three such outcomes: a retained classificatory contribution, a target-specific advantage for an established alternative, and a coherent analytic reorganisation whose additional methodological usefulness remains undemonstrated.
 
-The function proposition is different.
+Their broader significance lies in the relationship between theoretical development and scientific accountability. A framework should be capable of learning from comparisons that narrow its claims, reveal the adequacy of established alternatives, or distinguish potential usefulness from demonstrated explanatory improvement. Preserving adverse and null findings is therefore integral to scientifically responsible theoretical development.
 
-It makes a stronger claim about how function and malfunction should be explained in present organisational terms.
+**The value of strongest-comparator assessment lies not in securing a favourable verdict for APS, but in establishing what its propositions contribute, what existing explanations already accomplish, and what further evidence would be required to demonstrate an additional contribution.**
 
-Here the comparator operates on almost exactly the same conceptual territory. Once its strongest contemporary form is credited, the scope for APS-specific residual explanatory work becomes much smaller.
+## Explanatory Architecture
 
-The APS interface is different again.
+### Central Explanatory Question
 
-It is an analytic resource.
+What additional explanatory, classificatory, or methodological capacity, if any, does a specified APS proposition provide relative to the strongest relevant comparator?
 
-Its success would concern problem decomposition, explanatory navigation, or transfer—not biological mechanism or constitutive dependency. The KaiABC test therefore cannot be placed on the same evidential scale as the cognition and function tests.
+### Explanatory Role
 
-This is why framework testing must remain claim-sensitive.
+This article provides a worked application of comparative explanatory methodology. Its role is to distinguish the contributions and limitations of particular APS propositions through target-specific assessment rather than to establish a general verdict on the framework.
 
-A global question such as “Is APS better?” collapses important distinctions before the comparison has even begun.
+### Preceding Explanatory Dependencies
 
-## What This Worked Test Establishes
+The investigation depends upon distinguishing an explanandum from the explanation proposed to address it, identifying the explanatory operation claimed by a proposition, and selecting comparators according to their relevance to that operation.
 
-The strongest result of this investigation is not that APS succeeds or fails. It is that strongest-comparator testing produces meaningful discrimination among APS propositions.
+The methodological basis is developed in [How Should the Strongest Comparator Be Chosen?](/articles/how-should-the-strongest-comparator-be-chosen/).
 
-The method did not automatically confirm the framework.
+### Subsequent Explanatory Developments
 
-- It did not force every result into a binary win–loss relation.
+The recorded findings identify different responsibilities for further investigation: assessing the discriminatory adequacy of revised cognition hypotheses, clarifying the relationship between APS and contemporary organisational accounts of function, and investigating the practical consequences of the APS analytic interface.
 
-- It retained complementarity where different explanatory functions survived.
+These are prospective investigative responsibilities rather than additional findings established by the present comparisons.
 
-- It retained comparator advantage where the strongest alternative already carried more of the relevant burden.
+### Related Explanatory Questions
 
-- It retained redescription where a framework resource remained coherent and potentially useful but did not establish additional comparative capacity.
+- Under what conditions does a conceptual distinction provide additional biological explanatory capacity?
+- How should classificatory contributions be distinguished from causal and mechanistic explanations?
+- What constitutes evidence of improved methodological performance?
+- How should comparative findings be conserved when the propositions originally assessed undergo theoretical revision?
+- When does an adverse or null finding warrant reconsideration of a broader theoretical commitment?
 
-This is important because framework testing is often discussed abstractly. It is relatively easy to say that a scientific framework should be testable or compared with alternatives. It is much harder to preserve that discipline when the candidate framework is one whose concepts are already familiar and whose broader intellectual programme is internally coherent.
+### Position Within APS
 
-The worked tests show what a genuine opportunity to fail or narrow looks like in practice.
+The article belongs to the methodological and scientific-accountability architecture of APS. It examines the comparative standing of selected propositions without treating the framework's conceptual coherence as evidence of their explanatory superiority.
 
-A null or adverse result does not make the methodology fail.
+Its findings concern particular explanatory targets and do not establish a framework-wide scientific verdict.
 
-It makes the methodology informative.
+### Integration Within the APS Corpus
 
-## What It Does Not Establish
+The article connects the APS explanatory methodology with its programme of comparative investigation. It complements the development of the framework's conceptual architecture by demonstrating how its propositions can be exposed to independent explanatory pressure, how different comparative outcomes can be conserved, and how subsequent theoretical developments generate further evidential responsibilities.
 
-The investigation does not establish a framework-wide verdict.
-
-- It does not show that APS “passes.”
-
-- It does not show that APS “fails.”
-
-- It does not establish that minimal cognition has achieved substantive explanatory superiority.
-
-- It does not establish that APS's account of biological function is generally false.
-
-- It does not establish that the A–P–S interface lacks heuristic value.
-
-- It does not identify one rival framework that defeats APS across all targets.
-
-- It does not reopen the prior scientific-status adjudication.
-
-The scientific-status reconsideration threshold was examined after the three local verdicts were fixed.
-
-That gate remained closed.
-
-This is not because adverse results automatically preserve a previous status. It is because the present worked tests did not generate the kind of new substantive result required to justify a separate scientific-status reconsideration.
-
-Minimal cognition retained a non-redundant classificatory role but did not demonstrate an APS-specific biological consequence beyond the strongest comparator.
-
-Function yielded comparator advantage.
-
-The APS interface yielded methodological redescription rather than demonstrated additional gain. Methodological usefulness cannot substitute for a substantive biological success. Accordingly, the existing scientific-status determination remains outside PA-12 and unchanged.
-
-The investigation neither confirms nor reassigns it.
-
-## Conclusion — What Happens When APS Is Actually Tested?
-
-A framework does not have to receive one global verdict for a test to be scientifically informative.
-
-When selected APS propositions are compared with their strongest relevant alternatives, different things happen.
-
-The *minimal-cognition proposition* survives as a non-redundant way of organising the boundary question, but it does not yet demonstrate an additional biological explanatory dependency.
-
-The *function proposition* encounters a comparator that already performs the relevant present-tense viability-relative discrimination and currently provides greater target-specific articulation.
-
-The APS interface reorganises an established explanatory problem coherently, but the relevant distinctions are already recoverable without it.
-
-The resulting picture is therefore neither vindication nor rejection. It is differentiation.
-
-That is precisely what comparative explanatory methodology should make possible.
-
-Framework testing is most informative when it reveals where a claim remains distinctive, where it becomes complementary, where its explanatory work is already available elsewhere, and where usefulness does not amount to explanatory gain.
-
-For APS, the implication is correspondingly bounded.
-
-Some propositions may remain scientifically interesting without yet demonstrating distinctive explanatory capacity. Others may require narrowing under comparator pressure. Analytic resources may remain useful even when they do not outperform competent existing practice.
-
-Those are not failures to reach the “real” verdict. They are the verdicts appropriate to the propositions actually tested. The same methodological discipline applies when a framework subsequently revises its propositions. Earlier findings remain informative, but their applicability to revised formulations must be established rather than assumed. Theoretical development creates further investigative responsibilities; it does not confer retrospective empirical support.
-
-The broader lesson is methodological.
-
-A new framework deserves its strongest fair test and a genuine opportunity to succeed. But the same test must leave open the possibility that the strongest comparator already does the work, that the candidate contributes only something different rather than something better, or that the claimed gain is not demonstrated.
-
-Only under those conditions can a framework genuinely learn from comparison.
+Its principal corpus-level contribution is to establish a practical relationship between theoretical development, comparative assessment, and scientific accountability.
