@@ -6,7 +6,7 @@ type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-07
-revised: 2026-09-12
+revised: 2026-12-09
 cluster: cognition-and-mind
 relatedConcepts:
   - integration
@@ -21,16 +21,16 @@ Neither should be confused with conscious thought.
 
 Integration concerns the coordination of significant relations so that they can contribute coherently to organised activity. Internal conditions can be related to environmental circumstances, competing demands can be coordinated, and multiple viability-relevant relations can participate in a functional whole.
 
-This organisation may be biologically elaborate without satisfying the APS criterion for cognition.
+This organisation may be biologically elaborate without establishing cognition.
 
-In APS, cognition requires more than integration. **Biological agency becomes cognitive when integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation.**
+Within APS, cognition is the organisation of biological significance across time. The provisional cognitive organisational hypothesis investigates how integration and context-sensitive reorganisation allow retained, present, and possible conditions to influence activity jointly.
 
-Integration therefore does not by itself establish cognition, conscious thought, or phenomenal experience.
+Integration may therefore contribute to cognitive organisation without independently establishing it.
 
-Nor should the explanatory relation among Integration, Cognition, Mind, Selfhood, and Reflective Agency be read as proof of a universal developmental or evolutionary sequence. The APS architecture specifies conceptual and explanatory dependencies. Claims of material, causal, developmental, or evolutionary dependency require independent empirical warrant.
+Nor should the explanatory relationships among Integration, Cognition, Mind, Selfhood, and Reflective Agency be read as proof of a universal developmental or evolutionary sequence. Claims of material, causal, developmental, or evolutionary dependency require independent empirical warrant.
 
 Mind identifies a further explanandum: **integrated evaluative cognitive processes maintaining a coherent self–world relation**.
 
 Phenomenal consciousness remains different again. Showing that significant relations are integrated, or even that they participate in cognition, does not explain why there should be something it is like to instantiate that organisation.
 
-**Integration organises what matters. It is neither cognition nor conscious thought by itself.**
+**Integration organises what matters. Its presence alone establishes neither cognition nor conscious thought.**

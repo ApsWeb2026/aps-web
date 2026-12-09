@@ -6,20 +6,20 @@ type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-14
-revised: 2026-09-17
+revised: 2026-12-09
 cluster: cognition-and-mind
 ---
 
-APS does not attribute cognition to plants because plants resemble humans or animals.
-
-Nor does APS deny cognition because plants lack brains, nervous systems, or conscious awareness.
+APS does not attribute cognition to plants because plants resemble humans or animals. Nor does it exclude cognition simply because plants lack brains or nervous systems.
 
 The relevant question is organisational rather than anatomical.
 
-Biological Agency, Biological Evaluation, Significance, and Integration provide pre-cognitive explanatory dependencies within APS. Their presence is therefore relevant to the investigation of cognition but does not by itself establish that a plant, process, or behaviour is cognitive.
+Biological agency, evaluation, significance, and integration identify explanatory resources relevant to the investigation of plant cognition. Their presence does not, by itself, establish cognitive organisation.
 
-Within APS, cognition is the organisation of biological significance across time. Biological agency becomes cognitive when integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation.
+Within APS, **cognition is the organisation of biological significance across time**. The provisional cognitive organisational hypothesis investigates how retained, present, and possible conditions jointly influence activity through the integration and context-sensitive reorganisation of biological significance.
 
-Plant cognition therefore neither depends upon neural structures nor follows merely from the presence of viability-oriented regulation, biological significance, memory-like effects, anticipation, adaptive flexibility, or other capacities sometimes described using cognitive language.
+Regulation, memory-like effects, anticipation, and adaptive flexibility may provide evidence relevant to this investigation, but none independently establishes cognition. Regulatory mechanisms may themselves materially realise cognitive organisation.
 
-APS rejects anthropomorphic inference without making neural absence decisive in the opposite direction. The relevant question is whether a specified plant phenomenon exhibits explanatory dependencies warranting cognitive attribution when compared with the strongest adequate non-cognitive explanation of that same phenomenon.
+APS rejects anthropomorphic inference without making neural absence decisive in the opposite direction. Cognitive attribution requires positive evidence of the relevant organisational dependencies, assessed against the strongest relevant non-cognitive explanation.
+
+**Neither resemblance to animal behaviour nor the absence of a nervous system settles the question of plant cognition.**

@@ -6,11 +6,11 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-04-18
-revised: 2026-12-04
+revised: 2026-12-09
 cluster: diagnostics-and-empirical-tractability
 role: synthesis
 abstract: >
-  This article develops the scientific and methodological foundations of APS diagnostics. It distinguishes conceptual specification, empirical assessability, operationalisation, diagnostic validation, and comparative explanatory gain, examining how claims concerning viability-oriented organisation may be investigated through established biological methods. Mammalian glucose homeostasis illustrates the evidential responsibilities involved in establishing organisational dependencies. Particular attention is given to perturbation, viability-related measurement, and the proposed APS cognitive threshold. The article distinguishes candidate diagnostic constructs from validated investigative procedures and identifies the conditions under which APS claims may become empirically tractable.
+  This article develops the scientific and methodological foundations of APS diagnostics. It distinguishes conceptual specification, empirical assessability, operationalisation, diagnostic validation, and comparative explanatory gain, examining how claims concerning viability-oriented organisation may be investigated through established biological methods. Mammalian glucose homeostasis illustrates the evidential responsibilities involved in establishing organisational dependencies. Particular attention is given to perturbation, viability-related measurement, and the provisional APS cognitive organisational hypothesis. The article distinguishes candidate investigative constructs from validated diagnostic procedures and identifies the conditions under which APS claims may become empirically tractable.
 keyPoints:
   - Empirical assessability is not equivalent to operationalisation, and operationalisation is not equivalent to empirical validation.
   - Perturbation provides evidence about biological organisation, but the explanatory significance of that evidence must be established rather than assumed.
@@ -234,31 +234,59 @@ The present example illustrates how APS diagnostic questions may be formulated a
 
 ## Investigating Cognition
 
-Cognition provides a particularly demanding example of the distinction between conceptual specification and empirical diagnosis. Living systems can regulate their activity, respond selectively to environmental conditions, and maintain their organisation without the available evidence establishing cognitive activity. The investigation of cognition must therefore distinguish the organisation of biological agency from the additional organisation proposed to warrant cognitive attribution.
+Cognition provides a particularly demanding example of the distinction between conceptual specification and empirical diagnosis. Living systems can regulate their activity, respond selectively to environmental conditions, and maintain their organisation without the available evidence establishing cognitive activity. The investigative challenge is to identify what distinguishes cognitive organisation from other forms of biological organisation, rather than simply to establish that biological activity is complex, flexible, or adaptive.
 
-Accounts of biological autonomy and embodied cognition provide important theoretical contexts for investigating the relationships between living organisation and cognitive capacities (Thompson 2007; Moreno & Mossio 2015). Within this wider field of inquiry, APS proposes a particular conceptual distinction:
+Accounts of biological autonomy and embodied cognition provide important theoretical contexts for investigating the relationships between living organisation and cognitive capacities (Thompson 2007; Moreno & Mossio 2015). Within this wider field of inquiry, APS characterises cognition as the organisation of biological significance across time. This definition identifies an explanatory target without independently establishing the organisational criteria required for cognitive attribution.
 
-**Biological agency becomes cognitive when integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation.**
+The provisional APS cognitive organisational hypothesis proposes that:
+
+**Biological cognition involves the integration and context-sensitive reorganisation of biological significance across time, through which retained, present, and possible conditions jointly influence the organisation of activity.**
 
 [[box:what-aps-means-by-cognition]]
 
-This formulation identifies the organisation that an APS attribution of cognition seeks to distinguish, but it does not independently specify an operational procedure for determining whether that organisation is present. Four candidate investigative dimensions — integrated evaluation, context sensitivity, temporal depth, and cross-scale coordination — may help formulate questions concerning its empirical assessment.
+The hypothesis identifies relationships that may be investigated empirically. It does not establish that these relationships are individually necessary or collectively sufficient for cognition. Nor does it specify a validated diagnostic threshold separating cognitive from non-cognitive organisation.
 
-Integrated evaluation concerns whether multiple viability-relevant conditions contribute jointly to the modulation of activity. Its potential relevance to cognition lies not simply in the presence of coordination but in the organisation through which different conditions influence biological activity. Since physiological regulation can involve extensive integration without the available evidence warranting cognitive attribution, integration must be investigated in relation to the particular capacity proposed.
+Three candidate organisational dimensions are particularly relevant to its assessment.
 
-A similar difficulty arises in interpreting context sensitivity. Biological activity may vary with the circumstances, physiological state, or prior organisation of a system through mechanisms that do not independently establish cognition. The explanatory significance of such variation depends upon the organisation responsible for it rather than upon the observation of flexibility alone.
+### Temporal integration
 
-Temporal depth introduces questions concerning the contribution of prior conditions and viability-relevant possibilities to present activity. Historical dependence, persistent physiological effects, and temporally extended regulation are widespread biological phenomena, but their presence does not independently establish cognitive organisation. The relevant investigative question concerns how temporal relations contribute to the integrated modulation of activity, rather than simply whether the effects of past conditions remain detectable.
+Living activity commonly depends upon earlier conditions. Previous exposure to environmental disturbance, for example, may produce physiological changes that alter subsequent responses. Such historical dependence is widespread and does not independently establish cognition.
 
-Cross-scale coordination likewise requires interpretation in relation to the phenomenon under investigation. Spatially distributed and temporally extended processes may contribute to cognitive organisation, but they also participate in many forms of non-cognitive biological activity. Establishing their contribution to a proposed cognitive capacity therefore requires evidence beyond the demonstration that processes occurring at different spatial or temporal extents are coordinated.
+The investigative question is whether retained effects of earlier conditions participate with present circumstances and possible conditions in an integrated organisation of activity. Establishing this relationship requires evidence concerning how these different temporal dependencies jointly influence what the system does, rather than simply demonstrating that the effects of earlier events persist.
 
-Considered together, these four dimensions identify potentially informative aspects of biological organisation rather than a validated diagnostic checklist. Neither their individual necessity nor their collective sufficiency has been established as a general criterion of cognition, and their discriminatory reliability remains to be assessed.
+### Context-sensitive reorganisation
 
-An investigation must consequently consider whether the observed activity is adequately explained by established regulatory mechanisms, physiological history, developmental organisation, or other non-cognitive processes. Perturbation may assist such investigation, but the relevant evidence may also require comparative observations, longitudinal measurements, and detailed mechanistic analysis.
+Biological activity may vary with environmental circumstances, physiological state, developmental history, or the availability of resources. Such flexibility can arise through regulatory mechanisms without independently establishing cognitive organisation.
 
-**A system can exhibit integrated, historically conditioned, and context-sensitive regulation without the available evidence establishing cognition.**
+The proposed cognitive relationship concerns whether changing circumstances reorganise how biologically significant relations influence activity. An investigation might examine whether the contribution of a retained condition changes according to present circumstances or the availability of alternative activities. The relevant evidence concerns the organisation responsible for this variation, rather than flexibility alone.
 
-The APS cognitive threshold is therefore a proposed conceptual criterion whose empirical application requires further operational specification and assessment.
+### Organisation relative to possibilities
+
+Living systems may exhibit anticipatory activity, delayed responses, and changes in behaviour that bear upon subsequent conditions. These observations can be biologically important without necessarily warranting cognitive attribution.
+
+The hypothesis directs attention towards the material organisation through which possible conditions influence present activity. Such influence does not imply that future events act causally upon the present, nor does it necessarily require conscious anticipation or representation. It concerns presently realised biological dependencies through which activity is organised relative to conditions that may arise.
+
+Investigators must establish how these dependencies operate and whether their organisation can be distinguished from established forms of non-cognitive regulation.
+
+### Material implementation and cross-scale coordination
+
+The processes through which cognitive organisation is realised may extend across different spatial and temporal extents. Neural activity, physiological regulation, signalling, retained molecular changes, and organism–environment relationships may all warrant investigation, depending upon the capacity under consideration.
+
+Cross-scale coordination is not proposed here as an independent criterion of cognition. It concerns the material implementation of a capacity whose cognitive status requires evidence of its own. Distributed coordination is common in living systems, and its explanatory relevance depends upon the contribution of the particular relationships being investigated.
+
+### Assessing cognitive attribution
+
+The proposed organisational dimensions provide directions for investigation rather than a diagnostic checklist. Their discriminatory usefulness depends upon whether they identify relationships that distinguish cognitive organisation from well-established forms of non-cognitive activity without excluding capacities for which cognitive attribution is otherwise well supported.
+
+An investigation should seek positive evidence of the proposed organisational relationships and assess that evidence against the strongest relevant non-cognitive explanation. Perturbation, longitudinal measurement, comparative observation, and mechanistic analysis may contribute to this assessment.
+
+The inadequacy of a particular regulatory explanation does not, by itself, establish cognition. Equally, an adequate mechanistic account expressed in regulatory terms does not exclude cognition where the mechanisms in question realise cognitive organisation.
+
+**Regulation may realise cognition, but evidence of regulation alone does not establish cognitive organisation.**
+
+Establishing cognitive organisation and demonstrating additional explanatory gain from the APS account are separate evidential achievements. An established biological explanation may already identify the relationships that warrant cognitive attribution, leaving no additional explanatory contribution to be demonstrated by APS.
+
+The cognitive organisational hypothesis remains open to revision or rejection. Its scientific value depends upon whether the proposed relationships can be established empirically, whether they provide reliable discrimination, and whether their investigation improves upon the explanatory resources already available.
 
 ## Operationalisation and Diagnostic Validation
 
@@ -285,7 +313,7 @@ The development and assessment of such procedures remain substantive scientific 
 
 [[box:why-aps-is-empirically-tractable]]
 
-**A conceptual threshold identifies what must be distinguished; an operational criterion specifies how that distinction can be investigated.**
+**A theoretical hypothesis specifies relationships to be investigated; an operational criterion specifies how evidence concerning those relationships is to be obtained and assessed.**
 
 ## Comparative Explanatory Assessment
 
@@ -305,7 +333,7 @@ These responsibilities are developed further in [APS — Challenges, Limitations
 
 APS diagnostics develops the methodological implications of a proposed account of viability-oriented organisation by drawing upon established biological practices, including experimental intervention, physiological measurement, mechanistic investigation, comparative observation, and organisational analysis. Its particular emphasis lies in distinguishing the biological questions involved in investigating living organisation and the evidence required to establish their relationships.
 
-Perturbation may reveal evidence concerning organisational dependencies, compensatory capacities, vulnerability, and breakdown, while viability-related measurements may help establish the consequences of particular changes for living systems. Investigations of cognition may examine whether the organisation of biological activity warrants explanatory commitments beyond those involved in biological agency more generally. The scientific value of these investigations depends upon the adequacy of the methods employed and the evidential standing of the interpretations proposed, rather than upon their compatibility with APS alone.
+Perturbation may reveal evidence concerning organisational dependencies, compensatory capacities, vulnerability, and breakdown, while viability-related measurements may help establish the consequences of particular changes for living systems. Investigations of cognition may examine whether the proposed relationships among temporal integration, context-sensitive reorganisation, and organisation relative to possibilities are empirically supported and whether they help distinguish cognitive from non-cognitive organisation. The scientific value of these investigations depends upon the adequacy of the methods employed and the evidential standing of the interpretations proposed, rather than upon their compatibility with APS alone.
 
 The distinction between conceptual specification, empirical assessability, operationalisation, diagnostic validation, and comparative explanatory gain is therefore fundamental to the scientific development of the framework. Conceptual clarification may improve the formulation of biological questions without establishing a validated investigative procedure, just as empirical support for a particular biological claim may be obtained without demonstrating an additional APS explanation.
 

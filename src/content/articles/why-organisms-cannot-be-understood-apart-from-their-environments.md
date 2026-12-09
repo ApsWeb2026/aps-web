@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-18
-revised: 2026-12-06
+revised: 2026-12-09
 cluster: ecological-organisation
 role: core
 
@@ -297,7 +297,7 @@ APS consequently concludes that organisms cannot be understood apart from their 
 - *[Organism–Environment Coupling](/articles/organism-environment-coupling/)*
 - *[Resilience, Ecology, and Continuity](/articles/resilience-ecology-and-continuity/)*
 - *[Ecology as Organised Persistence Across Scales](/articles/ecology-as-organised-persistence-across-scales/)*
-- *[Why Cognition Cannot Be Separated from Organised Persistence](/articles/why-cognition-cannot-be-separated-from-organised-persistence/)*
+- *[Biological Cognition — Why Organised Persistence Matters](/articles/why-cognition-cannot-be-separated-from-organised-persistence/)*
 - *[Diagnosis as Continuity Analysis](/articles/diagnosis-as-continuity-analysis/)*
 
 ---

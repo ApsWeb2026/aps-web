@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-09-19
-revised: 2026-11-29
+revised: 2026-12-09
 cluster: cognition-and-mind
 role: extension
 
@@ -45,9 +45,9 @@ references:
   - lyon-keijzer-arendt-levin-2021-reframing-cognition
 ---
 
-## Where This Article Fits
+**Where This Article Fits:**
 
-[**Cognition — Where Does It Belong in Biology?**](/articles/cognition-where-does-it-belong-in-biology/) sets out the APS criterion for cognitive attribution. This article addresses a related question: which material processes and relations realise a cognitive capacity, across what spatial and temporal extents, and when does tracing their distribution make an explanatory difference? Evidence from the same investigation can bear on cognitive attribution and material implementation, with each claim assessed on its own grounds.
+*[**Cognition — Where Does It Belong in Biology?**](/articles/cognition-where-does-it-belong-in-biology/) develops the APS account of cognition and its provisional organisational hypothesis. This article addresses a related question: which material processes and relations realise a cognitive capacity, across what spatial and temporal extents, and when does tracing their distribution make an explanatory difference? Evidence from the same investigation can bear on cognitive attribution and material implementation, with each claim assessed on its own grounds.*
 
 ## The Localisation Problem
 
@@ -61,19 +61,25 @@ The distinction applies even when the same data are used for both purposes. Evid
 
 Baluška and Levin (2016) examine cognitive interpretations of activity in systems without brains. Lyon et al. (2021) reconsider the biological basis and scope of cognition, drawing attention to capacities found outside familiar animal cases. These approaches motivate investigation of the organisation underlying a capacity, including where neural structures are absent.
 
-The APS criterion specifies an organisational requirement for cognition and leaves its material implementation open. Non-neural systems can exhibit signalling, plasticity, retained effects of previous conditions, and extensive coordination. Each of these can be investigated on its own terms. The presence or absence of neurons leaves the attribution open. Cognitive warrant depends on evidence about how the system organises activity in the case under study.
+The APS account of cognition leaves its material implementation open. Non-neural systems can exhibit signalling, plasticity, retained effects of previous conditions, and extensive coordination. Each of these can be investigated on its own terms, but none independently establishes cognitive organisation. Neither the presence nor the absence of neurons resolves the question of cognitive attribution. The relevant evidence concerns the organisation through which the particular capacity is realised.
 
 ## What Warrants Cognitive Attribution?
 
-Biological agency is viability-oriented organisational activity. Conditions can affect a living system’s viability in different ways. Within APS, Biological Evaluation concerns how agency generates biological significance through differential responses to those conditions. Significance concerns the bearing of those differences on the system’s continued functioning, and Integration concerns the coordination of significant relations. Their presence leaves the question of cognition open.
+Biological agency is viability-oriented organisational activity. Conditions, events, and possibilities can matter to a living system because of their relationships to its continued functioning. Biological significance concerns these viability-relevant relationships, while biological evaluation concerns the modulation of activity according to viability-relevant differences. Something can matter to a living system without being detected, evaluated, interpreted, or experienced by it.
 
-The [**APS cognition criterion**](/articles/cognition-where-does-it-belong-in-biology/) specifies the additional requirement:
+Neither biological significance nor biological evaluation independently establishes cognition. Living systems can also integrate processes and coordinate activity across substantial spatial and temporal extents without the available evidence warranting cognitive attribution.
 
-> **Biological agency becomes cognitive when integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation.**
+APS defines cognition as the organisation of biological significance across time. Its [**provisional cognitive organisational hypothesis**](/articles/cognition-where-does-it-belong-in-biology/) proposes that:
 
-A system can retain the effects of earlier conditions and adjust its activity accordingly. That observation may support a regulatory explanation. The cognitive claim requires evidence about how integrated significance modulates present activity in relation to viability-relevant possibilities. Comparing the interpretation with the strongest relevant non-cognitive account helps establish what the evidence already explains and what remains open.
+> **Biological cognition involves the integration and context-sensitive reorganisation of biological significance across time, through which retained, present, and possible conditions jointly influence the organisation of activity.**
 
-A claim of distributed cognition therefore requires evidence both that the system exhibits the cognitive capacity and that distributed relations help realise it. The same investigation can inform both claims. Evidence of distribution alone leaves cognitive attribution and additional explanatory gain unestablished.
+The hypothesis identifies candidate organisational relationships for investigation rather than an established criterion of cognition. A system may retain the effects of earlier conditions and adjust its activity accordingly. The investigative question is whether those retained effects participate with present circumstances and possible conditions in an integrated and context-sensitive organisation of biological significance.
+
+Establishing these relationships requires positive evidence concerning the organisation of activity, assessed against the strongest relevant non-cognitive explanation. Regulatory mechanisms may themselves realise cognitive organisation. Neither the inadequacy of a particular regulatory account nor the complexity of distributed activity is sufficient to establish cognition.
+
+A claim of distributed cognition therefore carries two related evidential responsibilities: establishing that the system exhibits a cognitive capacity and identifying the distributed material relationships through which that capacity is realised. Evidence from the same investigation may inform both claims, but neither follows automatically from the other.
+
+**The distribution of a biological process does not establish its cognitive status, just as establishing its cognitive status does not determine where or how it is materially realised.**
 
 ## What Would “Distributed” Mean?
 
@@ -85,13 +91,17 @@ The proposed explanatory boundary should be tested against a more localised acco
 
 Scale, in the APS sense, identifies the spatial and temporal extents across which the relevant relations need to be followed. The processes and their relations do the causal and organisational work. An organism may exhibit a cognitive capacity implemented partly through processes in particular cells or tissues. Attributing cognition to those cells or tissues would require evidence about a capacity of their own.
 
-## Distributed Regulation and Cognitive Implementation
+### Distributed Regulation and Cognitive Implementation
 
-Distributed regulation is common in living systems. A plant can coordinate physiological responses through signals passing among tissues. Cells can alter later responses through retained effects of previous conditions. Such processes can explain the timing, coordination, or persistence of a response.
+Distributed regulation is common in living systems. A plant can coordinate physiological responses through signals passing among tissues. Cells can alter later responses through retained effects of previous conditions. Such processes can explain the timing, coordination, or persistence of a response without independently establishing its cognitive status.
 
-A cognitive interpretation requires evidence that the system meets the cognition criterion. A distributed implementation claim concerns which of the observed processes and relations realise that capacity. An experiment examining signalling or retained physiological changes may inform both questions. The inference in each case depends on what the experiment establishes about the organisation of activity.
+The distinction between distributed regulation and distributed cognition does not require two mutually exclusive classes of biological mechanism. Regulatory processes may materially realise cognitive organisation. The question is whether the relationships among those processes warrant cognitive attribution and, if so, which distributed dependencies contribute to the capacity being explained.
 
-The same evidential requirement applies to collectives. Coordinated signalling or flexible responses among members can explain collective behaviour. Attributing cognition to the collective requires evidence that the collective itself meets the cognition criterion. Evidence about the capacities of individual members and evidence about the organisation of the collective bear on different attributions.
+An experiment examining signalling or retained physiological changes may inform both questions. An intervention might establish that a signal contributes causally to a coordinated response without establishing cognition. Further evidence may reveal how that signal participates in the integration and context-sensitive reorganisation of biologically significant relationships across time. The cognitive interpretation depends upon what the investigation establishes about that organisation.
+
+The same evidential responsibility applies to collectives. Coordinated signalling or flexible responses among members can explain collective behaviour without establishing collective cognition. Attributing cognition to a collective requires evidence concerning the organisation of activity at the collective extent under investigation. Evidence about the capacities of individual members and evidence about the organisation of the collective bear on different attributions.
+
+**The material processes that realise a cognitive capacity need not themselves possess that capacity.**
 
 ## When Does Distributed Implementation Matter Explanatorily?
 
@@ -133,7 +143,7 @@ This extension distinguishes cognitive attribution, material implementation, and
 
 ### Preceding Explanatory Dependencies
 
-[**Cognition — Where Does It Belong in Biology?**](/articles/cognition-where-does-it-belong-in-biology/) sets out the criterion for cognitive attribution. [**The Explanatory Geometry of Biology**](/articles/explanatory-geometry-of-biology/) explains how the explanatory target determines which relations and extents matter to an inquiry.
+[**Cognition — Where Does It Belong in Biology?**](/articles/cognition-where-does-it-belong-in-biology/) develops the APS conceptual account of cognition, its provisional organisational hypothesis, and the evidential responsibilities associated with cognitive attribution. [**The Explanatory Geometry of Biology**](/articles/explanatory-geometry-of-biology/) explains how the explanatory target determines which relations and extents matter to an inquiry.
 
 ### Subsequent Explanatory Developments
 

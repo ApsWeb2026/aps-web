@@ -6,7 +6,7 @@ type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-07
-revised: 2026-12-04
+revised: 2026-12-09
 cluster: cognition-and-mind
 relatedConcepts:
   - agency
@@ -24,7 +24,7 @@ Within the study of cognition and mind, APS distinguishes questions concerning:
 
 - **Agency:** how living systems enact viability-oriented organisational activity.
 - **Significance:** what matters relative to the viability of a living system.
-- **Cognition:** how biological significance becomes organised across time in ways not exhausted by immediate or fixed regulation.
+- **Cognition:** how biological significance is organised across time.
 - **Consciousness:** whether and how activity is accompanied by subjective experience.
 
 These questions are related, but their conceptual association does not establish a universal developmental sequence or explanatory hierarchy.

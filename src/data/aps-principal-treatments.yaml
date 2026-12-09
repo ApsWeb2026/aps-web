@@ -243,3 +243,19 @@ principalTreatments:
         slug: what-is-biological-evaluation
       - collection: articles
         slug: aps-and-biosemiotics
+
+  - concept: cognition
+    principal:
+      collection: articles
+      slug: cognition-where-does-it-belong-in-biology
+    relatedReading:
+      - collection: articles
+        slug: the-cognitive-organisation-of-life
+      - collection: articles
+        slug: how-did-cognition-become-a-biological-problem
+      - collection: articles
+        slug: what-is-biological-significance
+      - collection: articles
+        slug: what-is-biological-regulation
+      - collection: articles
+        slug: what-is-mind

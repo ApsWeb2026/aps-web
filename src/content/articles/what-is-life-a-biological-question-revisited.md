@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-06-28
-revised: 2026-12-05
+revised: 2026-12-09
 cluster: conceptual-foundations
 role: anchor
 abstract: >
@@ -269,7 +269,7 @@ Evolution concerns historical transformation. APS interprets this as transformat
 
 Ecology investigates relations among organisms and environments. APS can ask how those materially implemented relations alter conditions relevant to viable organisation without treating ecological domains as higher levels that supersede local biological causation.
 
-Cognition requires another distinction. APS does not identify cognition with Life. Life does not require cognition; cognition presupposes Life. Cognition concerns a further form of organisation in which biological significance is integrated across a temporal field of viability-relevant possibilities.
+Cognition requires another distinction. APS does not identify cognition with Life. Life does not require cognition; biological cognition is realised within living organisation. Cognition concerns the organisation of biological significance across time, while its attribution requires evidence of the particular organisational relationships involved. Whether cognition can also be realised in non-living systems is a separate explanatory question.
 
 These interpretations illustrate how APS can organise relations among biological concepts.
 

@@ -3,7 +3,7 @@ title: "How APS Concepts Fit Together"
 slug: "how-aps-concepts-fit-together"
 type: orientation
 date: 2026-05-10
-revised: 2026-09-02
+revised: 2026-12-09
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-10
@@ -110,7 +110,7 @@ They are not separate entities, components, levels, stages, dimensions, or indep
 
 The purpose of these distinctions is not to multiply biological explanations. It is to make explicit which organisational question is being asked and to avoid treating differences of target, perspective, spatial or temporal extent, or explanatory purpose as though they automatically represented competing explanations.
 
-The broader APS research pathways connecting biological agency with Biological Evaluation, significance, cognition, mind, selfhood, reflective agency, meaning, and social organisation contain propositions with different evidential status. Their inclusion within the wider architecture does not establish every proposed dependency or transition.
+The broader APS research programme investigates relationships among biological agency, significance, evaluation, cognition, mind, selfhood, reflective agency, meaning, and social organisation. These concepts identify distinguishable explanatory responsibilities, while the proposed relationships among them have different evidential status. Their inclusion within a common architecture does not establish a universal sequence of biological capacities or demonstrate every proposed organisational dependency.
 
 ## Four Questions APS Keeps Distinct
 
@@ -168,13 +168,11 @@ This recurrence does not require the concepts to perform identical explanatory w
 
 For example:
 
-| Question | APS Concept or Projection Emphasised |
-|---|---|
-| What conditions are relevant to continued functioning? | Viability |
-| What does the living system do? | Agency |
-| How are relevant constraints reciprocally maintained? | Constraint closure |
-| How is continuity maintained despite change? | Process |
-| Across which extents and materially implemented relations is persistence organised? | Scale |
+- **Viability:** What conditions are relevant to continued functioning?
+- **Agency:** What does the living system do?
+- **Constraint closure:** How are relevant constraints reciprocally maintained?
+- **Process:** How is continuity maintained despite change?
+- **Scale:** Across which spatial and temporal extents, and through what materially implemented relations, is persistence organised?
 
 These concepts therefore need not compete with one another. They distinguish questions that may be relevant to the same biological organisation.
 
@@ -188,7 +186,7 @@ APS frequently employs conceptual groupings such as:
 
 - Persistence – Adaptation – Evolution
 
-- Evaluation – Semiosis – Cognition
+- Significance – Evaluation – Cognition
 
 These groupings do not all have the same architectural or evidential status.
 
@@ -196,7 +194,7 @@ Agency–Process–Scale has a specific role as three complementary analytic pro
 
 Their purpose is to preserve distinctions that might otherwise be collapsed. They do not establish additional biological components, theoretical layers, universal explanatory requirements, or demonstrated dependency relations merely by placing concepts together.
 
-For example, Agency and Process distinguish questions about activity and continuity through change. Scale draws attention to the extents and materially implemented relations relevant to the explanandum. Persistence, adaptation, and evolution distinguish related but non-identical questions about continuity, response to changing conditions, and historical transformation.
+For example, Agency and Process distinguish questions about activity and continuity through change. Scale draws attention to the extents and materially implemented relations relevant to the explanandum. Persistence, adaptation, and evolution distinguish related but non-identical questions about continuity, response to changing conditions, and historical transformation. Significance, evaluation, and cognition distinguish questions about what matters to living systems, how their activity is modulated according to what matters, and how biological significance is organised across time. None of these groupings establishes a universal sequence.
 
 APS therefore uses such groupings as analytic aids rather than as evidence that biological explanation must conform to a fixed conceptual template.
 
@@ -248,13 +246,19 @@ Within APS, organised persistence provides one way of formulating those question
 
 ### Cognition
 
-APS investigates a proposed pathway from biological agency and Biological Evaluation toward increasingly integrated forms of biological significance and cognition.
+APS investigates cognition as a particular form of organisation within living systems rather than as a defining property of life itself.
 
-These propositions do not constitute a demonstrated developmental sequence. Individual dependencies require independent assessment, and cognition should not be inferred merely from the presence of life, agency, regulation, information, or adaptive behaviour.
+**Cognition is the organisation of biological significance across time.**
 
-Within APS, cognition is investigated in relation to the organisation of biological significance across time and to activity involving viability-relevant possibilities that is not exhausted by immediate or fixed regulation.
+The provisional APS cognitive organisational hypothesis investigates how retained, present, and possible conditions jointly influence activity through the integration and context-sensitive reorganisation of biological significance.
 
-The cognition pathway therefore remains a proposition-specific APS research programme rather than an established consequence of the framework's general architecture.
+Regulatory mechanisms may materially realise cognitive organisation, but evidence of regulation, adaptive behaviour, information processing, or temporal extension alone does not establish cognition.
+
+The relationships among biological agency, significance, evaluation, integration, and cognition require individual investigation. They do not constitute a demonstrated developmental, evolutionary, or causal sequence.
+
+Establishing cognitive organisation must also be distinguished from demonstrating that APS provides additional explanatory gain relative to established accounts.
+
+The APS investigation of cognition therefore remains an empirically accountable research programme rather than an established consequence of the framework's general architecture.
 
 ### Social Organisation
 
@@ -266,38 +270,29 @@ Nor does social organisation represent a higher causal level within APS. Questio
 
 The social pathway therefore investigates possible extensions of APS concepts while retaining the distinctions among biological agency, individual evaluation, collective organisation, social normativity, and moral legitimacy.
 
-## From Biological Evaluation to Ethics
+## From Biological Significance to Ethics
 
-One APS research pathway investigates possible dependencies connecting Biological Evaluation, Significance, Meaning, Value, Human Values, Shared Evaluation, Social Norms, Moral Evaluation, Morality, and Ethics.
+APS investigates possible relationships among biological significance, evaluation, meaning, value, human values, shared evaluation, social norms, moral evaluation, morality, and ethics.
 
-Within this architecture, **Biological Evaluation** concerns the process through which agency generates significance. **Significance** is a relationally real product of biological evaluation.
+These concepts identify different explanatory and justificatory questions.
 
-The later transitions in the pathway introduce additional questions concerning meaning, value, shared evaluation, social norms, moral justification, and reflective ethical inquiry.
+**Biological significance** concerns the relevance of conditions, events, activities, or possibilities relative to the viability of a living system.
 
-These transitions do not have identical evidential status, and the sequence should not be read as a demonstrated causal or developmental progression.
+**Biological evaluation** concerns the modulation of biological activity according to viability-relevant differences.
 
-<div class="aps-diagram">
+What matters to a living system need not be detected, evaluated, interpreted, or experienced by that system. Biological evaluation can nevertheless alter the conditions that subsequently matter through its effects upon living organisation and environmental relationships.
 
-  <a href="/assets/diagrams/cognition-evaluation-ethics.png" target="_blank" rel="noopener">
-    <img
-      src="/assets/diagrams/cognition-evaluation-ethics.png"
-      alt="APS proposed Evaluation-to-Ethics dependency architecture"
-      loading="lazy"
-    />
-  </a>
+The investigation of meaning, value, shared evaluation, and social norms introduces further explanatory questions concerning interpretation, assessment, collective organisation, and the development of socially established standards.
 
-  <p class="aps-diagram-caption">
-    <strong>The Evaluation-to-Ethics Architecture.</strong>
-    APS proposes this pathway as a research architecture connecting Biological Evaluation, Significance, Meaning, Value, Human Values, Shared Evaluation, Social Norms, Moral Evaluation, Morality, and Ethics. The arrows represent proposed dependencies rather than demonstrated causal or developmental succession. Individual transitions retain their proposition-specific evidential status, and biological viability, social persistence, consensus, or established norms do not by themselves establish moral legitimacy.
-  </p>
-
-</div>
-
-The architecture therefore provides a way of organising APS research questions rather than demonstrating that morality or ethics follows automatically from biological evaluation.
+Their relationship to biological organisation does not establish a universal sequence through which morality or ethics necessarily develops.
 
 In particular, **Moral Evaluation** introduces a justificatory question that cannot be answered by viability, persistence, consensus, continuity, power, or established social norms alone.
 
-The pathway does not replace the Agency–Process–Scale architecture. Agency, Process, and Scale remain analytic projections used according to the explanandum; the Evaluation-to-Ethics pathway is instead a proposed dependency architecture whose individual claims require separate assessment.
+Biological and social explanations can help clarify the origins, organisation, and consequences of human values and moral practices. They do not independently establish which values or practices are morally justified.
+
+APS therefore treats these relationships as an exploratory research programme. Individual conceptual, organisational, historical, causal, and justificatory claims require appropriate forms of evidence and argument.
+
+This programme does not replace the Agency–Process–Scale architecture. Agency, Process, and Scale remain complementary analytic projections used according to the explanatory target.
 
 ## What APS Changes — and What It Does Not
 
@@ -315,9 +310,9 @@ Its distinctive commitments concern how living organisation is characterised. Wi
 
 - **Biological agency is viability-oriented organisational activity.**
 
-- **Biological normativity is viability-relative asymmetry.**
+- **Biological normativity** concerns viability-relative asymmetries and their interpretation as biological standards. These asymmetries are materially real and empirically investigable, while their interpretation as intrinsic normative standards requires further philosophical justification.
 
-- **Biological function is present-tense viability-relative organisational contribution.**
+- **Biological function** concerns the viability-relative organisational contribution of a structure, process, or activity within living organisation.
 
 - **Purpose concerns viability-oriented organisation without requiring intention.**
 

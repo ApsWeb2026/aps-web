@@ -1,12 +1,12 @@
 ---
 date: 2026-09-12
-title: APS Box — Cognition Is Not Regulation
+title: APS Box — Regulation Alone Does Not Establish Cognition
 slug: cognition-is-not-regulation
 type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-09-12
-revised: 2026-12-05
+revised: 2026-12-09
 associatedPages: []
 seeAlso:
   - cognition
@@ -24,10 +24,14 @@ None of these properties by itself establishes cognition.
 
 APS defines cognition as **the organisation of biological significance across time**. This definition identifies the explanatory target but does not establish which living systems are cognitive.
 
-The provisional discriminator is more demanding:
+The provisional cognitive organisational hypothesis states:
 
-> **Biological agency becomes cognitive when integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation.**
+> **Biological cognition involves the integration and context-sensitive reorganisation of biological significance across time, through which retained, present, and possible conditions jointly influence the organisation of activity.**
 
-This is a proposal for empirical investigation, not a consequence guaranteed by APS architecture. Cognitive attribution requires evidence of a materially implemented organisational dependency whose explanatory contribution is not exhausted by an adequate non-cognitive account of the same phenomenon.
+This is a hypothesis for empirical investigation, not an established necessary or sufficient criterion for cognition.
 
-**The test is comparative: cognitive attribution requires independent explanatory and empirical warrant.**
+Regulatory mechanisms may materially realise cognitive organisation. Distinguishing their explanatory responsibilities does not require treating them as mutually exclusive biological mechanisms.
+
+Cognitive attribution requires positive evidence of the relevant organisational dependencies, assessed against the strongest relevant non-cognitive explanation. The inadequacy of a particular regulatory explanation is not, by itself, evidence of cognition.
+
+**Regulation may realise cognition, but evidence of regulation alone does not establish cognitive organisation.**

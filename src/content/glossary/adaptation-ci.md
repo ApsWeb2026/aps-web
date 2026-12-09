@@ -6,7 +6,7 @@ type: glossary
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-16
-revised: 2026-12-05
+revised: 2026-12-09
 cluster: evolutionary-dynamics
 
 definition: >
@@ -91,7 +91,7 @@ Under this framing, adaptations are traits that increase fitness within a given 
 
 This interpretation captures important historical dimensions of biological change, but it can obscure the ongoing activity through which living systems continuously sustain viability under changing conditions.
 
-APS therefore treats evolutionary adaptations as historical stabilisations of ongoing adaptive organisation rather than as static optimised traits alone. For the broader APS integration of adaptation, cognition, semiosis, evolution, and organised persistence, see *[Why Cognition Cannot Be Separated from Organised Persistence](/articles/why-cognition-cannot-be-separated-from-organised-persistence/)*.
+APS therefore treats evolutionary adaptations as historical stabilisations of ongoing adaptive organisation rather than as static optimised traits alone. For the broader APS integration of adaptation, cognition, semiosis, evolution, and organised persistence, see *[Biological Cognition — Why Organised Persistence Matters](/articles/why-cognition-cannot-be-separated-from-organised-persistence/)*.
 
 ## The APS Reframing
 

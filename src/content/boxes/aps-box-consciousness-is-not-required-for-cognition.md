@@ -6,15 +6,15 @@ type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-06-22
-revised: 2026-12-04
+revised: 2026-12-09
 cluster: cognition
 ---
 
 APS distinguishes cognitive organisation from subjective experience.
 
-**Cognition is the organisation of biological significance across time.** Biological agency becomes cognitive when integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation.
+**Cognition is the organisation of biological significance across time.** Its attribution requires evidence of the relevant organisational relationships, not merely evidence of temporally extended or adaptive activity.
 
-Sensing, memory, learning, anticipation, adaptive regulation, and other temporally extended capacities may provide evidence relevant to cognition, but none individually establishes cognitive status.
+Sensing, memory, learning, anticipation, and regulation may provide resources for cognitive organisation, but none individually establishes cognitive status.
 
 **Consciousness is subjective experience. Sentience is the capacity for subjective experience.**
 

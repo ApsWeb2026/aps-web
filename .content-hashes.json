@@ -140,8 +140,8 @@
     "lockedSince": "2026-03-21"
   },
   "glossary/adaptation": {
-    "hash": "6cf94556615c98f5",
-    "revised": "2026-12-05",
+    "hash": "c3bc83f13616fc14",
+    "revised": "2026-12-09",
     "lockedSince": "2026-05-16"
   },
   "glossary/biological-organisation": {
@@ -150,8 +150,8 @@
     "lockedSince": "2026-04-08"
   },
   "glossary/evolution": {
-    "hash": "b6b28b2b3bd9e94a",
-    "revised": "2026-12-03",
+    "hash": "c554df2c86799c76",
+    "revised": "2026-12-09",
     "lockedSince": "2026-05-16"
   },
   "glossary/explanatory-grammar": {
@@ -185,8 +185,8 @@
     "lockedSince": "2026-03-27"
   },
   "articles/biological-goals-without-mentalism": {
-    "hash": "fb1f1e2050c51010",
-    "revised": "2026-10-01",
+    "hash": "e9dd0cb3f4ffb93f",
+    "revised": "2026-12-09",
     "lockedSince": "2026-05-27"
   },
   "articles/adaptation-how-living-systems-sustain-themselves-through-change": {
@@ -210,8 +210,8 @@
     "lockedSince": "2026-06-13"
   },
   "articles/biological-agency-without-intentions": {
-    "hash": "96bda5fcc9ba742d",
-    "revised": "2026-11-27",
+    "hash": "5805342ad865240c",
+    "revised": "2026-12-09",
     "lockedSince": "2026-05-03"
   },
   "articles/analysis-synthesis-and-the-direction-of-explanation": {
@@ -265,8 +265,8 @@
     "lockedSince": "2026-05-29"
   },
   "articles/aps-diagnostics-empirical-tractability": {
-    "hash": "2cd9ef0fe384f458",
-    "revised": "2026-12-04",
+    "hash": "e98693bc1b14b4c0",
+    "revised": "2026-12-09",
     "lockedSince": "2026-04-18"
   },
   "articles/aps-glossary-as-constraint-closed-conceptual-system": {
@@ -335,8 +335,8 @@
     "lockedSince": "2026-04-12"
   },
   "articles/cognition-where-does-it-belong-in-biology": {
-    "hash": "c179cca949e3258d",
-    "revised": "2026-12-05",
+    "hash": "9bbc5e1b2b98515c",
+    "revised": "2026-12-09",
     "lockedSince": "2026-09-12"
   },
   "articles/cognitive-integration": {
@@ -580,8 +580,8 @@
     "lockedSince": "2026-04-16"
   },
   "articles/how-to-diagnose-a-biological-system": {
-    "hash": "e0d805610f9684e5",
-    "revised": "2026-12-08",
+    "hash": "e1a7a3b529bf45c0",
+    "revised": "2026-12-09",
     "lockedSince": "2026-05-15"
   },
   "articles/information-in-biology-an-aps-clarification": {
@@ -695,8 +695,8 @@
     "lockedSince": "2026-05-22"
   },
   "articles/plant-cognition-aps-interpretation": {
-    "hash": "986f66521dc01525",
-    "revised": "2026-11-27",
+    "hash": "46cfb0381fed6722",
+    "revised": "2026-12-09",
     "lockedSince": "2026-09-11"
   },
   "articles/processual-individuality": {
@@ -790,8 +790,8 @@
     "lockedSince": "2026-05-22"
   },
   "articles/the-cognitive-organisation-of-life": {
-    "hash": "84fa9207491ded44",
-    "revised": "2026-12-05",
+    "hash": "944b3dcb2dbe6474",
+    "revised": "2026-12-09",
     "lockedSince": "2026-09-11"
   },
   "articles/the-developmental-organisation-of-life": {
@@ -810,8 +810,8 @@
     "lockedSince": "2026-06-01"
   },
   "articles/explanatory-geometry-of-biology": {
-    "hash": "6d3e9a28c0ba31a5",
-    "revised": "2026-12-03",
+    "hash": "0845ce52700c8803",
+    "revised": "2026-12-09",
     "lockedSince": "2026-06-16"
   },
   "articles/the-social-organisation-of-life": {
@@ -895,8 +895,8 @@
     "lockedSince": "2026-05-12"
   },
   "articles/why-cognition-cannot-be-separated-from-organised-persistence": {
-    "hash": "45ffebec828fb903",
-    "revised": "2026-11-24",
+    "hash": "1ba7ebdbf54f5c6f",
+    "revised": "2026-12-09",
     "lockedSince": "2026-05-17"
   },
   "articles/why-life-is-not-a-machine": {
@@ -905,8 +905,8 @@
     "lockedSince": "2026-05-29"
   },
   "articles/why-life-is-not-active-inference": {
-    "hash": "a12a3a1abf199b2b",
-    "revised": "2026-12-08",
+    "hash": "da5e9982f9bbaf50",
+    "revised": "2026-12-09",
     "lockedSince": "2026-05-29"
   },
   "articles/why-life-is-not-computation-an-aps-clarification": {
@@ -930,8 +930,8 @@
     "lockedSince": "2026-05-29"
   },
   "articles/why-organisms-cannot-be-understood-apart-from-their-environments": {
-    "hash": "04471e13f5f0874c",
-    "revised": "2026-12-06",
+    "hash": "e1c7ecdc7414aa98",
+    "revised": "2026-12-09",
     "lockedSince": "2026-05-18"
   },
   "articles/why-philosophy-of-biology-matters": {
@@ -970,8 +970,8 @@
     "lockedSince": "2026-05-06"
   },
   "glossary/cognition": {
-    "hash": "1a5de32969737fde",
-    "revised": "2026-09-11",
+    "hash": "d5e20608e615f661",
+    "revised": "2026-12-09",
     "lockedSince": "2026-09-11"
   },
   "glossary/communication": {
@@ -1350,8 +1350,8 @@
     "lockedSince": "2026-05-13"
   },
   "orientation/how-aps-concepts-fit-together": {
-    "hash": "c842681296b45449",
-    "revised": "2026-09-02",
+    "hash": "231b04c8217d792a",
+    "revised": "2026-12-09",
     "lockedSince": "2026-05-10"
   },
   "orientation/how-aps-explains-life": {
@@ -1495,8 +1495,8 @@
     "lockedSince": "2026-06-26"
   },
   "articles/what-is-life-a-biological-question-revisited": {
-    "hash": "e8ed8de232b7d1ce",
-    "revised": "2026-12-05",
+    "hash": "3847cd05cfdda548",
+    "revised": "2026-12-09",
     "lockedSince": "2026-06-28"
   },
   "articles/what-is-it-about-life": {
@@ -1520,8 +1520,8 @@
     "lockedSince": "2026-07-02"
   },
   "glossary/goal": {
-    "hash": "393445a25b1a99bf",
-    "revised": "2026-10-01",
+    "hash": "7aca128a6985e46a",
+    "revised": "2026-12-09",
     "lockedSince": "2026-07-02"
   },
   "articles/what-are-biological-values": {
@@ -1530,8 +1530,8 @@
     "lockedSince": "2026-07-02"
   },
   "articles/what-is-biological-evaluation": {
-    "hash": "70e563bad0fb58c6",
-    "revised": "2026-12-08",
+    "hash": "ef261ebcd4a1c13d",
+    "revised": "2026-12-09",
     "lockedSince": "2026-07-04"
   },
   "glossary/biological-value": {
@@ -1580,8 +1580,8 @@
     "lockedSince": "2026-07-05"
   },
   "articles/what-is-biological-significance": {
-    "hash": "ed83e6277063a29e",
-    "revised": "2026-12-08",
+    "hash": "d6769dfdccc98585",
+    "revised": "2026-12-09",
     "lockedSince": "2026-07-05"
   },
   "glossary/reflective-evaluation": {
@@ -1650,8 +1650,8 @@
     "lockedSince": "2026-07-12"
   },
   "glossary/shared-evaluation": {
-    "hash": "7e93a775abfdd4d9",
-    "revised": "2026-07-12",
+    "hash": "4bf8337a413b7c48",
+    "revised": "2026-12-09",
     "lockedSince": "2026-07-12"
   },
   "glossary/social-norms": {
@@ -1915,8 +1915,8 @@
     "lockedSince": "2026-08-17"
   },
   "articles/why-life-is-not-enactivism": {
-    "hash": "106b4850e4b36412",
-    "revised": "2026-10-07",
+    "hash": "2a885a8837c88316",
+    "revised": "2026-12-09",
     "lockedSince": "2026-04-27"
   },
   "articles/agency-as-the-defining-activity-of-life": {
@@ -1990,8 +1990,8 @@
     "lockedSince": "2026-09-05"
   },
   "articles/what-happens-when-aps-is-tested-against-its-strongest-comparators": {
-    "hash": "8c36ee58e4b566e5",
-    "revised": "2026-09-28",
+    "hash": "f5873181c530d80d",
+    "revised": "2026-12-09",
     "lockedSince": "2026-09-05"
   },
   "articles/biological-agency-evolution-and-the-architecture-of-biological-explanation": {
@@ -2005,8 +2005,8 @@
     "lockedSince": "2026-09-10"
   },
   "articles/cognition-from-life-to-mind-continuity-without-mentalism": {
-    "hash": "0a2b4eb91ae3fb84",
-    "revised": "2026-09-11",
+    "hash": "55826ab65e482d5e",
+    "revised": "2026-12-09",
     "lockedSince": "2026-09-11"
   },
   "articles/how-did-cognition-become-a-biological-problem": {
@@ -2050,8 +2050,8 @@
     "lockedSince": "2026-09-19"
   },
   "articles/aps_mc-meaning-without-neurons-distributed-cognition-in-living-systems": {
-    "hash": "8ed4661d2a586c4d",
-    "revised": "2026-11-29",
+    "hash": "2516dd0733c04094",
+    "revised": "2026-12-09",
     "lockedSince": "2026-09-19"
   },
   "articles/how-does-theoretical-biology-make-progress": {

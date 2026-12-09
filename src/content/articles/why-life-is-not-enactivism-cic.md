@@ -6,34 +6,21 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-04-27
-revised: 2026-10-07
+revised: 2026-12-09
 cluster: philosophy-of-biology
 role: clarification
 
 abstract: >
-  APS and biologically grounded enactivism offer architecturally distinct
-  accounts of living organisation, agency, normativity, viability-sensitive
-  regulation, and organism-relative significance. Architectural difference,
-  however, does not by itself establish explanatory difference. This article
-  compares the two approaches against a common explanatory target: what
-  materially realised organisational dependencies enable a living system to
-  regulate its activity in relation to changing internal and external
-  conditions such that differences in those conditions matter to the
-  continuation of its own organisation? Reconstructing the strongest
-  biologically grounded enactivist account before introducing APS shows
-  substantial convergence in the operative dependencies required by this
-  target. APS partitions some of these dependencies differently, but finer
-  conceptual differentiation does not by itself constitute explanatory gain.
-  The comparison therefore preserves architectural non-identity while
-  withholding comparative explanatory superiority from either framework.
+  APS and biologically grounded enactivism offer architecturally distinct accounts of living organisation, agency, normativity, viability-sensitive regulation, and organism-relative significance. This article records a comparison against a common explanatory target: what materially realised organisational dependencies enable a living system to regulate its activity in relation to changing internal and external conditions such that differences in those conditions matter to the continuation of its own organisation? The original comparison identified substantial convergence in the operative dependencies required by this target and established no additional explanatory gain for either framework. Subsequent APS revisions distinguish biological significance from evaluation, material viability-relative asymmetries from their normative interpretation, and cognitive organisation from biological regulation more explicitly. These developments require reconsideration of selected dependency-coverage judgements without retrospectively altering the original comparative findings. The article distinguishes architectural non-identity, historical comparative results, and the outstanding evidential responsibilities associated with theoretical revision.
 
 keyPoints:
-  - APS and biologically grounded enactivism are architecturally non-identical, but architectural difference is not automatically explanatory difference.
+  - Architectural difference between APS and enactivism does not independently establish explanatory difference.
   - Comparison requires a common explanatory target that does not build the proprietary concepts of either framework into the explanandum.
-  - The strongest biologically grounded enactivist comparator already provides a substantial account of autonomous individuality, precariousness, normativity, adaptivity, viability-sensitive regulation, organism–environment coupling, significance, and agency.
-  - APS addresses substantially the same target through viability-oriented, constraint-closed organisation, biological agency, Biological Evaluation, significance, and organised persistence.
-  - Finer conceptual partitioning within APS is not treated as evidence of explanatory superiority.
-  - Comparative explanatory gain requires a difference in the dependencies needed to explain a matched target, not merely different terminology, conceptual granularity, or theoretical architecture.
+  - The strongest biologically grounded enactivist comparator provides substantive accounts of autonomous individuality, precariousness, normativity, adaptivity, viability-sensitive regulation, organism–environment coupling, sense-making, and agency.
+  - The original comparison established no additional explanatory gain for either framework on the specified target.
+  - Revised APS accounts of significance, evaluation, and normativity require reconsideration of selected dependency-coverage judgements.
+  - The original comparative findings remain part of the evidential record, but their applicability to revised theoretical formulations must be established independently.
+  - The relationship between life and cognition remains outside the scope of the original comparison.
 
 relatedGlossaryTerms:
   - life
@@ -68,6 +55,14 @@ Part of **[APS and Contemporary Explanatory Approaches](/articles/aps-and-contem
 *This article is part of the APS programme of testing the framework against its strongest explanatory comparators. The comparison follows the protocol established in [Comparative Explanatory Methodology in Theoretical Biology](/articles/comparative-explanatory-methodology-theoretical-biology/): the approaches are compared through their explanatory targets, organising principles, conceptual architectures, characteristic strengths, and explanatory scope before conclusions about their relationship are drawn. It does not ask whether APS and enactivism use the same concepts, or whether one framework should replace the other. It asks the more restricted question of what explanatory difference follows when APS and a strongest biologically grounded enactivist account are required to address the same biological target.*
 
 *The article therefore applies the APS distinction between architectural difference and comparative explanatory gain. Its conclusion is deliberately bounded: APS and biologically grounded enactivism remain architecturally non-identical, but for the common target examined here neither has been shown to establish an explanatory dependency unavailable to the other. Questions concerning other enactivist targets, including the relation between life and cognition, remain open to separate target-matched investigation.*
+
+### Status of This Comparative Investigation
+
+The comparison reported here was conducted under an earlier formulation of the APS explanatory architecture. Its common explanatory target, reconstruction of the enactivist comparator, APS dependency analysis, coverage judgements, and comparative verdict are retained as a record of that investigation.
+
+Subsequent APS developments have refined the relationships among biological significance, evaluation, normativity, regulation, and cognition. A consequential assessment following the original comparative analysis identifies which aspects of the earlier reasoning require reconsideration.
+
+The original findings should therefore not be read as a completed comparative assessment of the current APS formulations.
 
 ## Introduction
 
@@ -255,7 +250,9 @@ with:
 
 This is a substantial answer to ECT-01. Any comparison that represented enactivism merely as a theory of embodied interaction or as an assertion that organisms make sense of their environments would fail to test APS against its strongest relevant comparator.
 
-## The APS Answer to the Same Target
+## The Original APS Answer to the Same Target
+
+*The following section preserves the APS formulation operative during the original comparison. Its account of the derivation of significance from evaluation, its proposed dependency sequence, and its cognitive discriminator have subsequently been revised. The implications of those revisions are examined separately below.*
 
 APS approaches ECT-01 through a different explanatory partition.
 
@@ -339,7 +336,9 @@ The relevant question remains whether either architecture establishes an explana
 
 That dependency-by-dependency comparison is the subject of the next section.
 
-## Dependency-by-Dependency Comparison
+## Original Dependency-by-Dependency Comparison
+
+*The coverage judgements in this section record the original assessment. They should not be interpreted as verified coverage judgements for the subsequently revised APS explanatory architecture.*
 
 The two architectures can now be compared without treating conceptual correspondence as explanatory equivalence or conceptual difference as explanatory gain. The relevant question is whether APS covers each dependency established independently in the enactivist reconstruction and, where coverage is incomplete, whether the difference survives as a substantive residual.
 
@@ -368,7 +367,7 @@ ENA-04 presents the stronger case. Enactivism explicitly denies that autonomous 
 
 It must be tested rather than inferred.
 
-## The Strongest Residual: Autonomy and Adaptivity
+## The Original Residual Assessment: Autonomy and Adaptivity
 
 The strongest case for an enactivist advantage begins with a simple but consequential distinction.
 
@@ -420,7 +419,7 @@ The strongest residual therefore closes without a winner.
 
 What remains is **different explanatory partitioning without an authenticated difference in the dependency required by ECT-01**.
 
-## What the Null Result Means
+## What the Original Null Result Means
 
 An empty residual register can easily be misunderstood.
 
@@ -460,6 +459,124 @@ In the present case, the answer is restrictive. APS and biologically grounded en
 
 The null result is therefore not a failure of the comparison. It is the result produced by the comparison.
 
+## Consequential Assessment of the Revised APS Architecture
+
+The original comparison established substantial convergence between APS and biologically grounded enactivism for ECT-01. Its reasoning, however, depended upon particular formulations of biological agency, evaluation, significance, and normativity that have subsequently undergone conceptual refinement.
+
+The question is therefore whether the revised APS architecture retains the explanatory resources credited to it in the original comparison.
+
+This consequential assessment identifies relationships requiring reconsideration. It does not constitute a completed repetition of the strongest-comparator investigation.
+
+### Significance and Evaluation
+
+The original APS account treated biological evaluation as the process through which biological agency generates significance.
+
+The current account distinguishes these explanatory relationships.
+
+**Biological significance concerns the relevance of conditions, events, activities, and possibilities to the viability of living organisation.**
+
+**Biological evaluation is the modulation of biological activity according to viability-relevant differences.**
+
+A condition can matter to a living system without the system detecting, evaluating, interpreting, or experiencing it. Biological significance therefore does not depend upon evaluative organisation for its existence.
+
+This distinction changes the explanatory responsibilities associated with ECT-01. Establishing that a condition has consequences for continued functioning is different from establishing the processes through which activity is modulated in relation to that condition.
+
+The original sequence from agency through evaluation to significance is consequently no longer maintained as a general explanatory dependency.
+
+### Material Asymmetry and Intrinsic Normativity
+
+The revised APS account also distinguishes the material basis of biological normativity from its philosophical interpretation.
+
+Conditions, activities, and transformations differ according to whether they support, restore, impair, or undermine the continued functioning of living organisation. These viability-relative asymmetries are materially real and empirically investigable.
+
+Whether and in what sense they constitute intrinsic normative standards is a further philosophical question.
+
+This distinction is consequential for ENA-03, where the original comparison credited APS with full coverage of the enactivist account of intrinsic organisational normativity.
+
+The revised APS account retains the material relationships through which continuation and disintegration become consequential for living organisation. It does not, however, treat the existence of those relationships as independently establishing their interpretation as intrinsic normative standards.
+
+Whether this introduces a substantive explanatory difference depends upon the work that intrinsic normativity performs in explaining ECT-01.
+
+If the relevant explanatory work concerns materially realised differences in conditions of continued functioning, the revised APS account may retain the resources required by the target. If the enactivist account establishes an additional organisational or normative relationship indispensable to explaining the target, that relationship requires explicit comparative assessment.
+
+Neither outcome follows merely from the revised conceptual distinction.
+
+### Autonomy and Adaptive Regulation
+
+The original assessment identified ENA-04, the insufficiency of autonomy alone for graded adaptive regulation, as the strongest candidate for an enactivist explanatory advantage.
+
+The revised APS architecture continues to distinguish the existence of living organisation from the mechanisms through which its activity is regulated. Establishing viability-oriented, constraint-closed organisation does not independently explain how a system detects changing conditions, discriminates among them, or modulates its activity accordingly.
+
+Biological significance identifies what is at stake for the organisation. Biological evaluation concerns the modulation of activity according to viability-relevant differences. The mechanisms and organisational dependencies through which that modulation occurs require investigation.
+
+The revised account therefore retains the conceptual resources needed to reject an inference from living organisation directly to successful adaptive regulation.
+
+Rejecting that inference does not, however, establish that APS provides an account of adaptivity equivalent to the strongest enactivist explanation.
+
+The relevant comparison must examine whether the APS account specifies the material relationships required to explain graded discrimination, sensitivity to viability tendencies, and the regulation of activity, or whether the enactivist account supplies additional explanatory resources.
+
+The earlier closure of ENA-04 cannot simply be transferred to the revised formulation.
+
+### Organism-Relative Significance and Sense-Making
+
+ENA-07 requires particularly careful reconsideration.
+
+The original comparison credited APS with full coverage of organism-relative significance or sense-making through the proposed dependency from agency to evaluation and significance.
+
+The revised APS account distinguishes what matters to a living system from the processes through which it responds to, evaluates, or interprets what matters.
+
+Enactivist sense-making may encompass relationships among autonomous organisation, adaptive activity, and the constitution of an organism-relative domain of significance. These relationships cannot be assumed to correspond exactly to the APS concept of biological significance.
+
+The appropriate comparison must distinguish at least three explanatory questions:
+
+- What makes a condition consequential for continued living organisation?
+- Through which material relationships does that condition influence the regulation of activity?
+- Under what conditions does the organisation of activity warrant a further attribution of sense-making or interpretation?
+
+The first two questions are directly relevant to ECT-01. Whether the third introduces an indispensable explanatory relationship depends upon the enactivist formulation and the requirements of the matched target.
+
+APS's distinction between significance and its organisation may provide useful conceptual discrimination. It does not independently establish additional explanatory gain.
+
+Conversely, the broader scope of enactivist sense-making does not independently establish that it provides explanatory resources absent from APS.
+
+The original full-coverage judgement for ENA-07 therefore requires explicit reassessment.
+
+### Consequences for the Original Coverage Register
+
+The original coverage register remains a record of the earlier comparison.
+
+The revisions considered here do not directly challenge the earlier treatment of autonomous individuality, precarious organisation, or endogenous regulation of organism–environment coupling. Their coverage judgements have not, however, been independently revalidated.
+
+The treatment of intrinsic normativity, adaptive discrimination, organism-relative significance, and the normative commitments associated with agency requires further examination.
+
+Particular attention should be given to ENA-03, ENA-04, ENA-05, ENA-07, and ENA-08. Reassessment should identify which relationships are materially required by ECT-01, which concern additional philosophical commitments, and which are supplied by the strongest relevant accounts.
+
+The original six full-coverage and two partial-coverage judgements should not be replaced with new grades until that assessment has been completed.
+
+### Cognition Remains Outside ECT-01
+
+The current APS definition of cognition remains the organisation of biological significance across time.
+
+Its provisional cognitive organisational hypothesis proposes that biological cognition involves the integration and context-sensitive reorganisation of biological significance across time, through which retained, present, and possible conditions jointly influence the organisation of activity.
+
+This hypothesis identifies relationships for empirical investigation rather than an established diagnostic criterion.
+
+The distinction between biological agency and cognition remains important when comparing APS with enactivist approaches that connect life, sense-making, and cognition. ECT-01, however, deliberately excludes cognitive attribution from its explanatory target.
+
+Revision of the APS cognitive hypothesis therefore does not independently invalidate or resolve the earlier ECT-01 comparison.
+
+The life–cognition relationship requires its own matched explanatory target if it is to become the subject of a separate investigation.
+
+### Current Evidential Standing
+
+The consequential assessment identifies reasons to reconsider selected dependency-coverage judgements without establishing a new comparative verdict.
+
+The original null result remains a legitimate finding concerning the formulations tested. Its applicability to the revised APS architecture is unresolved.
+
+No additional explanatory gain for APS or enactivism follows from this conceptual revision alone.
+
+**Theoretical refinement creates new evidential responsibilities; it does not retrospectively confer comparative explanatory success.**
+
 ## Limits and Open Questions
 
 The conclusion is bounded by the target.
@@ -474,7 +591,9 @@ One particularly important boundary concerns the relation between life and cogni
 
 Some strong enactivist formulations connect autonomy and adaptivity to sense-making and treat sense-making as cognition in a broad sense. This supports a strong continuity between life and mind. That position is significant within the enactivist family, but it should not be attributed indiscriminately to every account described as enactive.
 
-APS draws the boundary differently. Biological agency and Biological Evaluation do not themselves constitute cognition. Cognition requires the further condition that integrated biological significance modulate activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation.
+APS draws the boundary differently. Life does not require cognition; biological cognition is realised within living organisation. Biological agency and biological evaluation do not independently establish cognitive organisation.
+
+APS defines cognition as the organisation of biological significance across time. Its provisional cognitive organisational hypothesis identifies relationships among temporal integration, context-sensitive reorganisation, and organisation relative to possibilities for empirical investigation. These relationships have not been established as a validated criterion of cognitive attribution.
 
 This difference may be explanatorily important.
 
@@ -496,64 +615,72 @@ Finally, the comparison does not imply that architectural differences are explan
 
 APS and biologically grounded enactivism are not the same explanatory framework.
 
-Enactivism develops a biologically grounded architecture of autonomous individuality, precariousness, intrinsic normativity, adaptivity, viability-sensitive regulation, organism–environment coupling, sense-making, and agency. APS approaches overlapping territory through viability-oriented, constraint-closed organisation, biological agency, Biological Evaluation, significance, organised persistence, and a separately specified boundary for cognition.
+Enactivism develops a biologically grounded architecture of autonomous individuality, precariousness, intrinsic normativity, adaptivity, viability-sensitive regulation, organism–environment coupling, sense-making, and agency. APS approaches overlapping explanatory territory through viability-oriented, constraint-closed organisation, biological agency, significance, evaluation, organised persistence, and a separately investigated account of cognition.
 
-Those differences establish architectural non-identity.
+These differences establish architectural non-identity. They do not independently establish explanatory advantage.
 
-They do not, for ECT-01, establish explanatory victory.
+The original comparison reconstructed the strongest biologically grounded enactivist account and constrained both frameworks to the common explanatory target ECT-01. Under the APS formulation operative at the time, six comparator dependencies received full coverage and two received partial coverage. Neither partial-coverage case established additional explanatory gain for the enactivist comparator, while APS's finer conceptual partition did not establish additional explanatory gain for APS.
 
-When the strongest biologically grounded enactivist account is reconstructed independently and the two frameworks are subsequently constrained to the same target, APS provides full coverage of six of the eight comparator dependencies and partial coverage of two. The strongest apparent residual concerns the enactivist insistence that autonomy alone is insufficient for adaptive regulation. Yet APS does not infer appropriate regulation directly from living organisation: Biological Evaluation and significance supply the intermediate discriminatory relation through which differences bearing upon viability can modulate activity.
+The original verdict was therefore:
 
-The residual therefore does not survive as a demonstrated difference in explanatory dependency.
+> **Target-matched functional dependency equivalence under distinct explanatory partitioning. Neither framework established additional comparative explanatory gain for ECT-01.**
 
-Conversely, APS cannot convert its finer conceptual partition into explanatory gain. Distinguishing agency, evaluation, significance, integration, and cognition may increase articulation and may matter for other explanatory targets, but conceptual granularity is not itself an explanatory achievement over a comparator that supplies the operative dependencies required by the target.
+That verdict remains part of the historical evidential record.
 
-The comparison therefore supports a deliberately constrained conclusion:
+Subsequent APS revisions distinguish biological significance from evaluation, material viability-relative asymmetries from their normative interpretation, and cognitive organisation from biological regulation more explicitly. These developments affect some of the explanatory relationships credited to APS in the original comparison.
 
-> **APS and biologically grounded enactivism remain architecturally non-identical, while ECT-01 exhibits target-matched functional dependency equivalence under their different explanatory partitionings. Neither framework has established comparative explanatory gain over the other for this target.**
+In particular, the coverage of intrinsic normativity, adaptive regulation, and organism-relative significance requires reconsideration. The revised conceptual distinctions do not independently establish either explanatory equivalence or explanatory advantage.
 
-This conclusion changes the significance of the question posed by the original *Why Life Is Not Enactivism*. Non-identity remains true, but non-identity is no longer the principal result. The more demanding result concerns what follows when theoretical difference is subjected to explanatory comparison.
+The applicability of the original null result to the revised APS architecture therefore remains unresolved.
+
+This does not diminish the value of the original investigation. Rather, it demonstrates a further responsibility of comparative explanatory methodology: the findings of a comparison must remain attached to the theoretical formulations under which they were obtained.
 
 A framework earns comparative explanatory gain not by possessing a distinctive vocabulary, a more elaborate conceptual architecture, or a finer partition of the explanandum, but by showing that those differences make a difference to explanation.
 
-For the target examined here, neither APS nor its strongest biologically grounded enactivist comparator has yet done so.
+**A framework must remain accountable both to its strongest comparators and to the evidential consequences of its own theoretical revisions.**
 
 ## Explanatory Architecture
 
-### Central Explanatory Question
+### Central Question
 
 What explanatory difference follows when APS and the strongest biologically grounded enactivist account are required to explain the same viability-sensitive problem of living organisation?
 
-### Common Target
+### Architectural Role
 
-**ECT-01:** What materially realised organisational dependencies enable a living system to regulate its activity in relation to changing internal and external conditions such that differences in those conditions matter to the continuation of its own organisation?
+This article records a strongest-comparator investigation of APS and biologically grounded enactivism. It distinguishes architectural non-identity from comparative explanatory gain and examines the consequences of subsequent APS theoretical revisions for the earlier comparative findings.
 
-### Comparator Result
+The common explanatory target is:
 
-The strongest biologically grounded enactivist comparator supplies dependencies involving autonomous individuality, precarious organisation, intrinsic normativity, the insufficiency of autonomy alone for adaptive regulation, viability-sensitive discrimination, endogenous regulation of organism–environment coupling, organism-relative significance or sense-making, and agency specified through individuality, normativity, and interactional asymmetry.
+**ECT-01 — What materially realised organisational dependencies enable a living system to regulate its activity in relation to changing internal and external conditions such that differences in those conditions matter to the continuation of its own organisation?**
 
-### APS Result
+### Preceding Explanatory Dependencies
 
-APS fully covers ENA-01, ENA-02, ENA-03, ENA-05, ENA-06, and ENA-07, and partially covers ENA-04 and ENA-08. Neither partial-coverage case survives as a demonstrated comparator advantage for ECT-01.
+The investigation draws upon the APS accounts of life, biological agency, viability, organised persistence, significance, evaluation, and normativity, together with the strongest biologically grounded enactivist accounts of autonomy, precariousness, adaptivity, sense-making, and agency.
 
-### Comparative Result
+Its methodological foundation is developed in [Comparative Explanatory Methodology in Theoretical Biology](/articles/comparative-explanatory-methodology-theoretical-biology/).
 
-**Target-matched functional dependency equivalence under distinct explanatory partitioning.**
+### Subsequent Explanatory Developments
 
-The result establishes neither framework-wide equivalence nor comparative superiority.
+The original comparison established full coverage of ENA-01, ENA-02, ENA-03, ENA-05, ENA-06, and ENA-07, and partial coverage of ENA-04 and ENA-08. Neither partial-coverage case established comparative explanatory advantage.
 
-### Explanatory-Gain Control
+Subsequent APS theoretical developments require explicit reconsideration of selected coverage judgements. Their applicability to the revised explanatory architecture remains unresolved.
 
-Architectural difference, conceptual granularity, terminological difference, and greater explicitness do not constitute explanatory gain unless they establish a difference in the dependencies required for a matched explanatory target.
+The relationship between life and cognition remains a separate possible comparative target.
 
 ### Related Explanatory Questions
 
-The present result leaves open whether APS and enactivist approaches differ explanatorily when the matched target concerns the relation between life and cognition, sensorimotor cognition, phenomenology, social sense-making, or another independently specified explanandum.
-
-Those questions require separate comparison. They cannot be inferred from ECT-01 and should not be opened merely to recover a comparative difference absent from the present test.
+- What materially realised dependencies establish adaptive regulation?
+- Does intrinsic normativity introduce explanatory commitments beyond viability-relative material asymmetries?
+- How do biological significance, evaluation, and enactivist sense-making relate?
+- Which differences between explanatory architectures are consequential for a matched target?
+- When does theoretical revision require reassessment of earlier comparative findings?
 
 ### Position Within APS
 
-This article is a strongest-comparator clarification rather than a demonstration of APS superiority. Its function is to distinguish theoretical and architectural non-identity from comparative explanatory gain and to subject APS itself to the same redescription control applied to competing frameworks.
+This article is a strongest-comparator clarification rather than a demonstration of APS superiority. It subjects APS to the same explanatory-gain requirements applied to competing frameworks and distinguishes the evidential standing of earlier formulations from that of subsequent theoretical developments.
 
-The conclusion is therefore deliberately symmetric. APS and biologically grounded enactivism organise ECT-01 differently. For this target, neither has yet demonstrated an explanatory dependency unavailable to the other.
+### Corpus Significance
+
+The article demonstrates the importance of preserving historical comparative findings while maintaining accountability for theoretical revision.
+
+Its original null result remains informative, but neither explanatory equivalence nor comparative superiority is assumed for the revised APS architecture. Further conclusions require explicit target-matched assessment.

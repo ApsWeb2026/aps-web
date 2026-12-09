@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-06-16
-revised: 2026-12-03
+revised: 2026-12-09
 cluster: methodology-and-explanation
 role: core
 abstract: >
@@ -80,7 +80,7 @@ references:
 
 ## Introduction - What This Article Explains
 
-Biology contains many forms of explanation. Molecular biology explains biochemical organisation, physiology explains functional regulation, development explains transformation across time, ecology explains organism–environment relations, evolution explains historical change, and cognition research investigates particular forms of biological evaluation and control.
+Biology contains many forms of explanation. Molecular biology explains biochemical organisation, physiology explains functional regulation, developmental biology explains transformation across time, ecology explains organism–environment relations, evolutionary biology explains historical change, and cognition research investigates the organisation and material realisation of cognitive capacities.
 
 These explanatory traditions have achieved substantial success. They also address different explananda with different methods, evidence, causal resources, and standards of adequacy. Their plurality is therefore not a defect that requires elimination.
 
@@ -198,7 +198,7 @@ APS therefore distinguishes explanatory grammar from descriptive vocabulary.
 
 Within APS, concepts such as function, regulation, adaptation, evaluation, semiosis, cognition, resilience, and repair acquire particular interpretations through their relations to living organisation. This conceptual organisation can clarify what APS asks about those phenomena without determining the adequacy of explanations developed elsewhere.
 
-Function, for example, concerns present-tense viability-relative organisational contribution within APS. Biological evaluation concerns how agency generates significance. Cognition concerns the organisation of biological significance across time and requires capacities not exhausted by immediate or fixed regulation.
+Function, for example, concerns viability-relative organisational contribution within APS. Biological significance concerns what matters relative to the viability of a living system, while biological evaluation concerns the modulation of biological activity according to viability-relevant differences. Cognition concerns the organisation of biological significance across time. Each concept identifies a distinct explanatory responsibility without necessarily identifying a separate biological mechanism.
 
 These concepts do not become explanatory merely by occupying a place in the APS architecture. Their explanatory contribution must be established relative to the relevant explanandum and evidence.
 
@@ -212,13 +212,13 @@ APS begins its account with living organisation rather than using concepts deriv
 
 This establishes an explanatory dependency:
 
-> Life does not require cognition; cognition presupposes Life.
+> Life does not require cognition; biological cognition is realised within living organisation.
 
 The point is not that biological explanation must proceed in a single direction. Nor does it establish a temporal or ontological hierarchy among explanatory domains.
 
 Rather, APS resists treating representation, computation, inference, intelligence, or decision-making as concepts that must already be attributed to every living system before biological organisation can be explained.
 
-Cognition, where present, must therefore be explained as a development within living organisation rather than assumed as a condition of Life itself.
+Biological cognition, where present, must therefore be explained through its organisation within living systems rather than assumed as a condition of life itself. Whether cognition can also be realised in non-living systems is a separate explanatory question.
 
 [[box:why-aps-replaces-placeholder-concepts]]
 
@@ -240,19 +240,19 @@ APS contributes a cross-scale organisational perspective where materially implem
 
 ## Cognition Within Living Organisation
 
-APS locates cognition within, rather than prior to, living organisation. This biological continuity does not, however, establish explanatory equivalence between cognition and the more general activity characteristic of living systems.
+APS investigates biological cognition within living organisation rather than treating cognition as a prerequisite for explaining life. This biological continuity does not establish explanatory equivalence between cognition and the more general activity characteristic of living systems.
 
-Biological agency is viability-oriented organisational activity. Biological significance concerns what matters to a living system relative to its viability, while biological evaluation concerns the modulation of activity relative to viability. Conditions can therefore be biologically significant without being detected, evaluated, interpreted, or experienced by the system.
+Biological agency is viability-oriented organisational activity. Biological significance concerns what matters to a living system relative to its viability, while biological evaluation concerns the modulation of biological activity according to viability-relevant differences. Conditions can therefore be biologically significant without being detected, evaluated, interpreted, or experienced by the system.
 
-The APS cognitive threshold concerns a particular form of organisation in which integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation. Whether this form of organisation is present requires evidence beyond that establishing biological agency, evaluation, or adaptive responsiveness.
+Cognition is the organisation of biological significance across time. The provisional APS cognitive organisational hypothesis investigates how retained, present, and possible conditions jointly influence activity through the integration and context-sensitive reorganisation of biological significance. Regulatory mechanisms may materially realise this organisation, but evidence of regulation alone does not establish cognition.
 
-Cognition can therefore be investigated in relation to the same living organisation addressed elsewhere in APS while retaining explanatory targets, evidence, mechanisms, and diagnostic requirements specific to cognition. The relationships among significance, evaluation, semiosis, meaning, cognition, and more elaborated forms of cognitive organisation must be investigated individually rather than inferred from a predetermined explanatory sequence.
+Cognition can therefore be investigated in relation to the same living organisation addressed elsewhere in APS while retaining explanatory questions and evidential responsibilities specific to cognition. The relationships among significance, evaluation, semiosis, meaning, and cognition must be investigated individually rather than inferred from a predetermined explanatory sequence.
 
 [[box:cognition-pathway]]
 
 [[box:what-aps-means-by-cognition]]
 
-The inclusion of cognition within APS consequently extends the range of phenomena to which its explanatory grammar can be applied. It does not by itself establish additional explanatory gain, demonstrate particular biological dependencies, or establish the universal adequacy of that grammar across biological domains.
+The inclusion of cognition within APS extends the range of phenomena to which its explanatory grammar can be applied. Establishing cognitive organisation, however, must be distinguished from demonstrating additional APS explanatory gain. Neither achievement follows from the conceptual architecture alone.
 
 ## Conceptual Constraint and Explanatory Coherence
 

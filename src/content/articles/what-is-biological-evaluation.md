@@ -5,7 +5,7 @@ date: 2026-07-02
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-04
-revised: 2026-12-08
+revised: 2026-12-09
 type: article
 cluster: cognition-and-mind
 role: synthesis
@@ -386,9 +386,9 @@ Evaluation may participate in cognitive organisation, but the existence of evalu
 
 The distinction is especially important in debates concerning minimal cognition. If all regulation relative to viability is classified as cognitive, the concept risks becoming indistinguishable from more general accounts of living organisation. If cognition is restricted in advance to representation, deliberation, or neural activity, potentially important forms of biological organisation may be excluded without adequate investigation.
 
-APS provisionally investigates cognitive attribution through the ways in which integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation.
+APS provisionally investigates cognitive organisation through the integration and context-sensitive reorganisation of biological significance across time. Regulatory mechanisms may materially realise this organisation, but evidence of regulation alone does not establish cognition. Cognitive attribution requires positive evidence of the relevant organisational dependencies.
 
-This discriminator is an empirically vulnerable proposal rather than an additional definition of cognition or an established diagnostic criterion. Its usefulness depends upon whether it helps distinguish phenomena that require cognitive explanation from those already adequately explained through non-cognitive accounts.
+This organisational hypothesis is an empirically vulnerable proposal rather than an additional definition of cognition or an established diagnostic criterion. Its adequacy depends upon whether the proposed organisational relationships can be demonstrated and whether they distinguish cognitive from non-cognitive organisation. Whether the APS account provides additional explanatory gain relative to established explanations is a separate comparative question.
 
 Learning, memory, anticipation, and representation may contribute to cognitive organisation, but their presence and explanatory relevance must be established rather than inferred from the attribution of evaluation. Conversely, cognitive capacities may transform evaluative organisation by altering the range of conditions, relationships, and possibilities to which present activity becomes responsive.
 

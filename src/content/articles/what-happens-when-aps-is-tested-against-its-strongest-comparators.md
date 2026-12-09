@@ -6,10 +6,11 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-09-05
-revised: 2026-09-28
+revised: 2026-12-09
 cluster: methodology-and-explanation
 role: extension
-abstract: "A worked application of comparative explanatory methodology tests three APS propositions against their strongest relevant comparators. The results differ by proposition and target: minimal cognition retains a non-redundant boundary-classificatory role without demonstrated additional substantive biological gain; the APS function proposition encounters comparator advantage; and the APS analytic interface provides coherent redescription without demonstrated additional methodological gain. The comparison supports proposition-specific, comparator-relative assessment rather than a framework-wide verdict."
+abstract: >
+  A worked application of comparative explanatory methodology tests three APS propositions against their strongest relevant comparators. The recorded results differ by proposition and target: minimal cognition retains a non-redundant boundary-classificatory role without demonstrated additional substantive biological gain; the APS function proposition encounters comparator advantage; and the APS analytic interface provides coherent redescription without demonstrated additional methodological gain. These findings concern the propositions and explanatory targets specified at the time of assessment. Subsequent theoretical revisions, including the revised APS cognitive organisational hypothesis, do not retrospectively alter the findings or establish their applicability to revised propositions. The comparison supports proposition-specific, comparator-relative assessment rather than a framework-wide verdict.
 keyPoints:
   - "Scientific frameworks should be tested proposition by proposition against the strongest relevant comparator on a specified explanatory target."
   - "Minimal cognition in Caenorhabditis elegans yields complementarity: APS retains a boundary-classificatory role, but additional substantive biological explanatory gain is not demonstrated."
@@ -47,6 +48,16 @@ references:
 *The purpose is not to defend APS, confirm APS, compare APS with one rival framework, restate APS theory, or reopen the prior scientific-status adjudication. It is a worked application in which selected APS propositions are exposed to target-matched strongest-comparator tests under conditions that permit positive, null, adverse, complementary, and unresolved results.*
 
 *The unit of assessment is therefore not APS as a whole. It is a bounded proposition applied to a specified explanatory target.*
+
+### Status of the Comparative Findings
+
+This article records comparative assessments conducted under the APS formulations operative at the time of investigation. The tested propositions, explanatory targets, comparator configurations, and resulting verdicts are retained as part of the evidential record.
+
+Subsequent conceptual developments within APS have refined several of the relationships relevant to these investigations, particularly the account of cognition and the distinction between cognitive attribution and comparative explanatory gain.
+
+The recorded findings should therefore be interpreted relative to the propositions actually tested. Their applicability to revised theoretical formulations requires explicit reassessment rather than retrospective substitution.
+
+**Revising a theoretical hypothesis does not retrospectively change the evidence obtained under its previous formulation.**
 
 ## Introduction
 A scientific framework should not be assessed by asking whether it sounds plausible, whether its concepts fit together, or whether it can redescribe familiar phenomena in its own terms. Nor should it be judged by comparing it with a conveniently weak rival. A stronger test asks what a specific framework claim enables us to explain, discriminate, constrain, or infer that the strongest relevant alternative does not already enable us to do.
@@ -89,7 +100,7 @@ The portfolio was deliberately kept small.
 
 The aim was not to test every APS proposition, nor to maximise conceptual coverage. It was to select the minimum heterogeneous set capable of exposing APS to materially different kinds of comparative pressure.
 
-The first proposition concerns **minimal cognition**. APS proposes a boundary discriminator intended to distinguish minimal cognition from sophisticated but non-cognitive regulation. The selected case is food–odour associative learning in *Caenorhabditis elegans*.
+The first proposition concerns **minimal cognition**. At the time of the assessment, APS proposed a boundary discriminator intended to distinguish minimal cognition from sophisticated but non-cognitive regulation. The selected case was food–odour associative learning in *Caenorhabditis elegans*. The formulation tested is retained below to preserve the identity of the original comparative investigation.
 
 The second concerns **biological function**. APS proposes a present-tense viability-relative criterion for distinguishing functional contribution from mere causal effect and malfunction. The selected case is coronary-artery stress-response malfunction.
 
@@ -148,33 +159,13 @@ A method that cannot return those outcomes is not a genuine test.
 
 ### The APS proposition
 
-APS distinguishes biological agency from cognition.
+The APS account operative at the time of this investigation distinguished biological agency from cognition through a proposed minimal-cognition discriminator. Its purpose was to identify when biological regulation becomes cognitive without treating every form of responsiveness, learning, memory, or adaptive control as cognition.
 
-Its minimal-cognition proposal is intended to identify when biological regulation becomes cognitive without treating every form of responsiveness, learning, memory, or adaptive control as cognition.
+The operative proposition was that cognition begins when temporally integrated biological significance modulates activity among materially available viability-relevant possibilities in ways not exhausted by immediate or fixed regulation.
 
-The operative proposition is that cognition begins when temporally integrated biological significance modulates activity among materially available viability-relevant possibilities in ways not exhausted by immediate or fixed regulation.
+For this test, the principal explanatory burden was discriminatory. Demonstrating that an organism learns was not sufficient to establish the additional contribution claimed for APS. The comparison examined whether the proposed discriminator performed boundary-classificatory work that could not already be recovered from established accounts of learning, memory, regulation, and behavioural control.
 
-For the present test, the key burden is discriminatory.
-
-It is not enough to show that an organism learns.
-
-It must be shown that the proposed APS criterion performs boundary work that cannot simply be recovered from established accounts of learning, memory, regulation, and behavioural control.
-
-### The case and target
-
-The selected case is food–odour associative learning in *C. elegans*.
-
-This is a useful boundary case because the behaviour is clearly more than an immediate stimulus–response relation.
-
-Food availability can alter subsequent attraction to odours. Different nutritional experiences can produce different later behavioural responses. Learning can persist across time, and later navigation reflects previous experience rather than only the organism's current sensory state.
-
-Nuttley, Atkinson-Leadbeater, and van der Kooy (2002) showed that food–odour associative learning in *C. elegans* depends on the relation between odour and food rather than exposure alone, with serotonergic involvement. Torayama, Ishihara, and Katsura (2007) demonstrated integration of butanone and food signals and subsequent enhancement of chemotaxis to butanone.
-
-Subsequent work extended the explanatory picture. Kauffman et al. (2010) investigated learning and memory across age and dietary conditions and connected long-term memory with molecular mechanisms. Cho et al. (2016) showed that sensory history and behavioural preference can be encoded through distinguishable neural processes. Chen et al. (2025) demonstrated that learning differentially alters identifiable whole-animal navigation strategies.
-
-The locked target is therefore:
-
-**How does prior food-related experience reorganise later odour-guided behaviour in *C. elegans*, and does the organisation of that behaviour warrant crossing the boundary from sophisticated regulation to minimal cognition?**
+This is the historical proposition assessed in the following comparison, not the current APS cognitive organisational hypothesis.
 
 ### The strongest comparator
 
@@ -182,7 +173,7 @@ The strongest comparator is not one named theory of learning.
 
 It is the distributed contemporary explanatory repertoire comprising associative learning, memory and retention, sensory plasticity, neural-circuit modulation, molecular implementation, and learned sensorimotor navigation.
 
-These resources collectively explain why previous nutritional conditions alter later behavioural organisation.
+The empirical literature establishes complementary aspects of this explanatory repertoire. Nuttley, Atkinson-Leadbeater, and van der Kooy (2002) and Torayama, Ishihara, and Katsura (2007) investigate the associative relationships between food and odour-guided behaviour. Kauffman et al. (2010) examine learning and memory in relation to ageing and dietary conditions, while Cho et al. (2016) distinguish neural processes associated with sensory history and behavioural preference. Chen et al. (2025) extend this explanatory account to the organisation of learned navigation. Together, these studies provide complementary resources for explaining how previous nutritional conditions alter later behavioural organisation.
 
 They therefore constitute a much stronger comparator than a thin description such as “stimulus–response learning.”
 
@@ -225,6 +216,28 @@ APS supplies a criterion for asking whether that organisation should count as mi
 That is genuine non-redundancy, but it is narrower than substantive biological explanatory superiority.
 
 The result also means that *C. elegans* should not be presented simply as a positive demonstration of APS-specific explanatory gain.
+
+### Subsequent Theoretical Development
+
+The APS account of cognition has subsequently distinguished more explicitly between conceptual definition, organisational hypothesis, empirical attribution, and comparative explanatory gain.
+
+The canonical definition remains:
+
+**Cognition is the organisation of biological significance across time.**
+
+The current provisional cognitive organisational hypothesis proposes that:
+
+> **Biological cognition involves the integration and context-sensitive reorganisation of biological significance across time, through which retained, present, and possible conditions jointly influence the organisation of activity.**
+
+This hypothesis identifies candidate organisational relationships for empirical investigation rather than an established attribution criterion. Its adequacy depends upon whether those relationships can be demonstrated and whether they distinguish cognitive from non-cognitive organisation.
+
+The revised formulation also recognises that regulatory mechanisms may materially realise cognitive organisation. An adequate mechanistic account of learning or behavioural control does not independently exclude cognition, just as the inadequacy of a particular regulatory explanation does not establish it.
+
+The evidence examined in the *C. elegans* comparison remains relevant to the revised hypothesis. However, the investigation reported here did not explicitly assess that hypothesis or establish the discriminatory usefulness of its proposed organisational relationships.
+
+The recorded complementarity verdict therefore remains a finding concerning the earlier proposition. Whether the revised hypothesis provides a defensible organisational distinction or additional explanatory gain requires separate assessment.
+
+The revised APS account is developed in [Cognition — Where Does It Belong in Biology?](/articles/cognition-where-does-it-belong-in-biology/).
 
 ## Test Two — Function and Coronary Malfunction
 
@@ -432,11 +445,11 @@ Their outcomes therefore have different scientific meanings.
 
 A framework need not succeed or fail uniformly because its propositions need not carry the same explanatory burden.
 
-The minimal-cognition proposition is primarily a boundary claim.
+The minimal-cognition proposition tested here was primarily a boundary claim. It asked where cognition begins and whether APS supplied a distinctive way of addressing that question.
 
-It asks where cognition begins.
+The strongest learning and neural comparator explained the *C. elegans* behaviour without thereby supplying one general account of the cognition boundary. Under the formulation tested, APS therefore retained a classificatory role without demonstrating an additional biological mechanism.
 
-The strongest learning and neural comparator can explain the *C. elegans* behaviour without thereby supplying one general account of the cognition boundary. APS therefore retains a classificatory role even though it does not demonstrate an additional biological mechanism.
+The adequacy and comparative usefulness of the subsequently revised cognitive organisational hypothesis remain separate questions.
 
 The function proposition is different.
 
@@ -456,7 +469,8 @@ A global question such as “Is APS better?” collapses important distinctions 
 
 ## What This Worked Test Establishes
 
-The strongest result of this investigationis not that APS succeeds or fails. It is that strongest-comparator testing produces meaningful discrimination among APS propositions. 
+The strongest result of this investigation is not that APS succeeds or fails. It is that strongest-comparator testing produces meaningful discrimination among APS propositions.
+
 The method did not automatically confirm the framework.
 
 - It did not force every result into a binary win–loss relation.
@@ -529,7 +543,7 @@ For APS, the implication is correspondingly bounded.
 
 Some propositions may remain scientifically interesting without yet demonstrating distinctive explanatory capacity. Others may require narrowing under comparator pressure. Analytic resources may remain useful even when they do not outperform competent existing practice.
 
-Those are not failures to reach the “real” verdict. They are the verdicts appropriate to the propositions actually tested.
+Those are not failures to reach the “real” verdict. They are the verdicts appropriate to the propositions actually tested. The same methodological discipline applies when a framework subsequently revises its propositions. Earlier findings remain informative, but their applicability to revised formulations must be established rather than assumed. Theoretical development creates further investigative responsibilities; it does not confer retrospective empirical support.
 
 The broader lesson is methodological.
 

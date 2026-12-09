@@ -9,28 +9,29 @@ abstract: >
   deliberation, conscious goals, or other mental states. APS defines biological
   agency as viability-oriented organisational activity: living systems can act
   in relation to conditions of their own viability without representing those
-  conditions or intending their own persistence. Viability-relative normativity
-  can therefore structure biological activity without implying mental
-  evaluation, while Biological Evaluation and cognition remain distinguishable
-  from Agency. This article establishes the non-mentalistic boundary of
-  biological Agency while preserving separate criteria for stronger cognitive
-  and mental capacities.
+  conditions or intending their own persistence. Material viability-relative
+  asymmetries provide a basis for understanding the directed character of
+  living activity without presupposing mental judgment. Biological significance,
+  biological evaluation, and cognition address distinguishable explanatory
+  questions. This article establishes the non-mentalistic scope of biological
+  agency while preserving the separate evidential responsibilities associated
+  with cognitive and mental attribution.
 
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-03
-revised: 2026-11-27
+revised: 2026-12-09
 cluster: conceptual-foundations
 role: clarification
 
 keyPoints:
   - Biological agency is viability-oriented organisational activity and does not require intention or other mental states.
-  - Viability-relative normativity does not imply conscious judgment or a mentally represented goal.
-  - Biological Evaluation is distinguishable from Agency and does not require conscious evaluation.
+  - Material viability-relative asymmetries do not imply conscious judgment or mentally represented goals.
+  - Biological significance concerns what matters to living organisation, while biological evaluation concerns the modulation of activity according to viability-relevant differences.
   - Agency attribution does not itself entail representation.
-  - Biological Agency can occur without cognition; cognition requires additional organisation.
-  - Increasing complexity or flexibility does not by itself establish a continuous progression from Agency to cognition or intention.
-  - Stronger cognitive and mental attributions require their own criteria and evidence.
+  - Biological agency can occur without cognition; cognitive attribution requires further organisational evidence.
+  - Increasing complexity or flexibility does not establish a universal progression from agency to cognition or intention.
+  - Stronger cognitive and mental attributions require evidence appropriate to the capacities being attributed.
 
 relatedGlossaryTerms:
   - biological-agency
@@ -74,7 +75,7 @@ The distinction matters. Living systems regulate internal conditions, maintain b
 
 Taking human intention as the standard for all agency can lead us to overlook the ways organisms act to maintain or restore the conditions of their own viability.
 
-Whether a living system exhibits biological agency and whether it is cognitive are distinct questions.Cognition, representation, intention, and conscious deliberation require further explanatory commitments. They should not be built into the definition of Agency itself.
+Whether a living system exhibits biological agency and whether it is cognitive are distinct questions. Cognition, representation, intention, and conscious deliberation require further explanatory commitments. They should not be built into the definition of Agency itself.
 
 This article explains why.
 
@@ -112,53 +113,43 @@ This is sufficient to separate biological Agency from an intention-based concept
 
 ## Viability Without Mental Goals
 
-If biological Agency does not depend upon intention, what gives its activity its directed character?
+If biological agency does not depend upon intention, what gives its activity its directed character?
 
-APS locates the relevant distinction in viability.
+APS locates the biological grounding of such activity in the conditions of viability. Changes in temperature, chemical composition, resource availability, structural integrity, internal regulation, or environmental relations can affect whether living organisation continues functioning.
 
-Living organisation can continue only under some conditions. Changes in temperature, chemical composition, resource availability, structural integrity, internal regulation, or environmental relations can affect whether that organisation continues functioning as that organisation.
+These conditions are not equivalent for the living system. Some support continued functioning, while others impair it. Some changes can be accommodated or compensated for; others exceed the organisation's capacity to maintain or re-establish viable conditions.
 
-These conditions are not equivalent for the living system.
+These viability-relative asymmetries are materially real and empirically investigable. They provide a basis for investigating biological normativity, although whether and in what sense they constitute intrinsic normative standards is a further philosophical question.
 
-Some support continued functioning. Some impair it. Some changes can be accommodated or compensated for; others exceed the organisation's capacity to maintain or re-establish viable conditions.
+Neither the existence of these asymmetries nor their normative interpretation requires the attribution of conscious judgment, psychological preference, or a mentally represented desire to survive.
 
-APS describes this asymmetry as **viability-relative normativity**.
+Regulatory activity can counter a perturbation because of the organisation through which the relevant processes are coupled, not because the system represents the perturbation as undesirable. Repair can restore damaged organisation without the system conceptualising an undamaged state.
 
-Normativity in this biological sense does not mean that the organism consciously judges one state to be better than another. It does not imply moral value, preference in the psychological sense, or an internal statement that survival is desirable.
+The distinction also clarifies the use of goal language in biology. A condition may be important to an organism's viability without its activity being organised to attain, maintain, restore, or avoid that condition. Biological goal attribution therefore requires evidence of directed organisation in addition to evidence of biological significance.
 
-It identifies a materially grounded asymmetry in the relation between conditions and the continuation of living organisation.
+Where such organisation is established, it need not involve a represented outcome or conscious intention.
 
-That distinction allows biological activity to be oriented without being intentional.
-
-Regulatory activity can counter a perturbation because of the organisation through which the relevant processes are coupled, not because the system represents the perturbation as undesirable. Repair can restore damaged organisation without the system conceptualising an undamaged state. A change in activity can improve the conditions of viability without the organism consciously selecting viability as a goal.
-
-Goal language can sometimes provide useful shorthand for such organisation, but the explanatory claim should remain clear. Viability orientation does not by itself establish a represented goal.
-
-Biological Agency is therefore normatively structured without having to be mentally directed.
+**The directed character of living activity can be biologically grounded without being mentally constituted.**
 
 ## Agency and Biological Evaluation
 
-The distinction between biological Agency and mental evaluation requires a further clarification.
+The distinction between biological agency and mental evaluation becomes clearer when we distinguish what matters to living organisation from how its activity is modulated in relation to what matters.
 
-APS uses **Biological Evaluation** in a specifically biological sense:
+Biological significance concerns the relevance of conditions, events, activities, and possibilities to the viability of a living system. A change in environmental temperature, for example, may be negligible for one organism but consequential for another because of differences in their organisation and conditions of continued functioning.
 
-> **Biological Evaluation is the process through which agency generates significance.**
+Such differences can matter whether or not the organisms detect them or alter their activity accordingly.
 
-This does not make Biological Evaluation synonymous with Agency.
+Biological evaluation addresses a different explanatory question:
 
-Agency identifies viability-oriented organisational activity. Biological Evaluation concerns the process through which conditions, changes, and relations acquire significance relative to that organisation.
+> **Biological evaluation is the modulation of biological activity according to viability-relevant differences.**
 
-A change in the environment does not have the same biological significance for every organism. Its significance depends upon the organisation of the living system and the ways in which the change bears upon its viability. Conditions that are negligible for one system may be consequential for another.
+Agency identifies viability-oriented organisational activity, while biological evaluation concerns how activity is modulated according to differences relevant to viability. Investigating evaluation therefore requires evidence about the relationships through which such modulation occurs.
 
-This relational significance does not have to be consciously experienced or represented.
+An organism may alter its activity in response to changing conditions through physiological or other regulatory mechanisms without mentally considering alternatives or judging their relative desirability. Establishing the relevant modulation does not independently establish cognition, representation, or conscious judgment.
 
-Biological Evaluation therefore does not mean that a living system mentally considers alternatives and judges their value. It identifies a biological process through which differences matter because of their relation to the continuing organisation of the system.
+The distinction between significance and evaluation is important because it allows biological explanation to recognise both the material consequences of changing conditions and the organisation through which living systems respond to them.
 
-This distinction is important for understanding Agency without intentions.
-
-If evaluation were defined as conscious judgment, then viability-oriented Agency would appear to require mentality. But biological significance can be generated through the organisation of living activity before there is evidence for conscious judgment, deliberation, or representation.
-
-Agency and Biological Evaluation can therefore participate in a non-mentalistic account of living organisation without being collapsed into one another.
+Neither explanatory responsibility requires mentality to be built into the definition of biological agency.
 
 ## Agency Does Not Require Representation
 
@@ -186,29 +177,25 @@ Representation and sophisticated behaviour therefore cannot substitute for the o
 
 ## Agency Is Not Cognition
 
-Removing intention and representation from the definition of Agency raises an important boundary question. If viability-oriented activity is biological Agency, should all such activity also count as cognition?
+Removing intention and representation from the definition of agency raises an important boundary question. If viability-oriented activity is biological agency, should all such activity also count as cognition?
 
-APS says no.
+APS distinguishes these explanatory responsibilities.
 
-**Life does not require cognition; cognition presupposes life.**
+**Life does not require cognition; biological cognition is realised within living organisation.**
 
-Agency and cognition consequently cannot be treated as synonyms.
+Living systems regulate conditions, respond to perturbations, repair damage, and alter their interactions with the environment. These activities can establish important features of biological agency without independently establishing cognitive organisation.
 
-Biological Agency concerns viability-oriented organisational activity. A living system can regulate conditions, respond to perturbation, repair damage, or alter its interaction with the environment without this being sufficient to establish cognition.
+APS defines cognition as the organisation of biological significance across time. Its provisional cognitive organisational hypothesis investigates how retained, present, and possible conditions jointly influence activity through the integration and context-sensitive reorganisation of biological significance.
 
-Cognition requires additional organisation.
+The detailed hypothesis and its evidential responsibilities are developed in [**Cognition — Where Does It Belong in Biology?**](/articles/cognition-where-does-it-belong-in-biology/).
 
-The detailed criterion belongs to the APS account of cognition rather than to this article. For present purposes, the important point is that cognition cannot be inferred merely from increasing complexity, behavioural flexibility, environmental sensitivity, or temporal extension.
+For present purposes, the important distinction is that cognitive attribution requires positive evidence of the relevant organisation. Increasing complexity, behavioural flexibility, environmental sensitivity, and temporal extension can motivate cognitive investigation without independently establishing cognition.
 
-Nor should Agency and cognition be placed on a single uninterrupted scale on which sufficiently complex Agency automatically becomes cognition.
+Regulatory mechanisms may materially realise cognitive organisation. Distinguishing agency from cognition does not therefore require treating regulation and cognition as mutually exclusive biological mechanisms.
 
-Some forms of living organisation may satisfy the additional conditions required for cognition. Cognitive organisation may subsequently support learning, representation, anticipation, planning, intention, and other increasingly demanding capacities. But each transition requires appropriate evidence and conceptual criteria.
+Nor does the distinction establish a universal sequence through which increasingly sophisticated agency necessarily becomes cognitive, representational, or intentional. Each attribution requires evidence appropriate to the capacity being investigated.
 
-There is therefore continuity in the biological organisation from which these capacities develop without explanatory collapse between the capacities themselves.
-
-Agency remains possible where cognition has not been established.
-
-That is precisely why biological Agency can be both genuine and non-mentalistic.
+Biological continuity is compatible with these explanatory distinctions. The existence of cognitive forms of agency does not make cognition constitutive of biological agency generally.
 
 ## Agency Is Not Deliberate Choice
 
@@ -244,7 +231,7 @@ Agency is not simply the lowest point on a ladder whose successive steps are cog
 
 The relevant question at each boundary is whether the organisation required for the more demanding capacity is actually present.
 
-This is especially important for cognition. APS does not define cognition merely as complex regulation or flexible Agency. Its attribution requires additional organisation of biological significance across time and viability-relevant possibilities.
+This is especially important for cognition. Increasing regulatory sophistication may motivate investigation of cognitive organisation, but cognitive attribution requires positive evidence of the relevant organisational relationships. Whether an activity is realised through regulatory mechanisms and whether its organisation warrants cognitive attribution are distinguishable questions.
 
 The same methodological principle extends further. Representation should be attributed where representational criteria are satisfied. Intention should be attributed where the organisation required for intention is supported. Reflective Agency requires still more.
 
@@ -278,25 +265,25 @@ Stronger claims require stronger evidence.
 
 ## Conclusion
 
-Biological Agency does not begin with intention.
+Biological agency does not begin with intention.
 
-Living systems engage in activity through which conditions relevant to their viability are maintained, altered, and, where possible, re-established. This activity can be organised relative to viability without the system representing viability as a goal, consciously evaluating its circumstances, deliberating among alternatives, or intending its own continuation.
+Living systems engage in activity through which conditions relevant to their viability are maintained, altered, and, where possible, re-established. Such activity can be organised relative to viability without the system representing viability as a goal, consciously evaluating its circumstances, or intending its own continuation.
 
-APS calls this **biological Agency**:
+APS calls this **biological agency**:
 
 > **Biological agency is viability-oriented organisational activity.**
 
-Its normative structure is grounded in viability-relative asymmetry rather than mental judgment. Biological Evaluation can generate significance relative to living organisation without becoming synonymous with Agency or requiring conscious evaluation. Representation, where it occurs, is an additional capacity rather than a prerequisite for Agency.
+The material grounding of this activity lies in the relationships between living organisation and its conditions of continued functioning. Viability-relative asymmetries provide a basis for investigating biological normativity without presupposing mental judgment. Biological significance concerns what matters to living organisation, while biological evaluation concerns how activity is modulated according to viability-relevant differences.
 
-Cognition likewise requires more than biological Agency alone. Agency can therefore occur without cognition, even though cognitive capacities arise only within living organisation already capable of viability-oriented activity.
+Neither representation nor cognition is constitutive of biological agency. Their attribution requires evidence concerning the organisation of the particular capacities involved.
 
-The resulting picture is neither anthropomorphic nor anthropocentrically restrictive. APS does not attribute miniature intentions to simple living systems, but neither does it reserve Agency for organisms possessing human-like minds.
+The resulting account is neither anthropomorphic nor anthropocentrically restrictive. It does not attribute miniature intentions to simple living systems, but neither does it reserve agency for organisms possessing human-like minds.
 
-The boundary is organisational:
+Recognising biological agency does not replace the investigation of the mechanisms through which living activity occurs. Nor does agency attribution independently demonstrate additional explanatory gain for APS.
 
-> **A living system need not intend its persistence in order for its activity to be organised in relation to the conditions of its viability.**
+The distinction instead allows biological inquiry to investigate the directed character of living activity without assuming in advance that its explanation requires mentality.
 
-That is why biological Agency can be genuine Agency without intentions.
+**Living systems need not intend their own persistence to act in ways that help maintain it.**
 
 ## Explanatory Architecture
 
@@ -312,20 +299,20 @@ This clarification establishes the non-mentalistic scope of biological agency in
 
 [**Biological Agency as the Activity of Self-Maintenance**](/articles/biological-agency-as-the-activity-of-self-maintenance/) defines biological agency as viability-oriented organisational activity. It distinguishes the attribution of agency to a system from a component’s participation in that activity, the spatial and temporal extent relevant to the explanation, and any additional explanatory gain.
 
-Viability-relative normativity concerns how conditions differ in their consequences for the system’s continued functioning. Within APS, Biological Evaluation is the process through which agency generates biological significance. Its attribution requires a separate account of how viability-relevant differences matter to organised activity. Conscious judgement requires further evidence.
+Biological significance concerns the relevance of conditions, events, activities, and possibilities to living organisation. Biological evaluation concerns the modulation of activity according to viability-relevant differences. Material viability-relative asymmetries provide a basis for investigating biological normativity, while their interpretation as intrinsic normative standards requires further philosophical justification. None of these explanatory responsibilities presupposes conscious judgement.
 
 ### Subsequent Explanatory Developments
 
-[**Cognition — Where Does It Belong in Biology?**](/articles/cognition-where-does-it-belong-in-biology/) develops the positive criteria for cognitive attribution. Complexity, flexibility, environmental sensitivity, and temporally extended regulation can motivate inquiry into cognition. Evidence for cognition, representation, and intention must address the particular capacity being attributed.
+[**Cognition — Where Does It Belong in Biology?**](/articles/cognition-where-does-it-belong-in-biology/) develops the APS account of cognition, its provisional organisational hypothesis, and the evidential responsibilities associated with cognitive attribution. Complexity, flexibility, environmental sensitivity, and temporally extended regulation can motivate cognitive investigation without independently establishing cognition. Representation and intention require evidence appropriate to their particular explanatory commitments.
 
 [**Why AI Is Not Biological Agency**](/articles/why-ai-is-not-biological-agency/) takes up the separate comparison with artificial systems.
 
 ### Related Explanatory Questions
 
-- What evidence shows that an activity bears on the viability of the system performing it?
-- When does a viability-relevant difference acquire biological significance for that system?
-- What additional organisation would warrant attributing cognition?
-- What evidence would distinguish a represented goal or a deliberate choice from goal-directed regulation?
+- What evidence shows that an activity is organised in relation to the viability of the system performing it?
+- What makes a condition biologically significant, and how is activity modulated in relation to that condition?
+- What organisational evidence would warrant attributing cognition?
+- What distinguishes biological goal-directedness from represented goals and deliberate choice?
 
 ### Position Within APS
 

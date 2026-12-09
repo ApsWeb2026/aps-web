@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-05
-revised: 2026-12-08
+revised: 2026-12-09
 cluster: cognition-and-mind
 role: core
 
@@ -368,7 +368,7 @@ Memory, learning, anticipation, decision-making, and other forms of cognitive ac
 
 The investigation of such capacities requires additional evidence concerning the processes and organisational relationships through which significant conditions are retained, anticipated, interpreted, or otherwise integrated into activity.
 
-Significance alone does not establish any of these capacities. APS characterises cognition as the organisation of biological significance across time. However, neither the temporal persistence of a biological effect nor the occurrence of a delayed or adaptive response is sufficient to establish cognitive organisation. The attribution of cognition requires further evidence concerning how significant relationships are integrated into the modulation of activity across a temporal field of viability-relevant possibilities.
+Significance alone does not establish any of these capacities. APS characterises cognition as the organisation of biological significance across time. However, neither the temporal persistence of a biological effect nor the occurrence of a delayed or adaptive response is sufficient to establish cognitive organisation. The provisional APS cognitive organisational hypothesis investigates how retained, present, and possible conditions jointly influence activity through the integration and context-sensitive reorganisation of biological significance.
 
 These evidential requirements remain subject to investigation and should not be treated as an empirically validated universal diagnostic criterion.
 

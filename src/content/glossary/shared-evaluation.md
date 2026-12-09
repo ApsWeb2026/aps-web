@@ -6,20 +6,18 @@ type: glossary
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-12
-revised: 2026-07-12
+revised: 2026-12-09
 cluster: social-organisation
 
 definition: >
-  Shared Evaluation is the collective assessment of actions, conditions,
-  practices, relationships, and outcomes through which communities
-  establish, maintain, and revise common standards of significance and
-  value. Within APS, shared evaluation transforms individually experienced
-  significance into socially organised patterns of approval, criticism,
-  expectation, and response.
+  Shared evaluation is the socially organised assessment of actions,
+  conditions, practices, relationships, and outcomes through which
+  individuals and communities may establish, maintain, challenge,
+  and revise common standards of significance and value.
 
 inBrief: >
-  The process through which individual evaluations become socially
-  organised.
+  The social organisation of assessment in relation to individual
+  and collective concerns.
 
 seeAlso:
   - human-values
@@ -31,24 +29,34 @@ seeAlso:
   - social-organisation
 ---
 
-# Shared Evaluation
+## Explanatory Significance
 
-Shared evaluation is the collective assessment of actions, conditions, practices, relationships, and outcomes through which communities establish, maintain, and revise common standards of significance and value. It occupies a pivotal position within the APS social and moral architecture because it explains how individually experienced concerns become organised within collective life.
+Human communities develop practices through which actions, relationships, institutions, and outcomes become subjects of collective assessment. Individuals communicate concerns, express preferences, recognise consequences, and respond to one another's actions. Through these interactions, evaluations can become socially organised.
 
-Living systems continuously evaluate conditions in relation to viability. Through biological evaluation, conditions acquire significance for an organism. Human communities extend this evaluative activity into the social domain. Individuals communicate concerns, express preferences, recognise consequences, and respond to one another's actions. Through these interactions, evaluations become increasingly organised and shared across groups.
+Shared evaluation does not require complete agreement. Members of a community may differ in their perspectives, interests, and priorities while participating in common evaluative practices. Disagreement, criticism, and negotiation may themselves contribute to the organisation and revision of collective standards.
 
-Shared evaluation does not require complete agreement. Members of a community may differ in their perspectives, interests, and priorities while still participating in common evaluative processes. What matters is that actions, practices, and outcomes become objects of collective assessment rather than remaining purely individual concerns.
+Through such practices, communities develop patterns of approval, criticism, encouragement, correction, and recognition. These patterns can influence what is considered important, desirable, problematic, acceptable, or unacceptable within particular social contexts.
 
-Through shared evaluation, communities establish patterns of approval, criticism, encouragement, correction, and recognition. These patterns help determine what is considered important, desirable, problematic, acceptable, or unacceptable within particular contexts. Shared evaluation therefore creates the social conditions under which collective expectations can emerge.
+## Conceptual Boundaries
 
-Within the APS architecture, shared evaluation provides the bridge between values and social norms. Values identify what matters within a community, while shared evaluation transforms those concerns into socially organised expectations. Social norms emerge when these evaluations become sufficiently stable and widely recognised to guide conduct across a community.
+Biological significance concerns what matters to living systems relative to their viability. Biological evaluation concerns the modulation of biological activity according to viability-relevant differences. Significance does not depend upon evaluation.
 
-Shared evaluation is therefore a process rather than a fixed outcome. Communities continually reassess practices, relationships, institutions, and expectations in response to changing circumstances. Through this ongoing activity, collective standards can be maintained, challenged, revised, or replaced.
+Human communities introduce further forms of evaluation involving cognitive, linguistic, cultural, historical, and institutional relationships. Although these capacities are realised through living organisation, their social character cannot be explained through biological evaluation alone.
 
-The position of shared evaluation within the APS pathway can be summarised as:
+Shared evaluation must also be distinguished from moral evaluation. A community may establish widely recognised standards without those standards being morally justified. Collective agreement, social stability, and moral legitimacy are distinguishable considerations.
 
-> Human Values → Shared Evaluation → Social Norms
+## Conceptual Relationships
 
-Shared evaluation illustrates a central APS principle:
+Within the APS research architecture, shared evaluation identifies a possible organisational relationship between human values and social norms. Collective assessment can contribute to the formation, maintenance, and revision of socially recognised expectations.
 
-> Social organisation depends upon collective processes through which significance becomes shared, interpreted, and continually reassessed.
+These relationships need not operate in a single direction. Established social norms may influence individual values and evaluative practices, while changes in individual and collective concerns may challenge existing norms. The particular relationships through which values, evaluative practices, and social norms influence one another require historical and empirical investigation.
+
+Shared evaluation is therefore an ongoing social process rather than a fixed outcome. Communities may reassess practices, relationships, institutions, and expectations in response to changing circumstances, maintaining, challenging, revising, or replacing established standards.
+
+The explanatory usefulness of shared evaluation within the wider APS social extension remains open to investigation through engagement with established social and moral scholarship.
+
+## Key Point
+
+**Shared evaluation concerns how individual and collective concerns become socially organised through practices of assessment.**
+
+The relationships among human values, shared evaluation, and social norms remain subjects of investigation rather than a predetermined sequence. Socially established standards do not, by themselves, establish moral justification.

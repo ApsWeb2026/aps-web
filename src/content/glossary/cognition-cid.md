@@ -5,13 +5,16 @@ slug: cognition
 type: glossary
 definition: >
   Cognition is the organisation of biological significance across time.
+  It concerns how biologically significant relations are integrated and
+  organised across temporal circumstances and possibilities. The definition
+  identifies an explanatory target without independently establishing the
+  organisational criteria required for cognitive attribution.
 inBrief: >
-  Cognition organises what matters biologically across time so that significance
-  can contribute to activity beyond immediate or fixed regulation.
+  Cognition is the organisation of biological significance across time.
 status: canonical
 canonical: true
 canonicalLockDate: 2026-09-11
-revised: 2026-09-11
+revised: 2026-12-09
 cluster: cognition-and-mind
 
 seeAlso:
@@ -44,86 +47,92 @@ references:
   - lyon-keijzer-arendt-levin-2021-reframing-cognition
 ---
 
-## 1. The APS Definition
+## Scholarly Origins and APS Usage
+
+Cognition has traditionally been associated with capacities such as perception, learning, memory, reasoning, and representation. The extension of cognitive inquiry beyond human beings and familiar animal nervous systems has raised a more fundamental biological question: what distinguishes cognitive organisation from the sophisticated regulatory and adaptive activity already characteristic of living systems?
+
+Research into basal cognition has widened the range of organisms and mechanisms considered legitimate subjects of cognitive investigation (Lyon et al. 2021). At the same time, philosophical debates concerning the mark of the cognitive have emphasised the need for a defensible distinction between cognition and other forms of organised activity (Adams and Garrison 2013). The challenge is to accommodate biological diversity without making cognition synonymous with life, responsiveness, or adaptive complexity.
+
+APS approaches this problem through biological significance and its temporal organisation. Living systems exhibit viability-oriented organisational activity, and their circumstances differ in their consequences for continued functioning (Di Paolo 2005; Spencer 2026). These differences establish a domain of biological significance within which cognition may occur, without making cognitive organisation a requirement of life.
 
 **Cognition is the organisation of biological significance across time.**
 
-In APS, cognition belongs within biological organisation without being identical with life or biological agency. Living systems already regulate activity, respond selectively to changing conditions, maintain their organisation, and alter activity in relation to conditions that support or threaten continued functioning (Di Paolo 2005; Spencer 2026). These capacities establish the biological conditions within which cognition can arise, but they do not by themselves establish cognition.
+This definition identifies the phenomenon that APS seeks to explain. It does not independently establish which biological systems exhibit cognition or which forms of temporal organisation warrant cognitive attribution.
 
-Cognition concerns the organisation of what matters biologically across time. Biological significance need not remain restricted to an immediate relation between a present condition and a present response. In cognitive organisation, significance can become integrated with retained conditions, present circumstances, and viability-relevant possibilities in ways that affect current activity.
+## Explanatory Significance
 
-This makes cognition biological without making all biological organisation cognitive.
+Biological significance concerns what matters relative to the viability of a living system. A condition may matter without being detected, evaluated, interpreted, or experienced. Cognition concerns how such significance is organised across time rather than how significance necessarily comes into existence.
 
-## 2. Pre-Cognitive Foundations
+Temporal organisation is already characteristic of life. Physiological regulation retains effects of previous conditions, development depends upon earlier states, and anticipatory activity may exploit recurrent environmental patterns. The distinction between allostatic regulation and counterfactual cognition illustrates why organisation relative to future conditions does not, by itself, establish cognition (Corcoran et al. 2020).
 
-Cognition depends upon a sequence of explanatory relations already established within APS:
+The APS provisional cognitive organisational hypothesis is:
 
-**Biological Agency → Biological Evaluation → Significance → Integration → Cognition**
+**Biological cognition involves the integration and context-sensitive reorganisation of biological significance across time, through which retained, present, and possible conditions jointly influence the organisation of activity.**
 
-This sequence expresses explanatory dependency rather than chronology, hierarchy, or separate components.
+This hypothesis directs investigation towards the relationships through which previous conditions, present circumstances, and materially relevant possibilities participate in the organisation of activity. Changing circumstances may alter how retained experience contributes to present activity, rather than merely eliciting an established response.
 
-Biological agency is viability-oriented organisational activity. Through Biological Evaluation, conditions acquire differential significance relative to the maintenance and re-establishment of living organisation. Some conditions support continued functioning, others impair it, and still others alter what forms of activity are viable.
+Whether this organisation provides a defensible distinction between cognition and sophisticated non-cognitive regulation remains an empirical question. The hypothesis is neither a second definition of cognition nor an established diagnostic criterion.
 
-Significance is therefore already present before cognition. A living system can encounter conditions that matter biologically without cognitively organising those conditions.
+Where cognitive organisation is present, it may contribute to organised persistence by changing how biological significance participates in activity across time. Such organisation need not, however, be successful. Retained experience, inappropriate generalisation, or sensitivity to misleading conditions may contribute to activity that compromises rather than supports continued functioning.
 
-Integration is likewise not sufficient by itself. Living organisation can coordinate multiple processes, retain effects of prior conditions, and regulate activity over time without thereby becoming cognitive. Accounts of adaptivity and biological autonomy already show why viability-sensitive organisation and regulation must be distinguished from stronger cognitive attribution (Di Paolo 2005; Spencer 2026).
+The viability relevance of cognitive organisation does not guarantee its contribution to viability.
 
-The pre-cognitive domain is therefore genuine. Biological Agency, Biological Evaluation, Significance and Integration are not incomplete or lower forms of cognition. They are forms of organisation from which cognition may arise when additional explanatory conditions are satisfied.
+## Conceptual Boundaries
 
-## 3. The Current Boundary Proposal
+Biological cognition is realised within living organisation, but life does not require cognition. Biological agency, regulation, evaluation, integration, and adaptive activity identify important features of living organisation without independently establishing cognitive status.
 
-The canonical definition states what cognition is. A separate question concerns when biological agency should be attributed cognitive organisation.
+Cognition must also be distinguished from temporal extension alone. History dependence, memory-like effects, anticipation, and behavioural flexibility may occur through non-cognitive regulatory organisation. Their presence warrants investigation of the dependencies involved rather than automatic cognitive attribution.
 
-The current APS boundary proposal is:
+Regulation and cognition should not be treated as mutually exclusive classes of biological mechanism. Regulatory processes may materially realise cognitive organisation, while other forms of regulation may adequately explain activity without warranting cognitive attribution.
 
-**Biological agency becomes cognitive when integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation.**
+Nor does cognition necessarily require nervous systems. Research into biological cognition beyond conventional neural models provides grounds for investigating diverse forms of material implementation (Lyon et al. 2021). Neither neural organisation nor its absence, however, independently establishes cognition.
 
-This is a **provisional boundary proposal**, not a second definition of cognition.
+APS is similarly neutral concerning the necessity of representation. Representational organisation may contribute to particular cognitive phenomena, but its attribution requires independent explanatory warrant rather than merely the availability of representational vocabulary (Ramsey 2007).
 
-Its purpose is to make cognitive attribution empirically discriminating. The problem of identifying a defensible mark of cognition is itself well established, and cannot be resolved simply by redescribing sophisticated biological activity as cognitive (Adams and Garrison 2013).
+Cognition is not synonymous with intelligence, consciousness, or mind. These concepts identify further explanatory questions whose particular relationships to cognition require investigation.
 
-Temporal extension alone is not sufficient. A regulatory system may retain effects of prior states, anticipate recurrent conditions, or alter present activity in light of earlier perturbations without requiring cognitive explanation. Work distinguishing allostatic regulation from counterfactual cognition illustrates why prospective regulation alone does not settle cognitive status (Corcoran et al. 2020).
+The APS account developed here concerns biological cognition. Whether artificial systems exhibit comparable or otherwise defensible forms of cognitive organisation is a separate theoretical and empirical question.
 
-Likewise, flexibility, complexity, learning, memory, anticipation, or sensitivity to absent conditions cannot independently establish cognition. Their significance depends on the organisation in which they occur and on whether cognitive explanation identifies dependencies not already explained by an adequate non-cognitive account.
+## Conceptual Relationships
 
-The boundary therefore concerns how biological significance is organised across a temporal field of viability-relevant possibilities, not simply whether the past affects the present or whether behaviour is adaptive.
+The explanatory position of cognition is clarified through its relationships with neighbouring concepts.
 
-## 4. What Cognition Is Not
+- **Biological agency:** Viability-oriented organisational activity within which biological cognition may be realised.
+- **Biological significance:** What matters relative to viability; conceptually presupposed by the APS definition of cognition.
+- **Normativity:** Concerns viability-relative asymmetries and their interpretation as biological standards. Cognitive organisation need not satisfy those standards successfully.
+- **Biological evaluation:** The modulation of biological activity according to viability-relevant differences; may contribute to cognitive organisation through particular material dependencies.
+- **Integration:** The organisation of relevant relations into functional unity; important to the proposed cognitive organisational hypothesis but not independently sufficient for cognitive attribution.
+- **Regulation:** The control or modification of biological processes; may materially realise cognitive organisation or provide an adequate non-cognitive explanation.
+- **Learning:** May modify the organisation of biological significance across time.
+- **Memory:** May enable retained effects of previous conditions to participate in present cognitive organisation.
+- **Semiosis:** The organisation through which differences function as signs; may provide resources for cognitive activity without constituting a universal cognitive requirement.
+- **Meaning:** The interpretive organisation of significance; its particular relationship to cognition requires independent investigation.
+- **Representation:** May provide distinctive explanatory resources in particular cognitive phenomena without defining cognition universally.
+- **Mind:** Concerns a further integration of cognitive organisation associated with a coherent self–world relation.
 
-Cognition should not be identified with life itself. **Life does not require cognition; cognition presupposes life.**
+These relationships identify distinguishable explanatory responsibilities. They do not establish a universal causal sequence, developmental progression, evolutionary hierarchy, or set of compulsory organisational stages.
 
-Cognition is also not synonymous with biological agency. All living systems exhibit biological agency, but agency does not automatically become cognitive simply by being adaptive, evaluative, responsive, or temporally extended.
+Agency, Process, and Scale provide complementary analytic projections through which cognitive organisation can be investigated: what activity is being organised, how relevant continuity is maintained and transformed, and across what materially realised spatial and temporal extents the relevant dependencies operate.
 
-Nor is cognition reducible to regulation. Homeostatic control, developmental organisation, physiological adjustment, and other forms of viability-sensitive regulation may be sophisticated without being cognitive.
+## Evidential Responsibility
 
-Cognition is not defined by Semiosis, Information, or Representation. Each may become explanatorily useful in particular phenomena, but none constitutes a universal stage through which cognition must develop. Representational explanation, in particular, should be warranted by the phenomenon rather than inferred merely from the use of cognitive vocabulary (Ramsey 2007).
+A conceptual characterisation of cognition must be distinguished from the organisational criteria required to establish its presence.
 
-Cognition is not equivalent to Intelligence. Intelligence may involve specialised forms of problem solving, abstraction, behavioural flexibility, or symbolic organisation, but these capacities do not define cognition.
+The current APS hypothesis directs investigation towards temporal integration, context-sensitive reorganisation, and the organisation of activity relative to viability-relevant possibilities. None of these properties independently establishes cognition, and their conjunction remains a candidate organisational characterisation requiring empirical assessment.
 
-Cognition is also not equivalent to Consciousness or Mind. Consciousness is not required for cognitive attribution, and Mind represents a further organisation of evaluative and cognitive processes rather than the point at which cognition first appears.
+Cognitive attribution requires positive evidence of the relevant organisational dependencies, assessed against the strongest relevant non-cognitive explanation. The inadequacy of a particular regulatory account is a reason for further investigation, not sufficient evidence of cognition.
 
-These distinctions preserve cognition as a specific biological explanatory category rather than a general label for biological sophistication.
+Four explanatory and evidential responsibilities must therefore be distinguished:
 
-## 5. Cognition Within APS
+- **Conceptual:** Establish what cognition is proposed to be.
+- **Theoretical:** Specify the organisational properties proposed to constitute cognition.
+- **Empirical:** Establish whether those properties are materially realised and causally relevant to the phenomenon under investigation.
+- **Comparative:** Determine whether the APS account provides additional explanatory gain relative to the strongest relevant existing explanation.
 
-Cognition occupies a distinctive explanatory position within the broader APS account of living organisation.
+An established cognitive theory may already explain the relevant organisation. Cognitive attribution may therefore be warranted without demonstrating an additional explanatory contribution from APS.
 
-It depends upon Biological Agency, Biological Evaluation, Significance and Integration without being reducible to any of them. It contributes, where present, to the organisation of activity across temporal relations that extend beyond immediate or fixed regulation. Mind in turn depends upon cognition without being identical with every cognitive process.
+The lower biological boundary of cognition remains open to investigation. Its resolution requires evidence and comparative assessment rather than inference from the conceptual architecture alone.
 
-Cognition need not be restricted to brains or nervous systems. Contemporary biological approaches to cognition provide serious grounds for investigating cognitive organisation beyond conventional neural and human-centred cases (Lyon et al. 2021). Neural organisation provides powerful mechanisms for cognitive activity, but neural implementation is not part of the APS definition.
+## Key Point
 
-The absence of neural tissue, however, provides no positive evidence for cognition by itself. Non-neural complexity, signalling, physiological coordination, plasticity, learning-like behaviour, or distributed regulation still require independent explanatory assessment before cognitive attribution is warranted.
-
-Cognitive organisation must be materially implemented within the living system whose activity is being explained. Agency, Process, and Scale provide complementary analytic projections of that organisation: what the living system does, how continuity is maintained despite change, and where persistence is organised across spatial and temporal extents. They are analytic projections rather than components of reality.
-
-Within APS, cognitive attribution therefore remains relative to a specified explanandum and an adequate comparator. The relevant question is not simply whether a system can be described cognitively, but whether cognition explains something about the specified phenomenon that an adequate non-cognitive account does not.
-
-## 6. Summary
-
-**Cognition is the organisation of biological significance across time.**
-
-It arises within living organisation but is not identical with life, biological agency, evaluation, regulation, adaptation, or temporal extension. Biological Agency, Biological Evaluation, Significance and Integration provide pre-cognitive foundations from which cognition may arise without themselves constituting cognition.
-
-The current APS boundary proposal holds that biological agency becomes cognitive when integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation. This proposal remains provisional and empirically assessable.
-
-Cognition may be neural or non-neural, representational or non-representational, but none of these implementation features defines it. Its distinctive explanatory role lies in the organisation of biological significance across time.
+**Cognition concerns how what matters biologically is organised across time. Evidence that something matters, or that living activity is temporally organised, does not by itself establish cognition.**

@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-15
-revised: 2026-12-08
+revised: 2026-12-09
 cluster: diagnostics-and-empirical-tractability
 role: anchor
 abstract: >
@@ -247,30 +247,37 @@ The explanatory commitments introduced into an investigation should therefore be
 
 ### Cognitive Integration (CI)
 
-Although accounts of embodied cognition and biological autonomy provide important theoretical contexts for investigating the relationships between living organisation and cognitive activity (Thompson 2007; Moreno & Mossio 2015), the biological continuity of life and cognition does not establish their explanatory equivalence. APS distinguishes the organisation of viability-oriented activity from the additional organisation proposed to warrant its characterisation as cognitive.
+Accounts of embodied cognition and biological autonomy provide important theoretical contexts for investigating the relationships between living organisation and cognitive activity (Thompson 2007; Moreno & Mossio 2015). Biological continuity between life and cognition does not, however, establish their explanatory equivalence. Living systems need not be cognitive to exhibit biological agency, and evidence of viability-oriented activity does not independently establish cognitive organisation.
 
-Within APS, the proposed cognitive threshold is:
+Within APS, cognition is the organisation of biological significance across time. The provisional cognitive organisational hypothesis proposes that:
 
-> Biological agency becomes cognitive when integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation.
+> **Biological cognition involves the integration and context-sensitive reorganisation of biological significance across time, through which retained, present, and possible conditions jointly influence the organisation of activity.**
 
 [[box:what-aps-means-by-cognition]]
 
-The construct of *Cognitive Integration* identifies candidate dimensions through which this proposed threshold may be investigated:
+The construct of *Cognitive Integration* (CI) identifies a provisional investigative focus through which the relationships proposed in this hypothesis may be examined. It does not designate an established cognitive threshold or a measurable quantity.
 
-- **Integrated evaluation:** whether multiple viability-relevant conditions contribute jointly to the modulation of activity.
-- **Context sensitivity:** whether activity varies with the organisation and circumstances of the system.
-- **Temporal depth:** whether activity is organised in relation to prior conditions or viability-relevant possibilities beyond the immediate stimulus.
-- **Cross-scale coordination:** whether spatially distributed and temporally extended processes contribute to the proposed cognitive organisation.
+Three candidate organisational dimensions provide complementary directions for investigation:
 
-The difficulty in interpreting these dimensions arises partly because each may also characterise biological activities whose cognitive status has not been established. Physiological regulation may involve extensive integration, historical dependence, and context-sensitive modulation, while developmental organisation may produce flexible responses through processes that do not independently warrant cognitive attribution. Neither the individual sufficiency of these dimensions nor their collective sufficiency has been established as a general diagnostic criterion.
+- **Temporal integration:** investigate whether retained effects of earlier conditions, present circumstances, and possible conditions jointly influence the organisation of activity. Establish how these temporal dependencies interact rather than merely demonstrating historical dependence.
+- **Context-sensitive reorganisation:** investigate whether changing circumstances alter the relationships through which biological significance influences activity. Distinguish evidence of organisational reconfiguration from observations of behavioural flexibility alone.
+- **Organisation relative to possibilities:** investigate how materially realised biological processes organise present activity relative to conditions that may arise. Distinguish this organisation from the mere occurrence of anticipatory responses, without assuming representation or conscious anticipation.
 
-An investigation must consequently consider whether the observed activity is adequately explained through established non-cognitive regulatory mechanisms, physiological history, developmental processes, or other forms of biological organisation. Evidence of behavioural flexibility or adaptive success may contribute to such an investigation without resolving the question of cognition.
+The investigator should also examine the material implementation of these relationships. Cross-scale coordination may be important where spatially distributed or temporally extended processes contribute to the proposed cognitive capacity. Distribution itself, however, does not establish cognition.
 
-CI therefore remains a provisional investigative construct rather than an established cognitive diagnostic test or quantitative index.
+For a specified phenomenon, the investigation should identify the proposed organisational dependencies, the observations or interventions that could establish them, and the strongest relevant non-cognitive explanation. Evidence concerning regulatory mechanisms, physiological history, developmental organisation, and environmental interaction may be particularly important.
+
+The objective is to obtain positive evidence of cognitive organisation, not simply to identify shortcomings in a particular regulatory account. Regulatory mechanisms may themselves realise cognitive organisation, and an adequate mechanistic explanation does not remove the cognitive status of a capacity merely because it is expressed in regulatory terms.
+
+The proposed organisational dimensions have not been established as individually necessary or collectively sufficient for cognition. Their usefulness depends upon whether they provide reliable discrimination between cognitive and non-cognitive organisation. Findings that challenge the proposed relationships, or reveal their presence in well-established non-cognitive systems, may require revision of the hypothesis.
+
+CI therefore remains a provisional investigative construct rather than a validated diagnostic test or quantitative index. Evidence supporting cognitive attribution must also be distinguished from evidence that the APS account provides additional explanatory gain.
+
+**The investigator must establish what organisation is present before determining what explanatory contribution APS makes to its understanding.**
 
 ### Distinguishing diagnostic constructs from instruments
 
-The three proposed diagnostic constructs address different investigative concerns: VG concerns variation in viability-related capacities, NG concerns viability-relative organisation and evaluation, and CI concerns the organisation proposed to distinguish cognition from biological agency more generally. Their relationships arise from the biological questions they address rather than from their membership of a predetermined diagnostic sequence.
+The three proposed diagnostic constructs address different investigative concerns: VG concerns variation in viability-related capacities, NG concerns viability-relative organisation and evaluation, and CI concerns the organisational relationships proposed in the provisional cognitive hypothesis. Their relationships arise from the biological questions they address rather than from their membership of a predetermined diagnostic sequence. None of these constructs independently establishes the presence of the biological organisation it is intended to help investigate.
 
 They should not be understood as successive stages of biological organisation, components of a unified numerical score, or jointly sufficient criteria for identifying life. Their operational usefulness must instead be established through investigations appropriate to the phenomena concerned.
 
@@ -361,7 +368,7 @@ Different observations could warrant different provisional interpretations.
 
 </details>
 
-The observations in this table are hypothetical investigative outcomes. They are not newly reported experimental findings.
+The observations illustrated in this figure are hypothetical investigative outcomes. They are not newly reported experimental findings.
 
 ### Distinguish the diagnostic and comparative verdicts
 

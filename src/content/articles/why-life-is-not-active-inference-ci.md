@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-29
-revised: 2026-12-08
+revised: 2026-12-09
 cluster: philosophy-of-biology
 role: clarification
 
@@ -198,52 +198,58 @@ Whether one account provides explanatory gain over the other cannot be determine
 
 ## Evaluation and Inference
 
-Within APS, Biological Evaluation is the process through which agency generates significance. It concerns the viability-relative differentiation and modulation of conditions and activity within living organisation.
+Biological significance concerns the relevance of conditions, events, activities, and possibilities to the viability of a living system. Biological evaluation concerns the modulation of biological activity according to viability-relevant differences. These are distinguishable explanatory relationships: something can matter to a living system without the system detecting or evaluating it.
 
-Inference is not part of the APS definition of biological evaluation. APS may therefore distinguish evaluative organisation from inferential or representational organisation without claiming that active-inference approaches derive biological significance only from inference.
+Inference is not part of the APS definition of biological evaluation. Evaluative organisation may be realised through regulatory processes without requiring inferential or representational organisation. Whether particular forms of evaluation involve inference remains a question for investigation rather than a consequence of conceptual definition.
 
-Some active-inference formulations may describe relations among preferences, expected states, policies, environmental conditions, and adaptive consequences in ways that overlap materially with what APS describes through evaluation and significance.
+Active-inference formulations may describe relationships among preferences, expected states, policies, environmental conditions, and adaptive consequences in ways that overlap materially with what APS describes through evaluation and significance. Their explanatory contribution cannot be determined merely by establishing that they employ a different vocabulary.
 
-Whether these are equivalent, partially overlapping, differently targeted, or explanatorily distinct relations requires comparison. Their ordering within APS does not establish that evaluation is explanatorily prior to inference in every relevant scientific account.
-
-[[box:aps-box-meaning-develops-from-evaluative-significance]]
+The comparative question is whether these accounts identify equivalent, partially overlapping, or substantively different organisational dependencies. APS does not establish the explanatory priority of evaluation over inference simply by distinguishing them within its own conceptual architecture.
 
 ## Normativity, Viability, and Prediction
 
 [[box:what-aps-means-by-information]]
 
-APS understands biological normativity as viability-relative asymmetry: conditions and activities differ according to how they bear upon the maintenance and re-establishment of living organisation.
+APS understands biological normativity in relation to the viability-relative asymmetries of living organisation. Conditions, activities, and transformations differ according to whether they support, restore, impair, or undermine continued functioning. These asymmetries provide a material basis for investigating biological standards of success and failure, while their interpretation as intrinsic normative standards requires further philosophical justification.
 
-Active-inference approaches may characterise biologically relevant differences through preferred states, expected outcomes, probability distributions, adaptive dynamics, and policy selection. APS does not identify those formal or inferential relations with viability-relative normativity merely by definition.
+Active-inference approaches may characterise biologically relevant differences through preferred states, expected outcomes, probability distributions, adaptive dynamics, and policy selection. Whether these formal and inferential relationships adequately capture the viability-relative asymmetries of living organisation depends upon the particular explanatory target.
 
-This establishes a conceptual difference, not an automatic explanatory victory. The relevant question is whether the competing formulations identify the same biological dependencies and whether one provides additional explanatory or evidential discrimination for a matched target.
+The distinction raises questions about the relationship between biological viability, probabilistic expectation, adaptive preference, and normative interpretation. It does not establish that active-inference accounts lack the resources required to explain the relevant biological relationships.
 
-APS therefore retains its own viability-relative account of normativity while leaving the comparative adequacy of active-inference accounts open.
+Comparative assessment must therefore distinguish evidence concerning viability-relative consequences from the philosophical interpretation of those consequences as normative standards. Whether APS or active inference provides additional explanatory discrimination remains open to target-matched investigation.
 
-## Semiosis Before Representation
+## Semiosis and Representation
 
-Active Inference often employs concepts such as internal models, representational expectations, predictive coding, and probabilistic inference. APS does not deny that some organisms may possess representational capacities.
+Active Inference often employs concepts such as internal models, representational expectations, predictive coding, and probabilistic inference. Whether these explanatory resources entail representation in a substantive biological sense depends upon the particular theoretical formulation and the organisation being investigated.
 
-APS nevertheless distinguishes representation from the more general processes through which differences acquire biological significance within living organisation. Within APS, semiosis concerns the operational use of signs in relation to viability, while biological significance arises through biological evaluation.
+APS distinguishes biological significance from semiosis and representation. Conditions can matter to a living system without functioning as signs within it. Semiosis concerns the organisation through which differences function as signs, while representational attribution introduces further explanatory commitments requiring evidence of their own.
 
-This distinction does not establish a universal temporal or explanatory sequence from semiosis to representation. Nor does it require active-inference accounts to treat representation in the same way as APS. Representation may participate in some forms of cognition without being part of the APS definition of life or biological agency.
+These distinctions do not establish a universal developmental, evolutionary, or explanatory sequence. Nor do they require active-inference accounts to organise their explanatory resources in the same way as APS. Representation may participate in particular forms of cognition without being constitutive of life or biological agency.
 
-The comparative question is therefore whether APS and active-inference accounts identify the same relations among evaluation, significance, semiosis, information, representation, and cognition, and what explanatory consequences follow where their targets genuinely coincide.
+The comparative question is whether APS and active-inference accounts identify equivalent or different relationships among significance, evaluation, semiosis, information, representation, and cognition. Where their explanatory targets coincide, the significance of these differences must be demonstrated rather than inferred from conceptual architecture.
 
 [[box:aps-box-semiosis-is-operational]]
 
 ## Cognition Is Not Prediction Alone
 
-Active Inference is frequently presented as a general theory of cognition. APS accepts that predictive organisation may participate in many cognitive systems.
+Active Inference is frequently presented as a general theory of cognition. Its explanatory resources include prediction, learning, perception, action, policy selection, and the organisation of activity relative to expected outcomes. APS recognises that predictive and inferential processes may contribute substantially to cognitive organisation.
 
-However, cognition is not reducible to prediction.
+The presence of prediction does not, however, independently establish cognition. Living systems may exhibit anticipatory regulation, historical dependence, and context-sensitive activity without the available evidence establishing cognitive organisation.
 
-Biological agency becomes cognitive when integrated biological significance modulates activity across a temporal field of viability-relevant possibilities in ways not exhausted by immediate or fixed regulation. Cognitive systems coordinate activity in relation to delayed consequences, absent conditions, anticipated futures, hypothetical possibilities, and contextually structured relations.
+APS defines cognition as the organisation of biological significance across time. Its provisional cognitive organisational hypothesis proposes that:
 
-Predictive or inferential organisation may contribute to such cognition, but APS does not define cognition by prediction alone. Conversely, the presence of predictive organisation should not be dismissed as merely descriptive where active-inference accounts make substantive claims about temporally extended policy selection, expected outcomes, or materially available alternatives.
+> **Biological cognition involves the integration and context-sensitive reorganisation of biological significance across time, through which retained, present, and possible conditions jointly influence the organisation of activity.**
 
-The relevant comparison concerns whether active-inference and APS criteria identify the same boundary, different boundaries, or different explanatory targets.
+The hypothesis identifies candidate organisational relationships for investigation rather than an established diagnostic criterion. Predictive and inferential processes may materially realise these relationships, and active-inference accounts may already provide substantive explanations of the organisation that APS proposes to investigate.
 
+The relevant comparison must therefore distinguish two questions. The first concerns what evidence warrants attributing cognition to the system. The second concerns whether the APS account provides explanatory resources beyond those available through Active Inference or other established approaches.
+
+Differences in the conceptual characterisation of cognition do not independently resolve either question. Where active-inference models establish the relevant organisational dependencies, APS cannot claim additional explanatory gain merely by redescribing them in terms of biological significance.
+
+Conversely, if the APS hypothesis identifies organisational relationships that an otherwise adequate active-inference account overlooks, their explanatory importance must be demonstrated for a matched biological target.
+
+**Prediction may contribute to cognitive organisation without independently establishing cognition, and establishing cognition does not independently demonstrate an explanatory advantage for APS.**
+Done. Saved.
 ## Free Energy Is Not Biological Purpose
 
 The Free Energy Principle provides a highly general formal and theoretical framework for adaptive self-organisation and persistence. APS does not identify free-energy minimisation with biological purpose.
