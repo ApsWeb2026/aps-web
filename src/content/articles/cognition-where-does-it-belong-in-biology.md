@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-09-12
-revised: 2026-12-09
+revised: 2026-12-10
 cluster: cognition-and-mind
 role: anchor
 
@@ -70,6 +70,7 @@ references:
   - corcoran-pezzulo-hohwy-2020-counterfactual-cognisers
   - lyon-keijzer-arendt-levin-2021-reframing-cognition
   - melkikh-sukhoverkhov-2026-intelligence-within
+  - dodig-crnkovic-2025-sensing-feeling-cognition
 ---
 
 **Where This Article Fits**
@@ -97,6 +98,8 @@ APS characterises life as viability-oriented, constraint-closed organisation and
 Accounts of biological autonomy and adaptivity provide substantial theoretical resources for investigating these properties. Di Paolo (2005) examines the relationship between autonomous organisation and adaptive regulation, while Moreno and Mossio (2015) develop an organisational account of biological autonomy grounded in mutually dependent constraints. Such approaches demonstrate the explanatory richness of living organisation before cognitive attribution has been settled.
 
 Their relevance to cognition is considerable. If viability-sensitive activity can already be explained through autonomous and adaptive organisation, then viability sensitivity cannot independently establish cognition. Nor does the increasing sophistication of regulatory activity automatically establish a transition into the cognitive domain.
+
+Dodig-Crnkovic (2025) develops an alternative account in which sensing, valence-based appraisal, adaptive regulation, and morphological self-modification constitute the biological foundations of cognition. Drawing upon basal cognition, minimal agency, autopoiesis, and info-computationalism, she treats cognition and proto-subjectivity as mutually constitutive capacities intrinsic to living organisation. APS shares the recognition that sophisticated viability-oriented activity does not require nervous systems or symbolic representation, but distinguishes the biological foundations of cognition from the organisational conditions sufficient to establish its presence. The comparative question is whether cognitive attribution identifies additional organisational properties or explanatory relationships beyond those already accounted for by biological agency, evaluation, and regulation.
 
 APS therefore maintains an important asymmetry:
 
@@ -175,6 +178,8 @@ Each addresses a distinguishable explanatory question.
 A condition may matter without being evaluated, and evaluative activity may alter subsequent relations of significance without necessarily becoming cognitive. Similarly, integration may coordinate metabolism, development, physiological adjustment, or distributed regulatory activity without establishing cognition.
 
 The proposed cognitive hypothesis investigates a particular organisation of significance across time. Evaluation, integration, regulation, and other processes may participate in that organisation through dependencies whose particular roles require empirical investigation.
+
+An alternative explanatory architecture is proposed by Dodig-Crnkovic (2025), who describes an affective ladder extending from sensing through feeling and affect to emotion. Within this account, feeling denotes valence-based appraisal rather than necessarily involving phenomenological experience, while affect concerns the regulation of activity according to such appraisal. These distinctions identify important biological phenomena, but their arrangement into a developmental or evolutionary sequence requires independent justification. APS distinguishes detection, biological significance, evaluation, regulation, cognition, and experience according to their respective explanatory responsibilities. Whether particular relationships among them are constitutive, causal, developmental, or evolutionary remains a matter for investigation rather than a consequence of their conceptual arrangement.
 
 This preserves the explanatory contributions of established biological theory. It also prevents the APS architecture from determining cognitive attribution simply by arranging its concepts into an apparently coherent progression.
 
@@ -290,6 +295,8 @@ Temporal integration might be investigated by independently varying previous exp
 These investigations would require attention to the material dependencies responsible for the observed effects. Selective disruption of a proposed integrative dependency, for example, might help establish its causal contribution if relevant sensory, physiological, and regulatory capacities remain sufficiently intact. General impairment would not establish a specifically cognitive dependency.
 
 Such investigations must also take seriously the explanatory resources of established regulatory, developmental, learning, and cognitive theories. An adaptive regulatory model may account for context-sensitive activity without requiring the proposed cognitive characterisation. Alternatively, a regulatory model may identify mechanisms that instantiate cognitive organisation under a defensible existing account of cognition.
+
+Dodig-Crnkovic (2025) proposes experimental investigations of the relationship between adaptive regulation, cognition, and proto-subjectivity using slime moulds, engineered microbial systems, and regenerative biological organisation. These proposals provide valuable opportunities for investigating how internal physiological states, previous conditions, and distributed regulatory dependencies influence subsequent activity. A further evidential responsibility is to establish whether the observed relationships warrant cognitive or affective attribution under independently specified organisational criteria. Demonstrating that internal states causally influence adaptive activity may establish important evaluative and regulatory dependencies without independently establishing cognition or proto-subjectivity. Comparative investigation must therefore determine which explanatory claims the experimental evidence supports and whether alternative accounts already explain the relevant organisation.
 
 The following responsibilities provide a framework for investigating the APS proposal:
 
