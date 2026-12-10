@@ -10559,3 +10559,58 @@ references:
     status: verified
     authority: MDPI and Chalmers University of Technology
     verifiedDate: 2026-12-10
+- id: klingenberg-2008-morphological-integration
+  type: journal-article
+  authors: Klingenberg, C. P.
+  year: 2008
+  title: Morphological Integration and Developmental Modularity
+  journal: Annual Review of Ecology, Evolution, and Systematics
+  volume: '39'
+  pages: 115–132
+  doi: 10.1146/annurev.ecolsys.37.091305.110054
+  verification:
+    status: verified
+    authority: Annual Reviews
+    verifiedDate: 2026-12-10
+- id: klingenberg-2014-morphological-integration-modularity
+  type: journal-article
+  authors: Klingenberg, C. P.
+  year: 2014
+  title: 'Studying Morphological Integration and Modularity at Multiple Levels: Concepts and Analysis'
+  journal: 'Philosophical Transactions of the Royal Society B: Biological Sciences'
+  volume: '369'
+  issue: '1649'
+  pages: '20130249'
+  doi: 10.1098/rstb.2013.0249
+  verification:
+    status: verified
+    authority: PubMed / PubMed Central
+    verifiedDate: 2026-12-10
+- id: wagner-pavlicev-cheverud-2007-road-to-modularity
+  type: journal-article
+  authors: Wagner, G. P., Pavlicev, M., & Cheverud, J. M.
+  year: 2007
+  title: The Road to Modularity
+  journal: Nature Reviews Genetics
+  volume: '8'
+  issue: '12'
+  pages: 921–931
+  doi: 10.1038/nrg2267
+  verification:
+    status: verified
+    authority: Nature / PubMed
+    verifiedDate: 2026-12-10
+- id: bartsch-et-al-2015-network-physiology
+  type: journal-article
+  authors: Bartsch, R. P., Liu, K. K. L., Bashan, A., & Ivanov, P. Ch.
+  year: 2015
+  title: 'Network Physiology: How Organ Systems Dynamically Interact'
+  journal: PLOS ONE
+  volume: '10'
+  issue: '11'
+  pages: e0142143
+  doi: 10.1371/journal.pone.0142143
+  verification:
+    status: verified
+    authority: PLOS / PubMed
+    verifiedDate: 2026-12-10

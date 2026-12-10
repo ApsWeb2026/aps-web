@@ -15,7 +15,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-26
-revised: 2026-10-01
+revised: 2026-12-10
 cluster: developmental-organisation
 role: core
 
@@ -35,6 +35,7 @@ relatedGlossaryTerms:
   - process
   - perturbation
   - temporal-organisation
+  - integration
 
 relatedArticles:
   - development-and-biological-individuality
@@ -55,6 +56,7 @@ relatedArticles:
   - malfunction-breakdown-and-death
   - evolution
   - the-developmental-organisation-of-life
+  - what-is-integration
 
 references:
   - id: gilbertbarresi2020

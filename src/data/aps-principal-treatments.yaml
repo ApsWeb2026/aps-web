@@ -275,3 +275,19 @@ principalTreatments:
         slug: what-is-biological-evaluation
       - collection: articles
         slug: cognition-where-does-it-belong-in-biology
+
+  - concept: integration
+    principal:
+      collection: articles
+      slug: what-is-integration
+    relatedReading:
+      - collection: articles
+        slug: developmental-integration
+      - collection: articles
+        slug: the-developmental-organisation-of-life
+      - collection: articles
+        slug: biological-explanation-and-organised-persistence
+      - collection: articles
+        slug: what-is-biological-significance
+      - collection: articles
+        slug: the-cognitive-organisation-of-life

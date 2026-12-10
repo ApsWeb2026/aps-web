@@ -19,3 +19,15 @@ redirects:
   - from: "/articles/evaluation-how-living-systems-modulate-activity-relative-to-viability/"
     to: "/articles/what-is-biological-evaluation/"
     status: 301
+
+    - from: "/boxes/integration-across-scales/"
+    to: "/articles/what-is-integration/"
+    status: 301
+
+  - from: "/boxes/integration-is-not-organisation/"
+    to: "/articles/what-is-integration/"
+    status: 301
+
+  - from: "/boxes/significance-is-not-cognition/"
+    to: "/articles/cognition-where-does-it-belong-in-biology/"
+    status: 301

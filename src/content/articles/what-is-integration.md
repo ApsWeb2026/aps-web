@@ -3,434 +3,324 @@ title: What Is Integration?
 slug: what-is-integration
 date: 2026-07-07
 type: article
-revised: 2026-07-07
+revised: 2026-12-10
 status: canonical
 canonical: true
 canonicalLockDate: 2026-07-07
-cluster: cognition-and-mind
-role: core
+cluster: conceptual-foundations
+role: anchor
+
 abstract: >
-  Living systems constantly encounter conditions that matter to their continued
-  existence. Food, danger, opportunity, memory, social relationships, and
-  environmental change can all be significant. Yet significance alone does not
-  produce cognition, meaning, mind, or selfhood. What matters must also be
-  organised into coherent patterns of relation. In APS, this process is called
-  integration. Integration is the process by which significant relations are
-  organised into coherent functional wholes capable of coordinated activity. It
-  provides the bridge between significance and cognition and helps explain how
-  increasingly complex forms of biological organisation give rise to meaning,
-  mind, selfhood, and reflective agency.
+  Integration is the organised interdependence of differentiated biological
+  components, processes, or traits. Established research on morphological
+  integration, developmental modularity, physiological networks, and
+  biological control demonstrates that integration can be investigated
+  through diverse empirical and theoretical approaches. Differentiation
+  does not imply independence, and interdependence does not imply
+  self-maintenance. Within APS, integration is distinguished from its
+  mechanisms, biological consequences, and possible contribution to
+  organised persistence and cognition. The article also distinguishes
+  biological integration from the integration of biological explanations,
+  situating both within a proposed biology-wide explanatory grammar whose
+  comparative usefulness remains open to investigation.
+
 keyPoints:
-  - Integration is the process by which significant relations become organised into coherent functional wholes capable of coordinated activity.
-  - Integration provides the bridge between significance and cognition within the APS framework.
-  - Cognition depends on integrated significance rather than significance alone.
-  - Integration occurs across biological scales, from cells and organisms to cognitive, social, and ecological systems.
-  - Increasingly integrated forms of cognition contribute to the emergence of mind, selfhood, meaning, and reflective agency.
+  - Integration is the organised interdependence of differentiated biological components, processes, or traits.
+  - Differentiation does not imply independence.
+  - Statistical, causal, and functional integration require appropriate forms of empirical investigation.
+  - Interdependence does not imply self-maintenance.
+  - The mechanisms, extent, and consequences of integration depend on the biological system and explanatory target concerned.
+  - Explanatory integration does not require explanatory uniformity.
+
 relatedGlossaryTerms:
   - integration
+  - biological-organisation
+  - development
+  - process
+  - scale
+  - constraint
+  - constraint-closure
+  - organised-persistence
+  - viability
+  - biological-agency
   - significance
   - cognition
-  - mind
-  - selfhood
-  - meaning
-  - reflective agency
-  - biological evaluation
-  - biological-agency
+
 relatedArticles:
+  - developmental-integration
+  - the-developmental-organisation-of-life
+  - biological-explanation-and-organised-persistence
   - what-is-biological-significance
-  - what-is-biological-evaluation
   - cognition-where-does-it-belong-in-biology
-  - what-is-mind
-  - what-is-selfhood
-  - what-is-reflective-agency
+  - the-cognitive-organisation-of-life
+
 references:
-- id: spencer-2026-agency-defining-activity-life
-  authors: Spencer, R. D.
-  year: 2026
-  title: "Agency as the Defining Activity of Life: A Viability-Oriented Framework Integrating Process and Scale"
-  journal: Biological Theory
-  doi: 10.1007/s13752-026-00547-6
-
-- id: di-paolo-2005-autopoiesis-adaptivity-agency
-  authors: Di Paolo, E. A.
-  year: 2005
-  title: Autopoiesis, Adaptivity, Teleology, Agency
-  journal: Phenomenology and the Cognitive Sciences
-  volume: "4(4)"
-  pages: "429–452"
-  doi: 10.1007/s11097-005-9002-y
-
-- id: bich-et-al-2016-biological-regulation
-  authors: Bich, L., Mossio, M., Ruiz-Mirazo, K., & Moreno, A.
-  year: 2016
-  title: "Biological Regulation: Controlling the System from Within"
-  journal: Biology & Philosophy
-  volume: "31(2)"
-  pages: "237–265"
-  doi: 10.1007/s10539-015-9497-8
-
-- id: thompson-2007-mind-in-life
-  authors: Thompson, E.
-  year: 2007
-  title: "Mind in Life: Biology, Phenomenology, and the Sciences of Mind"
-  publisher: Harvard University Press
-
-- id: weber-varela-2002-life-after-kant
-  authors: Weber, A., & Varela, F. J.
-  year: 2002
-  title: "Life After Kant: Natural Purposes and the Autopoietic Foundations of Biological Individuality"
-  journal: Phenomenology and the Cognitive Sciences
-  volume: "1(2)"
-  pages: "97–125"
-  doi: 10.1023/A:1020368120174
-
-- id: moreno-mossio-2015-biological-autonomy
-  authors: Moreno, A., & Mossio, M.
-  year: 2015
-  title: Biological Autonomy
-  publisher: Springer
-
-- id: lyon-2015-cognitive-cell
-  authors: Lyon, P.
-  year: 2015
-  title: "The Cognitive Cell: Bacterial Behavior Reconsidered"
-  journal: Frontiers in Microbiology
-  volume: "6"
-  pages: "264"
-  doi: 10.3389/fmicb.2015.00264
+  - klingenberg-2008-morphological-integration
+  - klingenberg-2014-morphological-integration-modularity
+  - wagner-pavlicev-cheverud-2007-road-to-modularity
+  - bartsch-et-al-2015-network-physiology
+  - bich-bechtel-2022-control-mechanisms
+  - bich-bechtel-2022-organization-needs-organization
+  - montevil-mossio-2015-closure-constraints
+  - mitchell-dietrich-2006-integration-without-unification
+  - brigandt-2013-systems-biology-explanatory-integration
 ---
 
-## Introduction: The Problem of Fragmentation
+**Where This Article Fits**
 
-Living systems do not merely encounter what matters. They must organise what matters.
+*Integration is a general feature of biological organisation investigated in disciplines as diverse as developmental biology, evolutionary morphology, physiology, systems biology, and cognitive science. This article establishes the general explanatory responsibilities associated with integration, complementing the specialist investigations developed in [Developmental Integration](/articles/developmental-integration/), [The Developmental Organisation of Life](/articles/the-developmental-organisation-of-life/), and [The Cognitive Organisation of Life](/articles/the-cognitive-organisation-of-life/). Its concern is not to replace established scientific accounts of integration, but to clarify how their explanatory questions, mechanisms, and evidential responsibilities relate within the wider APS explanatory grammar.*
 
-Every living system exists within a world of opportunities, constraints, threats, resources, and possibilities. Cells respond to chemical gradients and environmental fluctuations. Plants adjust to changing light conditions, water availability, nutrient distributions, and competition. Animals navigate complex landscapes of perception, memory, behaviour, and social interaction. Human beings must balance biological needs, emotions, relationships, responsibilities, values, and imagined futures.
+**Explaining what biological constituents do, explaining how they are integrated, and explaining how their integrated organisation is maintained are related but distinguishable explanatory responsibilities.**
 
-In every case, what matters is rarely singular. Multiple significant conditions exist simultaneously, often reinforcing, competing with, or constraining one another. A plant responding to drought must also regulate growth, maintain metabolism, allocate resources, and respond to neighbouring plants. An animal searching for food must balance hunger against predation risk, reproductive opportunities, social obligations, and environmental uncertainty. Human decision-making routinely involves competing commitments, conflicting values, and long-term consequences.
+## Introduction
 
-This raises a fundamental problem. How do many significant conditions become part of a coherent life rather than a collection of disconnected responses?
+Biological organisation exhibits both differentiation and interdependence. Cells contain specialised molecular structures and biochemical pathways; multicellular organisms comprise differentiated cell types, tissues, organs, and physiological systems; and ecological communities contain organisms whose activities can influence one another across extended spatial and temporal relationships.
 
-The answer cannot lie in significance alone. Conditions may matter to an organism without being related to other conditions that also matter. Living systems must therefore do more than distinguish significance; they must organise it into patterns capable of supporting coherent activity across changing circumstances.
+Differentiation creates possibilities for specialisation, but it also raises questions about the relationships among differentiated constituents. Explaining the activity of a particular organ does not necessarily explain how that activity relates to the functioning of other organs. Explaining the formation of an individual morphological trait does not necessarily explain why variation in that trait is associated with variation in others. Identifying the mechanisms responsible for individual regulatory responses does not necessarily explain how those responses are coordinated when their consequences interact.
 
-In APS, this organising process is called **integration**.
+These are problems of biological integration.
 
-Integration is the process by which significant relations are organised into coherent functional wholes capable of coordinated activity.
+Integration is neither a newly discovered biological phenomenon nor a concept distinctive to APS. It has substantial foundations in morphology, developmental biology, evolutionary biology, physiology, and the study of biological organisation. These disciplines have developed different ways of identifying and investigating relationships among differentiated biological constituents.
 
-Integration occupies a crucial position within the APS framework because it explains how what matters becomes available for cognition, meaning, mind, selfhood, and reflective agency. Without integration, significance remains fragmented. Through integration, it becomes part of larger patterns of organisation capable of supporting increasingly sophisticated forms of biological and cognitive activity.
+The contribution sought by APS is to articulate how these investigations relate to one another within a wider explanatory grammar. Three propositions guide this account: differentiation does not imply independence; interdependence does not imply self-maintenance; and explanatory integration does not require explanatory uniformity.
 
-## Why Significance Is Not Enough
+Together, these propositions distinguish biological integration from the mechanisms through which it is realised, the consequences it produces, and the explanations through which it is understood.
 
-Significance concerns what matters to a living system. Through biological evaluation, organisms continuously distinguish among conditions according to their consequences for viability, functioning, adaptive persistence, and future possibilities. Nutrients matter, threats matter, reproductive opportunities matter, and information about changing conditions matters. Life depends upon this continual discrimination between what is relevant and what is not.
+## What Is Biological Integration?
 
-Yet recognising what matters does not by itself explain how living systems coordinate their responses.
+In APS:
 
-Organisms rarely encounter significance one factor at a time. Multiple significant conditions coexist, interact, reinforce one another, compete with one another, and change through time. A plant may simultaneously experience water limitation, nutrient deficiency, competition from neighbouring plants, and changing light conditions. An animal may confront hunger, social obligations, reproductive opportunities, and environmental threats at the same moment. Human beings routinely navigate complex combinations of practical needs, emotional commitments, social expectations, and long-term goals.
+**Integration is the organised interdependence of differentiated biological components, processes, or traits.**
 
-The challenge, therefore, is not simply identifying significance but relating multiple significant conditions to one another in ways that support coherent activity. A condition may matter in isolation, yet still fail to contribute to effective behaviour if it remains disconnected from other relevant concerns.
+The definition identifies a general relational feature of biological organisation without prescribing the mechanisms through which it is realised.
 
-Without such organisation, significance remains fragmented. Individual conditions may be important, but they do not yet form part of a coherent pattern capable of guiding learning, anticipation, decision-making, or adaptive regulation. What matters must somehow be related, prioritised, balanced, and coordinated.
+Interdependence can concern the activities of biological processes, the properties of differentiated structures, the variation of morphological traits, or the contributions of constituents to a particular biological outcome. The relevant relationships may be relatively local or extensive, transient or sustained, direct or mediated through other processes.
 
-This is the role of integration.
+The nature of the interdependence must be specified rather than assumed. Statistical interdependence among traits, causal dependence among processes, and functional interdependence among activities identify different kinds of relationships. Evidence for one does not independently establish the others.
 
-Significance identifies what matters.
+Statistical integration is itself a legitimate object of biological investigation. A structured pattern of covariation among traits can be characterised without first establishing the developmental, genetic, functional, or environmental processes responsible for it. Explaining the origin of that pattern constitutes a further explanatory responsibility. The distinction is therefore not between genuine integration and merely statistical integration, but between different kinds of interdependence and the explanations appropriate to them.
 
-Integration organises what matters.
+For example, two morphological traits may covary because both are influenced by a shared developmental process. Their statistical association does not establish that either trait directly affects the other. Conversely, two processes may interact causally without forming an integrated functional unit for the particular outcome being investigated.
 
-[[box:significance-is-not-cognition]]
+Integration must also be distinguished from the processes through which it arises. Development can establish new relationships among differentiated structures; physiological activity can modify existing relationships; and evolutionary change can alter patterns of integration among traits. The formation, operation, transformation, and persistence of integrated relationships can therefore become distinct explanatory targets.
 
-The question, therefore, is not simply what matters, but how what matters becomes organised into coherent forms of activity. APS addresses this problem through the concept of integration.
-
-## What Is Integration?
-
-Integration is the process by which significant relations are organised into coherent functional wholes capable of coordinated activity.
-
-At its core, integration concerns the organisation of what matters. Living systems encounter many significant conditions, but those conditions do not automatically form coherent patterns. Integration is the process through which they become related to one another in ways that support ongoing activity, persistence, and adaptation.
-
-Several features of the definition are important.
-
-First, integration concerns **significant relations**. It is not simply the organisation of any relations whatsoever, but the organisation of relationships that matter to the functioning, persistence, or future possibilities of a system.
-
-Second, integration produces **coherence**. Significant conditions cease to function as isolated concerns and instead become part of a larger pattern in which their relationships to one another also matter.
-
-Third, integration creates **functional wholes**. The result is not merely a collection of connected parts but an organised pattern capable of operating as a coherent system.
-
-Finally, integration supports **coordinated activity**. By relating multiple concerns within a common organisation, integration allows living systems to balance competing demands, maintain continuity, and respond adaptively to changing conditions.
-
-Integration therefore does more than connect things together. It organises what matters into coherent functional relation.
-
-This becomes clearer when viewed within the broader APS architecture. Agency establishes an active centre of organisation. Biological evaluation distinguishes what matters to that agent. Significance identifies relevant conditions, opportunities, constraints, and possibilities. Integration then organises those significant relations into coherent patterns that can support adaptive regulation across time.
-
-This sequence can be summarised as:
-
-**Agency → Biological Evaluation → Significance → Integration → Cognition**
-
-Integration therefore serves as the bridge between significance and cognition. Without it, significance remains a collection of disconnected concerns. Through it, significant conditions become available for learning, memory, anticipation, behavioural flexibility, and increasingly sophisticated forms of adaptive organisation.
+Identifying biological integration specifies an explanatory problem; it does not independently establish its mechanisms, consequences, or contribution to organised persistence.
 
 <div class="aps-diagram">
-  <a href="/assets/diagrams/cognition-integration-fragmentation.png" target="_blank">
+  <a href="/assets/diagrams/integration.png" target="_blank" rel="noopener">
     <img
-      src="/assets/diagrams/cognition-integration-fragmentation.png"
-      alt="From Fragmented Significance to Integrated Significance"
+      src="/assets/diagrams/integration.png"
+      alt="Biological integration as organised interdependence among differentiated components, processes, or traits, illustrated through selective asymmetric and reciprocal dependencies without a central organising component."
+      loading="lazy"
     />
   </a>
   <p class="aps-diagram-caption">
-    <strong>From Fragmented Significance to Integrated Significance.</strong>
-    Significant conditions may initially exist as separate and potentially competing concerns. Integration relates these conditions to one another, allowing them to contribute to coherent patterns of regulation, behaviour, cognition, and decision-making.
+    <strong>Integration in Biological Systems.</strong>
+    Integration is the organised interdependence of differentiated
+    biological components, processes, or traits. The schematic illustrates
+    selective asymmetric and reciprocal dependencies rather than a
+    universal organisational hierarchy. The consequences of integration
+    may be beneficial, neutral, or detrimental. Its mechanisms and
+    contribution to organised persistence require independent investigation.
   </p>
 </div>
 
-## Is Integration Just Another Word for Organisation?
+## Differentiation Does Not Imply Independence
 
-Integration is closely related to organisation, but the two concepts are not identical.
+Integration is sometimes associated with the achievement of biological unity or coherence. Although these can be important outcomes, such an association can obscure the role of differentiation and relative independence within integrated systems.
 
-Organisation refers broadly to structured arrangement. A system may be organised because its components exhibit order, pattern, or regularity. Integration refers more specifically to the organisation of significant relations into coherent functional wholes.
+Research on morphological integration and developmental modularity provides an established scientific foundation for understanding this relationship. Klingenberg (2008) examines how integration among traits can coexist with modular organisation, in which relationships within particular groups of traits are stronger than those between groups.
 
-The distinction matters because organisation alone does not necessarily produce coherence. A library may be organised, a filing system may be organised, and a machine may be organised, yet organisation by itself does not guarantee that multiple significant conditions are related in ways that support coordinated activity.
+Wagner et al. (2007) extend the investigation of modularity across several domains of biological organisation. Their review also identifies unresolved questions concerning the origins of modularity, including the relative contributions of selection and the organisation of variation.
 
-Integration requires more than arrangement. It requires functional coherence.
+The existence of modularity does not independently establish how it arose or what evolutionary consequences it produces. Nevertheless, modular organisation demonstrates why integration should not be understood as the progressive elimination of independence among biological constituents.
 
-The same distinction applies to concepts such as coordination, communication, and regulation. Coordination concerns the mutual adjustment of activities. Communication concerns the transmission of signals. Regulation concerns the modulation of activity in response to changing conditions. Each can contribute to integration, but none is equivalent to integration itself.
+A biological system need not become more effectively organised simply by increasing the number or strength of relationships among its constituents. Some dependencies may facilitate coordinated activity, while others may restrict variation, propagate disturbances, or interfere with particular processes. Relative independence may permit local changes without requiring corresponding changes throughout the system.
 
-Integration refers to the broader process through which significant conditions become organised into coherent patterns capable of supporting adaptive activity. It is therefore best understood as a specialised form of organisation rather than a synonym for organisation.
+Integration can consequently coexist with competing activities, differentiated responses, and restricted communication among constituents. Its biological importance depends on the organisation of particular relationships rather than on connectivity alone.
 
-Organisation describes structure.
+Differentiation and integration are complementary features of biological organisation, not opposing stages in a progression towards biological unity.
 
-Integration describes the coherent functional organisation of what matters.
+## Investigating Biological Integration
 
-[[box:integration-is-not-organisation]]
+The general concept of integration acquires scientific substance through the particular phenomena, methods, and explanatory questions associated with its biological applications.
 
-## Integration Across Living Systems
+### Morphological and developmental integration
 
-Integration is not restricted to cognition, consciousness, or human experience. It occurs throughout the living world and appears wherever significant conditions must be related to one another in ways that support continued activity.
+Morphological integration concerns relationships among traits, including structured patterns of variation. Developmental integration concerns relationships among processes through which developmental outcomes are produced.
 
-Although the specific mechanisms differ across scales, the underlying principle remains remarkably consistent. Integration organises what matters into coherent patterns capable of supporting persistence, adaptation, and coordinated action. For this reason, integration is best understood as a general feature of living organisation rather than a specialised property of nervous systems.
+These concerns can intersect without being identical. Shared developmental processes may contribute to covariation among morphological traits, while changes in developmental relationships may alter the range or distribution of phenotypic variation.
 
-### Cellular Integration
+Klingenberg (2014) distinguishes integration associated with genetic variation, environmental influences, developmental variation, ontogenetic change, and evolutionary differences. This distinction is important because similar patterns of morphological covariation need not originate through identical biological processes.
 
-The most basic living systems already depend upon integration.
+Consider morphological asymmetry. Relationships among deviations from bilateral symmetry can provide evidence concerning developmental dependencies that would be difficult to distinguish from ordinary variation among individuals. The interpretation depends on the sources of variation and the assumptions of the analysis. Morphometric characterisation and developmental explanation therefore make complementary but distinguishable contributions.
 
-Cells must continuously coordinate metabolism, membrane regulation, signalling pathways, resource acquisition, waste removal, repair processes, and responses to environmental change. None of these activities occurs in isolation. Each influences and constrains the others, contributing to a larger pattern of cellular organisation.
+Klingenberg also identifies the difficulty of disentangling patterns produced by different developmental processes when their effects overlap. An apparently integrated morphological structure may reflect several contributing processes with different patterns of modular organisation.
 
-A living cell therefore functions not as a collection of separate biochemical reactions but as a coherent organisation of mutually related processes. The significance of a nutrient gradient, a signalling molecule, or a change in temperature depends upon how it relates to many other conditions affecting cellular viability.
+These observations illustrate why the statistical characterisation of integration does not exhaust its biological explanation.
 
-In this sense, integration precedes cognition and is already present at the foundations of life.
+Developmental investigations may require interventions that alter signalling, growth, differentiation, mechanical conditions, or physiological activity. Such interventions can help determine whether particular developmental processes depend on one another and how those dependencies affect developmental outcomes.
 
-### Organismal Integration
+The specialist treatment of developmental integration examines these relationships in connection with developmental plasticity, stability, individuality, perturbation, and evolutionary possibilities.
 
-Multicellular organisms extend integration across larger spatial and temporal scales.
+### Physiological integration
 
-Tissues, organs, physiological systems, developmental processes, behaviour, and environmental interactions must all be coordinated within a continuing pattern of activity. Internal conditions influence behaviour, behaviour alters environmental relationships, and environmental changes feed back into physiology and development. The organism persists because these processes remain connected within a coherent organisation rather than fragmenting into independent activities.
+Physiological integration concerns relationships among differentiated bodily activities. Respiration, circulation, metabolism, thermoregulation, and other physiological processes can influence the conditions under which one another operate.
 
-This does not make the organism a privileged ontological level. Rather, organisms function as important integrative hubs where diverse biological processes converge and influence one another. They are places where many significant relations become coordinated within a continuing pattern of agency.
+The empirical investigation of these relationships can require simultaneous measurements rather than separate characterisations of individual physiological systems.
 
-### Developmental Integration
+Bartsch et al. (2015) demonstrate one approach through their investigation of dynamic physiological networks. Using a measure of time-delay stability, they characterise coupling among physiological signals recorded during different states of wakefulness and sleep.
 
-Development provides one of the clearest examples of integration in action.
+Their analysis identifies changes in the pattern and strength of network connections across physiological states. In their analysis of brain–brain networks, deep sleep exhibits fewer network connections than light sleep or wakefulness under the analytical criterion employed.
 
-Growth, differentiation, morphogenesis, regeneration, repair, and reproduction all require local activities to remain coordinated with broader patterns of organisation. Cells must continually relate their own activities to the changing needs of the developing whole.
+The explanatory importance of this finding is that physiological integration can change even when the participating organ systems remain the same. What changes is the organisation of their measured relationships.
 
-Regeneration after injury illustrates this particularly well. Damaged tissues are not simply rebuilt piece by piece. Local cellular activities must be coordinated with larger organismal patterns so that restoration contributes to the coherence of the organism rather than producing disconnected growth.
+These measurements characterise physiological coupling. Further investigation is required to establish the causal mechanisms responsible for particular connections and their contribution to organismal functioning or viability.
 
-Development is therefore not simply the execution of a genetic programme. It is an ongoing process through which significant biological relationships are organised, maintained, and reorganised across time.
+The study therefore illustrates both the empirical tractability of integration and the importance of distinguishing measurement from causal and organisational explanation.
 
-### Ecological Integration
+### Regulatory integration
 
-Integration extends beyond individual organisms.
+A biological system can possess multiple regulatory mechanisms without their activities necessarily being mutually compatible.
 
-Ecological systems consist of networks of dependency, exchange, competition, cooperation, and coevolution. Species modify environments that subsequently influence other species. Nutrients cycle through ecosystems. Organisms participate in relationships that no single organism fully controls.
+Different mechanisms may influence shared resources, respond to overlapping conditions, or produce consequences that reinforce or interfere with one another. Explaining their individual operation may therefore leave unresolved how their activities are coordinated.
 
-Pollination networks provide a familiar example. The activities of plants, pollinators, and environmental conditions become linked within larger ecological patterns that influence the persistence of all participants. What matters to one organism often becomes part of a wider web of significance extending far beyond the individual itself.
+Bich and Bechtel (2022a) investigate this problem through an account of control mechanisms informed by research on Escherichia coli. They examine how the organisation of sensing, signalling, and effector activity can support both coordinated responses and the selective separation of control processes.
 
-Ecological integration demonstrates that coherent organisation can emerge across distributed networks rather than requiring a single centralised agent.
+This distinction is important because unrestricted coupling would not necessarily produce appropriate biological responses. Integrated control can depend on mechanisms that restrict particular interactions as well as mechanisms that establish them.
 
-[[box:integration-across-scales]]
+Their complementary account of integrated control examines how regulatory relationships can connect mechanistic explanations of particular activities with explanations of autonomous organisation (Bich & Bechtel 2022b).
 
-The recurrence of integration across cells, organisms, development, and ecosystems suggests that it is not a specialised phenomenon but a general feature of living organisation. The details vary enormously across scales, yet the underlying principle remains the same: significant relations become organised into coherent patterns capable of sustaining coordinated activity.
+These investigations establish substantial precedents for distinguishing constituent activity from integrated activity. They also demonstrate that integrated control need not depend on a single central controller.
 
-<div class="aps-diagram">
-  <a href="/assets/diagrams/cognition-significance-reflective.png" target="_blank">
-    <img
-      src="/assets/diagrams/cognition-significance-reflective.png"
-      alt="From Significance to Reflective Agency"
-    />
-  </a>
-  <p class="aps-diagram-caption">
-    <strong>From Significance to Reflective Agency.</strong>
-    Agency establishes what matters. Biological evaluation distinguishes significant conditions. Integration organises significance into coherent functional relations, making cognition, mind, selfhood, and reflective agency possible.
-  </p>
-</div>
+The relevant control architecture, including the presence or absence of local hierarchies, must be established through investigation rather than inferred from a general concept of integration.
 
-Although integration appears throughout biology, its significance becomes especially clear when we ask how cognition emerges.
+### Ecological integration
 
-## From Significance to Cognition
+Biological interdependence can extend beyond the boundaries of individual organisms.
 
-The explanatory importance of integration becomes most apparent when we ask how cognition emerges.
+Pollination, nutrient exchange, microbial associations, trophic interactions, and environmental modification can create dependencies among organisms and their surroundings. In particular cases, these relationships may be indispensable to explaining the activities, properties, or persistence of the biological constituents concerned.
 
-Living systems constantly encounter conditions that matter. Yet significance alone does not produce cognition. A condition may be relevant to an organism's persistence without being related to other significant conditions, retained through time, or incorporated into adaptive regulation.
+However, ecological interdependence does not independently establish the existence of an integrated ecological individual or a collectively self-maintaining organisation.
 
-Cognition requires a further step.
+The relevant extent of integration depends on the ecological phenomenon being explained. Some relationships may be local and temporary, while others extend across substantial spatial and temporal domains.
 
-For an organism to learn from experience, anticipate future possibilities, coordinate responses, or adjust behaviour according to changing circumstances, significant conditions must become related to one another within coherent patterns of organisation. Present conditions must be interpreted in light of past experience. Possible futures must be related to current circumstances. Multiple concerns must be balanced, prioritised, and coordinated.
+Integration can therefore be investigated beyond individual organisms without presupposing that ecological systems possess the same organisational properties as organisms.
 
-These are fundamentally integrative achievements.
+## Interdependence Does Not Imply Self-Maintenance
 
-Integration therefore provides the missing bridge between significance and cognition.
+The distinction between integration and organised persistence is particularly important within APS.
 
-This relationship can be summarised as:
+A biological system can exhibit interdependence among its constituents without those relationships necessarily contributing to the maintenance of the system. Integration may support continued functioning, but it may also be neutral, unstable, or detrimental with respect to viability.
 
-**Agency → Biological Evaluation → Significance → Integration → Cognition**
+This requires distinguishing biological integration in general from the particular organisational relationships through which living systems maintain the conditions of their continued existence.
 
-Within this sequence, cognition is neither the simple detection of information nor mere responsiveness to environmental conditions. It involves the adaptive use of significance that has already been organised into coherent patterns of relation.
+The theory of organisational closure provides an established framework for investigating some of these relationships. Montévil and Mossio (2015) characterise biological organisation through the mutual dependence of constraints involved in one another's maintenance.
 
-Memory, anticipation, learning, behavioural flexibility, and context-sensitive decision-making all depend upon this organisation. Without integration, significant conditions remain fragmented and disconnected. With integration, they become available for adaptive regulation across time.
+Constraint closure therefore identifies a more specific organisational relationship than integration in general. The existence of interdependence among biological constituents does not establish closure among the constraints participating in living organisation.
 
-In APS:
+Bich and Bechtel (2022b) address the complementary explanatory responsibilities of mechanistic and autonomy-based accounts of organisation. Their treatment of integrated control is especially relevant because it connects the production of particular biological activities with the organisation through which those activities can contribute to organismal maintenance.
 
-**Cognition is integrated significance in adaptive use.**
+A mechanistic investigation can explain how a particular biological capacity is realised. An investigation of integration can explain how that capacity relates to others. An investigation of autonomous organisation can examine how those capacities participate in maintaining the organisation that makes them possible.
 
-This formulation helps explain why cognition appears across such a wide range of living systems. Different organisms may employ very different mechanisms, structures, and behaviours, yet all cognitive systems depend upon the capacity to organise what matters into forms that can guide adaptive activity.
+These explanatory responsibilities are not mutually exclusive. An adequate biological explanation may already address several of them, and established organisational approaches explicitly investigate their relationships.
 
-Integration therefore provides a common foundation for understanding cognition across biological scales.
+Within APS, distinguishing these responsibilities helps clarify the explanatory target and the evidence required to address it. It does not establish that APS possesses explanatory resources absent from existing mechanistic or organisational approaches.
 
-## From Cognition to Mind
+The comparative question is whether making these responsibilities explicit within a wider explanatory grammar provides identifiable benefits for particular biological investigations.
 
-If integration helps explain how cognition emerges, it also helps explain how cognition becomes mind.
+## Integration and Cognition
 
-The two concepts are closely related, but they are not identical. Cognition concerns the adaptive use of integrated significance. Mind concerns the increasingly coherent organisation of that cognitive activity.
+Integration is relevant to cognition, but its biological scope is much wider.
 
-This distinction matters because cognitive processes can exist in many forms and degrees. Perception, memory, evaluation, anticipation, and behavioural regulation do not automatically constitute mind. What matters is how these processes become organised into a continuing field of significance centred on an agent's ongoing relationship with itself and its world.
+Morphological covariation, physiological coupling, developmental coordination, and integrated regulatory activity can all be investigated without attributing cognition to the systems concerned.
 
-Integration again plays a central role.
+Within APS, cognition is defined as the organisation of biological significance across time.
 
-As cognitive processes become increasingly interconnected, they contribute to larger patterns of coherence. Memories influence present evaluations, expectations shape perception, emotional states affect interpretation, and past experiences contribute to future planning. Activities that might otherwise remain separate become organised within a broader and more enduring pattern.
+This formulation directs attention to how retained, present, and possible conditions participate in the organisation of biological activity. Integration becomes relevant where temporally differentiated conditions and their significance are related within cognitive organisation.
 
-The result is not merely a collection of cognitive events but a coherent organisation through which an agent maintains continuity across changing circumstances.
+However, neither biological significance nor integration independently establishes cognition. Something can matter to a living system without being detected or evaluated by it, and integrated regulation need not satisfy the explanatory requirements associated with cognition.
 
-Mind emerges from this increasing coherence.
+The relevant question is therefore not whether a system exhibits integration in general, but whether the particular relationships under investigation support a cognitive attribution.
 
-APS therefore understands mind not as a mysterious substance or separate entity, but as a particular mode of integrated organisation. Mind is the coherent organisation of integrated cognitive significance.
+Integration is not a universal developmental or evolutionary stage through which biological significance must pass before becoming cognition. It is a general biological relationship whose particular role within cognitive organisation requires investigation.
 
-This formulation avoids reducing mind to isolated mental states while also avoiding the assumption that cognition and mind are interchangeable. Instead, mind is understood as a more unified, persistent, and organised expression of the same integrative processes that make cognition possible.
+The explanatory and evidential responsibilities associated with cognitive attribution are developed in the principal APS treatments of cognition.
 
-Integration thus serves as a bridge not only between significance and cognition but also between cognition and mind. As significance becomes organised, cognition becomes possible. As cognition becomes increasingly integrated across time, mind emerges as a coherent field of cognitive significance through which an agent relates to itself and its world.
+## Explanatory Integration Does Not Require Explanatory Uniformity
 
-The consequences of integration, however, extend beyond cognition and mind. As integrated significance becomes increasingly stable across time, it contributes to the emergence of both selfhood and meaning.
+The integration of biological constituents must be distinguished from the integration of biological explanations.
 
-## Integration, Selfhood, and Meaning
+Biological integration concerns relationships within the phenomena being investigated. Explanatory integration concerns relationships among the concepts, models, methods, and accounts through which those phenomena are understood.
 
-The consequences of integration do not end with cognition or mind.
+A biological phenomenon may require mechanistic investigation, mathematical modelling, developmental analysis, evolutionary explanation, or some combination of these approaches. Their complementarity does not require their reduction to a single explanatory vocabulary.
 
-As integrated significance becomes increasingly stable across time, it contributes to the emergence of selfhood and meaning. These are not separate additions to cognition but further developments of the same organisational processes that allow living systems to maintain coherent relationships with themselves and their worlds.
+Mitchell and Dietrich (2006) defend an approach to biological explanation in which pluralism is compatible with the integration required to understand complex phenomena. Their account provides an established alternative to the assumption that successful explanatory integration requires comprehensive theoretical unification.
 
-### Integration and Selfhood
+Brigandt (2013) examines the complementary contributions of mathematical modelling and mechanistic investigation in systems biology. His analysis demonstrates the importance of considering quantitative relationships when explaining phenomena that cannot be adequately understood through qualitative descriptions of component activities alone.
 
-One of the enduring questions in philosophy, psychology, and biology concerns the nature of the self.
+These accounts establish substantial precedents for the integration of biological explanations. APS cannot claim novelty merely through its recognition that different explanatory approaches can be complementary.
 
-APS rejects the view that the self is a hidden substance or immutable essence located somewhere within the organism. At the same time, it rejects the view that the self is merely an illusion. Living systems exhibit genuine continuity despite continual material, physiological, developmental, and environmental change.
+Its proposed contribution is to articulate the questions, organisational commitments, dependencies, and evidential responsibilities through which explanations relate across biological domains.
 
-The challenge is to explain how this continuity is maintained.
+For integration, this involves distinguishing several complementary investigative concerns:
 
-Integration provides part of the answer.
+- **Constituent activity:** What are the properties or activities of the differentiated biological constituents?
 
-A self persists because significant experiences, memories, dispositions, relationships, values, and future possibilities become organised into enduring patterns centred on the continuity of an agent. These elements are not simply accumulated over time. They are continually related, reinterpreted, and reorganised in ways that preserve coherence despite ongoing change.
+- **Relational organisation:** How are their properties, activities, or contributions interdependent?
 
-The self is therefore not something added to biological organisation. It emerges from increasingly persistent forms of integrated significance.
+- **Material realisation:** What mechanisms or processes establish, modify, or maintain the relevant relationships?
 
-In APS:
+- **Biological consequences:** What difference do those relationships make to the phenomenon being explained?
 
-**Selfhood is the persistent organisation of integrated significance around the continuity of an agent.**
+- **Organised persistence:** Where relevant, do those relationships contribute to maintaining the organisation on which the constituents and their activities depend?
 
-### Integration and Meaning
+These questions do not constitute a compulsory sequence. A particular investigation may address several simultaneously, while others may be irrelevant to its explanatory target.
 
-Meaning is similarly rooted in processes of integration.
+The Agency, Process, and Scale perspectives can help articulate these responsibilities. Agency directs attention to whether integration participates in viability-oriented activity. Process concerns the formation, operation, transformation, and persistence of integrated relationships. Scale concerns the spatial, temporal, and organisational extent relevant to their investigation.
 
-Significance identifies what matters. Meaning arises when what matters becomes situated within broader patterns of consequence, interpretation, and orientation. A signal becomes meaningful because it is connected to possible outcomes. A memory becomes meaningful because it is related to personal history. A value becomes meaningful because it influences future choices and behaviour.
+These perspectives do not require that every form of integration be viability-oriented, dynamically maintained, or investigated across multiple scales.
 
-Meaning therefore depends not simply on significance but on the organisation of significance within larger contexts.
+The scientific usefulness of this explanatory grammar must be assessed against established biological practice. Its value cannot be inferred merely from the coherence with which it brings existing distinctions together.
 
-Without integration, significant conditions remain isolated events. They may matter in themselves, yet they do not contribute to a broader framework of understanding. Integration brings these conditions into relation with one another, allowing experiences, actions, and expectations to acquire coherence and direction.
+## Conclusion
 
-Through this process, organisms come to inhabit not merely environments but meaningful worlds.
+Biological integration concerns the interdependence of differentiated biological constituents. It is investigated through diverse scientific approaches addressing morphological variation, developmental relationships, physiological coupling, regulatory control, ecological dependencies, and cognitive organisation.
 
-In APS:
+These investigations demonstrate that differentiation and integration can coexist, that interdependence need not contribute to self-maintenance, and that complementary explanations need not conform to a single explanatory approach.
 
-**Meaning is significance integrated into broader patterns of relation, consequence, and orientation.**
+Within APS, integration identifies a general explanatory concern rather than an additional foundational principle or a universal stage in the organisation of life. Its investigation requires characterising the relevant interdependencies, explaining their material realisation where appropriate, and establishing their consequences for the biological phenomenon concerned.
 
-This perspective helps explain why meaning is not restricted to language, culture, or conscious reflection. Human forms of meaning represent highly developed expressions of a more general biological process through which significant relations become organised into patterns that guide activity and orient behaviour.
+The wider ambition is to articulate how these explanatory responsibilities relate across biology while preserving the distinctive resources of established specialist investigations. Whether their articulation within APS provides additional scientific usefulness remains a question for comparative assessment.
 
-Selfhood and meaning therefore emerge together. As significance becomes organised around a continuing agent, it simultaneously becomes embedded within increasingly rich networks of consequence, interpretation, and possibility.
+**Integration concerns how differentiated biological constituents are interdependent; what their interdependence achieves is a further biological question.**
 
-## Integration and Reflective Agency
+## Explanatory Architecture
 
-Human beings exhibit a distinctive form of agency because they can reflect upon significance itself.
+### Central Explanatory Question
 
-Most forms of biological agency involve responding to what matters. Reflective agency extends this capacity by allowing agents to examine, compare, revise, and reorganise their own patterns of significance. What matters can itself become the subject of evaluation.
+How are differentiated biological components, processes, or traits interdependent, and what explanatory responsibilities arise from investigating their relationships?
 
-People can ask:
+### Explanatory Role
 
-- Why does this matter?
-- Should this matter?
-- What should matter more?
-- Which values should guide action?
-- What kind of future should be pursued?
-- What sort of person should I become?
+This article establishes integration as a general biological concept. It distinguishes the characterisation of integrated relationships from the explanation of their mechanisms, biological consequences, and possible contribution to organised persistence.
 
-Such questions are possible because integrated significance becomes available for further interpretation and reorganisation.
+### Preceding Explanatory Dependencies
 
-Reflection therefore depends upon highly developed forms of integration.
+The investigation of integration presupposes the identification of the biological constituents, relationships, and explanatory target concerned. Concepts of organisation, differentiation, process, and scale provide relevant resources without establishing a compulsory explanatory hierarchy.
 
-Memories, values, emotions, beliefs, social norms, aspirations, and anticipated futures must all be brought into relation within a coherent field of concern. Reflection allows these relationships to be examined, compared, and reorganised in light of changing circumstances and emerging possibilities.
+### Subsequent Explanatory Developments
 
-Integration thus becomes recursive. The system no longer merely organises what matters; it can also evaluate and reorganise its own organisation of what matters.
+Integration can participate in explanations of developmental organisation, physiological regulation, modularity, biological individuality, organised persistence, and cognition. Each application requires investigation of the particular relationships and consequences involved.
 
-This capacity underlies planning, deliberation, moral reasoning, identity formation, cultural participation, and long-term self-direction.
+### Related Explanatory Questions
 
-In APS:
+How do biological relationships arise and change? How does modular organisation affect the propagation of variation or disturbance? Under what conditions does integration contribute to self-maintenance? How can statistical, causal, and functional interdependence be distinguished empirically?
 
-**Reflective agency is the self-directed organisation of integrated significance in light of reasons, values, meanings, and possible futures.**
+### Position Within APS
 
-Reflective agency therefore represents one of the most sophisticated forms of integration currently known. It extends organisational principles already present throughout life into the domains of culture, ethics, symbolic thought, and conscious self-understanding.
+Integration is a general concept within the APS explanatory grammar rather than an additional foundational principle alongside Agency, Process, and Scale. These perspectives help articulate the viability relevance, temporal organisation, and relevant extent of integrated relationships.
 
-## Integration and the Matter-to-Mind Question
+### Integration Within the APS Corpus
 
-One of the deepest questions in science and philosophy asks how matter became aware of itself.
-
-Traditionally, this question has often been framed as a sharp divide between physical processes and conscious experience. APS approaches the problem differently. Rather than asking how mind suddenly appears within a material world, it asks how increasingly complex forms of organisation emerge within living systems and how these forms gradually give rise to increasingly sophisticated modes of awareness.
-
-The framework therefore begins not with consciousness but with life.
-
-Living systems actively maintain themselves through biological agency. Through biological evaluation they distinguish conditions according to their significance. Significant conditions become organised through integration, allowing cognition to emerge. Increasingly coherent forms of cognition support mind, while more persistent patterns of integrated significance contribute to selfhood. Reflective agency emerges when these organised patterns become available for self-directed evaluation and revision.
-
-This progression can be summarised as:
-
-**Matter → Living Organisation → Agency → Biological Evaluation → Significance → Integration → Cognition → Mind → Selfhood → Reflective Agency**
-
-APS does not claim that this sequence completely resolves the problem of consciousness. Questions concerning subjective experience remain among the most difficult problems in philosophy and science.
-
-What the framework does provide is a continuous explanatory pathway linking biological organisation to increasingly sophisticated forms of cognition, meaning, selfhood, and awareness. Rather than treating mind as an abrupt departure from the rest of nature, APS seeks to understand it as part of a broader developmental continuum.
-
-Integration occupies a pivotal position within this pathway.
-
-It explains how what matters becomes organised into coherent forms capable of supporting higher-order biological and cognitive organisation. Without integration, the transition from significance to cognition remains obscure. With integration, a substantial portion of the route from life to awareness becomes intelligible.
-
-The question of how matter became aware of itself therefore remains open. Yet integration helps reveal an important part of the answer by clarifying how increasingly complex forms of significance can become organised into increasingly complex forms of cognition, mind, selfhood, and reflective agency.
-
-## Conclusion: Organising What Matters
-
-LLiving systems do not merely encounter what matters.
-
-They must organise what matters.
-
-This simple observation captures the central insight of integration. Through biological evaluation, organisms distinguish among conditions according to their significance. Yet significance alone is not enough. Living systems exist within a world of multiple and often competing concerns. Opportunities, constraints, needs, risks, memories, relationships, and future possibilities must somehow be related to one another if coherent activity is to emerge.
-
-Integration is the process through which this occurs.
-
-Across cells, organisms, developmental systems, ecosystems, cognitive processes, minds, selves, and reflective agents, integration transforms what matters into coherent patterns of organisation. It provides the bridge linking significance to cognition, cognition to mind, mind to selfhood, and selfhood to reflective agency.
-
-For this reason, integration occupies a central position within the APS cognition-and-mind architecture. It helps explain how learning, memory, anticipation, meaning, identity, and self-directed action emerge from the organisation of significant relations across time.
-
-More broadly, integration contributes to one of the largest questions confronting both science and philosophy: how increasingly complex forms of biological organisation give rise to increasingly sophisticated forms of awareness.
-
-**Integration is the process by which significant relations are organised into coherent functional wholes capable of coordinated activity.**
-
-It is the process through which what matters becomes part of a coherent world—and through which coherent worlds become possible.
+This treatment provides general conceptual and scholarly foundations for specialist investigations of developmental integration, physiological organisation, biological regulation, organised persistence, and cognition. Those investigations can in turn refine the general understanding of integration through their particular empirical and explanatory findings.
