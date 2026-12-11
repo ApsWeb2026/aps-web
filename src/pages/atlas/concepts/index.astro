@@ -1,0 +1,35 @@
+---
+import AtlasLayout from '@/components/atlas/AtlasLayout.astro';
+import {concepts,categories,conceptHref} from '@/lib/atlas/data';
+---
+<AtlasLayout title="Atlas Concept Explorer" description="Explore the accepted APS concepts and their explanatory questions.">
+<h1>Concept Explorer</h1><p class="atlas-lead">What do the concepts mean?</p><p>Explore the distinctive explanatory work of each concept. Categories are explanatory groupings, not a hierarchy or necessary sequence.</p>
+<div id="atlas-controls" hidden class="atlas-controls" data-pagefind-ignore>
+<div class="atlas-field"><label for="atlas-query">Find a concept</label><input id="atlas-query" type="search" placeholder="Find a concept or explanatory question…" /></div>
+<div class="atlas-field"><label for="atlas-category">Explanatory category</label><select id="atlas-category"><option value="">All categories</option>{categories.map(c=><option value={c}>{c}</option>)}</select></div>
+<div class="atlas-field"><label for="atlas-order">Browse by</label><select id="atlas-order"><option value="category">Category</option><option value="alphabetical">Alphabetical</option></select></div>
+<p id="atlas-results" role="status"></p></div>
+<div id="atlas-list">{categories.map(category=><section data-atlas-group><h2>{category}</h2><div class="atlas-grid">{concepts.filter(c=>c.categories.includes(category)).map(c=><article class="atlas-card" data-atlas-concept data-title={c.title} data-category={category}><h3><a href={conceptHref(c.slug)}>{c.title}</a></h3><p>{c.explanatoryQuestion}</p></article>)}</div></section>)}</div>
+<script>
+const controls=document.querySelector<HTMLElement>('#atlas-controls');
+const query=document.querySelector<HTMLInputElement>('#atlas-query');
+const category=document.querySelector<HTMLSelectElement>('#atlas-category');
+const order=document.querySelector<HTMLSelectElement>('#atlas-order');
+const list=document.querySelector<HTMLElement>('#atlas-list');
+const results=document.querySelector<HTMLElement>('#atlas-results');
+if(controls&&query&&category&&order&&list&&results){
+ const groups=Array.from(list.querySelectorAll<HTMLElement>('[data-atlas-group]'));
+ const cards=Array.from(list.querySelectorAll<HTMLElement>('[data-atlas-concept]'));
+ const alpha=document.createElement('div');alpha.className='atlas-grid';list.append(alpha);
+ function update(){
+  const q=query!.value.trim().toLowerCase();const cat=category!.value;const alphabetical=order!.value==='alphabetical';
+  alpha.hidden=!alphabetical;
+  for(const card of cards){const group=groups.find(g=>g.querySelector('h2')?.textContent===card.dataset.category);if(alphabetical)alpha.append(card);else group?.querySelector('.atlas-grid')?.append(card);card.hidden=!(card.textContent?.toLowerCase().includes(q)&&(!cat||card.dataset.category===cat));}
+  if(alphabetical)for(const card of [...cards].sort((a,b)=>(a.dataset.title??'').localeCompare(b.dataset.title??'','en-GB')))alpha.append(card);
+  for(const group of groups)group.hidden=alphabetical||!group.querySelector('[data-atlas-concept]:not([hidden])');
+  results!.textContent=`${cards.filter(c=>!c.hidden).length} of ${cards.length} concepts`;
+ }
+ controls.hidden=false;query.addEventListener('input',update);category.addEventListener('change',update);order.addEventListener('change',update);update();
+}
+</script>
+</AtlasLayout>

@@ -1,0 +1,11 @@
+---
+import AtlasLayout from '@/components/atlas/AtlasLayout.astro';
+import RelationshipExplorer from '@/components/atlas/RelationshipExplorer.astro';
+import '@/styles/atlas-relationships.css';
+---
+<AtlasLayout title="Atlas Relationship Explorer" description="Explore explanatory dependencies, qualifications, and non-entailments in APS.">
+<h1>Relationship Explorer</h1>
+<p class="atlas-lead">How are their explanatory responsibilities related?</p>
+<p>Understanding biological organisation requires establishing not only how explanatory concerns are related, but also which conclusions those relationships do not warrant.</p>
+<RelationshipExplorer />
+</AtlasLayout>

@@ -1,0 +1,42 @@
+/* Scoped Atlas styles; existing global styles remain unchanged. */
+.atlas-shell {max-width: 1100px; margin-inline:auto;}
+.atlas-shell [hidden] {display:none !important;}
+.atlas-nav {display:flex; flex-wrap:wrap; gap:.75rem 1.25rem; padding-block:1rem; border-bottom:1px solid #cbd5d8; margin-bottom:2rem;}
+.atlas-nav [aria-current] {font-weight:700; text-decoration:underline; text-underline-offset:.3em;}
+.atlas-nav span {font-size:.9em;}
+.atlas-grid {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); gap:1rem; margin-block:1rem;}
+.atlas-card {border:1px solid #cbd5d8; border-radius:.5rem; padding:1rem; margin-block:.5rem; overflow-wrap:anywhere;}
+.atlas-card h3 {margin-top:0;}
+.atlas-counts strong {display:block;font-size:1.8rem;}
+.atlas-lead {font-size:1.2rem;}
+.atlas-category {font-size:.9rem;}
+.atlas-controls {display:grid;gap:.5rem;max-width:36rem;margin-block:1rem;}
+.atlas-controls input,.atlas-controls select {font:inherit;padding:.5rem;max-width:100%;}
+.atlas-shell :focus-visible {outline:3px solid #356c8b;outline-offset:3px;}
+.atlas-shell dt {font-weight:600;text-transform:capitalize;}
+
+/* G75: shared responsive presentation, scoped to Atlas. */
+.atlas-shell {font-size:1rem;line-height:1.65;min-width:0;overflow-wrap:anywhere;}
+.atlas-shell h1 {font-size:clamp(1.8rem,3vw,2.5rem);line-height:1.2;margin-block:1rem;}
+.atlas-shell h2 {font-size:1.35rem;margin-block:2rem .75rem;}
+.atlas-shell h3 {font-size:1.08rem;line-height:1.4;}
+.atlas-shell .atlas-lead {font-size:1.2rem;font-weight:600;line-height:1.5;}
+.atlas-shell .atlas-nav a {padding:.4rem .15rem;}
+.atlas-shell .atlas-grid {grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));align-items:stretch;}
+.atlas-shell .atlas-card {padding:1.15rem;margin-block:.65rem;min-width:0;}
+.atlas-shell .atlas-grid .atlas-card {margin:0;}
+.atlas-shell .atlas-counts > div,.atlas-shell .atlas-formulation {background:rgba(100,141,162,.08);border:1px solid #cbd5d8;border-radius:.5rem;padding:1rem;}
+.atlas-shell .atlas-controls {max-width:none;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));padding:1rem;background:rgba(100,141,162,.08);border:1px solid #cbd5d8;border-radius:.5rem;gap:1rem;align-items:end;}
+.atlas-shell .atlas-field {min-width:0;display:grid;gap:.3rem;}
+.atlas-shell .atlas-controls label {font-weight:600;}
+.atlas-shell .atlas-controls input,.atlas-shell .atlas-controls select,.atlas-shell .atlas-controls button {box-sizing:border-box;width:100%;min-height:2.75rem;font:inherit;padding:.5rem .7rem;border:1px solid #81949e;border-radius:.3rem;}
+.atlas-shell .atlas-controls button {cursor:pointer;}
+.atlas-shell .atlas-controls [role=status] {grid-column:1/-1;margin:0;}
+.atlas-shell details {margin-block:.8rem;}
+.atlas-shell details > summary {display:list-item;cursor:pointer;font-weight:600;padding:.65rem .5rem;min-height:2.5rem;box-sizing:border-box;border:1px solid #cbd5d8;border-radius:.3rem;}
+.atlas-shell details[open] > summary {background:rgba(100,141,162,.1);}
+.atlas-shell details > dl {padding:.75rem;margin:0;}
+.atlas-shell dd {margin-inline-start:0;margin-bottom:.85rem;}
+.atlas-shell [id] {scroll-margin-top:2rem;}
+.atlas-shell .atlas-section-links a {display:block;border:1px solid #cbd5d8;border-radius:.5rem;padding:1rem;}
+@media(max-width:600px){.atlas-shell .atlas-controls,.atlas-shell .atlas-grid {grid-template-columns:1fr;}.atlas-shell .atlas-card {padding:.85rem;}}

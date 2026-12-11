@@ -1,0 +1,40 @@
+---
+import {atlas, concepts, conceptHref} from '@/lib/atlas/data';
+const label=(s: string|null|undefined)=>s?s.replaceAll('_',' '):'Not recorded';
+const groups=[{id:'responsibilities',title:'What evidence is required?',records:atlas.evidentialResponsibilities},{id:'propositions',title:'What claims are being assessed?',records:atlas.propositions},{id:'comparisons',title:'What does comparative investigation establish?',records:atlas.comparativeInvestigations}];
+const outcomes=[...new Set(atlas.comparativeInvestigations.map(r=>r.comparativeOutcome))].sort();
+---
+<p>Acceptance of a formulation does not establish empirical support, diagnostic validity, or comparative explanatory gain. Explore these responsibilities separately.</p>
+<p>Comparative records are documented assessments or open investigations, with qualifications. They have not been independently verified. Missing details are not negative findings. Consult <a href="/research/">Research</a> for the wider programme.</p>
+<nav class="atlas-grid atlas-section-links" aria-label="Evidence sections">{groups.map(g=><a href={`#${g.id}`}><strong>{g.title}</strong> ({g.records.length})</a>)}</nav>
+<div id="ev-controls" class="atlas-controls" hidden data-pagefind-ignore>
+<div class="atlas-field"><label for="ev-query">Search evidence records</label><input id="ev-query" type="search" placeholder="Search evidence records…" /></div>
+<div class="atlas-field"><label for="ev-kind">Record type</label><select id="ev-kind"><option value="">All records</option>{groups.map(g=><option value={g.id}>{g.title}</option>)}</select></div>
+<div class="atlas-field"><label for="ev-outcome">Comparative verdict</label><select id="ev-outcome"><option value="">All verdicts</option>{outcomes.map(o=><option value={o}>{label(o)}</option>)}</select></div>
+<button type="button" id="ev-reset">Reset filters</button><p id="ev-count" role="status"></p>
+</div>
+<section id="responsibilities"><h2>What evidence is required?</h2><p>These records identify investigative requirements, not findings.</p>
+{atlas.evidentialResponsibilities.map(r=><article class="atlas-card" id={r.id} data-ev-record data-kind="responsibilities"><h3>{r.title}</h3><p>{r.requiredEvidence || 'Required evidence not recorded.'}</p><details><summary>Methods, limitations, and assessment</summary><dl><dt>Target</dt><dd>{r.target ?? 'Not recorded'}</dd><dt>Candidate methods</dt><dd>{r.candidateMethods ?? 'Not recorded'}</dd><dt>Insufficient evidence alone</dt><dd>{r.insufficientEvidenceAlone ?? 'Not recorded'}</dd><dt>Intellectual status</dt><dd>{label(r.intellectualStatus)}</dd><dt>Operationalisation</dt><dd>{label(r.operationalisationStatus)}</dd><dt>Diagnostic validation</dt><dd>{label(r.diagnosticValidation)}</dd><dt>Comparative outcome</dt><dd>{label(r.comparativeOutcome)}</dd></dl><p>Related concepts:</p><ul>{concepts.filter(c=>r.conceptIds.includes(c.id)).map(c=><li><a href={conceptHref(c.slug)}>{c.title}</a></li>)}</ul><p>{r.id}</p></details></article>)}
+</section>
+<section id="propositions"><h2>What claims are being assessed?</h2>
+{atlas.propositions.map(r=><article class="atlas-card" id={r.id} data-ev-record data-kind="propositions"><h3>{r.title}</h3><p>{r.statement}</p><details><summary>Scope, criteria, and assessment</summary><dl><dt>Claim type</dt><dd>{label(r.claimType)}</dd><dt>Intellectual status</dt><dd>{label(r.intellectualStatus)}</dd><dt>Scientific status</dt><dd>{label(r.scientificStatus)}</dd><dt>Scope</dt><dd>{r.scope ?? 'Not recorded'}</dd>{[['Qualifications',r.qualifications],['Assessment criteria',r.assessmentCriteria],['Potential counterevidence',r.potentialCounterevidence]].map(([title,items])=><><dt>{title}</dt><dd>{(items as string[]).join('; ') || 'Not recorded'}</dd></>)}</dl><p>Related concepts:</p><ul>{concepts.filter(c=>r.conceptIds.includes(c.id)).map(c=><li><a href={conceptHref(c.slug)}>{c.title}</a></li>)}</ul><p>Evidential responsibilities: {r.evidentialResponsibilityIds.map(id=><> <a href={`#${id}`}>{id}</a></>)}</p><p>Relationships: {r.relationshipIds.map(id=><> <a href={`/atlas/relationships/#${id}`}>{id}</a></>)}</p><p>Supporting evidence identifiers: {r.supportingEvidenceIds.join(', ') || 'None registered in this field.'}</p><p>{r.id}</p></details></article>)}
+</section>
+<section id="comparisons"><h2>What does comparative investigation establish?</h2><p>Positive, transfer, null, unresolved, complementarity, comparator advantage, and redescription are distinct verdicts. A null verdict is not a failed investigation; unresolved does not establish explanatory gain.</p>
+{atlas.comparativeInvestigations.map(r=><article class="atlas-card" id={r.id} data-ev-record data-kind="comparisons" data-outcome={r.comparativeOutcome}><h3>{r.title}</h3><p>Comparative verdict: <strong>{label(r.comparativeOutcome)}</strong></p><p>Investigation status: {label(r.investigationStatus)}</p><p>{r.comparativeFinding}</p><details><summary>Comparator, procedure, and limitations</summary><dl><dt>Intellectual status</dt><dd>{label(r.intellectualStatus)}</dd><dt>Explanatory target</dt><dd>{r.explanatoryTarget ?? 'Not recorded'}</dd><dt>Strongest comparator</dt><dd>{r.strongestComparator ?? 'Not recorded'}</dd><dt>Assessment procedure</dt><dd>{r.assessmentProcedure ?? 'Not recorded'}</dd><dt>Contribution type</dt><dd>{r.contributionType ?? 'Not recorded'}</dd><dt>Evidential basis</dt><dd>{r.evidentialBasis ?? 'Not recorded'}</dd><dt>Scope</dt><dd>{r.scope ?? 'Not recorded'}</dd><dt>Failure conditions</dt><dd>{r.failureConditions ?? 'Not recorded'}</dd><dt>Empirical verification</dt><dd>{label(r.empiricalVerification)}</dd><dt>Limitations</dt><dd>{r.limitations.join('; ') || 'Not recorded'}</dd></dl><p>{r.id}</p></details></article>)}
+</section>
+<script>
+const controls=document.querySelector<HTMLElement>('#ev-controls');
+const query=document.querySelector<HTMLInputElement>('#ev-query');
+const kind=document.querySelector<HTMLSelectElement>('#ev-kind');
+const outcome=document.querySelector<HTMLSelectElement>('#ev-outcome');
+const count=document.querySelector<HTMLElement>('#ev-count');
+const reset=document.querySelector<HTMLButtonElement>('#ev-reset');
+const records=Array.from(document.querySelectorAll<HTMLElement>('[data-ev-record]'));
+if(controls&&query&&kind&&outcome&&count&&reset){
+ const update=()=>{const q=query.value.trim().toLowerCase();for(const r of records)r.hidden=!!((kind.value&&r.dataset.kind!==kind.value)||(outcome.value&&r.dataset.outcome!==outcome.value)||(q&&!r.textContent?.toLowerCase().includes(q)));for(const g of ['responsibilities','propositions','comparisons']){const section=document.getElementById(g);if(section)section.hidden=!records.some(r=>r.dataset.kind===g&&!r.hidden);}count.textContent=`${records.filter(r=>!r.hidden).length} of ${records.length} records`;};
+ const clear=()=>{query.value='';kind.value='';outcome.value='';update();};
+ controls.hidden=false;controls.addEventListener('input',update);controls.addEventListener('change',update);reset.addEventListener('click',clear);
+ const reveal=()=>{if(['#responsibilities','#propositions','#comparisons'].includes(location.hash)){clear();document.getElementById(location.hash.slice(1))?.scrollIntoView();}const r=records.find(r=>'#'+r.id===location.hash);if(r){clear();const d=r.querySelector('details');if(d)d.open=true;r.scrollIntoView();}};
+ window.addEventListener('hashchange',reveal);update();reveal();
+}
+</script>

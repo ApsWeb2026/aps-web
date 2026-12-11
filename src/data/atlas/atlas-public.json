@@ -1,0 +1,3499 @@
+{
+  "metadata": {
+    "schemaVersion": "1.1",
+    "sourceRelease": "F8A+G7B2B",
+    "sourceSha256": "4a98915d340c6e693eaab99ab09d6b364c270902e7a9341823a8211a5d359562",
+    "updateSha256": "efb741484cc2f4194f9f207a74bb1dbbead993e60754f9c8015771a5ec623beb",
+    "generatorVersion": "1.1",
+    "counts": {
+      "concepts": 36,
+      "relationships": 41,
+      "propositions": 4,
+      "evidentialResponsibilities": 36,
+      "comparativeInvestigations": 8
+    }
+  },
+  "concepts": [
+    {
+      "id": "aps-concept-life",
+      "title": "Life",
+      "intellectualStatus": "accepted",
+      "slug": "life",
+      "navigationKey": "life",
+      "formulation": "Life is viability-oriented, constraint-closed organisation.",
+      "explanatoryQuestion": "What characterises living organisation?",
+      "categories": [
+        "Form of organisation"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Life does not independently establish cognition or intelligence.",
+        "Constraint closure alone does not establish life.",
+        "Remaining viable alone does not establish life.",
+        "Living organisation does not independently establish cognition or intelligence.",
+        "Reversible inactivity does not independently establish loss of living organisation."
+      ],
+      "relationshipIds": [
+        "DEP-001",
+        "DEP-002"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-01"
+      ],
+      "distinctiveResponsibility": "Characterisation of the organisation proposed to distinguish living systems",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Constraint closure alone does not establish life.",
+          "explanatoryResponsibility": "Characterisation of the organisation proposed to distinguish living systems"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Remaining viable alone does not establish life.",
+          "explanatoryResponsibility": "Characterisation of the organisation proposed to distinguish living systems"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Living organisation does not independently establish cognition or intelligence.",
+          "explanatoryResponsibility": "Characterisation of the organisation proposed to distinguish living systems"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Reversible inactivity does not independently establish loss of living organisation.",
+          "explanatoryResponsibility": "Characterisation of the organisation proposed to distinguish living systems"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "aligned",
+        "scholarly": "not_assessed",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-biological-organisation",
+      "title": "Biological Organisation",
+      "intellectualStatus": "accepted",
+      "slug": "biological-organisation",
+      "navigationKey": "biological-organisation",
+      "formulation": "The materially realised relationships among activities, structures, processes, and constraints through which living systems maintain or re-establish conditions compatible with continued functioning.",
+      "explanatoryQuestion": "Through what materially realised relationships are the conditions of continued biological functioning maintained or re-established?",
+      "categories": [
+        "Organisational relationship"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": "Do not extend the formulation to every relationship in an organism; dysfunctional organisation and breakdown remain legitimate explananda.",
+      "nonEntailments": [
+        "Organisation is not an additional component of life.",
+        "Organisation is not an additional constituent of life.",
+        "Complexity alone does not establish biological organisation in the APS sense.",
+        "Integration and coordination do not independently establish successful self-maintenance.",
+        "Not every activity within living organisation contributes successfully to viability."
+      ],
+      "relationshipIds": [
+        "DEP-008",
+        "DEP-040"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-02"
+      ],
+      "distinctiveResponsibility": "Material organisation of activities and dependencies supporting living continuity",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Organisation is not an additional constituent of life.",
+          "explanatoryResponsibility": "Material organisation of activities and dependencies supporting living continuity"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Complexity alone does not establish biological organisation in the APS sense.",
+          "explanatoryResponsibility": "Material organisation of activities and dependencies supporting living continuity"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Integration and coordination do not independently establish successful self-maintenance.",
+          "explanatoryResponsibility": "Material organisation of activities and dependencies supporting living continuity"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Not every activity within living organisation contributes successfully to viability.",
+          "explanatoryResponsibility": "Material organisation of activities and dependencies supporting living continuity"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "aligned",
+        "scholarly": "revision_required",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-biological-agency",
+      "title": "Biological Agency",
+      "intellectualStatus": "accepted",
+      "slug": "biological-agency",
+      "navigationKey": "biological-agency",
+      "formulation": "Biological agency is viability-oriented organisational activity.",
+      "explanatoryQuestion": "What characteristic activity distinguishes living organisation?",
+      "categories": [
+        "Organisational activity"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Orientation does not guarantee success.",
+        "Biological agency does not independently establish cognition, representation, or intention.",
+        "Viability orientation does not guarantee successful self-maintenance.",
+        "Participation in another system’s organisational activity does not independently establish agency in one’s own right.",
+        "Warranted agency attribution does not independently establish comparative explanatory gain."
+      ],
+      "relationshipIds": [
+        "DEP-003",
+        "DEP-006",
+        "DEP-027",
+        "DEP-036"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-03"
+      ],
+      "distinctiveResponsibility": "Viability-oriented activity instantiated by the candidate biological system",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Biological agency does not independently establish cognition, representation, or intention.",
+          "explanatoryResponsibility": "Viability-oriented activity instantiated by the candidate biological system"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Viability orientation does not guarantee successful self-maintenance.",
+          "explanatoryResponsibility": "Viability-oriented activity instantiated by the candidate biological system"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Participation in another system’s organisational activity does not independently establish agency in one’s own right.",
+          "explanatoryResponsibility": "Viability-oriented activity instantiated by the candidate biological system"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Warranted agency attribution does not independently establish comparative explanatory gain.",
+          "explanatoryResponsibility": "Viability-oriented activity instantiated by the candidate biological system"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "aligned",
+        "scholarly": "revision_required",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-viability",
+      "title": "Viability",
+      "intellectualStatus": "accepted",
+      "slug": "viability",
+      "navigationKey": "viability",
+      "formulation": "The system-relative conditions under which continued functioning can be maintained or re-established.",
+      "explanatoryQuestion": "Under what conditions can biological functioning continue or be re-established?",
+      "categories": [
+        "Condition or possibility"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Remaining viable does not establish self-maintenance.",
+        "Survival does not independently establish continuing viability.",
+        "Viability does not independently establish endogenous maintenance.",
+        "Viability is not necessarily a single measurable quantity.",
+        "Viability-relevant regulation does not independently establish cognition.",
+        "Mathematical viability does not independently establish biological agency."
+      ],
+      "relationshipIds": [
+        "DEP-011",
+        "DEP-012",
+        "DEP-018",
+        "DEP-021",
+        "DEP-028",
+        "DEP-030"
+      ],
+      "propositionIds": [
+        "PROP-004"
+      ],
+      "evidenceIds": [
+        "ER-04"
+      ],
+      "distinctiveResponsibility": "Specification of system-relative conditions and possibilities of continued functioning",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Survival does not independently establish continuing viability.",
+          "explanatoryResponsibility": "Specification of system-relative conditions and possibilities of continued functioning"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Viability does not independently establish endogenous maintenance.",
+          "explanatoryResponsibility": "Specification of system-relative conditions and possibilities of continued functioning"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Viability is not necessarily a single measurable quantity.",
+          "explanatoryResponsibility": "Specification of system-relative conditions and possibilities of continued functioning"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Viability-relevant regulation does not independently establish cognition.",
+          "explanatoryResponsibility": "Specification of system-relative conditions and possibilities of continued functioning"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Mathematical viability does not independently establish biological agency.",
+          "explanatoryResponsibility": "Specification of system-relative conditions and possibilities of continued functioning"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "aligned",
+        "scholarly": "not_assessed",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-viability-orientation",
+      "title": "Viability Orientation",
+      "intellectualStatus": "accepted",
+      "slug": "viability-orientation",
+      "navigationKey": "viability-orientation",
+      "formulation": "The organisation of activity relative to the conditions under which organised persistence can be sustained, degraded, or lost.",
+      "explanatoryQuestion": "How is biological activity organised relative to the conditions of continued functioning?",
+      "categories": [
+        "Organisational relationship"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": "Distinguish from Purpose; comparative gain unresolved.",
+      "nonEntailments": [
+        "Orientation does not establish successful persistence.",
+        "Orientation does not guarantee successful persistence.",
+        "Orientation does not require anticipation, representation, or intention.",
+        "A beneficial outcome does not independently establish viability-oriented organisation.",
+        "Viability orientation should not automatically be identified with Purpose."
+      ],
+      "relationshipIds": [
+        "DEP-001",
+        "DEP-003",
+        "DEP-038"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-05"
+      ],
+      "distinctiveResponsibility": "The viability-relative organisation of activity",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Orientation does not guarantee successful persistence.",
+          "explanatoryResponsibility": "The viability-relative organisation of activity"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Orientation does not require anticipation, representation, or intention.",
+          "explanatoryResponsibility": "The viability-relative organisation of activity"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "A beneficial outcome does not independently establish viability-oriented organisation.",
+          "explanatoryResponsibility": "The viability-relative organisation of activity"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Viability orientation should not automatically be identified with Purpose.",
+          "explanatoryResponsibility": "The viability-relative organisation of activity"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "aligned",
+        "scholarly": "not_assessed",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-organised-persistence",
+      "title": "Organised Persistence",
+      "intellectualStatus": "accepted",
+      "slug": "organised-persistence",
+      "navigationKey": "organised-persistence",
+      "formulation": "Continuity of living organisation through change.",
+      "explanatoryQuestion": "What continuity of living organisation is maintained through change?",
+      "categories": [
+        "Contribution or continuity"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Continuity does not imply fixed material identity.",
+        "Persistence does not require fixed material identity.",
+        "Persistence does not require organisational invariance.",
+        "Persistence does not independently establish adaptive improvement.",
+        "Organismic continuity and lineage continuity are not interchangeable."
+      ],
+      "relationshipIds": [
+        "DEP-006",
+        "DEP-010",
+        "DEP-041"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-06"
+      ],
+      "distinctiveResponsibility": "Identification and explanation of the continuity under investigation",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Persistence does not require fixed material identity.",
+          "explanatoryResponsibility": "Identification and explanation of the continuity under investigation"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Persistence does not require organisational invariance.",
+          "explanatoryResponsibility": "Identification and explanation of the continuity under investigation"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Persistence does not independently establish adaptive improvement.",
+          "explanatoryResponsibility": "Identification and explanation of the continuity under investigation"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Organismic continuity and lineage continuity are not interchangeable.",
+          "explanatoryResponsibility": "Identification and explanation of the continuity under investigation"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "aligned",
+        "scholarly": "not_assessed",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-agency",
+      "title": "Agency",
+      "intellectualStatus": "accepted",
+      "slug": "agency",
+      "navigationKey": "agency",
+      "formulation": "Analytic projection concerned with the activity of living systems.",
+      "explanatoryQuestion": "What do living systems do?",
+      "categories": [
+        "Analytic projection"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "An analytic projection is not a biological component.",
+        "Selecting Agency as an explanatory perspective does not establish biological agency in the candidate system.",
+        "Agency is not an independently acting biological constituent or cause.",
+        "The usefulness of activity-centred investigation does not establish additional comparative explanatory gain."
+      ],
+      "relationshipIds": [
+        "DEP-008"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-07"
+      ],
+      "distinctiveResponsibility": "Activity-centred investigation",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Selecting Agency as an explanatory perspective does not establish biological agency in the candidate system.",
+          "explanatoryResponsibility": "Activity-centred investigation"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Agency is not an independently acting biological constituent or cause.",
+          "explanatoryResponsibility": "Activity-centred investigation"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "The usefulness of activity-centred investigation does not establish additional comparative explanatory gain.",
+          "explanatoryResponsibility": "Activity-centred investigation"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "not_assessed",
+        "scholarly": "not_assessed",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-process",
+      "title": "Process",
+      "intellectualStatus": "accepted",
+      "slug": "process",
+      "navigationKey": "process",
+      "formulation": "Analytic projection concerned with how continuity is maintained, reorganised, and transformed despite change.",
+      "explanatoryQuestion": "How is continuity maintained, reorganised, and transformed despite change?",
+      "categories": [
+        "Analytic projection"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Process is not equivalent to temporal scale.",
+        "Process is not equivalent to time or temporal scale.",
+        "Process does not commit APS to process ontology.",
+        "The occurrence of a biological process does not establish its contribution to continuity.",
+        "A processual explanation does not necessarily require additional multiscale analysis."
+      ],
+      "relationshipIds": [
+        "DEP-008"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-08"
+      ],
+      "distinctiveResponsibility": "Dynamic continuity",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Process is not equivalent to time or temporal scale.",
+          "explanatoryResponsibility": "Dynamic continuity"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Process does not commit APS to process ontology.",
+          "explanatoryResponsibility": "Dynamic continuity"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "The occurrence of a biological process does not establish its contribution to continuity.",
+          "explanatoryResponsibility": "Dynamic continuity"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "A processual explanation does not necessarily require additional multiscale analysis.",
+          "explanatoryResponsibility": "Dynamic continuity"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "aligned",
+        "scholarly": "not_assessed",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-scale",
+      "title": "Scale",
+      "intellectualStatus": "accepted",
+      "slug": "scale",
+      "navigationKey": "scale",
+      "formulation": "Analytic projection concerned with the materially realised spatial and temporal extents, and the relations among them, across which persistence is organised.",
+      "explanatoryQuestion": "Across what extents and relations is persistence organised?",
+      "categories": [
+        "Analytic projection"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Scale does not entail hierarchy.",
+        "Scale is not an independently acting cause.",
+        "Differences of extent do not independently establish material dependencies.",
+        "Biological properties cannot automatically be transferred between components, organisms, and wider organisations.",
+        "Wider explanatory extent does not necessarily provide better explanation."
+      ],
+      "relationshipIds": [
+        "DEP-008"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-09"
+      ],
+      "distinctiveResponsibility": "Explanatory extent",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Scale does not entail hierarchy.",
+          "explanatoryResponsibility": "Explanatory extent"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Scale is not an independently acting cause.",
+          "explanatoryResponsibility": "Explanatory extent"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Differences of extent do not independently establish material dependencies.",
+          "explanatoryResponsibility": "Explanatory extent"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Biological properties cannot automatically be transferred between components, organisms, and wider organisations.",
+          "explanatoryResponsibility": "Explanatory extent"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Wider explanatory extent does not necessarily provide better explanation.",
+          "explanatoryResponsibility": "Explanatory extent"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "aligned",
+        "scholarly": "not_assessed",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-constraint",
+      "title": "Constraint",
+      "intellectualStatus": "accepted",
+      "slug": "constraint",
+      "navigationKey": "constraint",
+      "formulation": "A materially realised organisational relation selectively altering possibilities without fully determining outcomes.",
+      "explanatoryQuestion": "How are possibilities of activity selectively altered?",
+      "categories": [
+        "Organisational relationship"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Constraint does not entail closure.",
+        "Complete determination; functional contribution; closure"
+      ],
+      "relationshipIds": [
+        "DEP-004"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-10"
+      ],
+      "distinctiveResponsibility": "Selective alteration of activity possibilities",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Complete determination; functional contribution; closure",
+          "explanatoryResponsibility": "Selective alteration of activity possibilities"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "not_assessed",
+        "scholarly": "not_assessed",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-constraint-closure",
+      "title": "Constraint Closure",
+      "intellectualStatus": "accepted",
+      "slug": "constraint-closure",
+      "navigationKey": "constraint-closure",
+      "formulation": "Relations of mutual dependence through which materially realised constraints, operating through ongoing processes, contribute to maintaining or re-establishing the conditions required for their continued operation.",
+      "explanatoryQuestion": "How do constraints mutually sustain the conditions required for their continued operation?",
+      "categories": [
+        "Organisational relationship"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Closure alone does not establish life or agency.",
+        "Feedback or reciprocal influence does not establish closure; closure alone does not establish life or agency; closure does not entail isolation"
+      ],
+      "relationshipIds": [
+        "DEP-002",
+        "DEP-004",
+        "DEP-005"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-11"
+      ],
+      "distinctiveResponsibility": "Reciprocal maintenance of enabling conditions",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Feedback or reciprocal influence does not establish closure; closure alone does not establish life or agency; closure does not entail isolation",
+          "explanatoryResponsibility": "Reciprocal maintenance of enabling conditions"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "not_assessed",
+        "scholarly": "not_assessed",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-affordance",
+      "title": "Affordance",
+      "intellectualStatus": "accepted",
+      "slug": "affordance",
+      "navigationKey": "affordance",
+      "formulation": "A possibility for action or interaction relative to capacities and circumstances.",
+      "explanatoryQuestion": "What possibilities for action or interaction are available?",
+      "categories": [
+        "Condition or possibility"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Availability does not establish detection or use.",
+        "Availability does not establish detection, utilisation or benefit"
+      ],
+      "relationshipIds": [
+        "DEP-007"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-12"
+      ],
+      "distinctiveResponsibility": "Availability of interaction relative to capacities and circumstances",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Availability does not establish detection, utilisation or benefit",
+          "explanatoryResponsibility": "Availability of interaction relative to capacities and circumstances"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "not_assessed",
+        "scholarly": "not_assessed",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-integration",
+      "title": "Integration",
+      "intellectualStatus": "accepted",
+      "slug": "integration",
+      "navigationKey": "integration",
+      "formulation": "Organised interdependence of differentiated biological components, processes, or traits.",
+      "explanatoryQuestion": "How are differentiated constituents interdependent?",
+      "categories": [
+        "Organisational relationship"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Integration does not establish benefit, self-maintenance, or cognition.",
+        "Integration does not independently establish coordination, closure, benefit, self-maintenance or cognition"
+      ],
+      "relationshipIds": [
+        "DEP-009"
+      ],
+      "propositionIds": [
+        "PROP-002"
+      ],
+      "evidenceIds": [
+        "ER-13"
+      ],
+      "distinctiveResponsibility": "Organised interdependence of differentiated constituents",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Integration does not independently establish coordination, closure, benefit, self-maintenance or cognition",
+          "explanatoryResponsibility": "Organised interdependence of differentiated constituents"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "not_assessed",
+        "scholarly": "not_assessed",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-coordination",
+      "title": "Coordination",
+      "intellectualStatus": "accepted",
+      "slug": "coordination",
+      "navigationKey": "coordination",
+      "formulation": "Organised alignment of activities, processes, or behaviours in relation to one another.",
+      "explanatoryQuestion": "How are activities aligned in relation to one another?",
+      "categories": [
+        "Organisational relationship"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Alignment does not establish successful persistence.",
+        "Coordination does not independently establish interdependence, successful regulation or persistence"
+      ],
+      "relationshipIds": [
+        "DEP-010"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-14"
+      ],
+      "distinctiveResponsibility": "Organised alignment of activities",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Coordination does not independently establish interdependence, successful regulation or persistence",
+          "explanatoryResponsibility": "Organised alignment of activities"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "discrepancy_identified",
+        "scholarly": "revision_required",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-regulation",
+      "title": "Regulation",
+      "intellectualStatus": "accepted",
+      "slug": "regulation",
+      "navigationKey": "regulation",
+      "formulation": "Organised modulation of biological activity relative to relevant internal or external conditions.",
+      "explanatoryQuestion": "How is biological activity modulated relative to conditions?",
+      "categories": [
+        "Organisational activity"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Modulation does not guarantee viability.",
+        "Regulation does not guarantee success or imply coordination; control theory may explain endogenous regulation"
+      ],
+      "relationshipIds": [
+        "DEP-011",
+        "DEP-022"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-15"
+      ],
+      "distinctiveResponsibility": "Organised modulation relative to specified conditions",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Regulation does not guarantee success or imply coordination; control theory may explain endogenous regulation",
+          "explanatoryResponsibility": "Organised modulation relative to specified conditions"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "discrepancy_identified",
+        "scholarly": "revision_required",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-function",
+      "title": "Function",
+      "intellectualStatus": "accepted",
+      "slug": "function",
+      "navigationKey": "function",
+      "formulation": "Viability-relative organisational contribution of a structure, process, or activity.",
+      "explanatoryQuestion": "What organisational contribution does a constituent make?",
+      "categories": [
+        "Contribution or continuity"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Incidental benefit does not independently establish function.",
+        "Functional attribution does not guarantee current performance; incidental benefit is insufficient; organisational function does not exhaust evolutionary accounts"
+      ],
+      "relationshipIds": [
+        "DEP-012"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-16"
+      ],
+      "distinctiveResponsibility": "Warranted attribution of a specified contribution",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Functional attribution does not guarantee current performance; incidental benefit is insufficient; organisational function does not exhaust evolutionary accounts",
+          "explanatoryResponsibility": "Warranted attribution of a specified contribution"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "not_assessed",
+        "scholarly": "not_assessed",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-self-maintenance",
+      "title": "Self-Maintenance",
+      "intellectualStatus": "accepted",
+      "slug": "self-maintenance",
+      "navigationKey": "self-maintenance",
+      "formulation": "Activity contributing to maintenance or re-establishment of the organisation through which it occurs.",
+      "explanatoryQuestion": "How does activity contribute to maintaining its own organisation?",
+      "categories": [
+        "Organisational activity"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Continued functioning does not independently establish self-maintenance.",
+        "Local self-maintaining activity does not guarantee system-wide success; continued functioning alone is insufficient"
+      ],
+      "relationshipIds": [
+        "DEP-009",
+        "DEP-015",
+        "DEP-030"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-17"
+      ],
+      "distinctiveResponsibility": "Contribution to maintaining the organisation enabling activity",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Local self-maintaining activity does not guarantee system-wide success; continued functioning alone is insufficient",
+          "explanatoryResponsibility": "Contribution to maintaining the organisation enabling activity"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "not_assessed",
+        "scholarly": "not_assessed",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-autonomy",
+      "title": "Autonomy",
+      "intellectualStatus": "accepted",
+      "slug": "autonomy",
+      "navigationKey": "autonomy",
+      "formulation": "Capacity to generate, regulate, and maintain organisational conditions of continued viability.",
+      "explanatoryQuestion": "What capacity sustains the conditions of a system’s own organisation?",
+      "categories": [
+        "Organisational capacity"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Autonomy does not entail environmental independence.",
+        "Autonomy does not establish environmental independence, unlimited regulation, cognition or recovery from every perturbation"
+      ],
+      "relationshipIds": [
+        "DEP-015",
+        "DEP-016",
+        "DEP-030"
+      ],
+      "propositionIds": [
+        "PROP-004"
+      ],
+      "evidenceIds": [
+        "ER-18"
+      ],
+      "distinctiveResponsibility": "Capacity to generate and maintain organisational conditions",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Autonomy does not establish environmental independence, unlimited regulation, cognition or recovery from every perturbation",
+          "explanatoryResponsibility": "Capacity to generate and maintain organisational conditions"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "not_assessed",
+        "scholarly": "not_assessed",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-significance",
+      "title": "Significance",
+      "intellectualStatus": "accepted",
+      "slug": "significance",
+      "navigationKey": "significance",
+      "formulation": "Relevance of conditions, events, activities, or possibilities relative to viability.",
+      "explanatoryQuestion": "What matters to a living system?",
+      "categories": [
+        "Condition or possibility"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Significance does not require detection or interpretation.",
+        "Significance does not entail detection, evaluation, meaning, cognition, benefit or valuation."
+      ],
+      "relationshipIds": [
+        "DEP-018",
+        "DEP-019",
+        "DEP-020",
+        "DEP-031",
+        "DEP-032",
+        "DEP-037"
+      ],
+      "propositionIds": [
+        "PROP-001",
+        "PROP-002"
+      ],
+      "evidenceIds": [
+        "ER-19"
+      ],
+      "distinctiveResponsibility": "Specified viability-relative consequences",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Significance does not entail detection, evaluation, meaning, cognition, benefit or valuation.",
+          "explanatoryResponsibility": "Specified viability-relative consequences"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "not_assessed",
+        "scholarly": "not_assessed",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-evaluation",
+      "title": "Evaluation",
+      "intellectualStatus": "accepted",
+      "slug": "evaluation",
+      "navigationKey": "evaluation",
+      "formulation": "Differentiation or assessment relative to relevant criteria or standards.",
+      "explanatoryQuestion": "How are differences differentiated relative to criteria?",
+      "categories": [
+        "Evaluative and normative organisation"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "General evaluation need not be biological.",
+        "Evaluation does not entail consciousness, biological agency, valuation or successful decision-making."
+      ],
+      "relationshipIds": [
+        "DEP-020",
+        "DEP-024"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-20"
+      ],
+      "distinctiveResponsibility": "Differentiation relative to identified criteria",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Evaluation does not entail consciousness, biological agency, valuation or successful decision-making.",
+          "explanatoryResponsibility": "Differentiation relative to identified criteria"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "not_assessed",
+        "scholarly": "not_assessed",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-biological-evaluation",
+      "title": "Biological Evaluation",
+      "intellectualStatus": "accepted",
+      "slug": "biological-evaluation",
+      "navigationKey": "biological-evaluation",
+      "formulation": "Modulation of biological activity according to viability-relevant differences.",
+      "explanatoryQuestion": "How do viability-relevant differences participate in modulation of living activity?",
+      "categories": [
+        "Organisational activity"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Evaluation does not require success, semiosis, or cognition.",
+        "Biological evaluation does not entail regulatory success, semiosis, meaning, cognition, conscious judgement or valuation."
+      ],
+      "relationshipIds": [
+        "DEP-021",
+        "DEP-022"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-21"
+      ],
+      "distinctiveResponsibility": "Participation of viability-relevant differences in modulation",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Biological evaluation does not entail regulatory success, semiosis, meaning, cognition, conscious judgement or valuation.",
+          "explanatoryResponsibility": "Participation of viability-relevant differences in modulation"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "not_assessed",
+        "scholarly": "not_assessed",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-normativity",
+      "title": "Normativity",
+      "intellectualStatus": "accepted",
+      "slug": "normativity",
+      "navigationKey": "normativity",
+      "formulation": "Biological normativity concerns viability-relative asymmetries that provide a material basis for biological standards of success and failure; their status as intrinsic normative standards requires further philosophical justification.",
+      "explanatoryQuestion": "What grounds biological standards of success and failure?",
+      "categories": [
+        "Evaluative and normative organisation"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Material asymmetry does not settle philosophical normative status.",
+        "Normativity does not entail evaluation, cognition, conscious preference, moral obligation or ethical value."
+      ],
+      "relationshipIds": [
+        "DEP-023"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-22"
+      ],
+      "distinctiveResponsibility": "Material asymmetries, identified beneficiary and separate normative justification",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Normativity does not entail evaluation, cognition, conscious preference, moral obligation or ethical value.",
+          "explanatoryResponsibility": "Material asymmetries, identified beneficiary and separate normative justification"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "not_assessed",
+        "scholarly": "not_assessed",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-value",
+      "title": "Value",
+      "intellectualStatus": "accepted",
+      "slug": "value",
+      "navigationKey": "value",
+      "formulation": "Importance, desirability, or normative standing relative to a specified beneficiary, criterion, or standard.",
+      "explanatoryQuestion": "In what respect, and for whom or what, is something valuable?",
+      "categories": [
+        "Evaluative and normative organisation"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Significance does not independently establish value attribution.",
+        "Value does not entail valuation, meaning, evaluation, cognition, conscious preference or moral standing."
+      ],
+      "relationshipIds": [
+        "DEP-024"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-23"
+      ],
+      "distinctiveResponsibility": "Evidence appropriate to specified sense of value; distinguish contribution, preference, valuation and normative justification",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Value does not entail valuation, meaning, evaluation, cognition, conscious preference or moral standing.",
+          "explanatoryResponsibility": "Evidence appropriate to specified sense of value; distinguish contribution, preference, valuation and normative justification"
+        },
+        {
+          "term": "Valuation",
+          "formulation": "Activity through which importance, desirability or preference is differentiated, assigned, expressed or reorganised.",
+          "qualification": null,
+          "explanatoryResponsibility": null
+        },
+        {
+          "term": "Values",
+          "formulation": "Relatively enduring standards, commitments or organised preferences influencing assessment and activity.",
+          "qualification": null,
+          "explanatoryResponsibility": null
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "discrepancy_identified",
+        "scholarly": "revision_required",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-goal",
+      "title": "Goal",
+      "intellectualStatus": "accepted",
+      "slug": "goal",
+      "navigationKey": "goal",
+      "formulation": "A privileged state or trajectory relative to which activity is organised, where specifically biological goal attribution requires viability-related organisational grounding.",
+      "explanatoryQuestion": "Relative to what state or trajectory is activity organised?",
+      "categories": [
+        "Condition or possibility"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Directedness does not require conscious intention.",
+        "Goal-directedness does not entail cognition, intention, representation, biological agency or successful attainment."
+      ],
+      "relationshipIds": [
+        "DEP-025",
+        "DEP-026"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-24"
+      ],
+      "distinctiveResponsibility": "Organised directedness relative to a specified state or trajectory",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Goal-directedness does not entail cognition, intention, representation, biological agency or successful attainment.",
+          "explanatoryResponsibility": "Organised directedness relative to a specified state or trajectory"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "not_assessed",
+        "scholarly": "not_assessed",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-purpose",
+      "title": "Purpose",
+      "intellectualStatus": "accepted",
+      "slug": "purpose",
+      "navigationKey": "purpose",
+      "formulation": "Biological purpose concerns the organisation of activity relative to viability-oriented organised persistence.",
+      "explanatoryQuestion": "How is activity organised relative to living persistence?",
+      "categories": [
+        "Evaluative and normative organisation"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": "Distinguish from Viability Orientation without assuming separate processes; comparative gain unresolved.",
+      "nonEntailments": [
+        "Purpose does not independently establish intention or successful achievement.",
+        "Purpose does not entail successful persistence, represented ends, conscious intention, design or comparative explanatory gain; it is not an additional causal force."
+      ],
+      "relationshipIds": [
+        "DEP-027",
+        "DEP-038"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-25"
+      ],
+      "distinctiveResponsibility": "Material organisation relating activity to persistence; compare established alternatives",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Purpose does not entail successful persistence, represented ends, conscious intention, design or comparative explanatory gain; it is not an additional causal force.",
+          "explanatoryResponsibility": "Material organisation relating activity to persistence; compare established alternatives"
+        },
+        {
+          "term": "Viability Orientation",
+          "formulation": null,
+          "qualification": "Relationship of activity to viability conditions; Purpose concerns organisation relative to living persistence. Independent comparative contribution unresolved.",
+          "explanatoryResponsibility": null
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "discrepancy_identified",
+        "scholarly": "revision_required",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-information",
+      "title": "Information",
+      "intellectualStatus": "accepted",
+      "slug": "information",
+      "navigationKey": "information",
+      "formulation": "Information concerns relationships characterised in terms of statistical dependence, transmission, coding, causal specificity, function, or content, according to the informational concept employed. The biological significance and organisational roles of informational relationships require investigation in relation to the living organisation concerned.",
+      "explanatoryQuestion": "What informational relationship is identified, and what explanatory responsibility does it discharge?",
+      "categories": [
+        "Informational and interpretive organisation"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Information does not independently establish significance, semiosis, meaning, or cognition.",
+        "Information does not independently establish biological significance, evaluation, semiosis, meaning, representation, cognition or life."
+      ],
+      "relationshipIds": [
+        "DEP-033"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-26"
+      ],
+      "distinctiveResponsibility": "What informational relationship is identified, and what explanatory responsibility does it discharge?",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Information does not independently establish biological significance, evaluation, semiosis, meaning, representation, cognition or life.",
+          "explanatoryResponsibility": "What informational relationship is identified, and what explanatory responsibility does it discharge?"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "discrepancy_identified",
+        "scholarly": "revision_required",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-semiosis",
+      "title": "Semiosis",
+      "intellectualStatus": "accepted",
+      "slug": "semiosis",
+      "navigationKey": "semiosis",
+      "formulation": "Semiosis is the organisation through which differences function as signs.",
+      "explanatoryQuestion": "How does a difference function in relation to another condition, object or possibility within organised activity?",
+      "categories": [
+        "Informational and interpretive organisation"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Causal interaction does not independently establish sign use.",
+        "Semiosis does not independently establish symbolic representation, language, conscious cognition or every richer form of interpretation."
+      ],
+      "relationshipIds": [
+        "DEP-014",
+        "DEP-034"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-27"
+      ],
+      "distinctiveResponsibility": "How does a difference function in relation to another condition, object or possibility within organised activity?",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Semiosis does not independently establish symbolic representation, language, conscious cognition or every richer form of interpretation.",
+          "explanatoryResponsibility": "How does a difference function in relation to another condition, object or possibility within organised activity?"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Semiosis and Meaning may be realised by the same organisation; no universal dependency direction or sequence is asserted. Peircean semiosis includes an interpretant.",
+          "explanatoryResponsibility": null
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "not_assessed",
+        "scholarly": "not_assessed",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-meaning",
+      "title": "Meaning",
+      "intellectualStatus": "accepted",
+      "slug": "meaning",
+      "navigationKey": "meaning",
+      "formulation": "Meaning is the interpretive organisation of significance.",
+      "explanatoryQuestion": "How is what matters interpreted within a specified context?",
+      "categories": [
+        "Informational and interpretive organisation"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Something can matter without being meaningful.",
+        "Meaning does not independently establish representation, language, consciousness or the full range of cognitive capacities."
+      ],
+      "relationshipIds": [
+        "DEP-031",
+        "DEP-032",
+        "DEP-033",
+        "DEP-034"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-28"
+      ],
+      "distinctiveResponsibility": "How is what matters interpreted within a specified context?",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Meaning does not independently establish representation, language, consciousness or the full range of cognitive capacities.",
+          "explanatoryResponsibility": "How is what matters interpreted within a specified context?"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Semiosis and Meaning may be realised by the same organisation; no universal dependency direction or sequence is asserted. Peircean semiosis includes an interpretant.",
+          "explanatoryResponsibility": null
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "not_assessed",
+        "scholarly": "not_assessed",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-representation",
+      "title": "Representation",
+      "intellectualStatus": "accepted",
+      "slug": "representation",
+      "navigationKey": "representation",
+      "formulation": "Representation concerns relationships through which a state, structure, process, or other entity functions as standing for, modelling, or carrying content concerning something else. Its attribution requires justification of the relationship and its role within the system concerned.",
+      "explanatoryQuestion": "What establishes that something functions as standing for something else?",
+      "categories": [
+        "Informational and interpretive organisation"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Representation need not concern absent conditions.",
+        "Representation does not independently establish life, biological agency, consciousness or every form of cognition."
+      ],
+      "relationshipIds": [
+        "DEP-035"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-29"
+      ],
+      "distinctiveResponsibility": "What establishes that something functions as standing for something else?",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Representation does not independently establish life, biological agency, consciousness or every form of cognition.",
+          "explanatoryResponsibility": "What establishes that something functions as standing for something else?"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Representation need not concern absent conditions or presuppose biological cognition. Investigator models are not evidence of internal representations.",
+          "explanatoryResponsibility": null
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "discrepancy_identified",
+        "scholarly": "revision_required",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-cognition",
+      "title": "Cognition",
+      "intellectualStatus": "accepted",
+      "slug": "cognition",
+      "navigationKey": "cognition",
+      "formulation": "Cognition is the organisation of biological significance across time.",
+      "explanatoryQuestion": "How is biological significance organised across time?",
+      "categories": [
+        "Informational and interpretive organisation"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": "Definition is not evidence for the positive organisational hypothesis.",
+      "nonEntailments": [
+        "Temporal organisation and integration alone do not establish cognition.",
+        "Temporal organisation, integration, biological significance, learning and behavioural complexity do not individually establish cognition."
+      ],
+      "relationshipIds": [
+        "DEP-017",
+        "DEP-025",
+        "DEP-035",
+        "DEP-037"
+      ],
+      "propositionIds": [
+        "PROP-001",
+        "PROP-002",
+        "PROP-003"
+      ],
+      "evidenceIds": [
+        "ER-30"
+      ],
+      "distinctiveResponsibility": "How is biological significance organised across time?",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Temporal organisation, integration, biological significance, learning and behavioural complexity do not individually establish cognition.",
+          "explanatoryResponsibility": "How is biological significance organised across time?"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "not_assessed",
+        "scholarly": "not_assessed",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-intelligence",
+      "title": "Intelligence",
+      "intellectualStatus": "accepted",
+      "slug": "intelligence",
+      "navigationKey": "intelligence",
+      "formulation": "Intelligence concerns capacities for flexible problem-solving, learning, planning, or other forms of context-sensitive organisation of activity. The attribution of intelligence requires specification of the capacities concerned and the evidence supporting their presence, independently of whether the system is biologically alive.",
+      "explanatoryQuestion": "What capacities enable flexible problem-solving or other specified forms of intelligent performance?",
+      "categories": [
+        "Organisational capacity"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Intelligence does not establish life or self-maintenance.",
+        "Intelligence does not independently establish life, biological agency, constraint closure, consciousness or biological cognition in the APS sense."
+      ],
+      "relationshipIds": [
+        "DEP-036"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-31"
+      ],
+      "distinctiveResponsibility": "What capacities enable flexible problem-solving or other specified forms of intelligent performance?",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Intelligence does not independently establish life, biological agency, constraint closure, consciousness or biological cognition in the APS sense.",
+          "explanatoryResponsibility": "What capacities enable flexible problem-solving or other specified forms of intelligent performance?"
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "discrepancy_identified",
+        "scholarly": "revision_required",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-temporal-organisation",
+      "title": "Temporal Organisation",
+      "intellectualStatus": "accepted",
+      "slug": "temporal-organisation",
+      "navigationKey": "temporal-organisation",
+      "formulation": "The materially realised temporal relationships among biological activities, processes, and organisational conditions.",
+      "explanatoryQuestion": "How are biological activities and processes related across time?",
+      "categories": [
+        "Organisational relationship"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Temporal organisation does not establish successful coordination or persistence.",
+        "Temporal organisation does not independently establish successful coordination, persistence, adaptation or cognition."
+      ],
+      "relationshipIds": [
+        "DEP-017",
+        "DEP-037"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-32"
+      ],
+      "distinctiveResponsibility": "How are biological activities and processes related across time?",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Temporal organisation does not independently establish successful coordination, persistence, adaptation or cognition.",
+          "explanatoryResponsibility": "How are biological activities and processes related across time?"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Time concerns duration, succession and measurement; Temporality concerns temporal character; Temporal Organisation concerns materially realised temporal relationships.",
+          "explanatoryResponsibility": null
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "discrepancy_identified",
+        "scholarly": "revision_required",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-development",
+      "title": "Development",
+      "intellectualStatus": "accepted",
+      "slug": "development",
+      "navigationKey": "development",
+      "formulation": "The temporally extended generation, differentiation, and transformation of biological organisation.",
+      "explanatoryQuestion": "How is biological organisation generated and transformed during a developmental history?",
+      "categories": [
+        "Temporal or historical transformation"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Development does not establish improved viability.",
+        "Development does not independently establish successful persistence, improved viability, adaptation or evolutionary change."
+      ],
+      "relationshipIds": [
+        "DEP-028"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-33"
+      ],
+      "distinctiveResponsibility": "How is biological organisation generated and transformed during a developmental history?",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Development does not independently establish successful persistence, improved viability, adaptation or evolutionary change.",
+          "explanatoryResponsibility": "How is biological organisation generated and transformed during a developmental history?"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Generation and transformation may include developmental failure, arrest and loss of capacities.",
+          "explanatoryResponsibility": null
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "not_assessed",
+        "scholarly": "not_assessed",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-adaptation",
+      "title": "Adaptation",
+      "intellectualStatus": "accepted",
+      "slug": "adaptation",
+      "navigationKey": "adaptation",
+      "formulation": "Organismic adaptation concerns organisational change that contributes to maintaining or re-establishing viability under changing conditions.",
+      "explanatoryQuestion": "How does organisational change contribute to viability under changing conditions?",
+      "categories": [
+        "Temporal or historical transformation"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Responsiveness does not establish adaptation; organismic adaptation does not entail evolutionary adaptation.",
+        "Responsiveness does not establish adaptation; organismic adaptation does not entail evolutionary adaptation, optimisation, semiosis or cognition."
+      ],
+      "relationshipIds": [
+        "DEP-013",
+        "DEP-014",
+        "DEP-039"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-34"
+      ],
+      "distinctiveResponsibility": "How does organisational change contribute to viability under changing conditions?",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Responsiveness does not establish adaptation; organismic adaptation does not entail evolutionary adaptation, optimisation, semiosis or cognition.",
+          "explanatoryResponsibility": "How does organisational change contribute to viability under changing conditions?"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Distinguish organismic and evolutionary adaptation; adaptive response alone does not establish adaptive contribution. Contribution may be limited despite deterioration elsewhere.",
+          "explanatoryResponsibility": null
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "discrepancy_identified",
+        "scholarly": "revision_required",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-resilience",
+      "title": "Resilience",
+      "intellectualStatus": "accepted",
+      "slug": "resilience",
+      "navigationKey": "resilience",
+      "formulation": "The capacity to sustain or re-establish specified biological continuity under perturbation.",
+      "explanatoryQuestion": "What capacities sustain or restore continuity under perturbation?",
+      "categories": [
+        "Organisational capacity"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Recovery does not establish restoration of previous organisation or endogenous maintenance of recovery capacities.",
+        "Resilience does not independently establish restoration of previous organisation, autonomous recovery, adaptation or immunity to subsequent perturbation."
+      ],
+      "relationshipIds": [
+        "DEP-013",
+        "DEP-040"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-35"
+      ],
+      "distinctiveResponsibility": "What capacities sustain or restore continuity under perturbation?",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Resilience does not independently establish restoration of previous organisation, autonomous recovery, adaptation or immunity to subsequent perturbation.",
+          "explanatoryResponsibility": "What capacities sustain or restore continuity under perturbation?"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Distinguish resistance, compensation, recovery and reorganisation; specify continuity and distinguish external support from endogenous recovery capacities.",
+          "explanatoryResponsibility": null
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "not_assessed",
+        "scholarly": "not_assessed",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    },
+    {
+      "id": "aps-concept-evolution",
+      "title": "Evolution",
+      "intellectualStatus": "accepted",
+      "slug": "evolution",
+      "navigationKey": "evolution",
+      "formulation": "Evolution concerns heritable biological change across generations. APS investigates how such change relates to the historical continuity and transformation of living organisation.",
+      "explanatoryQuestion": "How does heritable biological organisation change across generations?",
+      "categories": [
+        "Temporal or historical transformation"
+      ],
+      "categoryQualification": "Primary explanatory grouping, not exhaustive ontology, hierarchy or necessary sequence.",
+      "scopeQualification": null,
+      "nonEntailments": [
+        "Evolution does not establish adaptive improvement or enhanced viability.",
+        "Evolution does not independently establish adaptation, optimisation, increased complexity, improved viability or indefinite lineage persistence."
+      ],
+      "relationshipIds": [
+        "DEP-029",
+        "DEP-039",
+        "DEP-041"
+      ],
+      "propositionIds": [],
+      "evidenceIds": [
+        "ER-36"
+      ],
+      "distinctiveResponsibility": "How does heritable biological organisation change across generations?",
+      "distinctions": [
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Evolution does not independently establish adaptation, optimisation, increased complexity, improved viability or indefinite lineage persistence.",
+          "explanatoryResponsibility": "How does heritable biological organisation change across generations?"
+        },
+        {
+          "term": null,
+          "formulation": null,
+          "qualification": "Distinguish organismic persistence and lineage continuity; accommodate neutral, deleterious and non-adaptive change.",
+          "explanatoryResponsibility": null
+        }
+      ],
+      "assessment": {
+        "canonical_reconciliation": "discrepancy_identified",
+        "scholarly": "revision_required",
+        "bibliographic": "not_assessed",
+        "empirical": "not_assessed",
+        "diagnostic": "not_assessed",
+        "comparative": "not_assessed"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "DEP-001",
+      "title": "Life — Viability Orientation",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-life",
+        "aps-concept-viability-orientation"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-01",
+        "ER-05"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "candidate_dependency",
+      "relationshipType": "definitional",
+      "proposition": "Viability orientation forms part of the APS characterisation of life.",
+      "scope": "APS characterisation of life",
+      "qualification": "Part of the APS characterisation of life",
+      "necessityStatus": "definitional_within_APS",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-002",
+      "title": "Life — Constraint Closure",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-life",
+        "aps-concept-constraint-closure"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-01",
+        "ER-11"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "candidate_dependency",
+      "relationshipType": "definitional",
+      "proposition": "Constraint closure forms part of the APS characterisation of life.",
+      "scope": "APS characterisation of life",
+      "qualification": "Closure alone does not establish life",
+      "necessityStatus": "definitional_within_APS",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-003",
+      "title": "Biological Agency — Viability Orientation",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-biological-agency",
+        "aps-concept-viability-orientation"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-03",
+        "ER-05"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "candidate_dependency",
+      "relationshipType": "definitional",
+      "proposition": "Viability orientation qualifies the organisational activity identified as biological agency.",
+      "scope": "APS characterisation of biological agency",
+      "qualification": "Orientation does not guarantee effectiveness",
+      "necessityStatus": "definitional_within_APS",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-004",
+      "title": "Constraint Closure — Constraint",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-constraint",
+        "aps-concept-constraint-closure"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-10",
+        "ER-11"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "candidate_dependency",
+      "relationshipType": "constitutive",
+      "proposition": "Constraint closure involves materially realised constraints.",
+      "scope": "APS organisational account; target-specific where empirical",
+      "qualification": "Reciprocal dependence must be materially established",
+      "necessityStatus": "scope_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-005",
+      "title": "Constraint Closure — Ongoing Processes",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-constraint-closure"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-11"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "candidate_dependency",
+      "relationshipType": "constitutive",
+      "proposition": "Constraint closure is realised through ongoing processes.",
+      "scope": "APS organisational account; target-specific where empirical",
+      "qualification": "Formal circularity is insufficient",
+      "necessityStatus": "scope_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-006",
+      "title": "Biological Agency — Organised Persistence",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-biological-agency",
+        "aps-concept-organised-persistence"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-03",
+        "ER-06"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "candidate_dependency",
+      "relationshipType": "causal",
+      "proposition": "Biological agency can contribute causally to maintaining or re-establishing organised persistence.",
+      "scope": "Conditional contribution; actual causal contribution requires evidence",
+      "qualification": "Actual contribution requires evidence",
+      "necessityStatus": "conditional",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-007",
+      "title": "Affordance — Capacities and Circumstances",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-affordance"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-12"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "candidate_dependency",
+      "relationshipType": "definitional",
+      "proposition": "Affordances depend on the capacities and circumstances of the system concerned.",
+      "scope": "APS organisational account; target-specific where empirical",
+      "qualification": "Possibility does not establish actualisation",
+      "necessityStatus": "scope_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-008",
+      "title": "Agency, Process, Scale — Living Organisation",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-agency",
+        "aps-concept-process",
+        "aps-concept-scale",
+        "aps-concept-biological-organisation"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-02",
+        "ER-07",
+        "ER-08",
+        "ER-09"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "candidate_dependency",
+      "relationshipType": "explanatory",
+      "proposition": "Agency, Process, and Scale provide complementary, target-sensitive analytic perspectives on living organisation.",
+      "scope": "Analytic perspectives, not biological causation",
+      "qualification": "Complementary analytic projections",
+      "necessityStatus": "not_assessed",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-009",
+      "title": "Integration → Self-Maintenance",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-integration",
+        "aps-concept-self-maintenance"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-13",
+        "ER-17"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "candidate_dependency",
+      "relationshipType": "enabling_or_causal",
+      "proposition": "Integration can enable or contribute to self-maintenance.",
+      "scope": "APS organisational account; target-specific where empirical",
+      "qualification": "Interdependence alone is insufficient",
+      "necessityStatus": "conditional_or_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-010",
+      "title": "Coordination → Persistence",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-coordination",
+        "aps-concept-organised-persistence"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-06",
+        "ER-14"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "candidate_dependency",
+      "relationshipType": "causal",
+      "proposition": "Coordination can contribute to organised persistence.",
+      "scope": "APS organisational account; target-specific where empirical",
+      "qualification": "Alignment can have detrimental consequences",
+      "necessityStatus": "conditional_or_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-011",
+      "title": "Regulation → Viability",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-viability",
+        "aps-concept-regulation"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-04",
+        "ER-15"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "candidate_dependency",
+      "relationshipType": "causal",
+      "proposition": "Regulation can contribute to maintaining or re-establishing viability conditions.",
+      "scope": "APS organisational account; target-specific where empirical",
+      "qualification": "Regulatory activity can fail",
+      "necessityStatus": "conditional_or_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-012",
+      "title": "Function → Viability",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-viability",
+        "aps-concept-function"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-04",
+        "ER-16"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "candidate_dependency",
+      "relationshipType": "definitional",
+      "proposition": "Within the APS organisational account, functional attribution concerns a specified viability-relative contribution.",
+      "scope": "APS organisational account; target-specific where empirical",
+      "qualification": "Attribution and successful performance remain distinct",
+      "necessityStatus": "scope_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-013",
+      "title": "Adaptation → Resilience",
+      "intellectualStatus": "proposed",
+      "conceptIds": [
+        "aps-concept-adaptation",
+        "aps-concept-resilience"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-34",
+        "ER-35"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "candidate_dependency",
+      "relationshipType": "enabling_or_causal",
+      "proposition": "Organismic adaptation can contribute to resilience under specified conditions.",
+      "scope": "Organismic adaptation; specified perturbation and continuity criterion",
+      "qualification": "Not a universal requirement",
+      "necessityStatus": "conditional",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-014",
+      "title": "Adaptation → Semiosis",
+      "intellectualStatus": "proposed",
+      "conceptIds": [
+        "aps-concept-semiosis",
+        "aps-concept-adaptation"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-27",
+        "ER-34"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "candidate_dependency",
+      "relationshipType": "unresolved",
+      "proposition": "Whether a particular adaptive process involves semiosis requires independent investigation.",
+      "scope": "Case-specific adaptive processes",
+      "qualification": "Sign-mediated organisation requires independent evidence",
+      "necessityStatus": "unresolved",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-015",
+      "title": "Self-Maintenance → Autonomy",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-self-maintenance",
+        "aps-concept-autonomy"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-17",
+        "ER-18"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "candidate_dependency",
+      "relationshipType": "constitutive",
+      "proposition": "Self-maintaining activity participates in the realisation of autonomous organisational capacity.",
+      "scope": "APS organisational account; target-specific where empirical",
+      "qualification": "Scope and organisational conditions require specification",
+      "necessityStatus": "conditional_or_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-016",
+      "title": "Autonomy → Environmental Independence",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-autonomy"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-18"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "non_entailment",
+      "relationshipType": "non_entailment",
+      "proposition": "Autonomy does not entail environmental independence.",
+      "scope": "APS organisational account; target-specific where empirical",
+      "qualification": "Autonomous systems remain environmentally dependent",
+      "necessityStatus": "scope_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-017",
+      "title": "Temporal Organisation → Cognition",
+      "intellectualStatus": "proposed",
+      "conceptIds": [
+        "aps-concept-cognition",
+        "aps-concept-temporal-organisation"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-30",
+        "ER-32"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "non_entailment",
+      "relationshipType": "non_entailment",
+      "proposition": "Temporal organisation does not independently establish cognition.",
+      "scope": "Biological cognition",
+      "qualification": "Temporal organisation alone does not establish cognition",
+      "necessityStatus": "scope_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-018",
+      "title": "Significance → Viability",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-viability",
+        "aps-concept-significance"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-04",
+        "ER-19"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "candidate_dependency",
+      "relationshipType": "definitional",
+      "proposition": "Biological significance concerns relevance relative to viability.",
+      "scope": "Scope-qualified APS account; no additional causal claim",
+      "qualification": "Significance is system-relative",
+      "necessityStatus": "scope_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-019",
+      "title": "Significance → Detection",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-significance"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-19"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "non_entailment",
+      "relationshipType": "non_entailment",
+      "proposition": "Biological significance does not entail detection.",
+      "scope": "Scope-qualified APS account; no additional causal claim",
+      "qualification": "What matters need not be detected",
+      "necessityStatus": "scope_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-020",
+      "title": "Significance → Evaluation",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-significance",
+        "aps-concept-evaluation"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-19",
+        "ER-20"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "non_entailment",
+      "relationshipType": "non_entailment",
+      "proposition": "Biological significance does not entail evaluation.",
+      "scope": "Scope-qualified APS account; no additional causal claim",
+      "qualification": "Relevance does not establish modulation",
+      "necessityStatus": "scope_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-021",
+      "title": "Biological Evaluation → Viability-relevant differences",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-biological-evaluation",
+        "aps-concept-viability"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-04",
+        "ER-21"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "candidate_dependency",
+      "relationshipType": "definitional",
+      "proposition": "Biological Evaluation involves modulation according to viability-relevant differences.",
+      "scope": "Scope-qualified APS account; no additional causal claim",
+      "qualification": "Material realisation requires evidence",
+      "necessityStatus": "scope_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-022",
+      "title": "Biological Evaluation → Successful regulation",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-biological-evaluation",
+        "aps-concept-regulation"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-15",
+        "ER-21"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "non_entailment",
+      "relationshipType": "non_entailment",
+      "proposition": "Biological Evaluation does not entail successful regulation.",
+      "scope": "Scope-qualified APS account; no additional causal claim",
+      "qualification": "Evaluation may be ineffective",
+      "necessityStatus": "scope_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-023",
+      "title": "Material asymmetry → Intrinsic normativity",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-normativity"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-22"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "candidate_dependency",
+      "relationshipType": "philosophical_justification_required",
+      "proposition": "Material viability-relative asymmetries provide a basis for investigating intrinsic normativity but do not establish it independently.",
+      "scope": "Scope-qualified APS account; no additional causal claim",
+      "qualification": "Not a sufficient inference",
+      "necessityStatus": "unresolved",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-024",
+      "title": "Evaluation → Value",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-evaluation",
+        "aps-concept-value"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-20",
+        "ER-23"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "candidate_dependency",
+      "relationshipType": "scope_dependent",
+      "proposition": "Whether evaluation is required depends upon the particular sense of value or valuation under investigation.",
+      "scope": "Scope-qualified APS account; no additional causal claim",
+      "qualification": "Scope and mechanisms require assessment",
+      "necessityStatus": "unresolved",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-025",
+      "title": "Goal-directedness → Cognition",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-goal",
+        "aps-concept-cognition"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-24",
+        "ER-30"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "non_entailment",
+      "relationshipType": "non_entailment",
+      "proposition": "Goal-directedness does not entail cognition.",
+      "scope": "Scope-qualified APS account; no additional causal claim",
+      "qualification": "Cognitive attribution requires additional evidence",
+      "necessityStatus": "scope_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-026",
+      "title": "Goal-directedness → Conscious intention",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-goal"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-24"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "non_entailment",
+      "relationshipType": "non_entailment",
+      "proposition": "Goal-directedness does not entail conscious intention.",
+      "scope": "Scope-qualified APS account; no additional causal claim",
+      "qualification": "Intention is not a universal requirement",
+      "necessityStatus": "scope_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-027",
+      "title": "Biological Agency → Purpose",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-biological-agency",
+        "aps-concept-purpose"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-03",
+        "ER-25"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "candidate_dependency",
+      "relationshipType": "conceptual",
+      "proposition": "Biological Agency and Purpose identify distinguishable explanatory concerns within viability-oriented activity.",
+      "scope": "Scope-qualified APS account; no additional causal claim",
+      "qualification": "Distinctive explanatory responsibility unresolved",
+      "necessityStatus": "scope_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-028",
+      "title": "Development → improved viability",
+      "intellectualStatus": "proposed",
+      "conceptIds": [
+        "aps-concept-viability",
+        "aps-concept-development"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-04",
+        "ER-33"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "non_entailment",
+      "relationshipType": "non_entailment",
+      "proposition": "Development does not entail improved viability.",
+      "scope": "Developmental transformation",
+      "qualification": null,
+      "necessityStatus": "scope_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-029",
+      "title": "Evolution → adaptive improvement",
+      "intellectualStatus": "proposed",
+      "conceptIds": [
+        "aps-concept-evolution"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-36"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "non_entailment",
+      "relationshipType": "non_entailment",
+      "proposition": "Evolution does not entail adaptive improvement.",
+      "scope": "Heritable change across generations",
+      "qualification": null,
+      "necessityStatus": "scope_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-030",
+      "title": "Viability and endogenous maintenance",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-viability",
+        "aps-concept-self-maintenance",
+        "aps-concept-autonomy"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-04",
+        "ER-17",
+        "ER-18"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "non_entailment",
+      "relationshipType": "non_entailment",
+      "proposition": "Viability does not independently establish endogenous maintenance of the organisation sustaining viability.",
+      "scope": "APS conceptual account; Viability and endogenous maintenance",
+      "qualification": "Scope-qualified; no additional causal inference.",
+      "necessityStatus": "scope_qualified",
+      "propositionIds": [
+        "PROP-004"
+      ]
+    },
+    {
+      "id": "DEP-031",
+      "title": "Significance and meaning",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-significance",
+        "aps-concept-meaning"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-19",
+        "ER-28"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "non_entailment",
+      "relationshipType": "non_entailment",
+      "proposition": "Biological significance does not independently establish meaning.",
+      "scope": "APS conceptual account; Significance and meaning",
+      "qualification": "Scope-qualified; no additional causal inference.",
+      "necessityStatus": "scope_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-032",
+      "title": "Meaning and significance",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-meaning",
+        "aps-concept-significance"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-19",
+        "ER-28"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "candidate_dependency",
+      "relationshipType": "definitional",
+      "proposition": "Meaning concerns the interpretation of significance within a specified context.",
+      "scope": "APS conceptual account; Meaning and significance",
+      "qualification": "Scope-qualified; no additional causal inference.",
+      "necessityStatus": "definitional_within_APS",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-033",
+      "title": "Information and meaning",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-information",
+        "aps-concept-meaning"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-26",
+        "ER-28"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "non_entailment",
+      "relationshipType": "non_entailment",
+      "proposition": "Informational relationships do not independently establish meaning.",
+      "scope": "APS conceptual account; Information and meaning",
+      "qualification": "Scope-qualified; no additional causal inference.",
+      "necessityStatus": "scope_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-034",
+      "title": "Semiosis and meaning",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-semiosis",
+        "aps-concept-meaning"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-27",
+        "ER-28"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "candidate_dependency",
+      "relationshipType": "conceptual",
+      "proposition": "Semiosis and meaning identify distinguishable explanatory concerns that may be realised through the same organisation.",
+      "scope": "APS conceptual account; Semiosis and meaning",
+      "qualification": "Scope-qualified; no additional causal inference.",
+      "necessityStatus": "scope_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-035",
+      "title": "Cognition and representation",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-cognition",
+        "aps-concept-representation"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-29",
+        "ER-30"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "non_entailment",
+      "relationshipType": "non_entailment",
+      "proposition": "Cognition does not independently establish representation.",
+      "scope": "APS conceptual account; Cognition and representation",
+      "qualification": "Scope-qualified; no additional causal inference.",
+      "necessityStatus": "scope_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-036",
+      "title": "Intelligence and biological agency",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-intelligence",
+        "aps-concept-biological-agency"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-03",
+        "ER-31"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "non_entailment",
+      "relationshipType": "non_entailment",
+      "proposition": "Intelligence does not independently establish biological agency.",
+      "scope": "APS conceptual account; Intelligence and biological agency",
+      "qualification": "Scope-qualified; no additional causal inference.",
+      "necessityStatus": "scope_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-037",
+      "title": "Cognition and significance",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-cognition",
+        "aps-concept-significance",
+        "aps-concept-temporal-organisation"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-19",
+        "ER-30",
+        "ER-32"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "candidate_dependency",
+      "relationshipType": "definitional",
+      "proposition": "Cognition concerns the organisation of biological significance across time.",
+      "scope": "APS conceptual account; Cognition and significance",
+      "qualification": "Scope-qualified; no additional causal inference.",
+      "necessityStatus": "definitional_within_APS",
+      "propositionIds": [
+        "PROP-001"
+      ]
+    },
+    {
+      "id": "DEP-038",
+      "title": "Viability Orientation and Purpose",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-viability-orientation",
+        "aps-concept-purpose"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-05",
+        "ER-25"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "candidate_dependency",
+      "relationshipType": "conceptual",
+      "proposition": "Viability Orientation and Purpose identify distinguishable explanatory concerns without necessarily identifying separate processes.",
+      "scope": "APS conceptual account; Viability Orientation and Purpose",
+      "qualification": "Scope-qualified; no additional causal inference.",
+      "necessityStatus": "scope_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-039",
+      "title": "Organismic and evolutionary adaptation",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-adaptation",
+        "aps-concept-evolution"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-34",
+        "ER-36"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "non_entailment",
+      "relationshipType": "non_entailment",
+      "proposition": "Organismic adaptation does not independently establish evolutionary adaptation.",
+      "scope": "APS conceptual account; Organismic and evolutionary adaptation",
+      "qualification": "Scope-qualified; no additional causal inference.",
+      "necessityStatus": "scope_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-040",
+      "title": "Recovery and organisational restoration",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-resilience",
+        "aps-concept-biological-organisation"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-02",
+        "ER-35"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "non_entailment",
+      "relationshipType": "non_entailment",
+      "proposition": "Recovery of a measured state does not independently establish restoration of the organisation sustaining that state.",
+      "scope": "APS conceptual account; Recovery and organisational restoration",
+      "qualification": "Scope-qualified; no additional causal inference.",
+      "necessityStatus": "scope_qualified",
+      "propositionIds": []
+    },
+    {
+      "id": "DEP-041",
+      "title": "Organismic and lineage continuity",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-organised-persistence",
+        "aps-concept-evolution"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-06",
+        "ER-36"
+      ],
+      "supportingEvidenceIds": [],
+      "relationshipClass": "candidate_dependency",
+      "relationshipType": "conceptual",
+      "proposition": "Organismic persistence and lineage continuity identify distinguishable forms of biological continuity.",
+      "scope": "APS conceptual account; Organismic and lineage continuity",
+      "qualification": "Scope-qualified; no additional causal inference.",
+      "necessityStatus": "scope_qualified",
+      "propositionIds": []
+    }
+  ],
+  "propositions": [
+    {
+      "id": "PROP-001",
+      "title": "Cognition definition",
+      "intellectualStatus": "proposed",
+      "conceptIds": [
+        "aps-concept-significance",
+        "aps-concept-cognition"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-19",
+        "ER-30"
+      ],
+      "supportingEvidenceIds": [],
+      "statement": "Cognition is the organisation of biological significance across time.",
+      "claimType": "conceptual_formulation",
+      "scope": null,
+      "qualifications": [],
+      "assessmentCriteria": [],
+      "potentialCounterevidence": [],
+      "scientificStatus": "not_assessed",
+      "relationshipIds": [
+        "DEP-037"
+      ]
+    },
+    {
+      "id": "PROP-002",
+      "title": "Provisional hypothesis",
+      "intellectualStatus": "proposed",
+      "conceptIds": [
+        "aps-concept-integration",
+        "aps-concept-significance",
+        "aps-concept-cognition"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-13",
+        "ER-19",
+        "ER-30"
+      ],
+      "supportingEvidenceIds": [],
+      "statement": "Biological cognition involves the integration and context-sensitive reorganisation of biological significance across time, through which retained, present, and possible conditions jointly influence the organisation of activity.",
+      "claimType": "empirical_hypothesis",
+      "scope": null,
+      "qualifications": [],
+      "assessmentCriteria": [],
+      "potentialCounterevidence": [],
+      "scientificStatus": "not_assessed",
+      "relationshipIds": []
+    },
+    {
+      "id": "PROP-003",
+      "title": "An adequate mechanistic account",
+      "intellectualStatus": "proposed",
+      "conceptIds": [
+        "aps-concept-cognition"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-30"
+      ],
+      "supportingEvidenceIds": [],
+      "statement": "An adequate mechanistic account does not exclude cognition; an inadequate non-cognitive account does not establish it.",
+      "claimType": "methodological_proposal",
+      "scope": null,
+      "qualifications": [],
+      "assessmentCriteria": [],
+      "potentialCounterevidence": [],
+      "scientificStatus": "not_assessed",
+      "relationshipIds": []
+    },
+    {
+      "id": "PROP-004",
+      "title": "Viability investigation",
+      "intellectualStatus": "proposed",
+      "conceptIds": [
+        "aps-concept-viability",
+        "aps-concept-autonomy"
+      ],
+      "evidentialResponsibilityIds": [
+        "ER-04",
+        "ER-18"
+      ],
+      "supportingEvidenceIds": [],
+      "statement": "Distinguish remaining viable from maintaining the organisation through which continued viability remains possible. Test reciprocal maintenance dependencies; existing viability theory, control theory and autonomy theory may already suffice.",
+      "claimType": "open_question",
+      "scope": null,
+      "qualifications": [],
+      "assessmentCriteria": [],
+      "potentialCounterevidence": [],
+      "scientificStatus": "not_assessed",
+      "relationshipIds": [
+        "DEP-030"
+      ]
+    }
+  ],
+  "evidentialResponsibilities": [
+    {
+      "id": "ER-01",
+      "title": "Life — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-life"
+      ],
+      "target": "Viability-oriented activity and mutually maintained constraints",
+      "candidateMethods": "Material dependencies, maintenance activities and disruption responses",
+      "requiredEvidence": "Viability-oriented organisation and reciprocal maintenance dependencies",
+      "insufficientEvidenceAlone": "Metabolism, responsiveness, or survival",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-02",
+      "title": "Biological Organisation — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-biological-organisation"
+      ],
+      "target": "Material relationships participating in maintenance",
+      "candidateMethods": "Structural, metabolic, regulatory and developmental dependency mapping",
+      "requiredEvidence": "Material relationships supporting maintenance or recovery",
+      "insufficientEvidenceAlone": "Structural complexity or correlation",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-03",
+      "title": "Biological Agency — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-biological-agency"
+      ],
+      "target": "Activity relative to own conditions of functioning",
+      "candidateMethods": "Perturb conditions and investigate endogenous modulation",
+      "requiredEvidence": "Organisation of activity relative to the candidate system’s own viability",
+      "insufficientEvidenceAlone": "Movement, responsiveness, or contribution to another system",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-04",
+      "title": "Viability — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-viability"
+      ],
+      "target": "Conditions compatible with functioning or recoverability",
+      "candidateMethods": "Viability regions, functional limits, recovery trajectories",
+      "requiredEvidence": "Conditions compatible with continued functioning or recovery",
+      "insufficientEvidenceAlone": "Continued existence over a short interval",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-05",
+      "title": "Viability Orientation — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-viability-orientation"
+      ],
+      "target": "Relationship between activity and viability-relevant conditions",
+      "candidateMethods": "Compare activity across conditions differing in viability consequences",
+      "requiredEvidence": "Relationship between organisation of activity and viability-relevant conditions",
+      "insufficientEvidenceAlone": "An incidentally beneficial outcome",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-06",
+      "title": "Organised Persistence — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-organised-persistence"
+      ],
+      "target": "Continuity of specified relationships through change",
+      "candidateMethods": "Longitudinal identity, turnover and transformation",
+      "requiredEvidence": "Continuity of specified organisational relationships through change",
+      "insufficientEvidenceAlone": "Material similarity or chronological endurance",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-07",
+      "title": "Agency — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-agency"
+      ],
+      "target": "Usefulness of activity-centred investigation",
+      "candidateMethods": "Compare with alternative explanatory accounts",
+      "requiredEvidence": "Establish the usefulness of activity-centred investigation for a specified explanatory target",
+      "insufficientEvidenceAlone": "Describing an activity using agency terminology",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-08",
+      "title": "Process — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-process"
+      ],
+      "target": "Usefulness of continuity and transformation investigation",
+      "candidateMethods": "Compare temporally explicit models",
+      "requiredEvidence": "Establish whether explicit attention to continuity and transformation improves explanation",
+      "insufficientEvidenceAlone": "Identifying temporal change or redescribing an established process",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-09",
+      "title": "Scale — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-scale"
+      ],
+      "target": "Relevance of extents and relationships",
+      "candidateMethods": "Compare single-scale and multiscale accounts",
+      "requiredEvidence": "Establish which extents and material relationships are explanatorily relevant",
+      "insufficientEvidenceAlone": "Identifying multiple scales or widening the investigation",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-10",
+      "title": "Constraint — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-constraint"
+      ],
+      "target": "Selective alteration of possibilities by material relation",
+      "candidateMethods": "Manipulate constraint and measure trajectories",
+      "requiredEvidence": "Selective alteration of activity possibilities",
+      "insufficientEvidenceAlone": "Association or co-occurrence",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-11",
+      "title": "Constraint Closure — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-constraint-closure"
+      ],
+      "target": "Mutual maintenance dependencies among constraints",
+      "candidateMethods": "Dependency networks and selective perturbation",
+      "requiredEvidence": "Reciprocal maintenance of enabling conditions",
+      "insufficientEvidenceAlone": "Feedback or reciprocal influence",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-12",
+      "title": "Affordance — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-affordance"
+      ],
+      "target": "Available interaction relative to capacities and circumstances",
+      "candidateMethods": "Manipulate opportunities and capacities",
+      "requiredEvidence": "Availability of interaction relative to capacities and circumstances",
+      "insufficientEvidenceAlone": "Observed interaction alone",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-13",
+      "title": "Integration — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-integration"
+      ],
+      "target": "Organised interdependence of differentiated constituents",
+      "candidateMethods": "Selective disruption, dependency and compensation analysis",
+      "requiredEvidence": "Organised interdependence of differentiated constituents",
+      "insufficientEvidenceAlone": "Proximity or simultaneous activity",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-14",
+      "title": "Coordination — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-coordination"
+      ],
+      "target": "Organised alignment among activities",
+      "candidateMethods": "Timing, phase, coupling and context-dependent alignment",
+      "requiredEvidence": "Organised alignment of activities",
+      "insufficientEvidenceAlone": "Coincidental synchrony",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-15",
+      "title": "Regulation — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-regulation"
+      ],
+      "target": "Modulation relative to conditions",
+      "candidateMethods": "Input–response analysis, feedback perturbation, mechanisms",
+      "requiredEvidence": "Organised modulation relative to specified conditions",
+      "insufficientEvidenceAlone": "Any causal response",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-16",
+      "title": "Function — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-function"
+      ],
+      "target": "Specified contribution rather than incidental benefit",
+      "candidateMethods": "Intervention, impairment, restoration and comparison",
+      "requiredEvidence": "Warranted attribution of a specified contribution",
+      "insufficientEvidenceAlone": "Incidental benefit",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-17",
+      "title": "Self Maintenance — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-self-maintenance"
+      ],
+      "target": "Activity maintaining its enabling organisation",
+      "candidateMethods": "Trace reciprocal maintenance dependencies",
+      "requiredEvidence": "Contribution to maintaining the organisation enabling activity",
+      "insufficientEvidenceAlone": "Continued functioning alone",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-18",
+      "title": "Autonomy — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-autonomy"
+      ],
+      "target": "Capacity to generate and maintain conditions of organisation",
+      "candidateMethods": "Endogenous maintenance, external dependencies and recovery",
+      "requiredEvidence": "Capacity to generate and maintain organisational conditions",
+      "insufficientEvidenceAlone": "Survival under external support",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-19",
+      "title": "Significance — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-significance"
+      ],
+      "target": "Consequences relative to viability",
+      "candidateMethods": "Compare functioning and recoverability",
+      "requiredEvidence": "Specified viability-relative consequences",
+      "insufficientEvidenceAlone": "Detection or response",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-20",
+      "title": "Evaluation — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-evaluation"
+      ],
+      "target": "Differentiation relative to criteria",
+      "candidateMethods": "Discrimination, weighting, selection or assessment",
+      "requiredEvidence": "Differentiation relative to identified criteria",
+      "insufficientEvidenceAlone": "Any difference or discrimination",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-21",
+      "title": "Biological Evaluation — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-biological-evaluation"
+      ],
+      "target": "Viability-relevant differences participating in modulation",
+      "candidateMethods": "Manipulate conditions and trace regulatory participation",
+      "requiredEvidence": "Participation of viability-relevant differences in modulation",
+      "insufficientEvidenceAlone": "Responsiveness",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-22",
+      "title": "Normativity — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-normativity"
+      ],
+      "target": "Viability-relative asymmetries and normative justification",
+      "candidateMethods": "Functional consequences plus philosophical argument",
+      "requiredEvidence": "Material asymmetries, identified beneficiary and separate normative justification",
+      "insufficientEvidenceAlone": "Statistical normality or viability consequences alone",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-23",
+      "title": "Value — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-value"
+      ],
+      "target": "Specify importance, benefit, valuation or standing",
+      "candidateMethods": "Consequences, preferences, trade-offs or commitments",
+      "requiredEvidence": "Evidence appropriate to specified sense of value; distinguish contribution, preference, valuation and normative justification",
+      "insufficientEvidenceAlone": "Benefit as evidence of valuation",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-24",
+      "title": "Goal — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-goal"
+      ],
+      "target": "Organisational privileging of state or trajectory",
+      "candidateMethods": "Convergence, correction, maintenance, restoration and alternatives",
+      "requiredEvidence": "Organised directedness relative to a specified state or trajectory",
+      "insufficientEvidenceAlone": "Accidental convergence",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-25",
+      "title": "Purpose — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-purpose"
+      ],
+      "target": "Activity organised relative to persistence",
+      "candidateMethods": "Investigate relationship to persistence-maintaining conditions",
+      "requiredEvidence": "Material organisation relating activity to persistence; compare established alternatives",
+      "insufficientEvidenceAlone": "Beneficial outcomes",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-26",
+      "title": "Information — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-information"
+      ],
+      "target": "Relationship specified by informational concept",
+      "candidateMethods": "Statistical dependence, channel analysis, coding or function",
+      "requiredEvidence": "Relationship appropriate to the specified informational concept",
+      "insufficientEvidenceAlone": "Use of informational terminology",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-27",
+      "title": "Semiosis — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-semiosis"
+      ],
+      "target": "Difference functioning as sign in relation to another condition",
+      "candidateMethods": "Manipulate sign relationship and investigate role",
+      "requiredEvidence": "Difference functioning as a sign in relation to another condition",
+      "insufficientEvidenceAlone": "Covariance or responsiveness",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-28",
+      "title": "Meaning — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-meaning"
+      ],
+      "target": "Interpretive organisation of significance",
+      "candidateMethods": "Context-dependent interpretation and effects on activity",
+      "requiredEvidence": "Interpretive organisation of significance, including context-dependent roles of differences",
+      "insufficientEvidenceAlone": "Biological relevance",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-29",
+      "title": "Representation — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-representation"
+      ],
+      "target": "State or process standing for something else",
+      "candidateMethods": "Content, use, substitution and misrepresentation",
+      "requiredEvidence": "Justified standing-for or content relationship; specify vehicle, represented condition, grounds and role; investigate misrepresentation where relevant",
+      "insufficientEvidenceAlone": "Causal correspondence",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-30",
+      "title": "Cognition — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-cognition"
+      ],
+      "target": "Significance across time and positive cognitive criteria",
+      "candidateMethods": "Manipulate retained, present and possible conditions and joint effects",
+      "requiredEvidence": "Evidence appropriate to definition and positive organisational hypothesis; investigate individual and combined effects of retained, present and possible conditions and context-sensitive integration",
+      "insufficientEvidenceAlone": "Temporal extension or behavioural complexity",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-31",
+      "title": "Intelligence — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-intelligence"
+      ],
+      "target": "Specified flexible problem-solving or related capacities",
+      "candidateMethods": "Task variation, transfer, novelty and simpler strategies",
+      "requiredEvidence": "Specified flexible capacities and discriminating performance evidence; consider novelty, generalisation, learning and simpler alternatives",
+      "insufficientEvidenceAlone": "Successful performance on an isolated task",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-32",
+      "title": "Temporal Organisation — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-temporal-organisation"
+      ],
+      "target": "Material relationships among activities across time",
+      "candidateMethods": "Time series, temporal perturbation, sequencing and coupling",
+      "requiredEvidence": "Material temporal relationships, their realisation and consequences",
+      "insufficientEvidenceAlone": "Temporal succession",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-33",
+      "title": "Development — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-development"
+      ],
+      "target": "Generation, differentiation and transformation",
+      "candidateMethods": "Lineage tracing, longitudinal observation and interventions",
+      "requiredEvidence": "Generation, differentiation and transformation across a developmental history",
+      "insufficientEvidenceAlone": "Change in size or age",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-34",
+      "title": "Adaptation — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-adaptation"
+      ],
+      "target": "Change contributing to viability under altered conditions",
+      "candidateMethods": "Before/after comparisons, controls and counterfactuals",
+      "requiredEvidence": "Specified contribution of change to viability under altered conditions relative to appropriate alternatives",
+      "insufficientEvidenceAlone": "Responsiveness",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-35",
+      "title": "Resilience — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-resilience"
+      ],
+      "target": "Capacity to sustain or restore specified continuity",
+      "candidateMethods": "Resistance, recovery, compensation and reorganisation",
+      "requiredEvidence": "Specified system, continuity criterion, perturbation, timescale, response trajectory and organisational dependencies",
+      "insufficientEvidenceAlone": "Recovery of an isolated variable",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    },
+    {
+      "id": "ER-36",
+      "title": "Evolution — evidential responsibility",
+      "intellectualStatus": "accepted",
+      "conceptIds": [
+        "aps-concept-evolution"
+      ],
+      "target": "Heritable biological change across generations",
+      "candidateMethods": "Population genetics, phylogenetics, comparative and experimental evolution",
+      "requiredEvidence": "Heritable change across generations; relevant mechanisms, historical dependencies and consequences",
+      "insufficientEvidenceAlone": "Organismic change within a lifetime",
+      "operationalisationStatus": "proposed",
+      "diagnosticValidation": "not_assessed",
+      "comparativeOutcome": "not_assessed"
+    }
+  ],
+  "comparativeInvestigations": [
+    {
+      "id": "CMP-001",
+      "title": "Stomatal regulation",
+      "intellectualStatus": "proposed",
+      "comparativeOutcome": "null",
+      "investigationStatus": "closed",
+      "explanatoryTarget": "Plant viability under changing environmental conditions.",
+      "strongestComparator": "Plant physiology integrating stomatal regulation, hydraulics and carbon assimilation (reconstructed comparator).",
+      "assessmentProcedure": "Proposed reconstruction: compare regulatory effects and maintenance of regulatory capacities; original procedure not recovered.",
+      "limitations": [
+        "Plant water relations; original pilot details unavailable.",
+        "Original detailed pilot assessment not recovered."
+      ],
+      "comparativeFinding": "Historical null; no additional gain established in the inherited summary.",
+      "contributionType": "Candidate organisational and methodological contribution",
+      "evidentialBasis": "Historical programme summary; subsequent viability discussion.",
+      "scope": "Plant water relations; original pilot details unavailable.",
+      "failureConditions": "Reassess if a documented comparison identifies a previously unaddressed intervention-relevant dependency.",
+      "empiricalVerification": "not_independently_verified"
+    },
+    {
+      "id": "CMP-002",
+      "title": "Planarian regeneration",
+      "intellectualStatus": "proposed",
+      "comparativeOutcome": "positive",
+      "investigationStatus": "documented_assessment",
+      "explanatoryTarget": "Restoration of context-appropriate anatomy after amputation.",
+      "strongestComparator": "Integrated neoblast, positional gene, Wnt/notum, remodelling and bioelectric accounts.",
+      "assessmentProcedure": "Dependency audit of relation type, material implementation, warrant, sufficiency and alternatives.",
+      "limitations": [
+        "Primarily Schmidtea mediterranea; coupled perturbations and alternative implementations; no new mechanism or independent replication."
+      ],
+      "comparativeFinding": "Bounded diagnostic gain: cellular versus morphological sufficiency; pathway versus whole-form sufficiency; persistent effects versus proof of stored target.",
+      "contributionType": "Diagnostic and methodological",
+      "evidentialBasis": "Reddien (2018), Witchley et al. (2013), Durant et al. (2019); literature-based comparative audit.",
+      "scope": "Primarily Schmidtea mediterranea; coupled perturbations and alternative implementations; no new mechanism or independent replication.",
+      "failureConditions": "Fails if strongest moderate comparator already makes the distinctions explicitly or evidence does not support attributed dependencies.",
+      "empiricalVerification": "not_independently_verified"
+    },
+    {
+      "id": "CMP-003",
+      "title": "Pristionchus mouth-form plasticity",
+      "intellectualStatus": "proposed",
+      "comparativeOutcome": "transfer",
+      "investigationStatus": "documented_assessment",
+      "explanatoryTarget": "Environmental influence on alternative adult mouth morphologies in Pristionchus pacificus.",
+      "strongestComparator": "Integrated environmental, neuronal, endocrine, chromatin and EUD-1/SEUD-1/NHR-40 switch accounts.",
+      "assessmentProcedure": "Transfer dependency audit to developmental plasticity without regeneration-specific assumptions.",
+      "limitations": [
+        "Species-specific; established developmental accounts remain primary; no new mechanism or independent replication."
+      ],
+      "comparativeFinding": "Moderate transfer gain: switch node versus architecture; relational threshold; bounded chromatin evidence; evolutionary history versus present operation.",
+      "contributionType": "Methodological transfer and diagnostic clarification",
+      "evidentialBasis": "Bento, Ogawa, and Sommer (2010), Ragsdale et al. (2013), Serobyan et al. (2016); literature-based audit.",
+      "scope": "Species-specific; established developmental accounts remain primary; no new mechanism or independent replication.",
+      "failureConditions": "Fails if distinctions merely rename existing explanations or do not change evidential warrant.",
+      "empiricalVerification": "not_independently_verified"
+    },
+    {
+      "id": "CMP-004",
+      "title": "Mammalian glucose homeostasis",
+      "intellectualStatus": "proposed",
+      "comparativeOutcome": "null",
+      "investigationStatus": "documented_assessment",
+      "explanatoryTarget": "Coordination of circulating glucose across feeding, fasting and ordinary activity.",
+      "strongestComparator": "Integrated islet, hormonal, organ-specific, counter-regulatory and quantitative physiological accounts.",
+      "assessmentProcedure": "Apply the same dependency audit to a mature comparator and assess changes in warrant and sufficiency.",
+      "limitations": [
+        "Specified adult mammalian regulation; not all metabolic questions; calibration is not additional biological gain."
+      ],
+      "comparativeFinding": "Principled no gain: no defensible assessment changes; useful calibration of the audit.",
+      "contributionType": "Methodological calibration",
+      "evidentialBasis": "Rorsman and Ashcroft (2018), Bergman et al. (1979); intervention, clamp, tracer and modelling evidence reviewed in the audit.",
+      "scope": "Specified adult mammalian regulation; not all metabolic questions; calibration is not additional biological gain.",
+      "failureConditions": "Invalid if comparator is weakened or genuine changed assessment suppressed; reassess if new supported dependency identified.",
+      "empiricalVerification": "not_independently_verified"
+    },
+    {
+      "id": "CMP-005",
+      "title": "Mathematical viability investigation",
+      "intellectualStatus": "proposed",
+      "comparativeOutcome": "unresolved",
+      "investigationStatus": "open_research",
+      "explanatoryTarget": "Distinguish remaining viable from organisational maintenance of capacities for viability.",
+      "strongestComparator": "Mathematical viability theory (Aubin 2009) and organisational autonomy theory, including dynamic regulatory capacities.",
+      "assessmentProcedure": "Proposed: compare systems with similar admissible conditions but differing maintenance dependencies; test recovery and perturbation consequences.",
+      "limitations": [
+        "Requires empirically justified variables, constraints and dependencies."
+      ],
+      "comparativeFinding": "Open question; no mathematical novelty or predictive gain established.",
+      "contributionType": "Candidate mathematical and organisational contribution",
+      "evidentialBasis": "Established viability theory and organisational theory; conceptual research question, no completed formal test.",
+      "scope": "Requires empirically justified variables, constraints and dependencies.",
+      "failureConditions": "Additional gain fails if existing mathematics captures the distinction and consequences adequately or distinction is merely stipulated.",
+      "empiricalVerification": "not_independently_verified"
+    },
+    {
+      "id": "CMP-006",
+      "title": "Minimal cognition in C. elegans",
+      "intellectualStatus": "proposed",
+      "comparativeOutcome": "complementarity",
+      "investigationStatus": "documented_assessment",
+      "explanatoryTarget": "Whether historical minimal-cognition discriminator adds to explanations of food–odour associative learning.",
+      "strongestComparator": "Specialist learning, retention, sensory plasticity, neural modulation and navigation research.",
+      "assessmentProcedure": "Compare mechanisms, dependencies, predictions and classificatory responsibilities.",
+      "limitations": [
+        "Historical proposition only; current cognitive organisational hypothesis requires separate assessment."
+      ],
+      "comparativeFinding": "Complementary boundary-classificatory responsibility; no additional substantive biological gain demonstrated.",
+      "contributionType": "Conceptual and classificatory",
+      "evidentialBasis": "Published learning and memory studies reviewed in Test One.",
+      "scope": "Historical proposition only; current cognitive organisational hypothesis requires separate assessment.",
+      "failureConditions": "Classificatory contribution fails if comparator already supplies distinction or it cannot discriminate cognitive and non-cognitive regulation.",
+      "empiricalVerification": "not_independently_verified"
+    },
+    {
+      "id": "CMP-007",
+      "title": "Biological function and coronary malfunction",
+      "intellectualStatus": "proposed",
+      "comparativeOutcome": "comparator_advantage",
+      "investigationStatus": "documented_assessment",
+      "explanatoryTarget": "Continued coronary causal activity despite inadequate flow under increased demand.",
+      "strongestComparator": "Contemporary organisational function and malfunction accounts, especially Barandiaran (2026) normative fields.",
+      "assessmentProcedure": "Compare discrimination of causal activity, functional contribution, impairment and intervention-relevant dependencies.",
+      "limitations": [
+        "Target-specific theoretical advantage; no validated clinical thresholds; not general falsification of APS."
+      ],
+      "comparativeFinding": "Comparator offers more differentiated theoretical resources for the specified target.",
+      "contributionType": "Theoretical explanation of function and malfunction",
+      "evidentialBasis": "Organisational-function and normative-field literature reviewed in Test Two.",
+      "scope": "Target-specific theoretical advantage; no validated clinical thresholds; not general falsification of APS.",
+      "failureConditions": "Reassess if APS substantiates more discriminating impairment criteria or comparator resources do not address target.",
+      "empiricalVerification": "not_independently_verified"
+    },
+    {
+      "id": "CMP-008",
+      "title": "Analytic transfer and the KaiABC oscillator",
+      "intellectualStatus": "proposed",
+      "comparativeOutcome": "redescription",
+      "investigationStatus": "documented_assessment",
+      "explanatoryTarget": "Whether APS analytic interface improves organisation of KaiABC explanatory questions.",
+      "strongestComparator": "Established mechanistic, biochemical, dynamical and modelling repertoire.",
+      "assessmentProcedure": "Compare APS organisation of questions with competent existing practice; seek improved discrimination or analytical performance.",
+      "limitations": [
+        "Analytic interface only; independent-user testing outstanding; distinct from CMP-003 audit transfer."
+      ],
+      "comparativeFinding": "Redescription with possible heuristic utility; additional methodological gain not demonstrated.",
+      "contributionType": "Analytic organisation and candidate methodological usefulness",
+      "evidentialBasis": "Nakajima et al. (2005), Qin et al. (2010), Johnson, Stewart, and Egli (2011).",
+      "scope": "Analytic interface only; independent-user testing outstanding; distinct from CMP-003 audit transfer.",
+      "failureConditions": "Reassess if independent-user comparisons demonstrate improved consistency, transfer or detection of overlooked dependencies.",
+      "empiricalVerification": "not_independently_verified"
+    }
+  ]
+}

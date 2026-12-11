@@ -1,0 +1,645 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "comparativeInvestigations",
+    "concepts",
+    "evidentialResponsibilities",
+    "metadata",
+    "propositions",
+    "relationships"
+  ],
+  "properties": {
+    "comparativeInvestigations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "assessmentProcedure",
+          "comparativeOutcome",
+          "explanatoryTarget",
+          "id",
+          "intellectualStatus",
+          "investigationStatus",
+          "limitations",
+          "strongestComparator",
+          "title",
+          "comparativeFinding",
+          "contributionType",
+          "evidentialBasis",
+          "scope",
+          "failureConditions",
+          "empiricalVerification"
+        ],
+        "properties": {
+          "assessmentProcedure": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "comparativeOutcome": {
+            "enum": [
+              "null",
+              "positive",
+              "transfer",
+              "unresolved",
+              "complementarity",
+              "comparator_advantage",
+              "redescription"
+            ]
+          },
+          "explanatoryTarget": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "id": {
+            "type": "string",
+            "pattern": "^CMP-[0-9]{3}$"
+          },
+          "intellectualStatus": {
+            "type": "string",
+            "enum": [
+              "accepted",
+              "proposed"
+            ]
+          },
+          "investigationStatus": {
+            "type": "string"
+          },
+          "limitations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "strongestComparator": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "title": {
+            "type": "string"
+          },
+          "comparativeFinding": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "contributionType": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidentialBasis": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "scope": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "failureConditions": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "empiricalVerification": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "minItems": 8,
+      "maxItems": 8
+    },
+    "concepts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "assessment",
+          "categories",
+          "categoryQualification",
+          "distinctions",
+          "distinctiveResponsibility",
+          "evidenceIds",
+          "explanatoryQuestion",
+          "formulation",
+          "id",
+          "intellectualStatus",
+          "navigationKey",
+          "nonEntailments",
+          "propositionIds",
+          "relationshipIds",
+          "scopeQualification",
+          "slug",
+          "title"
+        ],
+        "properties": {
+          "assessment": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "bibliographic",
+              "canonical_reconciliation",
+              "comparative",
+              "diagnostic",
+              "empirical",
+              "scholarly"
+            ],
+            "properties": {
+              "bibliographic": {
+                "type": "string"
+              },
+              "canonical_reconciliation": {
+                "type": "string"
+              },
+              "comparative": {
+                "type": "string"
+              },
+              "diagnostic": {
+                "type": "string"
+              },
+              "empirical": {
+                "type": "string"
+              },
+              "scholarly": {
+                "type": "string"
+              }
+            }
+          },
+          "categories": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "categoryQualification": {
+            "type": "string"
+          },
+          "distinctions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "explanatoryResponsibility",
+                "formulation",
+                "qualification",
+                "term"
+              ],
+              "properties": {
+                "explanatoryResponsibility": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "formulation": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "qualification": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "term": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "distinctiveResponsibility": {
+            "type": "string"
+          },
+          "evidenceIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true
+          },
+          "explanatoryQuestion": {
+            "type": "string"
+          },
+          "formulation": {
+            "type": "string"
+          },
+          "id": {
+            "type": "string",
+            "pattern": "^aps-concept-[a-z0-9-]+$"
+          },
+          "intellectualStatus": {
+            "type": "string",
+            "enum": [
+              "accepted",
+              "proposed"
+            ]
+          },
+          "navigationKey": {
+            "type": "string"
+          },
+          "nonEntailments": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "propositionIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true
+          },
+          "relationshipIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true
+          },
+          "scopeQualification": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "title": {
+            "type": "string"
+          }
+        }
+      },
+      "minItems": 36,
+      "maxItems": 36
+    },
+    "evidentialResponsibilities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "candidateMethods",
+          "comparativeOutcome",
+          "conceptIds",
+          "diagnosticValidation",
+          "id",
+          "insufficientEvidenceAlone",
+          "intellectualStatus",
+          "operationalisationStatus",
+          "requiredEvidence",
+          "target",
+          "title"
+        ],
+        "properties": {
+          "candidateMethods": {
+            "type": "string"
+          },
+          "comparativeOutcome": {
+            "type": "string"
+          },
+          "conceptIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true
+          },
+          "diagnosticValidation": {
+            "type": "string"
+          },
+          "id": {
+            "type": "string",
+            "pattern": "^ER-[0-9]{2}$"
+          },
+          "insufficientEvidenceAlone": {
+            "type": "string"
+          },
+          "intellectualStatus": {
+            "type": "string",
+            "enum": [
+              "accepted",
+              "proposed"
+            ]
+          },
+          "operationalisationStatus": {
+            "type": "string"
+          },
+          "requiredEvidence": {
+            "type": "string"
+          },
+          "target": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          }
+        }
+      },
+      "minItems": 36,
+      "maxItems": 36
+    },
+    "metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "counts",
+        "generatorVersion",
+        "schemaVersion",
+        "sourceRelease",
+        "sourceSha256",
+        "updateSha256"
+      ],
+      "properties": {
+        "counts": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "comparativeInvestigations",
+            "concepts",
+            "evidentialResponsibilities",
+            "propositions",
+            "relationships"
+          ],
+          "properties": {
+            "comparativeInvestigations": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "concepts": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "evidentialResponsibilities": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "propositions": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "relationships": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "generatorVersion": {
+          "const": "1.1"
+        },
+        "schemaVersion": {
+          "const": "1.1"
+        },
+        "sourceRelease": {
+          "const": "F8A+G7B2B"
+        },
+        "sourceSha256": {
+          "const": "4a98915d340c6e693eaab99ab09d6b364c270902e7a9341823a8211a5d359562"
+        },
+        "updateSha256": {
+          "const": "efb741484cc2f4194f9f207a74bb1dbbead993e60754f9c8015771a5ec623beb"
+        }
+      }
+    },
+    "propositions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "assessmentCriteria",
+          "claimType",
+          "conceptIds",
+          "evidentialResponsibilityIds",
+          "id",
+          "intellectualStatus",
+          "potentialCounterevidence",
+          "qualifications",
+          "relationshipIds",
+          "scientificStatus",
+          "scope",
+          "statement",
+          "supportingEvidenceIds",
+          "title"
+        ],
+        "properties": {
+          "assessmentCriteria": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "claimType": {
+            "type": "string"
+          },
+          "conceptIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true
+          },
+          "evidentialResponsibilityIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true
+          },
+          "id": {
+            "type": "string",
+            "pattern": "^PROP-[0-9]{3}$"
+          },
+          "intellectualStatus": {
+            "type": "string",
+            "enum": [
+              "accepted",
+              "proposed"
+            ]
+          },
+          "potentialCounterevidence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "qualifications": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "relationshipIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true
+          },
+          "scientificStatus": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "null"
+          },
+          "statement": {
+            "type": "string"
+          },
+          "supportingEvidenceIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true
+          },
+          "title": {
+            "type": "string"
+          }
+        }
+      },
+      "minItems": 4,
+      "maxItems": 4
+    },
+    "relationships": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "conceptIds",
+          "evidentialResponsibilityIds",
+          "id",
+          "intellectualStatus",
+          "necessityStatus",
+          "proposition",
+          "propositionIds",
+          "qualification",
+          "relationshipClass",
+          "relationshipType",
+          "scope",
+          "supportingEvidenceIds",
+          "title"
+        ],
+        "properties": {
+          "conceptIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true
+          },
+          "evidentialResponsibilityIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true
+          },
+          "id": {
+            "type": "string",
+            "pattern": "^DEP-[0-9]{3}$"
+          },
+          "intellectualStatus": {
+            "type": "string",
+            "enum": [
+              "accepted",
+              "proposed"
+            ]
+          },
+          "necessityStatus": {
+            "type": "string"
+          },
+          "proposition": {
+            "type": "string"
+          },
+          "propositionIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true
+          },
+          "qualification": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "relationshipClass": {
+            "type": "string"
+          },
+          "relationshipType": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "supportingEvidenceIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true
+          },
+          "title": {
+            "type": "string"
+          }
+        }
+      },
+      "minItems": 41,
+      "maxItems": 41
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "APS Atlas public projection F8A v1.0"
+}

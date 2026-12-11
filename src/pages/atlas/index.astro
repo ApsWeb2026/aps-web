@@ -1,0 +1,21 @@
+---
+import AtlasLayout from '@/components/atlas/AtlasLayout.astro';
+import {atlas,categories} from '@/lib/atlas/data';
+---
+<AtlasLayout title="APS Explanatory Grammar Atlas" description="Explore the conceptual architecture and evidential responsibilities of APS.">
+<h1>APS Explanatory Grammar Atlas</h1>
+<p class="atlas-lead">Explore the conceptual architecture of biological explanation.</p>
+<p>The Atlas makes explicit the concepts, explanatory relationships, and evidential responsibilities through which APS investigates living organisation. The individual APS articles provide the detailed scholarly justification; the Atlas makes their collective intellectual architecture visible.</p>
+<div class="atlas-grid atlas-counts">
+  <div><strong>{atlas.concepts.length}</strong> Concepts</div><div><strong>{atlas.relationships.length}</strong> Relationship records</div><div><strong>{categories.length}</strong> Explanatory categories</div>
+</div>
+<section aria-labelledby="explore"><h2 id="explore">Explore the Atlas</h2><div class="atlas-grid">
+<article class="atlas-card"><h3><a href="/atlas/concepts/">Concept Explorer</a></h3><p><strong>What do the concepts mean?</strong></p><p>Explore formulations, distinctions, and scholarly treatments.</p></article>
+<article class="atlas-card"><h3><a href="/atlas/relationships/">Relationship Explorer</a></h3><p><strong>How are their explanatory responsibilities related?</strong></p><p>Investigate dependencies, qualifications, and non-entailments.</p></article>
+<article class="atlas-card"><h3><a href="/atlas/evidence/">Evidence Explorer</a></h3><p><strong>What warrants the claims, and what remains to be established?</strong></p><p>Examine evidential responsibilities and comparative outcomes.</p></article>
+</div></section>
+<h2>Complementary explanatory perspectives</h2><p>Agency, Process, and Scale distinguish complementary questions about living organisation without prescribing in advance which questions a satisfactory biological explanation must answer.</p>
+<div class="atlas-grid">{['agency','process','scale'].map(slug=>{const c=atlas.concepts.find(x=>x.slug===slug)!;return <article class="atlas-card"><h3><a href={`/atlas/concepts/${slug}/`}>{c.title}</a></h3><p>{c.explanatoryQuestion}</p></article>})}</div>
+<h2>Understanding the status of the Atlas</h2><p>Acceptance within the APS explanatory grammar does not independently establish empirical support, diagnostic validity, or comparative explanatory usefulness. These are distinguishable achievements.</p>
+<p>For guided reading, consult the <a href="/orientation/aps-architecture-map/">Architecture Map</a>. For the scientific programme, consult <a href="/research/">Research</a>.</p>
+</AtlasLayout>

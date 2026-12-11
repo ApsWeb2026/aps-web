@@ -1,0 +1,12 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import AtlasNavigation from './AtlasNavigation.astro';
+import '@/styles/atlas.css';
+const {title,description}=Astro.props;
+---
+<BaseLayout title={title} description={description}>
+  <div class="content-wrapper atlas-shell">
+    <AtlasNavigation />
+    <slot />
+  </div>
+</BaseLayout>

@@ -1,0 +1,9 @@
+---
+const path=Astro.url.pathname.replace(/\/$/,'');
+---
+<nav class="atlas-nav" aria-label="Atlas navigation">
+  <a href="/atlas/" aria-current={path==='/atlas'?'page':undefined}>Overview</a>
+  <a href="/atlas/concepts/" aria-current={path.startsWith('/atlas/concepts')?'location':undefined}>Concepts</a>
+  <a href="/atlas/relationships/" aria-current={path.startsWith('/atlas/relationships')?'location':undefined}>Relationships</a>
+  <a href="/atlas/evidence/" aria-current={path.startsWith('/atlas/evidence')?'location':undefined}>Evidence</a>
+</nav>

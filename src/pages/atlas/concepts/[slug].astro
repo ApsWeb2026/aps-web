@@ -1,0 +1,24 @@
+---
+import AtlasLayout from '@/components/atlas/AtlasLayout.astro';
+import {atlas,concepts,conceptHref} from '@/lib/atlas/data';
+import {resolveAtlasNavigation} from '@/lib/atlas/navigation';
+export function getStaticPaths(){return concepts.map(concept=>({params:{slug:concept.slug},props:{concept}}));}
+const {concept:c}=Astro.props;
+const nav=await resolveAtlasNavigation(c.navigationKey);
+const relationships=atlas.relationships.filter(r=>c.relationshipIds.includes(r.id));
+const evidence=atlas.evidentialResponsibilities.filter(r=>c.evidenceIds.includes(r.id));
+const propositions=atlas.propositions.filter(r=>c.propositionIds.includes(r.id));
+const distinctions=[...new Set(c.distinctions.map(x=>[x.term,x.formulation,x.qualification].filter(Boolean).join(' — ')).filter(x=>x&&!c.nonEntailments.includes(x)))];
+---
+<AtlasLayout title={`${c.title} — Atlas`} description={c.explanatoryQuestion}>
+<p><a href="/atlas/concepts/">All concepts</a></p><p class="atlas-category">{c.categories.join(' · ')}</p><h1>{c.title}</h1>
+<p class="atlas-lead">{c.explanatoryQuestion}</p><section class="atlas-formulation"><h2>APS formulation</h2><p>{c.formulation}</p><p>Accepted within the APS explanatory grammar.</p></section>
+{c.distinctiveResponsibility&&<><h2>Explanatory responsibility</h2><p>{c.distinctiveResponsibility}</p></>}{c.scopeQualification&&<p>{c.scopeQualification}</p>}
+{distinctions.length>0&&<section><h2>Distinctions</h2><ul>{distinctions.map(x=><li>{x}</li>)}</ul></section>}
+{c.nonEntailments.length>0&&<section><h2>What does not follow?</h2><ul>{[...new Set(c.nonEntailments)].map(x=><li>{x}</li>)}</ul></section>}
+<h2>Scholarly treatments</h2>{nav.principal?<p>Principal treatment: <a href={nav.principal.href}>{nav.principal.title}</a></p>:<p>No principal treatment is currently assigned through the managed index.</p>}{nav.glossary&&<p>Glossary: <a href={nav.glossary.href}>{nav.glossary.title}</a></p>}{nav.related.length>0&&<ul>{nav.related.map(x=><li><a href={x.href}>{x.title}</a></li>)}</ul>}
+{relationships.length>0&&<section><h2>Relationships</h2>{relationships.map(r=><article class="atlas-card"><h3><a href={`/atlas/relationships/#${r.id}`}>{r.title}</a></h3><p>{r.proposition}</p><p>Classification: {r.relationshipType.replaceAll('_',' ')}. Intellectual status: {r.intellectualStatus}.</p>{r.scope&&<p>Scope: {r.scope}</p>}{r.qualification&&<p>{r.qualification}</p>}<ul>{concepts.filter(x=>x.id!==c.id&&r.conceptIds.includes(x.id)).map(x=><li><a href={conceptHref(x.slug)}>{x.title}</a></li>)}</ul></article>)}</section>}
+{evidence.length>0&&<section><h2>Evidential responsibilities</h2><p>These are investigative requirements, not established findings.</p>{evidence.map(e=><article class="atlas-card"><h3><a href={`/atlas/evidence/#${e.id}`}>{e.title}</a></h3><p>Required evidence: {e.requiredEvidence}</p><p>Insufficient evidence alone: {e.insufficientEvidenceAlone}</p><p>Candidate methods: {e.candidateMethods}</p></article>)}</section>}
+{propositions.length>0&&<section><h2>Associated propositions</h2>{propositions.map(p=><article class="atlas-card"><h3><a href={`/atlas/evidence/#${p.id}`}>{p.title}</a></h3><p>{p.statement}</p><p>Intellectual status: {p.intellectualStatus}. Scientific status: {p.scientificStatus.replaceAll('_',' ')}.</p></article>)}</section>}
+<h2>Assessment</h2><p>Conceptual acceptance does not establish scientific validity. The following statuses are recorded independently in the Atlas.</p><dl>{Object.entries(c.assessment).map(([k,v])=><div><dt>{k.replaceAll('_',' ')}</dt><dd>{v.replaceAll('_',' ')}</dd></div>)}</dl>
+</AtlasLayout>

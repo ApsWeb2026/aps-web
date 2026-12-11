@@ -1,0 +1,63 @@
+---
+import {atlas, concepts, conceptHref} from '@/lib/atlas/data';
+import {relationships, relationshipTypes, label, participants} from '@/lib/atlas/relationships';
+---
+<section aria-labelledby="relationship-guide">
+<h2 id="relationship-guide">How to use the Relationship Explorer</h2>
+<p>Choose a concept to see the statements in which it participates, choose a relationship type to compare explanatory roles, or browse the complete register. Open a statement's details to examine its scope, qualifications, and evidential responsibilities. Concept links lead to individual Atlas pages.</p>
+<p>Each statement is a unit of explanation. Participation in a statement does not imply a pairwise connection, causal direction, or hierarchy. Accepted means accepted within the Atlas, not independently empirically validated.</p>
+<details><summary>Understanding relationship types</summary>
+<dl>
+<dt>Definitional</dt><dd>What belongs to a concept's formulation.</dd>
+<dt>Constitutive</dt><dd>What participates in constituting a phenomenon.</dd>
+<dt>Causal</dt><dd>What produces or contributes to a specified consequence.</dd>
+<dt>Enabling</dt><dd>What makes an activity or outcome possible.</dd>
+<dt>Developmental</dt><dd>What participates in generating or transforming organisation.</dd>
+<dt>Evolutionary</dt><dd>What concerns historical heritable change.</dd>
+<dt>Explanatory</dt><dd>What resources or distinctions an explanation requires.</dd>
+<dt>Non-entailment</dt><dd>What cannot be inferred from a specified finding or commitment alone.</dd>
+</dl><p>Conceptual, compound, scope-dependent, philosophical, and unresolved classifications are retained as recorded. Not every theoretical category is populated.</p></details>
+</section>
+<div class="atlas-controls" id="rel-controls" hidden data-pagefind-ignore>
+<div class="atlas-field"><label for="rel-mode">Explore by</label><select id="rel-mode"><option value="concept">Concept</option><option value="type">Relationship type</option><option value="all" selected>All relationships</option></select></div>
+<div id="rel-concept-wrap"><div class="atlas-field"><label for="rel-concept">Concept</label><select id="rel-concept">{concepts.map(c=><option value={c.id} selected={c.slug==='life'}>{c.title}</option>)}</select></div></div>
+<div id="rel-type-wrap" hidden><div class="atlas-field"><label for="rel-type">Relationship type</label><select id="rel-type"><option value="">All types</option>{relationshipTypes.map(t=><option value={t}>{label(t)}</option>)}</select></div></div>
+<div class="atlas-field"><label for="rel-query">Search statements</label><input type="search" id="rel-query" /></div>
+<div class="atlas-field"><label for="rel-status">Intellectual status</label><select id="rel-status"><option value="">All statuses</option><option value="accepted">Accepted</option><option value="proposed">Proposed</option></select></div>
+<p id="rel-count" role="status"></p>
+</div>
+<h2>Relationship register</h2>
+<p>Each record groups its participating concepts around the original statement. Evidential responsibilities identify work required; they are not supporting evidence.</p>
+<div id="rel-register">{relationships.map(r=><article class="atlas-card rel-record" id={r.id} data-rel-record data-concepts={r.conceptIds.join(' ')} data-type={r.relationshipType} data-status={r.intellectualStatus}>
+<p class="rel-meta">{r.id} · {label(r.relationshipType)} · {label(r.intellectualStatus)}</p>
+<h3>{r.title}</h3>
+<div class="rel-statement"><p>{r.proposition}</p><div class="rel-participants" aria-label="Participating concepts">{participants(r.conceptIds).map(c=><a href={conceptHref(c.slug)}>{c.title}</a>)}</div></div>
+<details><summary>Scope, qualifications, and evidence</summary><dl>
+<dt>Relationship class</dt><dd>{label(r.relationshipClass)}</dd>
+{r.scope && <><dt>Scope</dt><dd>{r.scope}</dd></>}
+{r.qualification && <><dt>Qualification</dt><dd>{r.qualification}</dd></>}
+{r.necessityStatus && <><dt>Necessity</dt><dd>{label(r.necessityStatus)}</dd></>}
+<dt>Evidential responsibilities</dt><dd>{r.evidentialResponsibilityIds.length ? r.evidentialResponsibilityIds.map(id=><> <a href={`/atlas/evidence/#${id}`}>{id}</a></>) : 'None registered'}</dd>
+<dt>Registered supporting evidence</dt><dd>{r.supportingEvidenceIds.join(', ') || 'None registered in this field; this does not establish absence of support.'}</dd>
+{r.propositionIds.length>0 && <><dt>Related proposition records</dt><dd>{r.propositionIds.join(', ')}</dd></>}
+</dl></details></article>)}</div>
+<script>
+const controls=document.querySelector<HTMLElement>('#rel-controls');
+const mode=document.querySelector<HTMLSelectElement>('#rel-mode');
+const concept=document.querySelector<HTMLSelectElement>('#rel-concept');
+const type=document.querySelector<HTMLSelectElement>('#rel-type');
+const query=document.querySelector<HTMLInputElement>('#rel-query');
+const status=document.querySelector<HTMLSelectElement>('#rel-status');
+const count=document.querySelector<HTMLElement>('#rel-count');
+const cw=document.querySelector<HTMLElement>('#rel-concept-wrap');
+const tw=document.querySelector<HTMLElement>('#rel-type-wrap');
+const records=Array.from(document.querySelectorAll<HTMLElement>('[data-rel-record]'));
+if(controls&&mode&&concept&&type&&query&&status&&count&&cw&&tw){
+ const update=()=>{cw.hidden=mode.value!=='concept';tw.hidden=mode.value!=='type';
+ const q=query.value.trim().toLowerCase();
+ for(const r of records)r.hidden=!( (mode.value!=='concept'||r.dataset.concepts?.split(' ').includes(concept.value))&&(mode.value!=='type'||!type.value||r.dataset.type===type.value)&&(!status.value||r.dataset.status===status.value)&&(!q||r.textContent?.toLowerCase().includes(q)) );
+ count.textContent=`${records.filter(r=>!r.hidden).length} of ${records.length} relationships`;};
+ const reveal=()=>{const r=records.find(r=>'#'+r.id===location.hash);if(r){mode.value='all';query.value='';status.value='';update();const d=r.querySelector('details');if(d)d.open=true;r.scrollIntoView();}};window.addEventListener('hashchange',reveal);
+ controls.hidden=false;controls.addEventListener('input',update);controls.addEventListener('change',update);update();reveal();
+}
+</script>
