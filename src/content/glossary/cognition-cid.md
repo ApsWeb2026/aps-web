@@ -14,7 +14,7 @@ inBrief: >
 status: canonical
 canonical: true
 canonicalLockDate: 2026-09-11
-revised: 2026-12-10
+revised: 2026-12-12
 cluster: cognition-and-mind
 
 seeAlso:
@@ -103,7 +103,7 @@ The explanatory position of cognition is clarified through its relationships wit
 - **Biological significance:** What matters relative to viability; conceptually presupposed by the APS definition of cognition.
 - **Normativity:** Concerns viability-relative asymmetries and their interpretation as biological standards. Cognitive organisation need not satisfy those standards successfully.
 - **Biological evaluation:** The modulation of biological activity according to viability-relevant differences; may contribute to cognitive organisation through particular material dependencies.
-- **Integration:** The organisation of relevant relations into functional unity; important to the provisional cognitive organisational hypothesis but not independently sufficient for cognitive attribution.
+- **Integration:** The organised interdependence of differentiated biological components, processes, or traits; particular forms of integration are important to the provisional cognitive organisational hypothesis, but biological integration alone does not establish cognition.
 - **Regulation:** The control or modification of biological processes; may materially realise cognitive organisation or provide an adequate non-cognitive explanation.
 - **Learning:** May modify the organisation of biological significance across time.
 - **Memory:** May enable retained effects of previous conditions to participate in present cognitive organisation.

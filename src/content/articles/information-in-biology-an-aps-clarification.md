@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-29
-revised: 2026-12-08
+revised: 2026-12-12
 cluster: philosophy-of-biology
 role: clarification
 
@@ -234,27 +234,26 @@ Whether an organisational account adds explanatory value beyond an existing info
 
 [[box:aps-box-viability-grounds-evaluation]]
 
-<div class="aps-diagram aps-diagram-large">
-  <a href="/assets/diagrams/philosophy-endogenous-normativity.png"
-     target="_blank" rel="noopener">
+<figure style="text-align: center;">
+  <a href="/assets/diagrams/biological-normativity.png"
+     target="_blank"
+     rel="noopener">
     <img
-      src="/assets/diagrams/philosophy-endogenous-normativity.png"
-      alt="Endogenous normativity as an organisationally grounded distinction between conditions and activities that support or undermine biological viability"
+      src="/assets/diagrams/biological-normativity.png"
+      alt="The endogenous basis of biological normativity: empirical investigation of viability-relative consequences and philosophical inquiry into their normative status are complementary explanatory responsibilities."
       loading="lazy"
+      style="max-width: 100%; height: auto;"
     />
   </a>
-  <p class="aps-diagram-caption">
-    <strong>Endogenous Normativity in Biological Organisation.</strong>
-    Living organisation establishes real differences between
-    conditions and activities that support or undermine viability.
-    Biological significance concerns the relevance of such
-    conditions, while evaluation concerns the modulation of
-    activity relative to viability. The relationships illustrated
-    are conceptual rather than a universal causal or temporal
-    sequence. Biological normativity does not presuppose conscious
-    assessment, intention, or moral judgement.
-  </p>
-</div>
+  <figcaption>
+    <strong>The Endogenous Basis of Biological Normativity.</strong>
+    Material asymmetries provide a basis for biological normativity,
+    but do not independently establish their normative status.
+    Empirical investigation and philosophical inquiry are complementary
+    and mutually informative.
+    <em>Click image to enlarge.</em>
+  </figcaption>
+</figure>
 
 ## Semiosis, Information, and Meaning
 

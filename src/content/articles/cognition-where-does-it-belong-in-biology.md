@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-09-12
-revised: 2026-12-10
+revised: 2026-12-12
 cluster: cognition-and-mind
 role: anchor
 
@@ -189,7 +189,7 @@ This distinction has important methodological consequences. The inadequacy of a 
 
 **Cognition must be distinguished from non-cognitive regulation by the organisation it exhibits, not merely by the inadequacy of a particular regulatory explanation.**
 
-The APS explanatory grammar helps situate this distinction within a wider account of living organisation. Biological significance concerns what matters relative to viability; evaluation concerns the modulation of activity according to viability-relevant differences; integration concerns the organisation of relevant relations into functional unity; and regulation concerns the dependencies through which biological processes are controlled or modified.
+The APS explanatory grammar helps situate this distinction within a wider account of living organisation. Biological significance concerns what matters relative to viability; evaluation concerns the modulation of activity according to viability-relevant differences; integration concerns the organised interdependence of differentiated biological components, processes, or traits; and regulation concerns the dependencies through which biological processes are controlled or modified.
 
 These concepts identify related explanatory questions rather than successive stages through which cognition necessarily emerges. Evaluation may participate in cognitive organisation without constituting cognition universally. Integration may coordinate metabolism, development, or physiological adjustment without independently establishing cognitive status. Regulation may realise cognitive organisation without becoming synonymous with it.
 
@@ -321,7 +321,7 @@ The article identifies the responsibilities of cognitive investigation without d
 - [Biological Agency as the Activity of Self-Maintenance](/articles/biological-agency-as-the-activity-of-self-maintenance/) develops the relationship between living organisation and viability-oriented activity.
 - [What Is Biological Significance?](/articles/what-is-biological-significance/) investigates what matters relative to viability without presupposing cognition.
 - [Biological Evaluation — How Living Systems Regulate What Matters](/articles/what-is-biological-evaluation/) examines the modulation of activity according to viability-relevant differences.
-- [What Is Integration?](/articles/what-is-integration/) investigates the organisation of relevant biological relations into functional unity.
+- [What Is Integration?](/articles/what-is-integration/) investigates the organised interdependence of differentiated biological components, processes, or traits.
 - [What Is Biological Regulation?](/articles/what-is-biological-regulation/) examines the material dependencies through which biological processes are controlled or modified.
 
 These treatments provide explanatory resources for investigating cognition without establishing a universal causal, developmental, or evolutionary sequence.

@@ -6,22 +6,36 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-29
-revised: 2026-12-08
+revised: 2026-12-12
 cluster: artificial-systems-and-boundaries
 role: extension
 
 abstract: >
-  Contemporary artificial intelligence systems increasingly display adaptive,
-  responsive, and apparently agent-like behaviour. These developments have
-  encouraged claims that biological and artificial systems differ only in
-  degree rather than kind. APS rejects this conclusion. Behavioural
-  sophistication, optimisation, intelligence-like behaviour, and adaptive
-  responsiveness alone are insufficient for biological agency. Biological
-  agency depends upon viability-oriented, continuity-preserving,
-  self-maintaining organisation sustained across time, whereas contemporary AI
-  systems remain externally maintained optimisation systems lacking endogenous
-  persistence, operational normativity, and viability-oriented organised
-  self-maintenance.
+  Artificial intelligence and biological agency identify distinguishable
+  explanatory phenomena. Artificial systems may possess genuine capacities
+  for learning, prediction, inference, adaptive coordination, and
+  problem-solving without exhibiting the organisation characteristic of
+  living systems. Drawing on biological autonomy, organisational biology,
+  mathematical viability theory, and contemporary approaches to agency,
+  this article distinguishes the exercise of a capacity from the
+  organisational maintenance of the conditions through which that capacity
+  remains available. It examines environmental dependence, external
+  organisational support, biological normativity, predictive optimisation,
+  and the possibility of synthetic living systems. APS proposes that
+  biological agency is distinguished by viability-oriented organisational
+  activity rather than behavioural sophistication, material substrate,
+  or origin alone. The scientific usefulness of this distinction depends
+  upon its empirical specification and comparative assessment.
+
+keyPoints:
+  - Intelligence and biological agency identify distinguishable explanatory phenomena.
+  - Artificial systems may possess genuine intelligent capacities without exhibiting biological agency.
+  - Exercising a capacity is distinguishable from maintaining the organisation through which that capacity remains available.
+  - Environmental dependence does not independently establish the absence of biological autonomy.
+  - Behavioural similarity does not establish organisational equivalence.
+  - Viability-oriented activity must be distinguished from successful maintenance of viability.
+  - Biological agency is investigated through organisational evidence rather than material substrate or origin alone.
+  - The comparative explanatory contribution of APS requires assessment against established organisational and artificial-agency approaches.
 
 relatedGlossaryTerms:
   - biological-agency
@@ -59,663 +73,233 @@ relatedArticles:
   - explanatory-geometry-of-biology
 
 references:
-  - id: friston2013
-    authors: "Friston, K."
-    year: 2013
-    title: "Life as We Know It"
-    journal: "Journal of The Royal Society Interface"
-    volume: "10"
-    pages: "20130475"
-    doi: "10.1098/rsif.2013.0475"
-
-  - id: fieldslevin2022
-    authors: "Fields, C., & Levin, M."
-    year: 2022
-    title: "Competency in Navigating Arbitrary Spaces as an Invariant for Intelligence"
-    journal: "Entropy"
-    volume: "24(3)"
-    pages: "301"
-    doi: "10.3390/e24030301"
-
-  - id: levin2022
-    authors: "Levin, M."
-    year: 2022
-    title: "Technological Approach to Mind Everywhere: An Experimentally-Grounded Framework for Understanding Diverse Bodies and Minds"
-    journal: "Frontiers in Systems Neuroscience"
-    volume: "16"
-    pages: "768201"
-    doi: "10.3389/fnsys.2022.768201"
-
-  - id: froese2010
-    authors: "Froese, T., & Stewart, J."
-    year: 2010
-    title: "Life after Ashby: Ultrastability and the Autonomy of Living Systems"
-    journal: "BioSystems"
-    volume: "91(2)"
-    pages: "330â€“339"
-    doi: "10.1016/j.biosystems.2008.07.005"
-
-  - id: mossio2023
-    authors: "Mossio, M."
-    year: 2023
-    title: "Organization in Biology"
-    publisher: "Springer"
-
-  - id: montevil2015
-    authors: "MontÃ©vil, M., & Mossio, M."
-    year: 2015
-    title: "Biological Organisation as Closure of Constraints"
-    publisher: "Springer"
-
-  - id: nicholson2018
-    authors: "Nicholson, D. J., & DuprÃ©, J."
-    year: 2018
-    title: "Everything Flows: Towards a Processual Philosophy of Biology"
-    publisher: "Oxford University Press"
-
-  - id: walsh2015
-    authors: "Walsh, D. M."
-    year: 2015
-    title: "Organisms, Agency, and Evolution"
-    publisher: "Cambridge University Press"
-
-  - id: thompson2007
-    authors: "Thompson, E."
-    year: 2007
-    title: "Mind in Life"
-    publisher: "Harvard University Press"
-
-  - id: spencer2026
-    authors: "Spencer, R. D."
-    year: 2026
-    title: "Agency as the Defining Activity of Life"
-    journal: "Biological Theory"
-    doi: "10.1007/s13752-026-00547-6"
+  - friston-2013-life-as-we-know-it
+  - walsh-2015-organism-agency
+  - moreno-mossio-2015-biological-autonomy
+  - montevil-mossio-2015-closure-constraints
+  - bich-bechtel-2022-organization-needs-organization
+  - nicholson-dupre-2018-everything-flows
+  - aubin-2009-viability-theory
+  - di-paolo-2005-autopoiesis-adaptivity
+  - thompson-2007-mind-in-life
+  - spencer-2026-agency-defining-activity-life
 ---
 
-# Why AI Is Not Biological Agency
+**Where This Article Fits**
 
-> **Where this article fits:** This article clarifies why APS distinguishes artificial intelligence from biological agency. Contemporary AI systems may display sophisticated optimisation, learning, prediction, representation, and intelligence-like behaviour, but APS argues that such capacities are insufficient for biological agency. Biological agency depends upon viability-oriented organised persistence, endogenous normativity, continuity-preserving regulation, and self-maintaining organisation sustained across time. APS therefore distinguishes externally scaffolded optimisation systems from endogenously self-maintaining biological systems.
+*This article examines the distinction between artificial intelligence and biological agency within the APS explanatory grammar. It complements [Agency as the Defining Activity of Life](/articles/agency-as-the-defining-activity-of-life/), [Cognition — Where Does It Belong in Biology?](/articles/cognition-where-does-it-belong-in-biology/), and [Why Life Is Not Intelligence](/articles/why-life-is-not-intelligence-an-aps-clarification/), while addressing the organisational questions raised by artificial and synthetic systems. Its distinctive responsibility is to distinguish the exercise of intelligent capacities from the maintenance of the organisation through which those capacities remain available.*
 
-Contemporary artificial intelligence systems increasingly display:
-- adaptive behaviour;
-- flexible coordination;
-- context-sensitive responsiveness;
-- predictive optimisation;
-- representation-like processing;
-- and sophisticated problem-solving capacities.
+**The capacity to perform an activity is distinguishable from the capacity to sustain the organisation through which that activity remains possible.**
 
-Machine-learning systems optimise across changing environments.
+## Introduction
 
-Robotic systems coordinate sensorimotor activity dynamically.
+Contemporary artificial intelligence has substantially expanded the range of activities that can be realised through engineered systems. Machine-learning architectures identify complex statistical relationships, robotic systems coordinate activity in changing environments, and computational systems exhibit capacities for inference, prediction, planning, and problem-solving. These developments challenge assumptions that intelligent performance necessarily requires the organisation characteristic of living beings. They also raise a complementary question: whether the possession of increasingly sophisticated intelligent capacities provides sufficient grounds for attributing biological agency.
 
-Large language models generate coherent and apparently strategic responses.
+The question cannot be resolved simply by contrasting natural organisms with artificial machines. Biological systems and engineered systems may share genuine functional capacities, and the scientific investigation of these similarities can illuminate both. Nor does the artificial origin of a system establish that its organisation must differ fundamentally from that of living systems. The relevant distinction concerns the organisation through which capacities are materially realised, exercised, maintained, and transformed.
 
-These developments have encouraged a growing tendency to treat biological and artificial systems as differing only in degree rather than kind.
+Within APS, biological agency is viability-oriented organisational activity (Spencer 2026). This characterisation directs attention towards the relationship between what a living system does and the conditions under which its organisation can continue functioning. Intelligence, by contrast, identifies a family of capacities whose specification varies across cognitive science, comparative biology, and artificial intelligence research. Although intelligent activity may contribute to the maintenance of living organisation, the possession of intelligent capacities does not independently establish that the organisation exercising them is biological.
 
-APS rejects this conclusion.
+The distinction is therefore not between genuine biological intelligence and merely apparent artificial intelligence. It is between different explanatory responsibilities: accounting for what a system can accomplish and accounting for the organisation through which its capacities remain available. These responsibilities may be closely related within living systems, but their relationship requires explanation rather than assumption.
 
-This does not mean artificial systems are unimportant, unintelligent, or incapable of remarkable behavioural sophistication.
+## Intelligence, Agency, and Biological Organisation
 
-Nor does APS deny that future synthetic systems might eventually exhibit forms of endogenous organisation substantially different from those currently observed.
+The concept of agency has developed within several intellectual traditions. In philosophy and cognitive science, agency is frequently investigated through intentional action, autonomy, responsiveness, decision-making, or the capacity to pursue goals. In evolutionary and organisational biology, attention has increasingly been directed towards the active contribution of organisms to their own functioning, development, and relations with their environments (Walsh 2015; Moreno & Mossio 2015). Artificial intelligence research employs agency in further senses, including the capacity of computational or robotic systems to select and execute actions in relation to specified objectives.
 
-Instead APS argues that:
-- optimisation;
-- behavioural flexibility;
-- information processing;
-- representation;
-- prediction;
-- and intelligence-like performance
+These usages need not be regarded as mutually exclusive or as competing definitions of a single phenomenon. They identify different explanatory targets. A computational agent may select actions, respond to environmental changes, and pursue objectives without possessing the organisation through which living systems maintain the conditions of their continued functioning. Conversely, a living system may exhibit biological agency without possessing the capacities ordinarily associated with sophisticated intelligence.
 
-are insufficient for biological agency.
+APS distinguishes these questions through its characterisation of Life as viability-oriented, constraint-closed organisation. Biological agency identifies the activity of such organisation relative to conditions of continued functioning. Viability identifies those conditions, while organised persistence concerns the continuity of living organisation through change. These concepts address complementary explanatory questions rather than successive stages through which biological organisation is produced.
 
-The central issue is not whether a system behaves intelligently.
+This account does not require biological agency to be identified with cognition, representation, semiosis, or intelligence. Such phenomena may participate in living activity, but their attribution introduces additional explanatory commitments. In particular, APS investigates biological cognition through the provisional hypothesis that it involves the integration and context-sensitive reorganisation of biological significance across time, through which retained, present, and possible conditions jointly influence activity. The presence of viability-oriented regulation does not independently establish this form of organisation.
 
-The central issue is whether a system exists as a viability-oriented organised persistence whose activity contributes directly to sustaining the conditions of its own continued existence across time.
+The distinction between biological agency and intelligence is consequently compatible with the attribution of intelligent capacities to artificial systems. What remains to be established is the nature of the organisation through which those capacities are realised and sustained.
 
-Contemporary AI systems overwhelmingly do not.
+## The Organisational Maintenance of Capacities
 
-[[box:aps-box-viability-grounds-evaluation]]
+Biological autonomy theory provides important resources for investigating the relationship between the activity of living systems and the maintenance of their organisation. Moreno and Mossio (2015) characterise biological autonomy through organisational relationships that contribute to maintaining the conditions of their own existence. Montévil and Mossio (2015) develop this account through the concept of constraint closure, examining how constraints depend upon one another through the processes they help organise.
 
-[[box:aps-box-semiosis-is-operational]]
+The explanatory significance of these relationships becomes clearer when the exercise of a capacity is distinguished from the maintenance of its material and organisational basis. An enzyme may catalyse a metabolic reaction, but the continued availability of that catalytic capacity depends upon processes through which the enzyme is produced, maintained, or replaced. A membrane may regulate molecular exchange, while its integrity depends upon metabolic and biosynthetic processes that are themselves affected by membrane organisation. The activity of a living system consequently involves relationships through which particular capacities contribute to the organisation that sustains them.
 
-# Biological Agency Within the APS Architecture
+Bich and Bechtel (2022) further investigate the organisational resources required for biological organisation. Their work illustrates why the presence of organised activity cannot be treated as a sufficient explanation of the conditions through which that organisation remains available. Explaining the operation of a biological mechanism may require investigation of the processes and constraints that maintain the mechanism itself.
 
-APS distinguishes:
-- life;
-- agency;
-- evaluation;
-- semiosis;
-- meaning;
-- information;
-- representation;
-- cognition;
-- and intelligence
+Processual approaches to biology reinforce this distinction by emphasising that living continuity is realised through ongoing material exchange and transformation rather than the endurance of an unchanged collection of components (Nicholson & Dupré 2018). Organisational maintenance does not imply the preservation of a fixed state. Repair, replacement, development, and reorganisation may be essential to continued functioning.
 
-rather than collapsing them into a single explanatory category.
+These established approaches provide substantial resources for the distinction proposed here. APS does not claim novelty merely for recognising that biological systems participate in maintaining their own organisation. Its proposed contribution is to distinguish the explanatory responsibilities associated with the possession of a capacity, its exercise, its organisational maintenance, and its consequences for viability.
 
-Within APS, biological agency occupies a foundational organisational position:
+Mathematical viability theory provides complementary resources for investigating whether specified dynamical systems can remain within admissible conditions over time (Aubin 2009). The organisational question concerns how the relevant conditions, dynamics, and regulatory capacities are materially realised and maintained. A system may remain within an admissible region because of external intervention, its own regulatory activity, or some combination of these. Establishing viability under specified dynamics does not independently establish the organisational relationships through which those dynamics remain available.
 
-viability  
-â†“  
-evaluation  
-â†“  
-semiosis  
-â†“  
-meaning  
-â†“  
-information  
-â†“  
-representation  
-â†“  
-cognition  
-â†“  
-intelligence
+This distinction suggests a potentially productive relationship between mathematical viability analysis and organisational biology. Whether existing mathematical resources adequately capture the reciprocal dependencies involved in maintaining viability-related capacities, and whether their explicit representation provides additional explanatory or predictive consequences, remain questions for formal and empirical investigation.
 
-Within this sequence:
-- viability establishes continuity conditions;
-- evaluation modulates activity relative to persistence;
-- semiosis organises meaningful difference;
-- meaning stabilises evaluative significance;
-- information participates in organised coordination;
-- representation may emerge in some systems;
-- cognition integrates evaluative organisation across time;
-- intelligence emerges as one specialised form of cognitive organisation.
+## Environmental Dependence and External Organisational Support
 
-Biological agency therefore precedes intelligence organisationally.
+The distinction between living and artificial systems is sometimes expressed in terms of internal and external maintenance. Organisms are described as self-maintaining, whereas machines depend upon externally supplied energy, repair, replacement, and operational support. Although this contrast identifies important differences among many existing systems, it becomes misleading if external dependence itself is treated as incompatible with biological autonomy.
 
-Agency concerns the viability-oriented activity through which living systems sustain organised persistence.
+Living systems are materially open. Their continued functioning depends upon energy, resources, environmental conditions, and frequently upon other organisms. Plants depend upon light, water, atmospheric gases, mineral nutrients, and ecological relationships. Animals depend upon nutritional resources and may rely upon extensive physiological contributions from microbial partners. Such dependencies do not independently undermine biological agency.
 
-Intelligence may elaborate such organisation.
+The relevant organisational question concerns the roles played by these dependencies. Supplying resources required by a living organisation is distinguishable from performing the organisational activities through which those resources are acquired, transformed, distributed, and incorporated into continued functioning. The distinction is not invariably sharp: external processes may participate in maintenance relationships that are distributed across organisms and their environments. Their explanatory significance therefore depends upon the organisation and system boundaries under investigation.
 
-But intelligence alone does not generate biological agency.
+Contemporary artificial intelligence systems likewise depend upon material and organisational conditions. Computational hardware requires energy, temperature regulation, component integrity, software maintenance, and supporting infrastructure. Some engineered systems also possess capacities for fault detection, resource management, adaptive control, and automated repair. These capacities should be investigated as genuine forms of organised activity rather than dismissed because of their artificial origin.
 
-<div class="aps-diagram">
-  <a href="/assets/diagrams/cognition-visual.png" target="_blank" rel="noopener">
-    <img
-      src="/assets/diagrams/cognition-visual.png"
-      alt="Agency, cognition, and intelligence within organised persistence"
-      loading="lazy"
-    />
-  </a>
+Nevertheless, demonstrating that an engineered system regulates a particular operating variable does not establish that it maintains the organisation through which its regulatory capacities are realised. A computational process may contribute to maintaining acceptable operating conditions while depending upon organisational activities performed by other systems. Whether these relationships amount to biological autonomy cannot be established by examining behavioural performance alone.
 
-  <p class="aps-diagram-caption">
-    <strong>Agency Before Intelligence.</strong>
-    Biological agency grounds evaluation, semiosis, cognition, and intelligence within viability-oriented organised persistence rather than emerging from intelligence alone.
-  </p>
-</div>
+The distinction between environmental dependence and external organisational support is therefore an investigative distinction rather than an absolute division between natural and artificial systems. Its application requires identification of the relevant system, the activities maintaining its capacities, and the dependencies through which those activities remain possible.
 
-### Biological and Artificial Intelligence — A Necessary Distinction
+## Biological Normativity and Organisational Maintenance
 
-APS distinguishes intelligence considered as a functional capacity from intelligence considered within the organisation of living systems. Natural and artificial systems may share genuine capacities for learning, prediction, inference, flexible problem-solving, and adaptive coordination. Such similarities are scientifically significant and should not be dismissed as mere appearances. Within living systems, however, these capacities operate in relation to viability-oriented organisation, biological evaluation, and the integration of biological significance. The organisational sequence outlined above is therefore an account of proposed relationships within biological organisation, not a universal developmental pathway or a set of necessary prerequisites for intelligence in every possible system. Artificial intelligence need not possess biological agency to exhibit genuine intelligent capacities, while functional similarity alone does not establish organisational equivalence. The explanatory significance of these similarities and differences remains a matter for comparative investigation.
+The maintenance of living organisation introduces questions concerning the biological consequences of conditions and activities. Changes in temperature, resource availability, membrane integrity, or metabolic coordination can support, impair, or undermine continued functioning. These differences arise through materially realised relationships between living systems and their circumstances.
 
-# Why Intelligence and Agency Became Confused
+Environmental differences matter biologically through their consequences for viability, whether or not those differences participate in the regulation of biological activity. A damaging condition can therefore be biologically significant even when an organism fails to detect it or lacks the capacity to respond effectively.
 
-Many contemporary discussions of AI implicitly assume that sufficiently sophisticated behaviour constitutes agency.
+This distinction is important because biological significance should not be conflated with evaluation, interpretation, or intelligent assessment. Evaluation concerns the modulation of activity relative to viability, while meaning concerns the interpretive organisation of significance. Their presence requires appropriate evidence rather than being inferred automatically from the existence of viability-relevant differences.
 
-Systems that:
-- optimise;
-- learn;
-- adapt;
-- coordinate behaviour;
-- predict outcomes;
-- and respond dynamically
+Autonomy and enactive approaches have developed substantial theoretical resources for investigating the relationship between living organisation, adaptivity, and biological normativity (Di Paolo 2005; Thompson 2007; Moreno & Mossio 2015). APS draws upon these traditions while distinguishing the material asymmetries associated with viability from the further philosophical question of their normative status.
 
-are increasingly described as autonomous agents.
-
-APS argues that this inference is incomplete.
-
-A system may exhibit highly sophisticated behaviour while remaining entirely dependent upon externally maintained organisational conditions.
-
-In such cases:
-- optimisation is externally scaffolded;
-- evaluation criteria are externally imposed;
-- persistence depends upon external infrastructure;
-- and organisational continuity is not maintained endogenously by the system itself.
-
-The appearance of agency therefore does not establish biological agency.
-
-This distinction is fundamental.
-
-Biological agency is not reducible to:
-- information processing;
-- optimisation;
-- behavioural complexity;
-- adaptive responsiveness;
-- representational sophistication;
-- predictive coordination;
-- or intelligence considered independently of viability-oriented organisation.
-
-Instead biological agency emerges from:
-- endogenous persistence;
-- continuity-preserving organisation;
-- operational normativity;
-- self-maintaining regulation;
-- and viability-oriented activity.
-
-APS therefore distinguishes sharply between:
-- externally maintained optimisation systems;
-and:
-- endogenously self-maintaining biological systems.
-
-# Externally Maintained Optimisation
-
-Contemporary AI systems are typically:
-- constructed externally;
-- trained externally;
-- repaired externally;
-- powered externally;
-- evaluated externally;
-- and maintained externally.
-
-Their optimisation criteria are externally assigned.
-
-Their hardware is externally manufactured and replaced.
-
-Their energy supply is externally regulated.
-
-Their persistence depends upon infrastructures lying outside the systems themselves.
-
-This is not a trivial difference.
-
-An AI system may optimise effectively within a designated problem space while possessing no intrinsic relation to its own continued organisational persistence.
-
-Its optimisation processes do not primarily function to sustain the systemâ€™s own viability as an organised system.
-
-Instead they function relative to externally imposed goals.
-
-APS therefore treats current AI systems as:
-> externally maintained optimisation systems rather than biologically organised agents.
-
-This remains true even where systems:
-- learn adaptively;
-- coordinate dynamically;
-- modify behaviour flexibly;
-- distribute computation;
-- or simulate goal-directed activity.
-
-Behavioural sophistication alone does not constitute biological agency.
-
-# Endogenous Viability-Oriented Persistence
-
-Biological systems differ fundamentally because their activity contributes directly to maintaining the conditions necessary for their own continued existence.
-
-Organisms:
-- regulate internal conditions;
-- maintain boundaries;
-- repair damage;
-- acquire energy;
-- reorganise under perturbation;
-- sustain metabolic continuity;
-- reproduce organisational persistence;
-- and maintain the constraints enabling continued activity.
-
-These are not externally appended optimisation routines.
-
-They constitute the organisation of the system itself.
-
-APS therefore understands biological agency as inseparable from:
-- endogenous persistence;
-- continuity-preserving self-maintenance;
-- viability-oriented organisation;
-- and operational constraint maintenance.
-
-This distinction is central because:
-- normativity;
-- evaluation;
-- semiosis;
-- meaning;
-- and cognition
-
-all emerge from these persistence conditions.
-
-Environmental differences matter biologically because they participate in viability-oriented regulation.
-
-Biological processes succeed or fail relative to the persistence of the organised system itself.
-
-An organism failing to:
-- regulate temperature;
-- maintain membranes;
-- coordinate metabolism;
-- preserve integrity;
-- or reorganise after perturbation
-
-ceases to persist as the kind of system it is.
-
-By contrast, most contemporary AI systems possess no comparable endogenous relation to their own continued organisational existence.
-
-[[box:aps-box-meaning-develops-from-evaluative-significance]]
-
+[[box:aps-box-normativity-is-endogenous]]
 
 <div class="aps-diagram aps-diagram-large">
-  <a href="/assets/diagrams/philosophy-endogenous-normativity.png"
+  <a href="/assets/diagrams/biological-normativity.png"
      target="_blank" rel="noopener">
     <img
-      src="/assets/diagrams/philosophy-endogenous-normativity.png"
-      alt="Endogenous normativity as an organisationally grounded distinction between conditions and activities that support or undermine biological viability"
+      src="/assets/diagrams/biological-normativity.png"
+      alt="The endogenous basis of biological normativity: empirical investigation of viability-relative consequences and philosophical inquiry into their normative status are complementary explanatory responsibilities."
       loading="lazy"
     />
   </a>
   <p class="aps-diagram-caption">
-    <strong>Endogenous Normativity in Biological Organisation.</strong>
-    Living organisation establishes real differences between
-    conditions and activities that support or undermine viability.
-    Biological significance concerns the relevance of such
-    conditions, while evaluation concerns the modulation of
-    activity relative to viability. The relationships illustrated
-    are conceptual rather than a universal causal or temporal
-    sequence. Biological normativity does not presuppose conscious
-    assessment, intention, or moral judgement.
+    <strong>The Endogenous Basis of Biological Normativity.</strong>
+    Material asymmetries provide a basis for biological normativity,
+    but do not independently establish their normative status.
+    Empirical investigation and philosophical inquiry are complementary
+    and mutually informative.
+    <em>Click image to enlarge.</em>
   </p>
 </div>
 
+Artificial systems can also exhibit differences between conditions that support their operation and conditions that impair it. Excessive temperature can damage computational hardware, interruption of energy supply can terminate activity, and component failure can undermine system performance. These are genuine material consequences rather than merely arbitrary descriptions imposed by observers.
 
-# Why Behavioural Similarity Is Not Organisational Equivalence
+The existence of such consequences does not, however, independently establish biological normativity. The organisational question concerns the relationship between the system's activity, the maintenance of its capacities, and the conditions of its continued functioning. The philosophical question concerns whether and how these relationships warrant particular normative interpretations.
 
-Artificial systems increasingly exhibit behaviours resembling features historically associated with living systems:
-- adaptation;
-- learning;
-- environmental sensitivity;
-- distributed coordination;
-- prediction;
-- and behavioural flexibility.
+Neither question can be resolved simply by establishing that a system possesses externally specified objectives or internally realised optimisation processes. The relationship between objective attainment, operational effectiveness, organisational maintenance, and biological viability requires separate investigation.
 
-APS does not deny these similarities.
+## Biological and Artificial Systems: A Comparative Illustration
 
-However:
-- behavioural similarity is not organisational equivalence;
-- simulation of persistence is not organised persistence;
-- representation of agency is not biological agency;
-- and optimisation is not viability-oriented self-maintenance.
+Plant physiology provides a useful setting for examining the distinction between intelligent performance and biological agency. During water deficit, a plant may alter stomatal conductance, redistribute resources, modify growth, and undergo physiological changes that affect its subsequent functioning. These activities can influence water balance, carbon assimilation, hydraulic integrity, and the possibilities of recovery.
 
-This distinction is especially important in discussions of:
-- embodied AI;
-- active inference systems;
-- swarm intelligence;
-- adaptive robotics;
-- and biomimetic computation.
+An engineered environmental-control system may likewise detect changing conditions, adjust its activity, and maintain selected variables within specified ranges. It may employ sophisticated predictive models or adaptive control procedures that exceed the computational capacities ordinarily attributed to plants. Such comparisons demonstrate why behavioural complexity or computational sophistication cannot independently establish biological agency.
 
-Many such systems exhibit architectures inspired by biology.
+The relevant biological question concerns how plant regulatory activities participate in the organisation through which the plant's capacities remain available. Stomatal regulation depends upon cellular structures, membrane transport, metabolic processes, hydraulic relationships, and developmental organisation. Its consequences can in turn affect the conditions under which these processes continue functioning. The regulatory capacity and the organisation sustaining it therefore participate in relationships that extend beyond the immediate control of a particular variable.
 
-Yet behavioural resemblance does not establish organisational equivalence.
+A corresponding investigation of an engineered system would need to examine how its sensors, actuators, computational processes, energy supply, and maintenance activities are organised. It would ask which capacities are maintained through the activity of the system under investigation, which depend upon organisational activities performed elsewhere, and whether reciprocal maintenance dependencies are present.
 
-APS therefore asks a deeper question:
+The comparison must also distinguish viability orientation from effectiveness. Plant regulatory activity may fail to prevent damage, and responses that provide short-term benefits may have adverse consequences over longer periods. Biological agency should not be inferred merely from successful outcomes or denied whenever regulation fails.
 
-> Does the system actively maintain the conditions necessary for its own continued viability as an organised persistence?
+This illustration identifies an organisational question that can be investigated in both living and artificial systems. It does not establish that existing control theory, autonomy theory, or engineering approaches lack the resources to investigate these relationships. Nor does it establish that APS provides a superior explanation of plant regulation. Demonstrating such an advantage would require a target-matched comparison with the strongest relevant specialist accounts.
 
-This question cannot be answered solely through behavioural observation.
+## Predictive Processing, Optimisation, and Agency
 
-# Why Plants Matter Here
+Predictive-processing and active-inference approaches have provided influential resources for investigating perception, action, regulation, and the relationships between organisms and their environments. The Free Energy Principle, in particular, offers formal resources for characterising the dynamics of systems that maintain characteristic states under specified conditions (Friston 2013).
 
-Plant biology clarifies this distinction particularly well.
+These approaches should not be treated as interchangeable, nor should their explanatory achievements be reduced to the claim that organisms perform computational optimisation. Their biological interpretation depends upon the particular formalism, system, and explanatory target under investigation.
 
-Plants demonstrate that biological agency does not require:
-- brains;
-- neurons;
-- centralized cognition;
-- rapid movement;
-- or animal-like intelligence.
+APS distinguishes formal predictive and optimisation capacities from the organisation through which those capacities are materially realised. A predictive model may be implemented in an engineered system without requiring biological agency, semiosis, or biological cognition. Within living systems, predictive processes may participate in regulatory, cognitive, or other activities whose relationships with viability require empirical specification.
 
-Plants exhibit:
-- distributed coordination;
-- electrophysiological signalling;
-- adaptive responsiveness;
-- environmental sensitivity;
-- developmental regulation;
-- and continuity-preserving self-maintaining organisation.
+The distinction also applies to optimisation. Demonstrating that a system minimises a specified quantity or maximises an objective does not independently establish the biological significance of that quantity, the organisational role of the optimisation process, or the maintenance relationships through which the relevant capacities remain available.
 
-APS therefore fully recognises plants as biologically agentive systems.
+This does not imply that formal approaches are incapable of representing organisational maintenance. Models can incorporate regulatory dynamics, changing constraints, environmental dependencies, and relationships among processes. Whether particular models adequately capture the organisational dependencies relevant to biological agency must be assessed through examination of their actual explanatory resources.
 
-Plant agency is especially important because it demonstrates that biological agency neither depends upon intelligence nor reduces to neural cognition.
+APS therefore does not oppose predictive or mathematical explanation to organisational explanation as a matter of principle. The relevant comparative question is whether the proposed organisational distinctions identify consequential dependencies that an established account leaves unspecified, or whether those dependencies are already adequately represented within its formal and empirical resources.
 
-Importantly, plant agency derives not from signalling alone, but from the role of signalling within the larger viability-oriented organisation of the organism.
+## Synthetic Systems and the Boundaries of Biological Agency
 
-Electrical signalling matters biologically because it contributes directly to:
-- regulation;
-- coordination;
-- stress response;
-- developmental organisation;
-- and persistence.
+An organisational account of biological agency has implications for the investigation of synthetic systems. If biological agency is characterised through viability-oriented organisational activity, its attribution cannot be decided solely by the origin, material composition, or behavioural appearance of a system.
 
-This differs fundamentally from artificial systems merely simulating adaptive responsiveness while lacking endogenous self-maintaining organisation.
+An engineered system might possess capacities for energy acquisition, component replacement, boundary maintenance, adaptive regulation, or reorganisation following disturbance. These capacities could provide evidence relevant to biological organisation, although their presence would not independently establish that the system satisfies the APS characterisation of Life.
 
-The comparison therefore clarifies rather than dissolves the distinction between biological and artificial systems.
+The more demanding question concerns how the capacities are related. Are the processes and constraints through which they are realised maintained through reciprocal organisational dependencies? Does the system's activity contribute to maintaining or re-establishing the conditions of its continued functioning? Which relationships are sustained through the system's organisation, and which depend upon organisational activities performed elsewhere?
 
-# AI May Simulate Agency Without Possessing Biological Agency
+Such questions are particularly important for systems whose organisation combines biological and engineered components. The attribution of biological agency cannot necessarily be settled by identifying a single component as living or non-living. The organisation of the system and the explanatory significance of its constituent relationships must be investigated.
 
-APS does not deny that artificial systems may:
-- simulate agency;
-- generate strategic behaviour;
-- optimise flexibly;
-- represent environments;
-- coordinate adaptively;
-- or exhibit intelligence-like capacities.
-
-These developments are scientifically important.
-
-However, simulation of agency does not itself constitute biological agency.
-
-A representation of persistence is not organised persistence itself.
+APS therefore leaves open the possibility that future synthetic systems could exhibit biological agency. This openness does not amount to a prediction that such systems will be constructed, nor does it establish a validated procedure for identifying them. It specifies the organisational responsibilities that an investigation would need to address.
 
-A predictive optimisation architecture is not equivalent to viability-oriented self-maintenance.
+The distinction between artificial intelligence and biological agency is consequently not an assertion that artificial systems can never become living systems. It is a claim that intelligent performance alone is insufficient evidence of living organisation.
 
-Current AI systems overwhelmingly remain dependent upon:
-- externally maintained energy systems;
-- external repair infrastructures;
-- externally assigned goals;
-- externally maintained architectures;
-- and externally scaffolded persistence conditions.
+## Evidential and Comparative Responsibilities
 
-Their organisation therefore remains:
-- externally sustained;
-rather than:
-- endogenously viability-oriented.
-
-# Biological Agency Is More Fundamental Than Intelligence
-
-APS grounds life in biological agency rather than intelligence.
-
-Agency concerns the viability-oriented activity through which systems sustain organised persistence.
-
-This includes:
-- repair;
-- regulation;
-- compensation;
-- adaptive reorganisation;
-- and continuity-preserving activity.
-
-Intelligence emerges only downstream from:
-- evaluation;
-- semiosis;
-- meaning;
-- cognition;
-- and temporally integrated organisation.
-
-This distinction is essential because contemporary AI discussions often conflate:
-- intelligence;
-- agency;
-- optimisation;
-- prediction;
-- and biological organisation.
-
-APS instead differentiates them organisationally.
-
-Intelligence-like behaviour may occur without biological agency.
-
-Biological agency may occur without intelligence.
-
-# Predictive Processing and Artificial Agency
-
-Predictive-processing and Active-Inference approaches often interpret cognition and agency through:
-- prediction;
-- inference;
-- model updating;
-- optimisation;
-- and error minimisation.
-
-APS accepts that such processes may participate within some advanced forms of cognition and intelligence.
-
-However:
-- prediction is not foundational to life;
-- optimisation is not foundational to agency;
-- and information processing is not foundational to biological organisation itself.
-
-Predictive architectures already presuppose:
-- viability-oriented persistence;
-- evaluation;
-- semiosis;
-- meaning;
-- cognition;
-- and continuity-sensitive organisation.
-
-APS therefore situates predictive processing within a broader continuity-oriented explanatory architecture rather than treating optimisation or inference as the universal explanatory basis of agency.
-
-
-<div class="aps-diagram aps-diagram-large">
-  <a href="/assets/diagrams/philosophy-semiosis.png"
-     target="_blank" rel="noopener">
-    <img
-      src="/assets/diagrams/philosophy-semiosis.png"
-      alt="Significance, evaluation, semiosis, and meaning as distinct but potentially interrelated explanatory responsibilities within living organisation"
-      loading="lazy"
-    />
-  </a>
-  <p class="aps-diagram-caption">
-    <strong>Significance, Evaluation, Semiosis, and Meaning in APS.</strong>
-    Significance concerns what matters relative to viability;
-    evaluation concerns the modulation of activity relative to
-    viability; semiosis concerns the organisation through which
-    differences function as signs; and meaning concerns the
-    interpretive organisation of significance. These concepts
-    address distinct but potentially interrelated explanatory
-    questions. Their relationships require appropriate evidence
-    and do not constitute a universal causal, developmental,
-    or evolutionary sequence.
-  </p>
-</div>
-
-
-# Future Synthetic Systems
-
-APS does not claim that artificial systems can never become biologically organised.
-
-Nor does APS define biological agency in terms of:
-- carbon chemistry;
-- neural tissue;
-- human cognition;
-- or evolutionary origin alone.
-
-APS defines biological agency organisationally.
-
-If future synthetic systems were to exhibit:
-- endogenous self-maintenance;
-- continuity-preserving organisation;
-- operational normativity;
-- viability-oriented persistence;
-- and self-sustaining organisational continuity,
-
-then APS would evaluate such systems organisationally rather than chauvinistically.
-
-The framework therefore remains open regarding future synthetic possibilities.
-
-Its distinction concerns organisation rather than substrate.
-
-# Biological Agency Within the APS Explanatory Grammar
-
-APS situates biological agency within the broader explanatory grammar organised through:
-- agency;
-- process;
-- scale;
-- temporality;
-- viability;
-- evaluation;
-- semiosis;
-- meaning;
-- information;
-- representation;
-- cognition;
-- intelligence;
-- and organised persistence.
-
-Artificial systems may increasingly resemble organisms:
-- behaviourally;
-- computationally;
-- functionally;
-- or informationally.
-
-APS does not deny these developments.
-
-However, biological agency depends not merely upon what systems do, but upon:
-> how systems persist as organised continuities in the first place.
-
-Living systems exist through endogenous viability-oriented organisation sustained across time.
-
-Contemporary AI systems overwhelmingly do not.
-
-<div class="aps-diagram">
-  <a href="/assets/diagrams/philosophy-clarification-map.png" target="_blank" rel="noopener">
-    <img
-      src="/assets/diagrams/philosophy-clarification-map.png"
-      alt="APS clarification map"
-      loading="lazy"
-    />
-  </a>
-
-  <p class="aps-diagram-caption">
-    <strong>APS Clarification Map.</strong>
-    APS distinguishes biological agency from artificial optimisation by grounding agency in viability-oriented organised persistence rather than behavioural sophistication alone.
-  </p>
-</div>
-
-# Why This Clarification Matters
-
-Clarifying the distinction between AI and biological agency helps resolve several persistent conceptual confusions in contemporary biology, cognitive science, and artificial intelligence research.
-
-It:
-- distinguishes optimisation from viability;
-- distinguishes intelligence from agency;
-- grounds semiosis and normativity within organised persistence;
-- clarifies why behavioural sophistication alone is insufficient for biological organisation;
-- explains why representation and prediction presuppose already existing organised persistence;
-- and preserves the distinction between simulation of life and life itself.
-
-APS therefore naturalises biological agency through:
-- viability-oriented persistence;
-- continuity-preserving organisation;
-- endogenous normativity;
-- evaluation;
-- semiosis;
-- and temporally organised self-maintenance.
-
-# Conclusion
-
-Artificial systems may increasingly:
-- optimise;
-- learn;
-- predict;
-- represent;
-- coordinate behaviour;
-- and simulate agency.
-
-APS fully recognises these developments.
-
-However, behavioural sophistication alone does not constitute biological agency.
-
-Biological agency depends upon:
-- endogenous viability-oriented persistence;
-- continuity-preserving organisation;
-- operational normativity;
-- self-maintaining regulation;
-- evaluation;
-- semiosis;
-- and organised persistence sustained across time.
-
-Current AI systems overwhelmingly remain externally scaffolded optimisation systems rather than endogenously self-maintaining biological organisations.
-
-Life is therefore not reducible to intelligence, prediction, representation, or optimisation alone.
-
-Biological agency emerges only through viability-oriented organised persistence.
-
-## Key Point
-
-Artificial systems may simulate intelligence and agency-like behaviour, but biological agency requires endogenous viability-oriented organised persistence sustained through continuity-preserving self-maintaining organisation across time.
+The organisational distinction developed here requires more than conceptual agreement if it is to contribute to scientific investigation. Its usefulness depends upon whether the relevant relationships can be specified, investigated, and compared with established explanatory approaches.
+
+Several complementary investigative responsibilities follow from the argument:
+
+- **System specification:** Identify the organisation under investigation, its relevant boundaries, and its material and environmental dependencies.
+- **Capacity specification:** Establish which regulatory, computational, behavioural, or other capacities are being investigated and how they are materially realised.
+- **Organisational maintenance:** Determine which processes maintain or restore the conditions through which those capacities remain available.
+- **Reciprocal dependence:** Investigate whether the relevant maintenance processes depend upon the organisation to which they contribute.
+- **Viability-related consequences:** Establish how changes in activity, organisation, or environmental conditions affect continued functioning and recovery.
+- **Comparative assessment:** Determine whether the proposed distinctions identify consequential relationships not already adequately addressed by established organisational, control-theoretic, mathematical, or artificial-agency accounts.
+
+These responsibilities are not successive diagnostic stages or a validated set of criteria for biological agency. Their relevance depends upon the system and explanatory question concerned. Different investigations may require different forms of experimental intervention, modelling, observation, or comparative analysis.
+
+Perturbation can provide particularly useful evidence where the disruption of a maintenance process reveals dependencies that are not apparent during ordinary functioning. However, the consequences of perturbation must be interpreted in relation to the organisation, duration of disturbance, compensatory capacities, and conditions of recovery. Neither successful recovery nor irreversible failure independently establishes the complete organisation responsible for the outcome.
+
+The comparative burden is especially important because biological autonomy theory already provides sophisticated accounts of organisational self-maintenance. Engineering and control theory likewise offer resources for investigating adaptive regulation, fault tolerance, and system maintenance. APS must therefore demonstrate more than the applicability of its terminology to these phenomena.
+
+Its proposed contribution is to distinguish the explanatory responsibilities associated with capacity, activity, organisational maintenance, viability, and persistence. Whether making these distinctions explicit improves biological explanation, experimental design, or the classification of boundary systems remains an open comparative question.
+
+## Conclusion
+
+Artificial intelligence demonstrates that sophisticated functional capacities can be realised through organisations that differ substantially from those of living systems. Biological agency, conversely, directs attention towards the viability-oriented activity of living organisation rather than towards the complexity of intelligent performance. The two concepts therefore address distinguishable explanatory questions.
+
+The organisational distinction developed here concerns the relationship between the exercise of a capacity and the maintenance of the conditions through which that capacity remains available. Biological autonomy theory, processual biology, mathematical viability theory, and engineering approaches already provide substantial resources for investigating these relationships. APS seeks to clarify their explanatory responsibilities without assuming that their conceptual integration establishes additional scientific gain.
+
+Environmental dependence, artificial origin, and computational sophistication do not independently settle the attribution of biological agency. Such attribution requires evidence concerning the organisation of activity, the maintenance of relevant capacities, and their relationships with conditions of continued functioning.
+
+The distinction leaves open both the possibility of genuine artificial intelligence and the possibility of future synthetic living organisation. It also establishes a responsibility for comparative inquiry: to determine whether explicit investigation of organisational maintenance reveals consequential differences that would otherwise remain inadequately explained.
+
+**Intelligence concerns what a system can accomplish; biological agency concerns the viability-oriented activity of living organisation. Possessing the former does not independently establish the latter.**
+
+## Explanatory Architecture
+
+### Central Explanatory Question
+
+What distinguishes the possession and exercise of intelligent capacities from the biological organisation through which capacities for continued functioning are maintained?
+
+### Explanatory Role
+
+This article extends the APS account of biological agency to the investigation of artificial and synthetic systems. It distinguishes functional capacities, organisational maintenance, and viability-related consequences without denying the explanatory legitimacy of artificial intelligence or other forms of agency.
+
+### Preceding Explanatory Dependencies
+
+The argument draws upon the APS treatments of:
+
+- Biological organisation and constraint closure.
+- Biological agency and viability orientation.
+- Viability and organised persistence.
+- Biological significance, evaluation, and normativity.
+- Cognition and intelligence as distinguishable explanatory concerns.
+
+These conceptual dependencies support the argument without establishing a universal causal, developmental, or evolutionary sequence.
+
+### Subsequent Explanatory Developments
+
+The distinctions developed here support further investigation of synthetic living systems, artificial autonomy, organisational maintenance, mathematical viability theory, and the evidential requirements for attributing biological agency to boundary systems.
+
+### Related Explanatory Questions
+
+- What distinguishes the exercise of a capacity from its organisational maintenance?
+- When does environmental support participate in organisational maintenance?
+- What evidence establishes reciprocal maintenance dependencies?
+- How should biological agency be distinguished from artificial agency and intelligence?
+- Can synthetic systems exhibit viability-oriented, constraint-closed organisation?
+- When does an APS account add explanatory value beyond established organisational or formal approaches?
+
+### Position Within APS
+
+Agency, Process, and Scale provide complementary perspectives on the activity, temporal organisation, and spatial and temporal extents of living organisation. Their relevance to artificial and synthetic systems depends upon the organisation and explanatory target under investigation.
+
+The article does not assume that these perspectives establish biological agency wherever organised activity occurs.
+
+### Integration Within the APS Corpus
+
+This article complements the APS treatments of biological agency, cognition, intelligence, information processing, computation, active inference, and synthetic life.
+
+Its distinctive responsibility is to distinguish intelligent performance from the organisational maintenance of capacities and to identify the evidence required to investigate their relationship.
+
+Together, these treatments support the investigation of biological and artificial systems without conflating their functional similarities with organisational equivalence.

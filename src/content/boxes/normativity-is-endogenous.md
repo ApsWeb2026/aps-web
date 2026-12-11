@@ -1,23 +1,27 @@
 ---
 date: 2026-05-29
-title: APS Box — Normativity Is Endogenous
+title: APS Box — The Endogenous Basis of Biological Normativity
 slug: aps-box-normativity-is-endogenous
 type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-29
-revised: 2026-08-21
+revised: 2026-12-12
 cluster: philosophy-of-biology
 ---
 
-In APS, biological normativity does not originate from external rules, abstract ideals, social conventions, or imposed purposes.
+Living organisation establishes material differences between conditions, activities, and outcomes. Some support or restore continued functioning, while others impair or undermine it. These differences do not depend upon an external observer assigning them biological significance.
 
-APS understands biological normativity as **viability-relative asymmetry**. Conditions, processes, and outcomes are not equivalent for a living system: some support the maintenance or re-establishment of viable organisation, while others impair, threaten, or disrupt it.
+**Viability** identifies the conditions under which continued functioning can be maintained or re-established.
 
-This asymmetry is endogenous to living organisation. It does not require an external observer to assign standards of success and failure, nor does it require conscious judgement or moral evaluation.
+**Biological significance** concerns the differences that matter relative to those conditions.
 
-Function, malfunction, and biological evaluation can be investigated in relation to this viability-relative asymmetry without being treated as interchangeable concepts. Within APS, function concerns present-tense viability-relative organisational contribution, while Biological Evaluation is the process through which agency generates significance.
+**Biological evaluation** concerns how living activity is organised in relation to viability-relevant differences.
 
-Organised persistence identifies the explanatory problem of how living organisation maintains and re-establishes continuity through change. It should not be treated as a separate source from which normativity is derived.
+**Biological normativity** concerns these material asymmetries and their interpretation as organisationally grounded standards of better and worse.
 
-APS therefore interprets biological normativity as endogenous to viability-oriented, constraint-closed organisation: differences matter biologically because their consequences for viable organisation are materially unequal.
+These concepts identify related but distinguishable explanatory responsibilities. They do not constitute successive stages of living organisation. Conditions can matter to a living system without being detected or evaluated, and activity can be viability-oriented without successfully maintaining viability.
+
+APS locates the material basis of biological normativity within living organisation and its relations with the environment, rather than in externally imposed purposes or standards. Establishing why these material differences warrant interpretation as intrinsic biological norms remains a further philosophical responsibility.
+
+**Viability-relative differences provide a material basis for biological normativity; their existence does not independently settle the philosophical status of biological norms.**
