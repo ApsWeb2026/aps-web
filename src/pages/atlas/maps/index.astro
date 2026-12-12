@@ -5,7 +5,7 @@ import AtlasMapExplorer from '@/components/atlas/AtlasMapExplorer.astro';
 <AtlasLayout title="Interactive Maps — APS Atlas" description="Explore selected explanatory neighbourhoods in the APS Atlas.">
   <h1>Interactive Maps</h1>
   <p class="atlas-lead">Explore the explanatory architecture of biological organisation.</p>
-  <nav aria-label="Select explanatory map" class="map-selector"><a href="#map01-section">01 — Significance and cognition</a> · <a href="#map02-section">02 — Life and agency</a></nav>
+  <nav aria-label="Select explanatory map" class="map-selector"><a href="#map01-section">01 — Significance and cognition</a> · <a href="#map02-section">02 — Life and agency</a> · <a href="#map03-section">03 — Organisational maintenance</a> · <a href="#map04-section">04 — Agency, Process, and Scale</a></nav>
   <section id="map01-section" data-map-section>
   <h2>Significance, evaluation, meaning, and cognition</h2>
   <AtlasMapExplorer mapId="map01" initialSlug="significance" positions={{significance:[300,190],evaluation:[105,55],meaning:[495,55],cognition:[105,365],'temporal-organisation':[495,365]}} junctions={{'DEP-020':[160,130],'DEP-031':[440,130],'DEP-037':[300,285],'DEP-017':[300,430]}} />
@@ -15,12 +15,24 @@ import AtlasMapExplorer from '@/components/atlas/AtlasMapExplorer.astro';
     <p>How are living organisation, characteristic activity, and continued existence related?</p>
     <AtlasMapExplorer mapId="map02" initialSlug="life" positions={{life:[300,45],'constraint-closure':[105,220],'viability-orientation':[495,220],'organised-persistence':[105,435],'biological-agency':[495,435]}} junctions={{'DEP-001':[430,125],'DEP-002':[170,125],'DEP-003':[495,325],'DEP-006':[300,435]}} />
   </section>
+  <section id="map03-section" data-map-section>
+    <h2>How living organisation sustains itself</h2>
+    <p>How does living organisation maintain or re-establish the conditions required for its continued existence?</p>
+    <AtlasMapExplorer mapId="map03" initialSlug="constraint-closure" positions={{constraint:[105,45],'constraint-closure':[105,220],integration:[495,45],'self-maintenance':[495,220],viability:[105,405],autonomy:[495,405]}} junctions={{'DEP-004':[105,130],'DEP-005':[105,305],'DEP-009':[495,130],'DEP-015':[495,310],'DEP-016':[495,465],'DEP-030':[300,365]}} />
+    <p>Single-participant markers qualify a concept without adding an unregistered participant. The selected records do not directly connect constraint closure to self-maintenance.</p>
+  </section>
+  <section id="map04-section" data-map-section>
+    <h2>Agency, Process, and Scale — Complementary Explanatory Perspectives</h2>
+    <p>How do agency, process, and scale provide complementary perspectives on biological organisation and its persistence?</p>
+    <AtlasMapExplorer mapId="map04" initialSlug="biological-organisation" positions={{agency:[105,70],process:[495,70],scale:[105,400],'biological-organisation':[495,400]}} junctions={{'DEP-008':[300,235]}} />
+    <p>These are complementary, target-sensitive analytic perspectives. Complementarity does not establish universal necessity or comparative explanatory superiority.</p>
+  </section>
 </AtlasLayout>
 <script>
   const sections=Array.from(document.querySelectorAll<HTMLElement>('[data-map-section]'));
   const links=Array.from(document.querySelectorAll<HTMLAnchorElement>('.map-selector a'));
   const selectMap=(id:string)=>{for(const s of sections)s.hidden=s.id!==id;for(const a of links){if(a.hash===`#${id}`)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');}};
-  const sync=()=>selectMap(location.hash.startsWith('#map02-')?'map02-section':'map01-section');
+  const sync=()=>selectMap(location.hash.startsWith('#map04-')?'map04-section':location.hash.startsWith('#map03-')?'map03-section':location.hash.startsWith('#map02-')?'map02-section':'map01-section');
   for(const a of links)a.addEventListener('click',()=>selectMap(a.hash.slice(1)));
   window.addEventListener('hashchange',sync);sync();
 </script>
