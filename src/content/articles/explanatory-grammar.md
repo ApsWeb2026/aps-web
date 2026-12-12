@@ -6,7 +6,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: '2026-05-29'
-revised: 2026-12-06
+revised: 2026-12-13
 cluster: methodology-and-explanation
 role: core
 
@@ -108,6 +108,8 @@ The findings become connected when evidence about one relationship supports an i
 </div>
 
 Explanatory pluralism recognises this division of labour. Complementary accounts can address different questions about the same phenomenon. Accounts also compete when they address the same question and make claims that cannot both hold. The explanatory target determines which relationship applies. In this respect, a shared scientific problem can organise collaboration more effectively than an attempt to reconcile whole disciplines or theories in advance. ([Brigandt 2013a](https://doi.org/10.1007/s11191-011-9350-7), [Love and Lugar 2013](https://doi.org/10.1016/j.shpsc.2013.03.011), and [Mitchell 2023](https://doi.org/10.1387/theoria.25273))
+
+Truth is necessary but not sufficient for explanatory adequacy. A true statement establishes something about how the world is, whereas an explanation makes intelligible why or how a phenomenon occurs. The truth of individual findings does not, by itself, establish their explanatory relevance or the relationships between them. Explanatory pluralism therefore does not imply relativism. Different explanations may be legitimate without being interchangeable or equally adequate for a particular question. APS seeks to make these distinctions and relationships explicit while keeping every explanatory claim answerable to evidence.
 
 Biologists already make these connections through shared experimental systems, measurements, models, and concepts. A mathematical model can identify conditions under which a process is sufficient to produce a pattern. A mechanistic investigation can establish whether the relevant processes operate under those conditions in the organism. The model and the mechanistic account can then constrain one another. This is one way explanatory integration proceeds in biological practice. ([Brigandt 2013b](https://doi.org/10.1016/j.shpsc.2013.06.002))
 
