@@ -1,0 +1,10 @@
+---
+import AtlasLayout from '@/components/atlas/AtlasLayout.astro';
+import AtlasMapExplorer from '@/components/atlas/AtlasMapExplorer.astro';
+---
+<AtlasLayout title="Interactive Maps — APS Atlas" description="Explore selected explanatory neighbourhoods in the APS Atlas.">
+  <h1>Interactive Maps</h1>
+  <p class="atlas-lead">Explore the explanatory architecture of biological organisation.</p>
+  <h2>Significance, evaluation, meaning, and cognition</h2>
+  <AtlasMapExplorer initialSlug="significance" positions={{significance:[300,190],evaluation:[105,55],meaning:[495,55],cognition:[105,365],'temporal-organisation':[495,365]}} junctions={{'DEP-020':[160,130],'DEP-031':[440,130],'DEP-037':[300,285],'DEP-017':[300,430]}} />
+</AtlasLayout>

@@ -1,0 +1,84 @@
+---
+import {atlas, concepts, conceptHref} from '@/lib/atlas/data';
+import {resolveAtlasNavigation} from '@/lib/atlas/navigation';
+const {positions, junctions, initialSlug} = Astro.props as {positions: Record<string,[number,number]>, junctions: Record<string,[number,number]>, initialSlug:string};
+const nodes=Object.entries(positions).map(([slug,[x,y]])=>{const c=concepts.find(c=>c.slug===slug);if(!c)throw new Error(`Unknown map concept ${slug}`);return {c,x,y};});
+const edges=Object.entries(junctions).map(([id,[x,y]])=>{const r=atlas.relationships.find(r=>r.id===id);if(!r)throw new Error(`Unknown map relationship ${id}`);const members=r.conceptIds.map(id=>{const n=nodes.find(n=>n.c.id===id);if(!n)throw new Error(`Missing participant ${id}`);return n;});return {r,x,y,members};});
+const navs=await Promise.all(nodes.map(n=>resolveAtlasNavigation(n.c.navigationKey)));
+const label=(s:string|null|undefined)=>s?s.replaceAll('_',' '):'Not recorded';
+const initial=nodes.find(n=>n.c.slug===initialSlug)?.c.id;if(!initial)throw new Error('Invalid initial map concept');
+const types=[...new Set(edges.map(e=>e.r.relationshipType))];
+---
+<atlas-map data-initial={initial}>
+  <p>Select a concept or relationship to inspect its formulation, qualifications, and evidence requirements. Lines indicate participation in a statement, not causal direction or hierarchy.</p>
+  <div class="map-controls" hidden data-controls>
+    <label>Relationship type <select data-type><option value="">All types</option>{types.map(t=><option value={t}>{label(t)}</option>)}</select></label>
+    <label><input type="checkbox" data-accepted /> Accepted only</label>
+    <label><input type="checkbox" data-focus /> Selected concept only</label>
+    <button type="button" data-reset>Reset</button>
+    <p role="status" data-count></p>
+  </div>
+  <div class="map-frame">
+    <svg viewBox="0 0 600 490" role="group" aria-label="Explanatory relationship map">
+      {edges.map(({r,x,y,members})=><g class:list={['map-edge',r.relationshipType]} data-edge={r.id} data-type={r.relationshipType} data-status={r.intellectualStatus} data-members={r.conceptIds.join(' ')}>
+        {members.map(n=><line x1={n.x} y1={n.y} x2={x} y2={y}/>)}
+        <a href={`#map-${r.id}`} data-pick={r.id} aria-label={`${r.proposition} ${label(r.intellectualStatus)}`}>
+          <rect x={x-46} y={y-17} width="92" height={r.intellectualStatus==='proposed'?48:34} rx="7"/>
+          <text x={x} y={y+4}>{r.id}</text>
+          {r.intellectualStatus==='proposed'&&<text class="map-status" x={x} y={y+21}>Proposed</text>}
+        </a>
+      </g>)}
+      {nodes.map(({c,x,y})=><a class="map-node" href={`#map-${c.id}`} data-pick={c.id} aria-label={`Explore ${c.title}`}>
+        <rect x={x-85} y={y-30} width="170" height="60" rx="9"/>
+        {c.title.length>20?<text x={x} y={y-4}><tspan x={x}>{c.title.split(' ').slice(0,-1).join(' ')}</tspan><tspan x={x} dy="20">{c.title.split(' ').at(-1)}</tspan></text>:<text x={x} y={y+5}>{c.title}</text>}
+      </a>)}
+    </svg>
+    <p class="map-legend"><span class="solid-key">Definitional</span><span class="dash-key">Non-entailment</span></p>
+  </div>
+  <div class="map-choices" data-controls hidden aria-label="Select a concept or relationship">
+    {nodes.map(({c})=><button type="button" data-pick={c.id}>{c.title}</button>)}
+    {edges.map(({r})=><button type="button" data-pick={r.id} data-edge-choice={r.id}>{r.id}</button>)}
+  </div>
+  <div class="map-tabs" data-controls hidden aria-label="Detail view">
+    <button type="button" data-tab="concept">Overview</button><button type="button" data-tab="relationships">Relationships</button><button type="button" data-tab="evidence">Evidence</button>
+  </div>
+  <div data-panels>
+    {nodes.map(({c},i)=><article class="atlas-card" id={`map-${c.id}`} data-panel={c.id}>
+      <h2>{c.title}</h2>
+      <div data-section="concept"><p>{label(c.intellectualStatus)} Atlas formulation</p><p>{c.formulation}</p><h3>Explanatory question</h3><p>{c.explanatoryQuestion}</p><p>{c.distinctiveResponsibility}</p>{c.scopeQualification&&<p>{c.scopeQualification}</p>}<h3>Limits on inference</h3><ul>{c.nonEntailments.map(s=><li>{s}</li>)}</ul><p>Canonical reconciliation: {label(c.assessment.canonical_reconciliation)}. Scholarly assessment: {label(c.assessment.scholarly)}.</p></div>
+      <div data-section="relationships"><h3>Relationships in this map</h3>{edges.filter(e=>e.r.conceptIds.includes(c.id)).map(({r})=><p><a href={`#map-${r.id}`} data-pick={r.id}>{r.id}: {r.proposition}</a> ({label(r.intellectualStatus)})</p>)}</div>
+      <div data-section="evidence"><h3>Evidential responsibilities</h3><p>Investigative requirements, not findings.</p>{atlas.evidentialResponsibilities.filter(e=>c.evidenceIds.includes(e.id)).map(e=><section><h4><a href={`/atlas/evidence/#${e.id}`}>{e.id}: {e.title}</a></h4><dl><dt>Required evidence</dt><dd>{e.requiredEvidence}</dd><dt>Candidate methods</dt><dd>{e.candidateMethods}</dd><dt>Insufficient evidence alone</dt><dd>{e.insufficientEvidenceAlone}</dd><dt>Operationalisation</dt><dd>{label(e.operationalisationStatus)}</dd><dt>Diagnostic validation</dt><dd>{label(e.diagnosticValidation)}</dd><dt>Comparative outcome</dt><dd>{label(e.comparativeOutcome)}</dd></dl></section>)}{atlas.propositions.filter(p=>c.propositionIds.includes(p.id)).map(p=><p><a href={`/atlas/evidence/#${p.id}`}>{p.id}: {p.statement}</a> — {label(p.scientificStatus)}</p>)}</div>
+      <p><a href={conceptHref(c.slug)}>Full concept record</a></p>{navs[i].principal&&<p>Principal treatment: <a href={navs[i].principal!.href}>{navs[i].principal!.title}</a></p>}
+    </article>)}
+    {edges.map(({r,members})=><article class="atlas-card" id={`map-${r.id}`} data-panel={r.id}><h2>{r.id}: {r.title}</h2><p>{label(r.relationshipType)} · {label(r.intellectualStatus)}</p><p>{r.proposition}</p><p>{r.scope}</p><p>{r.qualification}</p><h3>Participating concepts</h3><ul>{members.map(({c})=><li><a href={`#map-${c.id}`} data-pick={c.id}>{c.title}</a></li>)}</ul><h3>Evidential responsibilities</h3><ul>{r.evidentialResponsibilityIds.map(id=><li><a href={`/atlas/evidence/#${id}`}>{id}</a></li>)}</ul><p>Registered supporting evidence: {r.supportingEvidenceIds.join(', ')||'None registered in this field; this does not establish absence of support.'}</p><p><a href={`/atlas/relationships/#${r.id}`}>Full relationship record</a></p></article>)}
+  </div>
+  <p>Conceptual acceptance does not establish empirical validity or comparative explanatory gain. This map is a selected neighbourhood, not a complete relationship inventory.</p>
+</atlas-map>
+<script>
+class AtlasMap extends HTMLElement {
+ connectedCallback(){
+  if(this.dataset.ready)return;this.dataset.ready='true';
+  const q=<T extends HTMLElement>(s:string)=>this.querySelector<T>(s)!;
+  const all=(s:string)=>Array.from(this.querySelectorAll<HTMLElement>(s));
+  const type=q<HTMLSelectElement>('[data-type]'),accepted=q<HTMLInputElement>('[data-accepted]'),focus=q<HTMLInputElement>('[data-focus]');
+  const edges=all('[data-edge]'),panels=all('[data-panel]');
+  let concept=this.dataset.initial!,selected=concept,tab='concept';
+  const update=()=>{
+   const visible=new Set<string>();
+   for(const e of edges){const show=(!type.value||e.dataset.type===type.value)&&(!accepted.checked||e.dataset.status==='accepted')&&(!focus.checked||!!e.dataset.members?.split(' ').includes(concept));e.style.display=show?'':'none';if(show)visible.add(e.dataset.edge!);}
+   if(edges.some(e=>e.dataset.edge===selected)&&!visible.has(selected))selected=concept;
+   for(const b of all('[data-edge-choice]'))b.hidden=!visible.has(b.dataset.edgeChoice!);
+   for(const p of panels){p.hidden=p.dataset.panel!==selected;for(const s of p.querySelectorAll<HTMLElement>('[data-section]'))s.hidden=s.dataset.section!==tab;}
+   for(const b of all('[data-pick]')){const on=b.dataset.pick===selected;b.classList.toggle('is-selected',on);if(b.tagName==='BUTTON')b.setAttribute('aria-pressed',String(on));else if(on)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');}
+   for(const b of all('[data-tab]')){b.hidden=selected!==concept;b.setAttribute('aria-pressed',String(b.dataset.tab===tab));}
+   q('[data-count]').textContent=`${visible.size} of ${edges.length} relationships`;
+  };
+  this.addEventListener('click',e=>{const t=(e.target as Element).closest<HTMLElement>('[data-pick],[data-tab],[data-reset]');if(!t)return;if(t.dataset.pick){e.preventDefault();selected=t.dataset.pick;if(!edges.some(x=>x.dataset.edge===selected)){concept=selected;tab='concept';}}else if(t.dataset.tab){tab=t.dataset.tab;}else{concept=this.dataset.initial!;selected=concept;tab='concept';type.value='';accepted.checked=false;focus.checked=false;}update();});
+  this.addEventListener('change',update);for(const c of all('[data-controls]'))c.hidden=false;update();
+ }
+}
+if(!customElements.get('atlas-map'))customElements.define('atlas-map',AtlasMap);
+</script>
+<style>
+ atlas-map{display:block} atlas-map [hidden]{display:none!important}.map-frame{border:1px solid #929da3;border-radius:12px;padding:.5rem;margin:1rem 0}.map-frame svg{display:block;width:100%;max-width:680px;margin:auto}.map-node rect{fill:#39878a;fill-opacity:.07;stroke:#929da3}.map-node text,.map-edge text{fill:currentColor;text-anchor:middle;font-size:16px;font-weight:600}.map-edge line{stroke:#39878a;stroke-width:2.5}.map-edge.non_entailment line{stroke:#b08048;stroke-dasharray:7 5}.map-edge rect{fill:#367b7e;stroke:#367b7e}.map-edge.non_entailment rect{fill:#8a5c29;stroke:#8a5c29}.map-edge text{fill:white;font-size:13px}.map-edge .map-status{font-size:11px}.map-node.is-selected rect{fill-opacity:.24;stroke:#39878a;stroke-width:3}.map-edge a.is-selected rect,.map-frame a:focus-visible rect{stroke:currentColor;stroke-width:4}.map-controls,.map-choices,.map-tabs,.map-legend{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;margin:.8rem 0}.map-controls label{display:flex;align-items:center;gap:.4rem}.map-legend{justify-content:center;font-size:.9rem}.solid-key:before,.dash-key:before{content:'';display:inline-block;width:2rem;border-top:3px solid #39878a;margin-right:.4rem;vertical-align:middle}.dash-key:before{border-top:3px dashed #b08048}button{font:inherit;padding:.4rem .65rem;border:1px solid #929da3;border-radius:6px;background:transparent;color:inherit;cursor:pointer}button[aria-pressed=true]{border-color:#39878a;background:#39878a22;outline:1px solid #39878a}button:focus-visible,a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+</style>
