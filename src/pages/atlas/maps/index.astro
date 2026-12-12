@@ -5,6 +5,25 @@ import AtlasMapExplorer from '@/components/atlas/AtlasMapExplorer.astro';
 <AtlasLayout title="Interactive Maps — APS Atlas" description="Explore selected explanatory neighbourhoods in the APS Atlas.">
   <h1>Interactive Maps</h1>
   <p class="atlas-lead">Explore the explanatory architecture of biological organisation.</p>
+  <nav aria-label="Select explanatory map" class="map-selector"><a href="#map01-section">01 — Significance and cognition</a> · <a href="#map02-section">02 — Life and agency</a></nav>
+  <section id="map01-section" data-map-section>
   <h2>Significance, evaluation, meaning, and cognition</h2>
-  <AtlasMapExplorer initialSlug="significance" positions={{significance:[300,190],evaluation:[105,55],meaning:[495,55],cognition:[105,365],'temporal-organisation':[495,365]}} junctions={{'DEP-020':[160,130],'DEP-031':[440,130],'DEP-037':[300,285],'DEP-017':[300,430]}} />
+  <AtlasMapExplorer mapId="map01" initialSlug="significance" positions={{significance:[300,190],evaluation:[105,55],meaning:[495,55],cognition:[105,365],'temporal-organisation':[495,365]}} junctions={{'DEP-020':[160,130],'DEP-031':[440,130],'DEP-037':[300,285],'DEP-017':[300,430]}} />
+  </section>
+  <section id="map02-section" data-map-section>
+    <h2>Life and its characteristic activity</h2>
+    <p>How are living organisation, characteristic activity, and continued existence related?</p>
+    <AtlasMapExplorer mapId="map02" initialSlug="life" positions={{life:[300,45],'constraint-closure':[105,220],'viability-orientation':[495,220],'organised-persistence':[105,435],'biological-agency':[495,435]}} junctions={{'DEP-001':[430,125],'DEP-002':[170,125],'DEP-003':[495,325],'DEP-006':[300,435]}} />
+  </section>
 </AtlasLayout>
+<script>
+  const sections=Array.from(document.querySelectorAll<HTMLElement>('[data-map-section]'));
+  const links=Array.from(document.querySelectorAll<HTMLAnchorElement>('.map-selector a'));
+  const selectMap=(id:string)=>{for(const s of sections)s.hidden=s.id!==id;for(const a of links){if(a.hash===`#${id}`)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');}};
+  const sync=()=>selectMap(location.hash.startsWith('#map02-')?'map02-section':'map01-section');
+  for(const a of links)a.addEventListener('click',()=>selectMap(a.hash.slice(1)));
+  window.addEventListener('hashchange',sync);sync();
+</script>
+<style>
+  [data-map-section][hidden]{display:none!important}.map-selector{margin:1rem 0}.map-selector a[aria-current=true]{font-weight:700}
+</style>

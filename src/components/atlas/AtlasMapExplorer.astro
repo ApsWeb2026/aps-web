@@ -1,16 +1,18 @@
 ---
 import {atlas, concepts, conceptHref} from '@/lib/atlas/data';
 import {resolveAtlasNavigation} from '@/lib/atlas/navigation';
-const {positions, junctions, initialSlug} = Astro.props as {positions: Record<string,[number,number]>, junctions: Record<string,[number,number]>, initialSlug:string};
+const {positions, junctions, initialSlug, mapId = "map01"} = Astro.props as {positions: Record<string,[number,number]>, junctions: Record<string,[number,number]>, initialSlug:string, mapId?:string};
 const nodes=Object.entries(positions).map(([slug,[x,y]])=>{const c=concepts.find(c=>c.slug===slug);if(!c)throw new Error(`Unknown map concept ${slug}`);return {c,x,y};});
 const edges=Object.entries(junctions).map(([id,[x,y]])=>{const r=atlas.relationships.find(r=>r.id===id);if(!r)throw new Error(`Unknown map relationship ${id}`);const members=r.conceptIds.map(id=>{const n=nodes.find(n=>n.c.id===id);if(!n)throw new Error(`Missing participant ${id}`);return n;});return {r,x,y,members};});
 const navs=await Promise.all(nodes.map(n=>resolveAtlasNavigation(n.c.navigationKey)));
 const label=(s:string|null|undefined)=>s?s.replaceAll('_',' '):'Not recorded';
 const initial=nodes.find(n=>n.c.slug===initialSlug)?.c.id;if(!initial)throw new Error('Invalid initial map concept');
+const anchor=(id:string)=>`${mapId}-${id}`;
+const endpoint=(x:number,y:number,tx:number,ty:number,w:number,h:number)=>{const dx=tx-x,dy=ty-y;const t=Math.min(w/Math.max(Math.abs(dx),.001),h/Math.max(Math.abs(dy),.001));return [x+dx*t,y+dy*t];};
 const types=[...new Set(edges.map(e=>e.r.relationshipType))];
 ---
 <atlas-map data-initial={initial}>
-  <p>Select a concept or relationship to inspect its formulation, qualifications, and evidence requirements. Lines indicate participation in a statement, not causal direction or hierarchy.</p>
+  <p>Select a concept or relationship to inspect its formulation, qualifications, and evidence requirements. Lines indicate participation in a statement, not hierarchy. An arrow indicates the direction of a conditional causal contribution, not an established outcome.</p>
   <div class="map-controls" hidden data-controls>
     <label>Relationship type <select data-type><option value="">All types</option>{types.map(t=><option value={t}>{label(t)}</option>)}</select></label>
     <label><input type="checkbox" data-accepted /> Accepted only</label>
@@ -20,20 +22,21 @@ const types=[...new Set(edges.map(e=>e.r.relationshipType))];
   </div>
   <div class="map-frame">
     <svg viewBox="0 0 600 490" role="group" aria-label="Explanatory relationship map">
+      <defs><marker id={`${mapId}-arrow`} markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#786ba4"/></marker></defs>
       {edges.map(({r,x,y,members})=><g class:list={['map-edge',r.relationshipType]} data-edge={r.id} data-type={r.relationshipType} data-status={r.intellectualStatus} data-members={r.conceptIds.join(' ')}>
-        {members.map(n=><line x1={n.x} y1={n.y} x2={x} y2={y}/>)}
-        <a href={`#map-${r.id}`} data-pick={r.id} aria-label={`${r.proposition} ${label(r.intellectualStatus)}`}>
+        {members.map(n=>{const [nx,ny]=endpoint(n.x,n.y,x,y,85,30);const [jx,jy]=endpoint(x,y,n.x,n.y,46,r.intellectualStatus==='proposed'&&n.y>y?31:17);const target=r.id==='DEP-006'&&n.c.slug==='organised-persistence';return target?<line x1={jx} y1={jy} x2={nx} y2={ny} marker-end={`url(#${mapId}-arrow)`}/>:<line x1={nx} y1={ny} x2={jx} y2={jy}/>;})}
+        <a href={`#${anchor(r.id)}`} data-pick={r.id} aria-label={`${r.proposition} ${label(r.intellectualStatus)}`}>
           <rect x={x-46} y={y-17} width="92" height={r.intellectualStatus==='proposed'?48:34} rx="7"/>
           <text x={x} y={y+4}>{r.id}</text>
           {r.intellectualStatus==='proposed'&&<text class="map-status" x={x} y={y+21}>Proposed</text>}
         </a>
       </g>)}
-      {nodes.map(({c,x,y})=><a class="map-node" href={`#map-${c.id}`} data-pick={c.id} aria-label={`Explore ${c.title}`}>
+      {nodes.map(({c,x,y})=><a class="map-node" href={`#${anchor(c.id)}`} data-pick={c.id} aria-label={`Explore ${c.title}`}>
         <rect x={x-85} y={y-30} width="170" height="60" rx="9"/>
         {c.title.length>20?<text x={x} y={y-4}><tspan x={x}>{c.title.split(' ').slice(0,-1).join(' ')}</tspan><tspan x={x} dy="20">{c.title.split(' ').at(-1)}</tspan></text>:<text x={x} y={y+5}>{c.title}</text>}
       </a>)}
     </svg>
-    <p class="map-legend"><span class="solid-key">Definitional</span><span class="dash-key">Non-entailment</span></p>
+    <p class="map-legend">{types.includes("definitional")&&<span class="solid-key">Definitional</span>}{types.includes("non_entailment")&&<span class="dash-key">Non-entailment</span>}{types.includes("causal")&&<span class="causal-key">Conditional causal contribution</span>}</p>
   </div>
   <div class="map-choices" data-controls hidden aria-label="Select a concept or relationship">
     {nodes.map(({c})=><button type="button" data-pick={c.id}>{c.title}</button>)}
@@ -43,14 +46,14 @@ const types=[...new Set(edges.map(e=>e.r.relationshipType))];
     <button type="button" data-tab="concept">Overview</button><button type="button" data-tab="relationships">Relationships</button><button type="button" data-tab="evidence">Evidence</button>
   </div>
   <div data-panels>
-    {nodes.map(({c},i)=><article class="atlas-card" id={`map-${c.id}`} data-panel={c.id}>
+    {nodes.map(({c},i)=><article class="atlas-card" id={anchor(c.id)} data-panel={c.id}>
       <h2>{c.title}</h2>
       <div data-section="concept"><p>{label(c.intellectualStatus)} Atlas formulation</p><p>{c.formulation}</p><h3>Explanatory question</h3><p>{c.explanatoryQuestion}</p><p>{c.distinctiveResponsibility}</p>{c.scopeQualification&&<p>{c.scopeQualification}</p>}<h3>Limits on inference</h3><ul>{c.nonEntailments.map(s=><li>{s}</li>)}</ul><p>Canonical reconciliation: {label(c.assessment.canonical_reconciliation)}. Scholarly assessment: {label(c.assessment.scholarly)}.</p></div>
-      <div data-section="relationships"><h3>Relationships in this map</h3>{edges.filter(e=>e.r.conceptIds.includes(c.id)).map(({r})=><p><a href={`#map-${r.id}`} data-pick={r.id}>{r.id}: {r.proposition}</a> ({label(r.intellectualStatus)})</p>)}</div>
+      <div data-section="relationships"><h3>Relationships in this map</h3>{edges.filter(e=>e.r.conceptIds.includes(c.id)).map(({r})=><p><a href={`#${anchor(r.id)}`} data-pick={r.id}>{r.id}: {r.proposition}</a> ({label(r.intellectualStatus)})</p>)}</div>
       <div data-section="evidence"><h3>Evidential responsibilities</h3><p>Investigative requirements, not findings.</p>{atlas.evidentialResponsibilities.filter(e=>c.evidenceIds.includes(e.id)).map(e=><section><h4><a href={`/atlas/evidence/#${e.id}`}>{e.id}: {e.title}</a></h4><dl><dt>Required evidence</dt><dd>{e.requiredEvidence}</dd><dt>Candidate methods</dt><dd>{e.candidateMethods}</dd><dt>Insufficient evidence alone</dt><dd>{e.insufficientEvidenceAlone}</dd><dt>Operationalisation</dt><dd>{label(e.operationalisationStatus)}</dd><dt>Diagnostic validation</dt><dd>{label(e.diagnosticValidation)}</dd><dt>Comparative outcome</dt><dd>{label(e.comparativeOutcome)}</dd></dl></section>)}{atlas.propositions.filter(p=>c.propositionIds.includes(p.id)).map(p=><p><a href={`/atlas/evidence/#${p.id}`}>{p.id}: {p.statement}</a> — {label(p.scientificStatus)}</p>)}</div>
       <p><a href={conceptHref(c.slug)}>Full concept record</a></p>{navs[i].principal&&<p>Principal treatment: <a href={navs[i].principal!.href}>{navs[i].principal!.title}</a></p>}
     </article>)}
-    {edges.map(({r,members})=><article class="atlas-card" id={`map-${r.id}`} data-panel={r.id}><h2>{r.id}: {r.title}</h2><p>{label(r.relationshipType)} · {label(r.intellectualStatus)}</p><p>{r.proposition}</p><p>{r.scope}</p><p>{r.qualification}</p><h3>Participating concepts</h3><ul>{members.map(({c})=><li><a href={`#map-${c.id}`} data-pick={c.id}>{c.title}</a></li>)}</ul><h3>Evidential responsibilities</h3><ul>{r.evidentialResponsibilityIds.map(id=><li><a href={`/atlas/evidence/#${id}`}>{id}</a></li>)}</ul><p>Registered supporting evidence: {r.supportingEvidenceIds.join(', ')||'None registered in this field; this does not establish absence of support.'}</p><p><a href={`/atlas/relationships/#${r.id}`}>Full relationship record</a></p></article>)}
+    {edges.map(({r,members})=><article class="atlas-card" id={anchor(r.id)} data-panel={r.id}><h2>{r.id}: {r.title}</h2><p>{label(r.relationshipType)} · {label(r.intellectualStatus)}</p><p>{r.proposition}</p><p>{r.scope}</p><p>{r.qualification}</p><p>Necessity status: {label(r.necessityStatus)}.</p><h3>Participating concepts</h3><ul>{members.map(({c})=><li><a href={`#${anchor(c.id)}`} data-pick={c.id}>{c.title}</a></li>)}</ul><h3>Evidential responsibilities</h3><ul>{r.evidentialResponsibilityIds.map(id=><li><a href={`/atlas/evidence/#${id}`}>{id}</a></li>)}</ul><p>Registered supporting evidence: {r.supportingEvidenceIds.join(', ')||'None registered in this field; this does not establish absence of support.'}</p><p><a href={`/atlas/relationships/#${r.id}`}>Full relationship record</a></p></article>)}
   </div>
   <p>Conceptual acceptance does not establish empirical validity or comparative explanatory gain. This map is a selected neighbourhood, not a complete relationship inventory.</p>
 </atlas-map>
@@ -81,4 +84,5 @@ if(!customElements.get('atlas-map'))customElements.define('atlas-map',AtlasMap);
 </script>
 <style>
  atlas-map{display:block} atlas-map [hidden]{display:none!important}.map-frame{border:1px solid #929da3;border-radius:12px;padding:.5rem;margin:1rem 0}.map-frame svg{display:block;width:100%;max-width:680px;margin:auto}.map-node rect{fill:#39878a;fill-opacity:.07;stroke:#929da3}.map-node text,.map-edge text{fill:currentColor;text-anchor:middle;font-size:16px;font-weight:600}.map-edge line{stroke:#39878a;stroke-width:2.5}.map-edge.non_entailment line{stroke:#b08048;stroke-dasharray:7 5}.map-edge rect{fill:#367b7e;stroke:#367b7e}.map-edge.non_entailment rect{fill:#8a5c29;stroke:#8a5c29}.map-edge text{fill:white;font-size:13px}.map-edge .map-status{font-size:11px}.map-node.is-selected rect{fill-opacity:.24;stroke:#39878a;stroke-width:3}.map-edge a.is-selected rect,.map-frame a:focus-visible rect{stroke:currentColor;stroke-width:4}.map-controls,.map-choices,.map-tabs,.map-legend{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;margin:.8rem 0}.map-controls label{display:flex;align-items:center;gap:.4rem}.map-legend{justify-content:center;font-size:.9rem}.solid-key:before,.dash-key:before{content:'';display:inline-block;width:2rem;border-top:3px solid #39878a;margin-right:.4rem;vertical-align:middle}.dash-key:before{border-top:3px dashed #b08048}button{font:inherit;padding:.4rem .65rem;border:1px solid #929da3;border-radius:6px;background:transparent;color:inherit;cursor:pointer}button[aria-pressed=true]{border-color:#39878a;background:#39878a22;outline:1px solid #39878a}button:focus-visible,a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.map-frame a{text-decoration:none}.map-edge.causal line{stroke:#786ba4}.map-edge.causal rect{fill:#62558d;stroke:#62558d}.causal-key:before{content:"→";color:#786ba4;font-size:1.4rem;margin-right:.4rem}
 </style>
