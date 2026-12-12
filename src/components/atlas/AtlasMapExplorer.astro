@@ -24,7 +24,7 @@ const types=[...new Set(edges.map(e=>e.r.relationshipType))];
     <svg viewBox="0 0 600 490" role="group" aria-label="Explanatory relationship map">
       <defs><marker id={`${mapId}-arrow`} markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#786ba4"/></marker></defs>
       {edges.map(({r,x,y,members})=><g class:list={['map-edge',r.relationshipType]} data-edge={r.id} data-type={r.relationshipType} data-status={r.intellectualStatus} data-members={r.conceptIds.join(' ')}>
-        {members.map(n=>{const [nx,ny]=endpoint(n.x,n.y,x,y,85,30);const [jx,jy]=endpoint(x,y,n.x,n.y,46,r.intellectualStatus==='proposed'&&n.y>y?31:17);const target=r.id==='DEP-006'&&n.c.slug==='organised-persistence';return target?<line x1={jx} y1={jy} x2={nx} y2={ny} marker-end={`url(#${mapId}-arrow)`}/>:<line x1={nx} y1={ny} x2={jx} y2={jy}/>;})}
+        {members.map(n=>{const [nx,ny]=endpoint(n.x,n.y,x,y,85,30);const [jx,jy]=endpoint(x,y,n.x,n.y,46,r.intellectualStatus==='proposed'&&n.y>y?31:17);const target=(['DEP-006','DEP-010'].includes(r.id)&&n.c.slug==='organised-persistence')||(r.id==='DEP-011'&&n.c.slug==='viability');return target?<line x1={jx} y1={jy} x2={nx} y2={ny} marker-end={`url(#${mapId}-arrow)`}/>:<line x1={nx} y1={ny} x2={jx} y2={jy}/>;})}
         <a href={`#${anchor(r.id)}`} data-pick={r.id} aria-label={`${r.proposition} ${label(r.intellectualStatus)}`}>
           <rect x={x-46} y={y-17} width="92" height={r.intellectualStatus==='proposed'?48:34} rx="7"/>
           <text x={x} y={y+4}>{r.id}</text>

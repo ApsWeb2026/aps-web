@@ -5,7 +5,7 @@ import AtlasMapExplorer from '@/components/atlas/AtlasMapExplorer.astro';
 <AtlasLayout title="Interactive Maps — APS Atlas" description="Explore selected explanatory neighbourhoods in the APS Atlas.">
   <h1>Interactive Maps</h1>
   <p class="atlas-lead">Explore the explanatory architecture of biological organisation.</p>
-  <nav aria-label="Select explanatory map" class="map-selector"><a href="#map01-section">01 — Significance and cognition</a> · <a href="#map02-section">02 — Life and agency</a> · <a href="#map03-section">03 — Organisational maintenance</a> · <a href="#map04-section">04 — Agency, Process, and Scale</a></nav>
+  <nav aria-label="Select explanatory map" class="map-selector"><a href="#map01-section">01 — Significance and cognition</a> · <a href="#map02-section">02 — Life and agency</a> · <a href="#map03-section">03 — Organisational maintenance</a> · <a href="#map04-section">04 — Agency, Process, and Scale</a> · <a href="#map05-section">05 — Integration, coordination, and regulation</a></nav>
   <section id="map01-section" data-map-section>
   <h2>Significance, evaluation, meaning, and cognition</h2>
   <AtlasMapExplorer mapId="map01" initialSlug="significance" positions={{significance:[300,190],evaluation:[105,55],meaning:[495,55],cognition:[105,365],'temporal-organisation':[495,365]}} junctions={{'DEP-020':[160,130],'DEP-031':[440,130],'DEP-037':[300,285],'DEP-017':[300,430]}} />
@@ -27,12 +27,19 @@ import AtlasMapExplorer from '@/components/atlas/AtlasMapExplorer.astro';
     <AtlasMapExplorer mapId="map04" initialSlug="biological-organisation" positions={{agency:[105,70],process:[495,70],scale:[105,400],'biological-organisation':[495,400]}} junctions={{'DEP-008':[300,235]}} />
     <p>These are complementary, target-sensitive analytic perspectives. Complementarity does not establish universal necessity or comparative explanatory superiority.</p>
   </section>
+  <section id="map05-section" data-map-section>
+    <h2>Integration, Coordination, and Regulation — The Organisation of Biological Activity</h2>
+    <p>How are biological activities organised in relation to one another, coordinated, and regulated relative to viability?</p>
+    <p>Integration concerns interdependence; coordination concerns alignment; regulation concerns modulation.</p>
+    <AtlasMapExplorer mapId="map05" initialSlug="integration" positions={{integration:[105,45],'self-maintenance':[495,45],coordination:[105,160],'organised-persistence':[495,160],regulation:[105,275],viability:[495,275],'biological-evaluation':[105,435]}} junctions={{'DEP-009':[300,45],'DEP-010':[300,160],'DEP-011':[300,275],'DEP-022':[105,355]}} />
+    <p>These relationships identify possible contributions, not guaranteed outcomes or successive stages of organisation.</p>
+  </section>
 </AtlasLayout>
 <script>
   const sections=Array.from(document.querySelectorAll<HTMLElement>('[data-map-section]'));
   const links=Array.from(document.querySelectorAll<HTMLAnchorElement>('.map-selector a'));
   const selectMap=(id:string)=>{for(const s of sections)s.hidden=s.id!==id;for(const a of links){if(a.hash===`#${id}`)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');}};
-  const sync=()=>selectMap(location.hash.startsWith('#map04-')?'map04-section':location.hash.startsWith('#map03-')?'map03-section':location.hash.startsWith('#map02-')?'map02-section':'map01-section');
+  const sync=()=>selectMap(location.hash.startsWith('#map05-')?'map05-section':location.hash.startsWith('#map04-')?'map04-section':location.hash.startsWith('#map03-')?'map03-section':location.hash.startsWith('#map02-')?'map02-section':'map01-section');
   for(const a of links)a.addEventListener('click',()=>selectMap(a.hash.slice(1)));
   window.addEventListener('hashchange',sync);sync();
 </script>
