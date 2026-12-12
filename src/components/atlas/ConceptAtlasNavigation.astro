@@ -1,0 +1,21 @@
+---
+import { concepts, conceptHref } from '@/lib/atlas/data';
+import { mapConfigurations } from '@/lib/atlas/maps';
+const { glossarySlug, conceptSlug } = Astro.props as { glossarySlug?: string; conceptSlug?: string };
+const fromGlossary = typeof glossarySlug === 'string';
+const matches = concepts.filter(c => fromGlossary ? c.navigationKey === glossarySlug : c.slug === conceptSlug)
+  .map(c => ({ c, maps: Object.values(mapConfigurations).filter(m => Object.hasOwn(m.positions, c.slug)) }))
+  .filter(({maps}) => fromGlossary || maps.length > 0);
+---
+{matches.length > 0 && <aside class="atlas-concept-nav" aria-label="Explore in the APS Atlas" data-pagefind-ignore>
+  <h2>{fromGlossary ? 'Explore in the APS Atlas' : 'Explore in interactive maps'}</h2>
+  {matches.map(({c, maps}) => <section>
+    {fromGlossary && <p><a href={conceptHref(c.slug)}>{c.title} — full concept record</a></p>}
+    {maps.length > 0 && <ul>{maps.map(m => <li><a href={`/atlas/maps/#${m.mapId}-${c.id}`}>{m.title}</a></li>)}</ul>}
+  </section>)}
+  <p class="atlas-note">Explore registered explanatory relationships and their evidential responsibilities.</p>
+</aside>}
+<style>
+.atlas-concept-nav{border:1px solid #9cb4ad;border-inline-start:4px solid #287d78;border-radius:9px;padding:1rem 1.25rem;margin:1.5rem 0;background:#39878a09;overflow-wrap:anywhere}
+.atlas-concept-nav h2{font-size:1.2rem;margin:0 0 .6rem}.atlas-concept-nav p{margin:.5rem 0}.atlas-concept-nav ul{margin:.5rem 0;padding-inline-start:1.3rem}.atlas-concept-nav li{margin:.35rem 0}.atlas-note{font-size:.9rem}.atlas-concept-nav a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+</style>
