@@ -1,6 +1,7 @@
 ---
 import AtlasLayout from '@/components/atlas/AtlasLayout.astro';
 import AtlasMapExplorer from '@/components/atlas/AtlasMapExplorer.astro';
+import { mapConfigurations } from '@/lib/atlas/maps';
 ---
 <AtlasLayout title="Interactive Maps — APS Atlas" description="Explore selected explanatory neighbourhoods in the APS Atlas.">
   <h1>Interactive Maps</h1>
@@ -16,26 +17,26 @@ import AtlasMapExplorer from '@/components/atlas/AtlasMapExplorer.astro';
   <section id="map01-section" data-map-section>
     <p class="directory-return"><a href="#map-directory">↑ Return to map directory</a></p>
   <h2>Significance, evaluation, meaning, and cognition</h2>
-  <AtlasMapExplorer mapId="map01" initialSlug="significance" positions={{"significance":[380,220],"evaluation":[150,75],"meaning":[610,75],"cognition":[150,440],"temporal-organisation":[610,440]}} junctions={{"DEP-020":[245,145],"DEP-031":[515,145],"DEP-037":[380,345],"DEP-017":[380,510]}} />
+  <AtlasMapExplorer {...mapConfigurations.map01} />
   </section>
   <section id="map02-section" data-map-section>
     <p class="directory-return"><a href="#map-directory">↑ Return to map directory</a></p>
     <h2>Life and its characteristic activity</h2>
     <p>How are living organisation, characteristic activity, and continued existence related?</p>
-    <AtlasMapExplorer mapId="map02" initialSlug="life" positions={{"life":[380,65],"constraint-closure":[150,245],"viability-orientation":[610,245],"organised-persistence":[150,465],"biological-agency":[610,465]}} junctions={{"DEP-001":[510,150],"DEP-002":[250,150],"DEP-003":[610,355],"DEP-006":[380,465]}} />
+    <AtlasMapExplorer {...mapConfigurations.map02} />
   </section>
   <section id="map03-section" data-map-section>
     <p class="directory-return"><a href="#map-directory">↑ Return to map directory</a></p>
     <h2>How living organisation sustains itself</h2>
     <p>How does living organisation maintain or re-establish the conditions required for its continued existence?</p>
-    <AtlasMapExplorer mapId="map03" initialSlug="constraint-closure" positions={{"constraint":[150,65],"constraint-closure":[150,245],"integration":[610,65],"self-maintenance":[610,245],"viability":[150,480],"autonomy":[610,480]}} junctions={{"DEP-004":[150,155],"DEP-005":[150,350],"DEP-009":[610,155],"DEP-015":[610,355],"DEP-016":[610,570],"DEP-030":[380,425]}} />
+    <AtlasMapExplorer {...mapConfigurations.map03} />
     <p>Single-participant markers qualify a concept without adding an unregistered participant. The selected records do not directly connect constraint closure to self-maintenance.</p>
   </section>
   <section id="map04-section" data-map-section>
     <p class="directory-return"><a href="#map-directory">↑ Return to map directory</a></p>
     <h2>Agency, Process, and Scale — Complementary Explanatory Perspectives</h2>
     <p>How do agency, process, and scale provide complementary perspectives on biological organisation and its persistence?</p>
-    <AtlasMapExplorer mapId="map04" initialSlug="biological-organisation" positions={{"agency":[150,75],"process":[610,75],"scale":[150,365],"biological-organisation":[610,365]}} junctions={{"DEP-008":[380,220]}} />
+    <AtlasMapExplorer {...mapConfigurations.map04} />
     <p>These are complementary, target-sensitive analytic perspectives. Complementarity does not establish universal necessity or comparative explanatory superiority.</p>
   </section>
   <section id="map05-section" data-map-section>
@@ -43,7 +44,7 @@ import AtlasMapExplorer from '@/components/atlas/AtlasMapExplorer.astro';
     <h2>Integration, Coordination, and Regulation — The Organisation of Biological Activity</h2>
     <p>How are biological activities organised in relation to one another, coordinated, and regulated relative to viability?</p>
     <p>Integration concerns interdependence; coordination concerns alignment; regulation concerns modulation.</p>
-    <AtlasMapExplorer mapId="map05" initialSlug="integration" positions={{"integration":[150,65],"self-maintenance":[610,65],"coordination":[150,205],"organised-persistence":[610,205],"regulation":[150,345],"viability":[610,345],"biological-evaluation":[150,545]}} junctions={{"DEP-009":[380,65],"DEP-010":[380,205],"DEP-011":[380,345],"DEP-022":[150,445]}} />
+    <AtlasMapExplorer {...mapConfigurations.map05} />
     <p>These relationships identify possible contributions, not guaranteed outcomes or successive stages of organisation.</p>
   </section>
   <section id="map06-section" data-map-section>
@@ -51,7 +52,7 @@ import AtlasMapExplorer from '@/components/atlas/AtlasMapExplorer.astro';
     <h2>Viability, Function, and Organised Persistence — The Explanatory Target of Biology</h2>
     <p>How do biological activities contribute to the maintenance of viable organisation, and what distinguishes continued viability from the active maintenance of the organisation that makes it possible?</p>
     <p>Viability concerns the conditions of continued functioning; function concerns organisational contribution; organised persistence concerns continuity through change.</p>
-    <AtlasMapExplorer mapId="map06" initialSlug="viability" initialRelationship="DEP-030" positions={{function:[150,85],viability:[610,85],'self-maintenance':[150,255],autonomy:[610,255],'biological-agency':[150,400],'organised-persistence':[610,400],evolution:[610,550]}} junctions={{'DEP-012':[380,85],'DEP-015':[380,255],'DEP-030':[380,170],'DEP-006':[380,400],'DEP-041':[610,475]}} />
+    <AtlasMapExplorer {...mapConfigurations.map06} />
     <p>The two neighbourhoods identify complementary explanatory concerns, not a continuous causal pathway. Continued viability does not independently establish endogenous organisational maintenance.</p>
   </section>
 </AtlasLayout>

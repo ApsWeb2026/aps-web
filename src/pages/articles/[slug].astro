@@ -7,6 +7,7 @@ import LockBanner from '@/components/LockBanner.astro';
 import References from '@/components/References.astro';
 import TableOfContents from '@/components/TableOfContents.astro';
 import RoleBadge from '@/components/RoleBadge.astro';
+import ArticleAtlasNavigation from '@/components/atlas/ArticleAtlasNavigation.astro';
 
 export async function getStaticPaths() {
   const entries = await getCollection('articles');
@@ -146,7 +147,9 @@ const renderedBoxes = await Promise.all(
      )
    }
 
-   <TableOfContents headings={headings} />
+   {status !== 'draft' && <ArticleAtlasNavigation articlePath={articlePath} />}
+
+    <TableOfContents headings={headings} />
 
    <div class="article-body">
      <Content />
