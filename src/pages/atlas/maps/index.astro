@@ -59,11 +59,46 @@ import AtlasMapExplorer from '@/components/atlas/AtlasMapExplorer.astro';
   const sections=Array.from(document.querySelectorAll<HTMLElement>('[data-map-section]'));
   const links=Array.from(document.querySelectorAll<HTMLAnchorElement>('.map-selector a'));
   const selectMap=(id:string)=>{for(const s of sections)s.hidden=s.id!==id;for(const a of links){if(a.hash===`#${id}`)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');}};
-  const sync=()=>{if(location.hash==='#map-directory')return;selectMap(location.hash.startsWith('#map06-')?'map06-section':location.hash.startsWith('#map05-')?'map05-section':location.hash.startsWith('#map04-')?'map04-section':location.hash.startsWith('#map03-')?'map03-section':location.hash.startsWith('#map02-')?'map02-section':'map01-section');};
+  // Build navigation from the same rendered records used by the map explorers.
+  for(const section of sections){
+    for(const panel of section.querySelectorAll<HTMLElement>('[data-panel]')){
+      const destinations=sections.filter(s=>s!==section&&Array.from(s.querySelectorAll<HTMLElement>('[data-panel]')).some(p=>p.dataset.panel===panel.dataset.panel));
+      if(!destinations.length)continue;
+      const nav=document.createElement('nav');nav.className='cross-map-nav';nav.setAttribute('aria-label','Explore in other maps');
+      const heading=document.createElement('h3');heading.textContent='Explore in other maps';nav.append(heading);
+      const intro=document.createElement('p');intro.textContent='The same registered record in a different explanatory neighbourhood.';nav.append(intro);
+      for(const dest of destinations){
+        const target=Array.from(dest.querySelectorAll<HTMLElement>('[data-panel]')).find(p=>p.dataset.panel===panel.dataset.panel)!;
+        const card=links.find(a=>a.hash===`#${dest.id}`)!;
+        const link=document.createElement('a');link.href=`#${target.id}`;link.className='cross-map-link';
+        const title=document.createElement('strong');title.textContent=`${card.querySelector('.directory-number')?.textContent} — ${card.querySelector('strong')?.textContent}`;
+        const question=document.createElement('span');question.textContent=card.querySelector('.directory-question')?.textContent||'';
+        link.append(title,question);nav.append(link);
+      }
+      panel.append(nav);
+    }
+  }
+  const sync=()=>{
+    if(location.hash==='#map-directory')return;
+    const id=location.hash.slice(1);
+    const section=sections.find(s=>id===s.id||id.startsWith(s.id.replace('-section','-')))||sections[0];
+    selectMap(section.id);
+    const panel=Array.from(section.querySelectorAll<HTMLElement>('[data-panel]')).find(p=>p.id===id);
+    if(panel){
+      section.querySelector('atlas-map')?.dispatchEvent(new CustomEvent('atlas-select-record',{detail:panel.dataset.panel}));
+      panel.tabIndex=-1;panel.focus({preventScroll:true});panel.scrollIntoView({block:'start'});
+    }
+  };
   for(const a of links)a.addEventListener('click',()=>selectMap(a.hash.slice(1)));
-  window.addEventListener('hashchange',sync);selectMap('map01-section');sync();
+  window.addEventListener('hashchange',sync);customElements.whenDefined('atlas-map').then(sync);
+
 </script>
 <style>
+  :global(.cross-map-nav){border-top:1px solid #a8b9b4;margin-top:1.25rem;padding-top:.5rem}
+  :global(.cross-map-link){display:block;border:1px solid #a8b9b4;border-radius:8px;padding:.7rem .9rem;margin:.6rem 0;overflow-wrap:anywhere}
+  :global(.cross-map-link span){display:block;font-size:.9rem;margin-top:.2rem}
+  :global(.cross-map-link:focus-visible){outline:3px solid #287d78;outline-offset:3px}
+
   [data-map-section][hidden]{display:none!important}.map-selector{margin:1rem 0}
   .directory-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1rem 0 2rem}
   .directory-card{display:flex;flex-direction:column;gap:.45rem;padding:.85rem;border:1px solid #aebfba;border-radius:12px;text-decoration:none;color:inherit;min-width:0}

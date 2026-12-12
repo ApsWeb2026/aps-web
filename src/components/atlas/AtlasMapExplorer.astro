@@ -97,6 +97,14 @@ class AtlasMap extends HTMLElement {
    q('[data-count]').textContent=`${visible.size} of ${edges.length} relationships`;
   };
   this.addEventListener('click',e=>{const t=(e.target as Element).closest<HTMLElement>('[data-pick],[data-tab],[data-reset]');if(!t)return;if(t.dataset.pick){e.preventDefault();selected=t.dataset.pick;tab='concept';if(!edges.some(x=>x.dataset.edge===selected)){concept=selected;tab='concept';}}else if(t.dataset.tab){tab=t.dataset.tab;}else{concept=this.dataset.initial!;selected=this.dataset.initialRelationship||concept;tab='concept';type.value='';accepted.checked=false;focus.checked=false;}update();});
+  this.addEventListener('atlas-select-record',e=>{
+   const id=(e as CustomEvent<string>).detail;
+   if(!panels.some(p=>p.dataset.panel===id))return;
+   type.value='';accepted.checked=false;focus.checked=false;
+   selected=id;tab='concept';
+   if(!edges.some(x=>x.dataset.edge===id))concept=id;
+   update();
+  });
   this.addEventListener('change',update);for(const c of all('[data-controls]'))c.hidden=false;update();
  }
 }
