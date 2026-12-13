@@ -5,7 +5,7 @@ slug: from-matter-to-mind-an-exercise-in-biological-explanation
 type: article
 status: draft
 canonical: false
-revised: 2026-11-15
+revised: 2026-12-14
 cluster: cognition-and-mind
 role: extension
 abstract: >
@@ -67,11 +67,10 @@ references:
   - templer-hampton-2012-rhesus-memory-awareness
   - crystal-foote-2009-metacognition-in-animals
   - basile-et-al-2015-rhesus-metamemory
+  - veljkovic-2026-thinking-matter
 ---
 
-**Where This Article Fits**
-
-## Where This Article Fits
+**Where This Article Fits:**
 
 *This article is a companion to [How Did Matter Become Aware of Itself?](/articles/how-did-matter-become-aware-of-itself/). It uses two worked comparisons to examine proposed connections in the APS account of cognition and self-awareness. Each comparison specifies what needs explaining, assesses what the evidence and existing accounts support, and revises the APS claim in light of the result.*
 
@@ -88,6 +87,8 @@ A bacterium responding to a chemical gradient, a worm learning to approach an od
 APS provides a philosophical framework for this inquiry by taking *organised persistence* as its biological starting point. It begins with the activity through which living systems sustain their organisation through change and asks what further forms of organisation support cognition and self-awareness. The concepts are chosen for the distinctions they allow us to make. *Significance* concerns why a condition matters to an organism in relation to its continued functioning, while *integration* concerns how several such conditions jointly shape its activity. *Cognition* concerns how integrated significance enables possibilities beyond the immediate situation to guide activity. *Self-awareness* raises a further question about how an aspect of the organism’s own activity can become available to it as its own.
 
 Together, these precisely defined and interrelated concepts form an *explanatory grammar*. Their definitions give each concept a distinct role, and their relationships let us formulate claims about what one capacity may depend on. Making the explanatory grammar explicit has value in its own right. It allows readers to assess the starting point, trace what follows from the definitions, and identify where a proposed biological dependency requires independent evidence. For example, the APS definition of cognition includes integrated biological significance. Whether a particular cognitive capacity depends on a specific form of integration is an empirical question about the organism. The wider explanatory architecture is developed in [How Did Matter Become Aware of Itself?](/articles/how-did-matter-become-aware-of-itself/).
+
+The wider matter-to-mind problem is sharpened by the emergence of artificial systems capable of performing functions associated with cognition. [Veljkovic (2026)](https://doi.org/10.32388/T3DEW0) distinguishes two physically continuous but organisationally different trajectories towards such capacities: biological evolution and technological construction. His distinction between substrate independence and substrate non-exclusivity recognises that material organisation matters without assuming that particular functional capacities can be realised in only one kind of substrate. For APS, however, the multiple realisability of functional capacities does not establish equivalence in the organisation through which those capacities arise. Physical continuity, functional similarity, biological agency, cognitive organisation, self-awareness, and subjective experience remain distinguishable explanatory questions. Establishing one does not, by itself, resolve the others. The present inquiry is restricted to the explanatory relationships through which these capacities are investigated in living systems.
 
 This article applies the strongest-comparator method to APS’s own account of the matter-to-mind problem. The two comparisons sharpen the account by specifying what evidence would support two proposed connections. In the worm case, the proposed test asks whether the current value of a learned outcome guides behaviour, a result already predicted by an outcome-sensitive account of associative learning. In the macaque case, choices track likely memory performance across trials that weakened or strengthened memory. The results weigh against explanations based on particular external cues and leave open whether memory strength guides choice directly or whether the animal separately assesses memory availability. The comparisons make the APS claims more precise. Neither has yet established additional explanatory gain.
 

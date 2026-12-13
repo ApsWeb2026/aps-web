@@ -22,7 +22,7 @@ type: article
 status: canonical
 canonical: true
 canonicalLockDate: 2026-05-27
-revised: 2026-12-04
+revised: 2026-12-14
 cluster: philosophy-of-biology
 role: clarification
 
@@ -76,6 +76,7 @@ references:
   - spencer-2026-agency-defining-activity-life
   - rouleau-levin-2023-multiple-realizability-of-sentience
   - marques-da-silva-2024-quest-for-sentience
+  - veljkovic-2026-thinking-matter
 ---
 
 **Where This Article Fits**
@@ -196,6 +197,8 @@ APS does not infer from its account of constraint closure that every biological 
 ## Computation, Artificial Life, and Cognition
 
 The philosophical debate over multiple realisation has important implications for artificial intelligence, computational modelling, and artificial life. If a capacity can be realised through different material structures, then the possibility of its artificial realisation cannot be excluded merely because an artificial system differs from familiar organisms. However, demonstrating that an artificial system reproduces selected outputs associated with a biological capacity does not establish that it possesses every property of the biological system.
+
+A contemporary formulation of this distinction is provided by Veljkovic (2026), who contrasts the evolutionary and technological trajectories through which materially different systems have acquired overlapping capacities associated with cognition. His distinction between substrate independence and substrate non-exclusivity is particularly useful. The possibility that a capacity can be realised through more than one kind of material organisation does not imply that its realisation is independent of material constraints. From an APS perspective, establishing such non-exclusivity requires specifying the capacity being compared and the criteria of equivalence. Whether the systems also exhibit comparable organisational dependencies, contributions to viability, or forms of cognitive organisation remains a further explanatory question.
 
 A computational simulation of metabolism illustrates the importance of specifying the respect in which equivalence is claimed. Although a simulation may accurately reproduce relationships among concentrations, reaction rates, or metabolic pathways, thereby contributing to the understanding and prediction of metabolic activity, such formal equivalence does not establish that the represented chemical transformations are being materially performed.
 

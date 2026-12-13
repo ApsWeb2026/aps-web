@@ -10614,3 +10614,14 @@ references:
     status: verified
     authority: PLOS / PubMed
     verifiedDate: 2026-12-10
+- id: veljkovic-2026-thinking-matter
+  type: preprint
+  authors: Veljkovic, V.
+  year: 2026
+  title: 'From the Periodic Table to Thinking Matter: Two Physical Pathways to Human and AI Cognition'
+  repository: Qeios
+  doi: 10.32388/T3DEW0
+  verification:
+    status: verified
+    authority: Qeios
+    verifiedDate: 2026-12-14
