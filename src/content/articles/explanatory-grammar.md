@@ -20,9 +20,13 @@ abstract: >
   Process, and Scale as analytic projections of that organisation.   The article considers how this vocabulary can help formulate questions
   across fields, what evidence supports the proposed connections, and how
   to distinguish clearer communication from additional explanatory gain.
-  It establishes a reciprocal relationship between explanatory grammar
+    It establishes a reciprocal relationship between explanatory grammar
   and empirical investigation, recognising biological inquiry as a
-  continuing source of conceptual development and revision.
+  continuing source of conceptual development and revision. It identifies
+  criteria for assessing explanatory performance, potential weaknesses
+  in the grammar, and the principle of minimum sufficient grammar,
+  with the APS Atlas providing an instrument for systematic critical
+  assessment.
 
 keyPoints:
   - An explanatory grammar makes explicit which concepts and relationships guide an inquiry and what its explanations aim to establish.
@@ -33,6 +37,9 @@ keyPoints:
   - Gains in communication and gains in explanatory content require different kinds of assessment. Explanatory gain is judged against the strongest established account of the same question.
   - The relationship between explanatory grammar and empirical investigation is reciprocal. Biological findings can generate conceptual developments as well as warrant the revision or abandonment of existing APS formulations.
   - The APS explanatory grammar specifies the framework’s own conceptual commitments. Explanatory architecture provides a more general basis for describing and comparing research programmes.
+  - Improvements to an explanatory grammar can be assessed independently in terms of conceptual precision, explanatory economy, explanatory integration, empirical tractability, comparative contribution, and communicative effectiveness.
+  - The APS Atlas makes conceptual distinctions, explanatory relationships, limits on inference, and evidential responsibilities explicit, enabling systematic assessment of the grammar itself.
+  - The principle of minimum sufficient grammar requires conceptual complexity to be justified by the explanatory work it performs.
 
 relatedGlossaryTerms:
   - explanatory-grammar
@@ -161,23 +168,65 @@ Organised persistence gives APS a way to formulate questions about both continui
 
 The APS grammar has potential foundational generality because it addresses the organisation characteristic of living systems across the biological domain. That is a claim about the reach of its explanatory target. Its adequacy for a particular problem depends on the evidence and on what other accounts of the same problem already establish.
 
-Making the grammar explicit has value in its own right. Readers can assess its starting point, trace what follows from its definitions, and identify where a biological claim requires independent evidence. For example, the APS definition of cognition includes integrated biological significance. Whether a particular cognitive capacity depends on a specific form of integration is an empirical question about the organism.
+Making the grammar explicit has value in its own right. Readers can assess its starting point, trace what follows from its definitions, and identify where a biological claim requires independent evidence. For example, defining cognition in relation to the organisation of biological significance across time does not establish that a particular cognitive capacity depends on a specific form of integration. That remains an empirical question about the organism.
 
 **The relationship between explanatory grammar and empirical investigation is reciprocal.** Concepts help researchers formulate questions, identify relevant evidence, and connect explanations. Biological investigation, in turn, can reveal previously unrecognised relationships, expose limitations in established concepts, and generate alternative ways of understanding living organisation (Peeters and Simons 2026). Empirical inquiry is therefore not merely a means of assessing existing APS formulations; it is a continuing source of conceptual development, correction, and revision. APS must remain open to the refinement, replacement, or abandonment of its formulations where biological evidence warrants such changes.
 
-A shared vocabulary can also make explanations easier to communicate. That benefit can be tested by asking readers from different specialisms to assess the same evidence using comparably detailed accounts. Greater accuracy in identifying the claims and their evidential limits, or less time to reach an equally accurate judgement, would count as a communicative improvement.
+### Criteria for Explanatory Improvement
+
+An explanatory grammar should be assessed not simply by its internal coherence or breadth of application, but by the explanatory work it enables. Improvements to the APS grammar can be assessed along six complementary dimensions:
+
+- **Conceptual precision:** Does the modification clarify a biologically consequential distinction?
+- **Explanatory economy:** Does it reduce unnecessary concepts, distinctions, or duplication without sacrificing explanatory content?
+- **Explanatory integration:** Does it establish relationships between biological processes, organisational conditions, or scales that would otherwise remain obscure?
+- **Empirical tractability:** Does it make a claim easier to investigate, measure, challenge, or refute?
+- **Comparative contribution:** Does it provide an identifiable contribution beyond what the strongest existing specialist explanation already establishes?
+- **Communicative effectiveness:** Does it improve the ability of readers and researchers to understand, assess, and apply the framework?
+
+These dimensions are analytically distinct. An improvement in conceptual precision need not improve predictive power, and greater communicative effectiveness need not establish additional explanatory gain. Each achievement must be assessed and reported on its own terms.
+
+A shared vocabulary, for example, can make explanations easier to communicate. That benefit can be tested by asking readers from different specialisms to assess the same evidence using comparably detailed accounts. Greater accuracy in identifying the claims and their evidential limits, or less time to reach an equally accurate judgement, would count as a communicative improvement.
 
 Additional explanatory gain requires a further result. At a shared explanatory target, the APS account would need to support a conclusion that the strongest established account leaves open. A connection could provide such a gain if evidence from one field ruled out an otherwise viable account in another. The comparison would have to identify the inference that changes and show why. [From Matter to Mind](/articles/from-matter-to-mind-an-exercise-in-biological-explanation/) applies these distinctions in two worked comparisons. See also [What Counts as Explanatory Gain?](/articles/what-counts-as-explanatory-gain/).
+
+### Diagnosing Weaknesses in the Grammar
+
+An explanatory grammar must provide opportunities not only for its application but also for its criticism. The following potential weaknesses warrant continuing investigation:
+
+- **Redundancy:** Concepts that perform substantially the same explanatory work.
+- **Explanatory gaps:** Important biological questions within the intended scope of the grammar for which it lacks adequate conceptual resources.
+- **Unjustified dependencies:** Relationships asserted without sufficient conceptual or empirical justification.
+- **Excessive commitments:** Definitions or propositions whose scope or implications exceed their justification.
+- **Underdeveloped concepts:** Concepts whose explanatory or investigative consequences remain insufficiently specified.
+- **Unproductive complexity:** Distinctions that increase the burden of understanding or applying the grammar without corresponding explanatory benefits.
+
+The [APS Atlas](/atlas/) provides an instrument for investigating these potential weaknesses systematically. By making conceptual distinctions, explanatory relationships, limits on inference, and evidential responsibilities explicit, the Atlas connects philosophical analysis with the assessment of explanatory performance. It makes the grammar itself an object of critical investigation.
+
+The Atlas does not independently establish the adequacy of the relationships it represents. Rather, it enables readers and researchers to examine what APS claims, what those claims entail, and what evidence would be required to justify them.
+
+The identification of a potential weakness does not, however, establish that a modification is warranted. Apparently redundant concepts may address distinct explanatory questions, while apparent gaps may reflect legitimate limits on the scope of the framework. The consequences of retaining or modifying a formulation must therefore be assessed against the explanatory work it performs.
+
+### Explanatory Economy and Continuing Revision
+
+**The APS explanatory grammar should contain no more conceptual machinery than is required to make biologically consequential distinctions, articulate explanatory relationships, and identify their evidential responsibilities.**
+
+This principle of minimum sufficient grammar does not require biological explanation to be simple. It requires conceptual complexity to be justified by the explanatory work it performs. Distinctions should be retained where their removal would obscure important biological relationships, weaken explanatory precision, or restrict productive lines of investigation.
+
+A proposed modification should identify a deficiency in the existing grammar, specify what the revised formulation would enable researchers to distinguish, explain, or investigate, and establish whether existing concepts or specialist explanations can already perform that work. The evidence or argument that would establish an improvement, together with the consequences for other explanatory commitments, should also be made explicit.
+
+Where possible, proposed improvements should be assessed against actual biological problems and the strongest available alternative explanations. Such comparisons may justify the introduction, refinement, consolidation, qualification, or abandonment of conceptual commitments. They may also establish that no modification is necessary.
+
+The development of APS is therefore governed not by the possibility of further conceptual elaboration, but by identifiable explanatory need. Its continuing objective is a grammar whose distinctions, relationships, and commitments are proportionate to the biological questions they address and the evidence available to support them.
 
 ## Explanatory Architecture
 
 ### Central Question
 
-How does APS organise inquiry into living organisation, and under what conditions can its grammar help connect explanations across biological disciplines?
+How does APS organise inquiry into living organisation, under what conditions can its grammar help connect explanations across biological disciplines, and how can the explanatory performance of that grammar be assessed and improved?
 
 ### Architectural Role
 
-This article makes explicit the relationships among viability-oriented organisation, organised persistence, and Agency, Process, and Scale. It shows how those relationships guide inquiry and how their contribution can be assessed.
+This article makes explicit the relationships among viability-oriented organisation, organised persistence, and Agency, Process, and Scale. It shows how those relationships guide inquiry, how their contribution can be assessed, and how the grammar itself can be critically investigated and revised. It establishes criteria for explanatory improvement and the principle of minimum sufficient grammar.
 
 ### Preceding Explanatory Dependencies
 
@@ -185,11 +234,11 @@ The account draws on the definitions of viability, constraint closure, and organ
 
 ### Subsequent and Related Explanatory Developments
 
-[From Matter to Mind](/articles/from-matter-to-mind-an-exercise-in-biological-explanation/) applies the grammar to questions about biological organisation, cognition, and self-awareness. [What Counts as Explanatory Gain?](/articles/what-counts-as-explanatory-gain/) develops the standard for assessing whether a proposed connection adds explanatory content.
+[From Matter to Mind](/articles/from-matter-to-mind-an-exercise-in-biological-explanation/) applies the grammar to questions about biological organisation, cognition, and self-awareness. [What Counts as Explanatory Gain?](/articles/what-counts-as-explanatory-gain/) develops the standard for assessing whether a proposed connection adds explanatory content. The [APS Atlas](/atlas/) makes the conceptual relationships, explanatory commitments, and evidential responsibilities of the grammar available for systematic inspection and critical assessment.
 
 ### Related Explanatory Questions
 
-When do disciplines share a concept? What evidence allows a finding in one field to constrain an explanation in another? How can we assess whether a shared vocabulary improves communication?
+When do disciplines share a concept? What evidence allows a finding in one field to constrain an explanation in another? How can we assess whether a shared vocabulary improves communication? What justifies the introduction, retention, modification, or abandonment of a conceptual distinction? How can improvements in explanatory performance be distinguished from increases in conceptual complexity?
 
 ### Position Within APS
 
