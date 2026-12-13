@@ -1,37 +1,36 @@
 ---
 date: 2026-06-01
-title: APS Box — Continuity Architectures Are Not Separate Systems
+title: APS Box — Explanatory Domains and Biological Integration
 slug: continuity-architectures-are-not-separate-systems
 type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-06-01
-revised: 2026-06-01
+revised: 2026-12-14
 cluster: conceptual-foundations
 ---
 
-Development, ecology, evolution, cognition, and social organisation are often
-studied as separate domains.
+Development, ecology, evolution, cognition, and social organisation are
+conventionally studied as distinct domains of inquiry.
 
-APS interprets them differently.
+This disciplinary separation does not imply that the biological phenomena
+they investigate operate independently. Developmental processes depend on
+ecological conditions, organismic activities can influence evolutionary
+outcomes, and cognitive and social organisation can contribute to continuity
+in systems that exhibit them.
 
-These are not independent layers stacked together to produce life. They are
-interacting continuity architectures through which organised persistence is
-maintained across different scales, contexts, and timescales.
+These domains nevertheless address distinguishable explanatory questions.
+The continuity of a living individual, the historical continuity of a
+lineage, and the persistence of patterns of social organisation are not
+equivalent phenomena.
 
-Development preserves continuity through transformation.
+APS seeks to integrate biological explanations by identifying the processes,
+relationships, and dependencies that connect their explanatory targets,
+while preserving the distinctive questions and evidential responsibilities
+of each domain.
 
-Ecology preserves continuity through organism–environment coupling.
+These connections must be established through investigation of particular
+cases rather than inferred from a general theoretical architecture.
 
-Evolution preserves continuity through historical inheritance and variation.
-
-Cognition preserves continuity through evaluation, meaning, and responsiveness.
-
-Social organisation preserves continuity through communication, culture,
-institutions, and coordination.
-
-Living systems persist because these continuity architectures operate together.
-
-No single architecture is sufficient on its own.
-
-Life emerges through their continuing integration.
+**Explanatory integration does not, by itself, establish organisational
+integration.**

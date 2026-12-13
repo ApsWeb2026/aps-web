@@ -6,27 +6,30 @@ type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-06-01
-revised: 2026-06-01
+revised: 2026-12-14
 cluster: cognition-and-mind
 ---
 
-Evaluation is the organisational bridge between viability and cognition.
+Conditions differ in their consequences for the continued functioning
+of living systems. These differences can be biologically significant
+whether or not the system detects or evaluates them.
 
-Living systems must continually distinguish among conditions according to
-their consequences for persistence. Some conditions support continuity.
-Others threaten it. Some actions improve viability. Others undermine it.
+**Biological evaluation is the modulation of biological activity
+according to viability-relevant differences.**
 
-Evaluation is the process through which these differences become
-organisationally significant.
+Evaluation concerns the organisation through which such differences
+participate in modifying biological activity. Its attribution depends
+upon the organisation of that activity, not merely upon the occurrence
+of a response or the desirability of its consequences.
 
-Without evaluation, living systems could not respond selectively to their
-circumstances. All conditions would be treated as equivalent.
+Evaluative activity may contribute to maintaining or re-establishing
+viable conditions, but it may also prove ineffective or detrimental
+under particular circumstances.
 
-The emergence of evaluation therefore marks the point at which biological
-organisation begins to become cognitive organisation.
+Biological evaluation does not independently establish semiosis,
+meaning, representation, or cognition. Each raises further explanatory
+questions requiring appropriate evidence.
 
-Meaning, semiosis, information, representation, and intelligence all build
-upon this more fundamental capacity to distinguish what matters for
-continuity.
-
-Evaluation is cognition's first continuity architecture.
+**Biological significance concerns what matters to a living system.
+Biological evaluation concerns how its activity is modulated in
+relation to what matters.**

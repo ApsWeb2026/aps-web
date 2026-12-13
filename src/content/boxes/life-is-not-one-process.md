@@ -6,31 +6,33 @@ type: box
 status: canonical
 canonical: true
 canonicalLockDate: 2026-06-01
-revised: 2026-06-01
+revised: 2026-12-14
 cluster: conceptual-foundations
 ---
 
-Many theories attempt to explain life through a single dominant process.
+Metabolism, regulation, development, reproduction, adaptation, and
+evolution illuminate different aspects of biological organisation
+and change.
 
-Life is described as metabolism, reproduction, evolution, cognition,
-information processing, self-organisation, adaptation, or development.
+No single process provides an adequate explanation of every
+biological phenomenon.
 
-APS rejects this reduction.
+APS characterises life as viability-oriented, constraint-closed
+organisation. This characterisation directs attention not simply
+to the processes occurring within living systems, but to the
+organisational relationships through which biological activity
+is sustained.
 
-No single continuity architecture explains life by itself.
+Different explanatory questions require attention to different
+processes, conditions, and dependencies. Explaining how an
+organism maintains viable functioning is not the same as explaining
+how its organisation develops, how a lineage changes across
+generations, or how patterns of social activity persist.
 
-Development cannot persist without ecological support.
+These explanations can complement one another without addressing
+the same explanatory target or describing components of a single
+organisational system.
 
-Ecology cannot accumulate continuity without evolutionary history.
-
-Evolution cannot realise continuity without development.
-
-Cognition cannot emerge without ecological significance.
-
-Social organisation depends upon developmental, ecological, evolutionary, and
-cognitive foundations.
-
-Life is therefore not one process.
-
-It is a coordinated organisation of multiple continuity architectures that
-together sustain viability-oriented organised persistence.
+**Biological explanation requires the integration of relevant
+processes and relationships without reducing the diversity of
+living phenomena to a single explanatory process.**
